@@ -981,7 +981,11 @@ def _dhr_p_uninterrupted(lam_per_h, minutes):
     return mod.p_uninterrupted(lam_per_h, minutes)
 
 
-def _rcl_composed_bias(a, c):
+# Kept, renamed 2026-11-30: an earlier copy of _rcl_composed_bias from a parallel
+# build. The later definition below always won (it rebinds the name) and is
+# the one seed() reaches, so no registered value moves. Renamed, not deleted,
+# so both copies stay on record (KNOWN_RED 19.7, 19.9).
+def _rcl_composed_bias__shadowed_first_copy(a, c):
     """reporting-chain-loss/hop_compose.py::composed_bias, imported.
     B = sum_k (prod_{j>k} a_j) * c_k, the incentive stack composed across
     the chain. All offsets zero returns an exact 0.0 -- a real zero, no
@@ -995,7 +999,11 @@ def _rcl_composed_bias(a, c):
     return mod.composed_bias(a, c)
 
 
-def _cpd_stability_product(failure_probs):
+# Kept, renamed 2026-11-30: an earlier copy of _cpd_stability_product from a parallel
+# build. The later definition below always won (it rebinds the name) and is
+# the one seed() reaches, so no registered value moves. Renamed, not deleted,
+# so both copies stay on record (KNOWN_RED 19.7, 19.9).
+def _cpd_stability_product__shadowed_first_copy(failure_probs):
     """chain-position/load_class.py::stability_product, imported.
     P(all assumed stabilities hold) = product of (1 - p). Returns None if
     any factor is unassessed -- the work order's RULE, an unquantifiable
@@ -1009,7 +1017,11 @@ def _cpd_stability_product(failure_probs):
     return mod.stability_product(failure_probs)
 
 
-def _drc_count_relation(inner, outer, stated_total):
+# Kept, renamed 2026-11-30: an earlier copy of _drc_count_relation from a parallel
+# build. The later definition below always won (it rebinds the name) and is
+# the one seed() reaches, so no registered value moves. Renamed, not deleted,
+# so both copies stay on record (KNOWN_RED 19.7, 19.9).
+def _drc_count_relation__shadowed_first_copy(inner, outer, stated_total):
     """deep-research-correction/check.py::count_relation, imported.
     Names which arithmetic a separately stated total implies: DISJOINT
     when it equals inner + outer, NESTED when it equals the outer with the

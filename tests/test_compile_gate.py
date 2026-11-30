@@ -41,6 +41,25 @@ REQUIRES_3_12 = {
     "relational/cartesian_vs_relational_demo.py",
 }
 
+# Declared by content, not by path: a reading-packet excerpt is a text
+# rendering of source with a "# Excerpt of" header and "N| " line numbers.
+# It carries a .py name and is not Python. Exempt only when EVERY non-blank
+# line after the header is numbered (or a bare "..." gap marker);
+# reported as SKIP with the reason.
+# Added 2026-11-30: blind-reader-void12's Grok packets (0f009224, 3b963e78)
+# made the gate red on 12 such files.
+EXCERPT_HEADER = "# Excerpt of "
+_NUMBERED = __import__("re").compile(r"^\s*(\d+\|( |$)|\.\.\.$)")
+
+
+def is_excerpt(rel, root=ROOT):
+    with open(os.path.join(root, rel), "r", encoding="utf-8", errors="replace") as fh:
+        lines = fh.read().splitlines()
+    if not lines or not lines[0].startswith(EXCERPT_HEADER):
+        return False
+    body = [l for l in lines[1:] if l.strip()]
+    return bool(body) and all(_NUMBERED.match(l) for l in body)
+
 
 def python_files(root=ROOT):
     for dirpath, dirnames, filenames in os.walk(root):
@@ -94,6 +113,9 @@ def sweep(root=ROOT):
             skipped.append((rel, "requires Python 3.12 (PEP 701); interpreter is %s"
                             % interpreter()))
             continue
+        if is_excerpt(rel, root):
+            skipped.append((rel, "reading-packet excerpt (numbered text), not Python"))
+            continue
         n += 1
         r = compile_one(rel, root)
         if r is not None:
@@ -129,6 +151,25 @@ class EveryModuleCompiles(unittest.TestCase):
         n, red, skipped, dupes = sweep()
         text = report(n, red, skipped, dupes)
         self.assertEqual(dupes, [], text)
+
+    def test_excerpt_exemption_is_content_bound(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            ok = os.path.join(d, "a.py")
+            with open(ok, "w") as f:
+                f.write("# Excerpt of x.py\n\n    1| def f(:\n    2|     pass\n")
+            bad = os.path.join(d, "b.py")
+            with open(bad, "w") as f:      # header present, one line unnumbered
+                f.write("# Excerpt of x.py\n    1| x = 1\ndef f(:\n")
+            plain = os.path.join(d, "c.py")
+            with open(plain, "w") as f:
+                f.write("def f(:\n")
+            self.assertTrue(is_excerpt("a.py", d))
+            self.assertFalse(is_excerpt("b.py", d))
+            self.assertFalse(is_excerpt("c.py", d))
+            n, red, skipped, dupes = sweep(d)
+            self.assertEqual(sorted(r[0] for r in red), ["b.py", "c.py"])
+            self.assertEqual([s[0] for s in skipped], ["a.py"])
 
     def test_report_names_the_interpreter(self):
         text = report(0, [], [], [])
