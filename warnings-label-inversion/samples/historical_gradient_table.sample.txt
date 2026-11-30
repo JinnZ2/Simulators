@@ -1,0 +1,26 @@
+
+US semiconductor export controls vs Chinese AI / chip effort
+  - US government (BIS rules, Oct 2022; expanded Oct 2023, Dec 2024): axis POWER_OVER, sense deny, outcome CONTESTED, filled 2 void 0  (OBSERVED (rules exist); dates VERIFY; outcome DERIVED*)
+  - DeepSeek (V3 Dec 2024, R1 Jan 2025): axis GET_BETTER, sense VOID, outcome CONTESTED, filled 2 void 0  (OBSERVED (models released); figures VERIFY)
+  - Huawei with SMIC (Mate 60 Pro, Aug 2023): axis GET_BETTER, sense VOID, outcome VOID, filled 1 void 1  (OBSERVED (teardown reports, VERIFY); outcome VOID)
+
+race framing shedding checks (Minab)
+  - named by operator: axis VOID, sense VOID, outcome VOID, filled 0 void 2  (stated by operator 2026-11-30; content not known to this session; every slot VOID until the operator or a source fills it)
+
+Thermopylae (480 BCE)
+  - Greek allied rearguard (Leonidas): axis VOID, sense buy_time, outcome LOST, filled 1 void 1  (OBSERVED (Herodotus VII); numbers VERIFY*)
+  - Persian army (Xerxes): axis VOID, sense VOID, outcome HELD, filled 1 void 1  (OBSERVED (Herodotus VII); DERIVED*)
+
+guerrilla / Fabian cases (class)
+  - weaker side, indirect strategy: axis VOID, sense buy_time, outcome VOID, filled 0 void 2  (PROPOSED (row is a class, not a case))
+
+Arreguin-Toft, 'How the Weak Win Wars' (International Security, 2001)
+  - dataset finding (asymmetric conflicts, c. 1800-1998): axis VOID, sense VOID, outcome VOID, filled 0 void 2  (VERIFY (stated from memory; not opened))
+
+Lyall & Wilson, 'Rage Against the Machines' (International Organization, 2009)
+  - dataset finding (counterinsurgencies, c. 1800-2005): axis VOID, sense VOID, outcome VOID, filled 0 void 2  (VERIFY (stated from memory; not opened))
+
+axis x outcome, both filled: n = 2; void (either slot VOID) = 7
+  GET_BETTER  CONTESTED  1
+  POWER_OVER  CONTESTED  1
+no rule picked; n is too small and the filled outcomes are mostly CONTESTED.
