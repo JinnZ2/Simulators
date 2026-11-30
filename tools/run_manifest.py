@@ -280,7 +280,39 @@ def is_archived(path):
     return "archive" in path.split("/")[:-1]
 
 
-def resolve_targets(records, root=None):
+_SHA_DIR = re.compile(r"^[0-9a-f]{7,40}$")
+
+
+def archived_commit(path):
+    """The <sha> of a file under <folder>/archive/<sha>/, else None."""
+    parts = path.split("/")[:-1]
+    for i, p in enumerate(parts[:-1]):
+        if p == "archive" and _SHA_DIR.match(parts[i + 1]):
+            return parts[i + 1]
+    return None
+
+
+def _git(args, cwd):
+    """The module's one subprocess call site; argv0 is always git."""
+    return subprocess.run(["git", *args], cwd=cwd,
+                          capture_output=True, text=True)
+
+
+def git_has_at(sha, rel, root=None):
+    """True: <rel> exists at commit <sha>. False: the commit is here and <rel>
+    is not in it. None: the commit is not in this clone (shallow), so the
+    question cannot be answered here -- reported, never passed."""
+    root = ROOT if root is None else root
+    try:
+        if _git(["cat-file", "-e", "%s:%s" % (sha, rel)], root).returncode == 0:
+            return True
+        have = _git(["cat-file", "-e", sha + "^{commit}"], root)
+    except Exception:
+        return None
+    return False if have.returncode == 0 else None
+
+
+def resolve_targets(records, root=None, at_commit=None):
     """Mark whether each redirect's named target exists, and where it was looked for.
 
     A redirect naming a file that is not there is D-4's shape one layer up: the
@@ -294,10 +326,23 @@ def resolve_targets(records, root=None):
     is excluded: an archived redirect whose target is genuinely absent stays
     a violation, tagged target_state ARCHIVED_TARGET_MISSING.
 
-    target_state: RESOLVES | MISSING | ARCHIVED_TARGET_MISSING | None (no
-    target named, or not a redirect).
+    Rule (d), adopted 2026-11-30 (KNOWN_RED section 19.3 option (a), on the
+    operator's decision to keep the archive and change the rule): a file under
+    <folder>/archive/<sha>/ whose target is not in the tree is resolved
+    against commit <sha> -- `git cat-file -e <sha>:<target>`, the target
+    read where the file sat at that commit. Found there -> RESOLVES_AT_COMMIT.
+    Commit not in this clone (shallow) -> ARCHIVE_UNVERIFIABLE_HERE, which
+    stays a violation: a check that cannot run is reported, never passed.
+    The archived file itself is never edited.
+
+    target_state: RESOLVES | RESOLVES_AT_COMMIT | MISSING |
+    ARCHIVED_TARGET_MISSING | ARCHIVE_UNVERIFIABLE_HERE | None (no target
+    named, or not a redirect).
     """
     root = ROOT if root is None else root
+    if at_commit is None:
+        def at_commit(sha, rel):
+            return git_has_at(sha, rel, root)
     for r in records:
         r.setdefault("target_state", None)
         r.setdefault("target_path", None)
@@ -320,6 +365,18 @@ def resolve_targets(records, root=None):
             r["target_state"] = "RESOLVES"
         elif is_archived(r["path"]):
             r["target_state"] = "ARCHIVED_TARGET_MISSING"
+            sha = archived_commit(r["path"])
+            if sha is not None:                                    # rule (d)
+                orig = r["path"].replace("archive/%s/" % sha, "", 1)
+                rel_at = target if "/" in target else os.path.join(
+                    os.path.dirname(orig), target)
+                seen = at_commit(sha, rel_at)
+                if seen is True:
+                    r["target_state"] = "RESOLVES_AT_COMMIT"
+                    r["target_path"] = "%s:%s" % (sha, rel_at)
+                    r["target_resolves"] = True
+                elif seen is None:
+                    r["target_state"] = "ARCHIVE_UNVERIFIABLE_HERE"
         else:
             r["target_state"] = "MISSING"
 
@@ -327,8 +384,10 @@ def resolve_targets(records, root=None):
 def tracked_files():
     """Enumerate tracked .py files. git if available, walk if not; say which."""
     try:
-        out = subprocess.run(["git", "ls-files", "*.py"], cwd=ROOT,
-                             capture_output=True, text=True, check=True).stdout
+        done = _git(["ls-files", "*.py"], ROOT)
+        if done.returncode != 0:
+            raise RuntimeError("git ls-files failed")
+        out = done.stdout
         paths = [p for p in out.split("\n") if p.strip()]
         if paths:
             return sorted(paths), "git ls-files"
@@ -583,7 +642,7 @@ def selftest():
               rec("fold/archive/abc1234/p.py", "fold/test_a.py"),  # nested layout
               rec("fold/q.py", "test_none.py"),                  # live, absent
               rec("fold/r.py", "fold/test_live.py")]             # live, resolves
-        resolve_targets(rs, root=tmp)
+        resolve_targets(rs, root=tmp, at_commit=lambda sha, rel: False)
         st = [r["target_state"] for r in rs]
         ck(st[0] == "RESOLVES" and rs[0]["target_path"] == "archive/fold/test_a.py",
            "archive/<folder>/ names <folder>/x -> resolved as archive/<folder>/x")
@@ -592,11 +651,42 @@ def selftest():
         ck(st[2] == "ARCHIVED_TARGET_MISSING",
            "an archived redirect with a genuinely absent target is tagged, not excluded")
         ck(st[3] == "ARCHIVED_TARGET_MISSING",
-           "rule (c) is top-level archive/ only; <folder>/archive/<sha>/ is tagged")
+           "rule (c) is top-level archive/ only; <folder>/archive/<sha>/ whose "
+           "target is absent at its commit is tagged")
         ck(st[4] == "MISSING", "a live redirect with an absent target is MISSING")
         ck(st[5] == "RESOLVES", "a live redirect is unchanged by rule (c)")
         ck(len(violations(rs)) == 4,
            "tagged archived misses stay violations (no blanket exclusion)")
+
+    print("\n-- rule (d): <folder>/archive/<sha>/ resolves against commit <sha>")
+    asked = []
+
+    def stub(answer):
+        def f(sha, rel):
+            asked.append((sha, rel))
+            return answer
+        return f
+    for answer, want, resolves in ((True, "RESOLVES_AT_COMMIT", True),
+                                   (False, "ARCHIVED_TARGET_MISSING", False),
+                                   (None, "ARCHIVE_UNVERIFIABLE_HERE", False)):
+        rr = [{"path": "fold/archive/abc1234/p.py", "class": "REDIRECT",
+               "redirect_target": "fold/test_x.py", "target_resolves": None,
+               "contract_ok": True}]
+        resolve_targets(rr, root=tempfile.gettempdir(), at_commit=stub(answer))
+        ck(rr[0]["target_state"] == want and rr[0]["target_resolves"] is resolves,
+           "commit lookup %r -> %s" % (answer, want))
+        ck((len(violations(rr)) == 0) is resolves,
+           "commit lookup %r: violation %s" % (answer, "cleared" if resolves else "kept"))
+    ck(asked[0] == ("abc1234", "fold/test_x.py"),
+       "the target is read at the sha named by the archive folder")
+    bare = [{"path": "fold/archive/abc1234/p.py", "class": "REDIRECT",
+             "redirect_target": "test_x.py", "target_resolves": None, "contract_ok": True}]
+    asked.clear()
+    resolve_targets(bare, root=tempfile.gettempdir(), at_commit=stub(True))
+    ck(asked == [("abc1234", "fold/test_x.py")],
+       "a bare target name resolves beside where the file sat at that commit")
+    ck(archived_commit("archive/fold/m.py") is None and archived_commit("fold/archive/notasha/m.py") is None,
+       "rule (d) reads only a hex sha directory under archive/")
 
     print("\n-- absent is not a bucket")
     ck(classify('x = 1\n', "z.py")["contract_ok"] is None,
