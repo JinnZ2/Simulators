@@ -83,9 +83,11 @@ CASES = [
         "strategies": [
             strategy("named by operator",
                      "race framing used to shed checks",
-                     tag="stated by operator 2026-11-30; content not known to "
-                         "this session; every slot VOID until the operator or a "
-                         "source fills it"),
+                     tag="Minab = a place (Hormozgan, Iran); the row refers to an "
+                         "event there, named by location on purpose (operator, "
+                         "2026-11-30). The event is public; a reader who needs it "
+                         "can look it up. Not described here unless a slot needs "
+                         "it. Slots stay VOID until a source fills them"),
         ],
     },
     {

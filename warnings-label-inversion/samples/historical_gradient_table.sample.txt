@@ -5,7 +5,7 @@ US semiconductor export controls vs Chinese AI / chip effort
   - Huawei with SMIC (Mate 60 Pro, Aug 2023): axis GET_BETTER, sense VOID, outcome VOID, filled 1 void 1  (OBSERVED (teardown reports, VERIFY); outcome VOID)
 
 race framing shedding checks (Minab)
-  - named by operator: axis VOID, sense VOID, outcome VOID, filled 0 void 2  (stated by operator 2026-11-30; content not known to this session; every slot VOID until the operator or a source fills it)
+  - named by operator: axis VOID, sense VOID, outcome VOID, filled 0 void 2  (Minab = a place (Hormozgan, Iran); the row refers to an event there, named by location on purpose (operator, 2026-11-30). The event is public; a reader who needs it can look it up. Not described here unless a slot needs it. Slots stay VOID until a source fills them)
 
 Thermopylae (480 BCE)
   - Greek allied rearguard (Leonidas): axis VOID, sense buy_time, outcome LOST, filled 1 void 1  (OBSERVED (Herodotus VII); numbers VERIFY*)
