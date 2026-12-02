@@ -12,7 +12,15 @@ Read-only: it fetches, it never commits, rebases or pushes.
 import argparse, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 
+from datetime import datetime
+
 TRAILERS = ["Agent", "Model", "Session", "Based-on", "Scope", "Not-checked"]
+# Commits committed before the routine existed cannot carry its trailers; G5 reports them as
+# PRE_ROUTINE instead of HOLD. Source: JinnZ2/JinnZ2#52 (AGENT_ROUTINE.md + this tool) merged at this time.
+ROUTINE_SINCE = "2026-12-02T13:37:05+00:00"
+# Operator = the app/route the agent ran in, as the owner observes it (a model name is a self-report;
+# the operator is the observable). Required on commits from this time on; owner approval 2026-12-02.
+OPERATOR_SINCE = "2026-12-02T21:00:00+00:00"
 
 
 def git(repo, *a, ok=False):
@@ -22,7 +30,8 @@ def git(repo, *a, ok=False):
     return r.stdout.strip()
 
 
-def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None):
+def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None,
+          routine_since=ROUTINE_SINCE, operator_since=OPERATOR_SINCE):
     holds, notes = [], []
     gates = {"G1": "PASS", "G3": "PASS", "G4": "NOT_CONFIGURED", "G5": "PASS"}
     if fetch:
@@ -127,13 +136,25 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                                  + " -> reference or collision? check by hand, or declare --id-assign-regex")
     # G5
     if mb:
+        pre = []
+        rs, os_ = datetime.fromisoformat(routine_since), datetime.fromisoformat(operator_since)
         for sha in git(repo, "rev-list", f"{mb}..HEAD").splitlines():
             body = git(repo, "log", "-1", "--format=%B", sha)
-            missing = [t for t in TRAILERS if not re.search(rf"^{t}:\s*\S", body, re.M)]
+            when = datetime.fromisoformat(git(repo, "log", "-1", "--format=%cI", sha).strip())
+            if when < rs:
+                pre.append(sha[:7])
+                continue
+            required = TRAILERS + (["Operator"] if when >= os_ else [])
+            missing = [t for t in required if not re.search(rf"^{t}:\s*\S", body, re.M)]
             if missing:
                 holds.append(f"G5 commit {sha[:7]} missing trailer(s): {', '.join(missing)}")
             if re.search(r"Co-authored-by:.*users\.noreply\.github\.com", body, re.I):
                 holds.append(f"G5 commit {sha[:7]} names a GitHub account as co-author; check it is a system that committed")
+        if pre:
+            notes.append(f"G5 PRE_ROUTINE: {len(pre)} commit(s) committed before {routine_since} not checked for trailers: "
+                         + ", ".join(pre[:10]))
+            if not any(h.startswith("G5") for h in holds):
+                gates["G5"] = f"PASS(PRE_ROUTINE {len(pre)})"
     for g in gates:
         if any(h.startswith(g) for h in holds):
             gates[g] = "HOLD"
@@ -190,7 +211,22 @@ def selftest():
         c9 = False
     finally:
         os.environ["PATH"] = old_path
-    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9]
+    # G5 PRE_ROUTINE: a trailer-less commit dated before ROUTINE_SINCE is reported, not held
+    run("checkout", "-q", "-b", "old", "main")
+    open(os.path.join(d, "o.txt"), "w").write("old\n"); run("add", ".")
+    env_old = dict(os.environ, GIT_COMMITTER_DATE="2026-11-01T00:00:00+00:00", GIT_AUTHOR_DATE="2026-11-01T00:00:00+00:00")
+    subprocess.run(["git", "-C", d, "commit", "-qm", "pre-routine, no trailers"], env=env_old, check=True)
+    h, n = check(d, fetch=False, branch="x/y/z")
+    c10 = not any(x.startswith("G5") for x in h) and any("PRE_ROUTINE" in x for x in n)
+    # Operator required after OPERATOR_SINCE
+    open(os.path.join(d, "p.txt"), "w").write("new\n"); run("add", ".")
+    env_new = dict(os.environ, GIT_COMMITTER_DATE="2027-01-01T00:00:00+00:00", GIT_AUTHOR_DATE="2027-01-01T00:00:00+00:00")
+    subprocess.run(["git", "-C", d, "commit", "-qm",
+                    "new\n\nAgent: t\nModel: t\nSession: none\nBased-on: x\nScope: p.txt\nNot-checked: none"],
+                   env=env_new, check=True)
+    h, n = check(d, fetch=False, branch="x/y/z")
+    c11 = any(x.startswith("G5") and "Operator" in x for x in h)
+    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
