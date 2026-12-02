@@ -1,0 +1,21 @@
+{
+  "evidence_classification": "OBSERVED",
+  "checked_head_revision": "1f53f50e4c0d3b63f25dcbba8a1e24fb272aaf07",
+  "actual_branch_base": "e73b259e373f981d5133648ee857eb71737f153a",
+  "current_default_branch_revision": "6155237181f8edfb40bfc0e28d01762d1252205c",
+  "behind_default_branch_commits": 2,
+  "gates": {
+    "G1": "HOLD",
+    "G3": "PASS",
+    "G4": "NOT_CONFIGURED",
+    "G5": "PASS"
+  },
+  "incoming_changed_paths": [
+    "tools/agent_preflight.py"
+  ],
+  "methodological_calibration_overlap": false,
+  "incoming_governing_diff_read": true,
+  "disposition": "DRAFT; no merge/rebase/force push; frozen published history retained",
+  "tested_implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "independent_blind_review": "NOT_EXECUTED"
+}
