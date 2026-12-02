@@ -13,7 +13,7 @@ Read-only: it fetches, it never commits, rebases or pushes.
 The explicit assignment report is an opt-in file write. Legacy ID counts do not
 configure semantic/history/authorization assessment. Declarations are never auto-loaded.
 """
-import argparse, os, re, shutil, subprocess, sys, tempfile
+import argparse, json, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 
 from datetime import datetime
@@ -34,6 +34,35 @@ def git(repo, *a, ok=False):
     if r.returncode and not ok:
         raise RuntimeError(f"git {' '.join(a)}: {r.stderr.strip()}")
     return r.stdout.strip()
+
+
+# SIM-AUD-001-R1 (WO-P1a, 2026-12-02): every way gh can fail is a declared G3 PARTIAL with its
+# reason, never an exception and never a bare PASS: fails to launch, exits nonzero, returns
+# invalid JSON or an unexpected shape, or vanishes between which() and the run.
+def gh_unavailable():
+    """None if gh launches, else the reason it cannot be used."""
+    if not shutil.which("gh"):
+        return "no gh"
+    try:
+        r = subprocess.run(["gh", "--version"], capture_output=True, text=True)
+    except OSError as e:
+        return f"gh failed to launch: {type(e).__name__}: {e.strerror or e}"
+    return f"gh --version exited {r.returncode}" if r.returncode else None
+
+
+def gh_json(*args):
+    """(data, None) from a gh call that prints JSON, or (None, reason). Never raises for gh failures."""
+    try:
+        r = subprocess.run(["gh", *args], capture_output=True, text=True)
+    except OSError as e:
+        return None, f"gh failed to launch: {type(e).__name__}: {e.strerror or e}"
+    if r.returncode:
+        last = (r.stderr.strip().splitlines() or [""])[-1][:120]
+        return None, f"gh {args[0]} exited {r.returncode}: {last}"
+    try:
+        return json.loads(r.stdout), None
+    except ValueError as e:
+        return None, f"gh {args[0]} returned invalid JSON: {e}"
 
 
 def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None,
@@ -85,24 +114,41 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
     # G3a open PRs on GitHub (needs gh + a token; skipped otherwise)
     slug = re.sub(r"\.git$", "", re.sub(r"^.*github\.com[:/]", "", git(repo, "remote", "get-url", remote, ok=True)))
     # SIM-AUD-001 (GPT, 2026-12-02): a missing gh raised FileNotFoundError; test for it first
-    if slug and shutil.which("gh") and subprocess.run(["gh", "--version"], capture_output=True).returncode == 0:
-        r = subprocess.run(["gh", "api", f"repos/{slug}/pulls?state=open&per_page=100", "--jq",
-                            '.[] | "\\(.number) \\(.head.ref) \\(.draft)"'], capture_output=True, text=True)
-        if r.returncode == 0:
-            for line in r.stdout.splitlines():
-                num, ref, draft = line.split(" ", 2)
-                if ref == branch:
-                    continue
-                f = subprocess.run(["gh", "api", f"repos/{slug}/pulls/{num}/files?per_page=100", "--jq", ".[].filename"],
-                                   capture_output=True, text=True)
-                ov = sorted(mine & set(f.stdout.split()))
-                if ov:
-                    notes.append(f"G3 open PR #{num} ({ref}{', draft' if draft == 'true' else ''}) touches: {', '.join(ov[:6])}"
-                                 " -> name it; overlapping PRs merge in PR-number order, the later one resyncs")
-        else:
-            notes.append("G3 open PRs not read (gh api failed); check the PR list by hand"); gates["G3"] = "PARTIAL(no PR list)"
+    unread = gh_unavailable() if slug else "no GitHub remote"
+    rows = []
+    if unread is None:
+        pulls, unread = gh_json("api", f"repos/{slug}/pulls?state=open&per_page=100")
+        if unread is None:
+            try:
+                rows = [(str(x["number"]), str(x["head"]["ref"]), x.get("draft") is True) for x in pulls]
+            except (TypeError, KeyError, AttributeError) as e:
+                unread = f"gh api returned an unexpected shape: {type(e).__name__}"
+    if unread is None:
+        files_unread = []
+        for num, ref, draft in rows:
+            if ref == branch:
+                continue
+            files, why = gh_json("api", f"repos/{slug}/pulls/{num}/files?per_page=100")
+            if why is None:
+                try:
+                    names = {str(x["filename"]) for x in files}
+                except (TypeError, KeyError, AttributeError) as e:
+                    why = f"unexpected shape: {type(e).__name__}"
+            if why:
+                files_unread.append(f"#{num} ({why})")
+                continue
+            ov = sorted(mine & names)
+            if ov:
+                notes.append(f"G3 open PR #{num} ({ref}{', draft' if draft else ''}) touches: {', '.join(ov[:6])}"
+                             " -> name it; overlapping PRs merge in PR-number order, the later one resyncs")
+        if files_unread:
+            notes.append("G3 files not read for open PR(s): " + "; ".join(files_unread[:6]) + " -> check those by hand")
+            gates["G3"] = f"PARTIAL(PR files unread: {len(files_unread)} of {len(rows)})"
+    elif unread == "no gh":
+        notes.append("G3 open PRs not read (no gh); fetched branches checked only"); gates["G3"] = "PARTIAL(no PR list: no gh)"
     else:
-        notes.append("G3 open PRs not read (no gh); fetched branches checked only"); gates["G3"] = "PARTIAL(no PR list)"
+        notes.append(f"G3 open PRs not read ({unread}); fetched branches checked only; check the PR list by hand")
+        gates["G3"] = f"PARTIAL(no PR list: {unread})"
     # G3 (local and fetched remote branches)
     for ref in git(repo, "for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}", "refs/heads").splitlines():
         if ref in (branch, head_ref, f"{remote}/HEAD", base, remote) or ref.endswith("/" + branch):
@@ -1480,7 +1526,34 @@ def selftest():
                    env=env_new, check=True)
     h, n = check(d, fetch=False, branch="x/y/z")
     c11 = any(x.startswith("G5") and "Operator" in x for x in h)
-    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
+    # SIM-AUD-001-R1 (WO-P1a): gh present but failing, each way -> declared G3 PARTIAL with the reason.
+    # No network: a fake gh on PATH; the GitHub remote above is never contacted.
+    def g3_with_fake_gh(body, want):
+        fake = tempfile.mkdtemp(); gh = os.path.join(fake, "gh")
+        with open(gh, "w") as fh:
+            fh.write(body)
+        os.chmod(gh, 0o755)
+        os.environ["PATH"] = gitdir + os.pathsep + fake
+        try:
+            h, n = check(d, fetch=False)
+        except Exception:
+            return False
+        finally:
+            os.environ["PATH"] = old_path
+        gate = next((x for x in n if x.startswith("gates: ")), "")
+        return "G3=PARTIAL(" in gate and want in gate and "G3=PASS" not in gate
+    c12 = g3_with_fake_gh("\x7fELF not an executable\n", "gh failed to launch")      # exec error
+    c13 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\n'
+                          'echo "HTTP 502" >&2; exit 1\n', "gh api exited 1")       # api nonzero
+    c14 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\n'
+                          "echo '[{\"number\": 1, \"head\": {\"ref\"'\n", "invalid JSON")  # truncated JSON
+    c15 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) /bin/rm -f "$0"; echo gh; exit 0;; esac\n'
+                          "echo '[]'\n", "gh failed to launch")                    # vanishes after which()
+    c16 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\n'
+                          'case "$2" in */files*) echo "HTTP 500" >&2; exit 1;; esac\n'
+                          "echo '[{\"number\": 5, \"head\": {\"ref\": \"other\"}, \"draft\": true}]'\n",
+                          "PR files unread")                                        # pulls ok, files call fails
+    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
