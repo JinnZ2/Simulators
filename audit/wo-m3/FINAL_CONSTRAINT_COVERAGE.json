@@ -1,0 +1,5973 @@
+{
+  "fixtures": [
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 164,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F01-A00156"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00157"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00145"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00143"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00142"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00146"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00144"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00161"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00163"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00162"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00155"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00154"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00148"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00147"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00149"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00141"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00151"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00150"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F01-A00152"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 19,
+      "group": "G1-F01",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 126,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F02-A00119"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00120"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00110"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00108"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00107"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00111"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00109"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00124"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00125"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00126"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00118"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00117"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00113"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00112"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00106"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00115"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F02-A00114"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 17,
+      "group": "G1-F02",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 160,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F03-A00152"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00153"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00141"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00139"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00138"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00142"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00140"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00157"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00158"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00159"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00151"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00150"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00144"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00143"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00145"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00137"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00147"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00146"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F03-A00148"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 19,
+      "group": "G1-F03",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 156,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F04-A00150"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00151"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00138"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00137"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00140"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00139"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00155"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00156"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00149"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00148"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00142"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00141"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00143"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00136"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00145"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00144"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F04-A00146"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 17,
+      "group": "G1-F04",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 157,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F05-A00151"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00152"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00140"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00138"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00137"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00141"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00139"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00156"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00157"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00150"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00149"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00143"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00142"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00144"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00136"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00146"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00145"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F05-A00147"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 18,
+      "group": "G1-F05",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 186,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F06-A00179"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00180"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00169"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00167"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00166"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00171"
+          ],
+          "path": "expected.counts.permitted_maximum",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00170"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00168"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00184"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00185"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00186"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00178"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00177"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00173"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00172"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00165"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00175"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F06-A00174"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 18,
+      "group": "G1-F06",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 127,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F07-A00120"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00121"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00110"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00108"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00107"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00111"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00109"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00125"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00126"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00127"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00118"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00117"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00119"
+          ],
+          "path": "expected.history.retirement_boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00113"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00112"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00106"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00115"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F07-A00114"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 18,
+      "group": "G1-F07",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 159,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F08-A00152"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00153"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00141"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00139"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00138"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00142"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00140"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00157"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00158"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00151"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00150"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00144"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00143"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00145"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00137"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00147"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00146"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F08-A00148"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 18,
+      "group": "G1-F08",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 161,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F09-A00154"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00155"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00141"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00139"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00138"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00142"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00140"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00159"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00160"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00153"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00152"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00144"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00143"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00145"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00137"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00147"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00146"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00148"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00150"
+          ],
+          "path": "expected.semantics.metadata_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F09-A00149"
+          ],
+          "path": "expected.semantics.metadata_before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 20,
+      "group": "G1-F09",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 16,
+      "assertion_count": 331,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F10-A00317",
+            "G1-F10-A00318",
+            "G1-F10-A00319"
+          ],
+          "path": "expected.authorization.per_event_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00320",
+            "G1-F10-A00321",
+            "G1-F10-A00322"
+          ],
+          "path": "expected.authorization.references",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00281",
+            "G1-F10-A00282",
+            "G1-F10-A00283",
+            "G1-F10-A00284",
+            "G1-F10-A00285",
+            "G1-F10-A00286",
+            "G1-F10-A00287",
+            "G1-F10-A00288",
+            "G1-F10-A00289",
+            "G1-F10-A00290",
+            "G1-F10-A00291",
+            "G1-F10-A00292",
+            "G1-F10-A00293"
+          ],
+          "path": "expected.counts.per_event",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00279"
+          ],
+          "path": "expected.counts.window_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00278"
+          ],
+          "path": "expected.counts.window_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00280"
+          ],
+          "path": "expected.counts.window_signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00329"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00330"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00331"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00316"
+          ],
+          "path": "expected.history.event_count",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00315"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00314"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00294",
+            "G1-F10-A00295",
+            "G1-F10-A00296",
+            "G1-F10-A00297",
+            "G1-F10-A00298",
+            "G1-F10-A00299",
+            "G1-F10-A00300",
+            "G1-F10-A00301"
+          ],
+          "path": "expected.locations.per_event",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00277"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00311"
+          ],
+          "path": "expected.semantics.final_equals_initial",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F10-A00302",
+            "G1-F10-A00303",
+            "G1-F10-A00304",
+            "G1-F10-A00305",
+            "G1-F10-A00306",
+            "G1-F10-A00307",
+            "G1-F10-A00308",
+            "G1-F10-A00309",
+            "G1-F10-A00310"
+          ],
+          "path": "expected.semantics.per_event",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 16,
+      "group": "G1-F10",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 187,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F11-A00181"
+          ],
+          "path": "expected.authorization.all_scope_components_match",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00180"
+          ],
+          "path": "expected.authorization.independent_trust_evidence_required",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00178"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00179"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00166"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00165"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00168"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00167"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00185"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00186"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00177"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00176"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00170"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00169"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00171"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00164"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00173"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00172"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F11-A00174"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 19,
+      "group": "G1-F11",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 156,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F12-A00151"
+          ],
+          "path": "expected.authorization.denial_proven",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00149"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00150"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00138"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00137"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00140"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00139"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00155"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00156"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00148"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00147"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00142"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00141"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00136"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00144"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00143"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F12-A00145"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 17,
+      "group": "G1-F12",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 166,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F13-A00161"
+          ],
+          "path": "expected.authorization.mismatch",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00159"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00160"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00148"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00147"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00150"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00149"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00165"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00166"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00158"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00157"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00152"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00151"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00146"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00154"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00153"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F13-A00155"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 17,
+      "group": "G1-F13",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 166,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F14-A00161"
+          ],
+          "path": "expected.authorization.mismatch",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00159"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00160"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00148"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00147"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00150"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00149"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00165"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00166"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00158"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00157"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00152"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00151"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00146"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00154"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00153"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F14-A00155"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 17,
+      "group": "G1-F14",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 162,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F15-A00157"
+          ],
+          "path": "expected.authorization.authority",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00153"
+          ],
+          "path": "expected.authorization.reference.commit",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00154"
+          ],
+          "path": "expected.authorization.reference.path",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00155"
+          ],
+          "path": "expected.authorization.reference.trailer",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00156"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00142"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00141"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00144"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00143"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00161"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00162"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00152"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00151"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00146"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00145"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00140"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00148"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00147"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F15-A00149"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 19,
+      "group": "G1-F15",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 16,
+      "assertion_count": 165,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F16-A00159"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00160"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00148"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00147"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00150"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00149"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00164"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00165"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00158"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00157"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00152"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00151"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00146"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00154"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00153"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F16-A00155"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 16,
+      "group": "G1-F16",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 21,
+      "assertion_count": 150,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F17-A00143"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00144"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00131"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00130"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00133"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00132"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00146"
+          ],
+          "path": "expected.coverage.after_identifiers",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00145"
+          ],
+          "path": "expected.coverage.before_identifiers",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00148"
+          ],
+          "path": "expected.coverage.history_graph",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00147"
+          ],
+          "path": "expected.coverage.semantics",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00150"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00149"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00142"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00140"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00141"
+          ],
+          "path": "expected.history.semantic_origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00135"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00134"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00129"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00137"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00136"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F17-A00138"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 21,
+      "group": "G1-F17",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 116,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F18-A00109"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00110"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00098"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00096"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00095"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00099"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00097"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00112"
+          ],
+          "path": "expected.coverage.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00111"
+          ],
+          "path": "expected.coverage.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00114"
+          ],
+          "path": "expected.coverage.boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00113"
+          ],
+          "path": "expected.coverage.history",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00116"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00115"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00107"
+          ],
+          "path": "expected.history.earliest_observed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00108"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00106"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00101"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00100"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00094"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00103"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00102"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F18-A00104"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 22,
+      "group": "G1-F18",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 152,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F19-A00145"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00146"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00132"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00131"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00134"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00133"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00148"
+          ],
+          "path": "expected.coverage.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00147"
+          ],
+          "path": "expected.coverage.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00149"
+          ],
+          "path": "expected.coverage.history",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00151"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00150"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00152"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00143"
+          ],
+          "path": "expected.history.boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00142"
+          ],
+          "path": "expected.history.earliest_observed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00144"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00141"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00136"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00135"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00130"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00138"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00137"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F19-A00139"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 22,
+      "group": "G1-F19",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 236,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F20-A00230"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00231"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00203"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00201"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00200"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00205"
+          ],
+          "path": "expected.counts.permitted_maximum",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00204"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00202"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00235"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00236"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00214",
+            "G1-F20-A00215",
+            "G1-F20-A00216",
+            "G1-F20-A00217",
+            "G1-F20-A00218",
+            "G1-F20-A00219",
+            "G1-F20-A00220",
+            "G1-F20-A00221",
+            "G1-F20-A00222",
+            "G1-F20-A00223",
+            "G1-F20-A00224",
+            "G1-F20-A00225",
+            "G1-F20-A00226",
+            "G1-F20-A00227",
+            "G1-F20-A00228"
+          ],
+          "path": "expected.history.candidate_pairings",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00213"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00212"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00229"
+          ],
+          "path": "expected.history.selected_pairing",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00207"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00206"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00199"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00209"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00208"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F20-A00210"
+          ],
+          "path": "expected.semantics.paired_equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 20,
+      "group": "G1-F20",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 75,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F21-A00068"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00069"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00059"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00057"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00056"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00060"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00058"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00071"
+          ],
+          "path": "expected.coverage.assignment_assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00070"
+          ],
+          "path": "expected.coverage.blobs",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00073"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00074"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00075"
+          ],
+          "path": "expected.gate.must_not_report_G4_PASS",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00072"
+          ],
+          "path": "expected.gate.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00067"
+          ],
+          "path": "expected.history.boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00066"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00062"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00061"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00055"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00064"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F21-A00063"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 20,
+      "group": "G1-F21",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 25,
+      "assertion_count": 165,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F22-A00158"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00159"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00141"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00139"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00143"
+          ],
+          "path": "expected.counts.assessment_declaration",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00138"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00142"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00140"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00163"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00155"
+          ],
+          "path": "expected.declaration_migration.authorization_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00154"
+          ],
+          "path": "expected.declaration_migration.candidate",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00157"
+          ],
+          "path": "expected.declaration_migration.candidate_must_not_weaken_own_assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00152"
+          ],
+          "path": "expected.declaration_migration.detected",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00156"
+          ],
+          "path": "expected.declaration_migration.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00153"
+          ],
+          "path": "expected.declaration_migration.from",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00164"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00165"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00151"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00150"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00145"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00144"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00137"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00147"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00146"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F22-A00148"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 25,
+      "group": "G1-F22",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 160,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F23-A00154"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00155"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00140"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00139"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00144"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00142"
+          ],
+          "path": "expected.counts.raw_diff_assignment_matches.added",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00143"
+          ],
+          "path": "expected.counts.raw_diff_assignment_matches.removed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00141"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00159"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00160"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00153"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00152"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00146"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00145"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00138"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00148"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00147"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00150"
+          ],
+          "path": "expected.semantics.complete_record_recovered",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F23-A00149"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 19,
+      "group": "G1-F23",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 163,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F24-A00155"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00156"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00141"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00140"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00145"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00143"
+          ],
+          "path": "expected.counts.raw_diff_assignment_matches.added",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00144"
+          ],
+          "path": "expected.counts.raw_diff_assignment_matches.removed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00142"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00160"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00161"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00162"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00154"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00153"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00147"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00146"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00148"
+          ],
+          "path": "expected.locations.structural_location_changed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00139"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00150"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00149"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F24-A00151"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 20,
+      "group": "G1-F24",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 192,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F25-A00186"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00187"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00176"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00174"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00173"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00178"
+          ],
+          "path": "expected.counts.permitted_maximum",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00177"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00175"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00191"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00192"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00185"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00184"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00180"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00179"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00172"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00182"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F25-A00181"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 17,
+      "group": "G1-F25",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 21,
+      "assertion_count": 166,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F26-A00156"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00157"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00145"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00143"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00142"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00147"
+          ],
+          "path": "expected.counts.excluded_quote_assignment_like_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00146"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00144"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00161"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00164"
+          ],
+          "path": "expected.exclusion_evidence.declaration",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00165"
+          ],
+          "path": "expected.exclusion_evidence.path",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00166"
+          ],
+          "path": "expected.exclusion_evidence.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00162"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00155"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00154"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00149"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00148"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00141"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00151"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00150"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F26-A00152"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 21,
+      "group": "G1-F26",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 461,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F27-A00446"
+          ],
+          "path": "expected.authorization.inherited_authorization_must_not_be_invented",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00444"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00445"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00425"
+          ],
+          "path": "expected.counts.new_merge_result_creations",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00410",
+            "G1-F27-A00411",
+            "G1-F27-A00412",
+            "G1-F27-A00413",
+            "G1-F27-A00414",
+            "G1-F27-A00415",
+            "G1-F27-A00416",
+            "G1-F27-A00417",
+            "G1-F27-A00418",
+            "G1-F27-A00419",
+            "G1-F27-A00420",
+            "G1-F27-A00421",
+            "G1-F27-A00422",
+            "G1-F27-A00423",
+            "G1-F27-A00424"
+          ],
+          "path": "expected.counts.per_parent",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00459"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00460"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00461"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00439"
+          ],
+          "path": "expected.history.branch_events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00441"
+          ],
+          "path": "expected.history.inherited_at_M",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00440"
+          ],
+          "path": "expected.history.merge_parent_relative_events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00442"
+          ],
+          "path": "expected.history.novel_CREATE_at_M",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00438"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00443"
+          ],
+          "path": "expected.history.origin_creation_count",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00430"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00426",
+            "G1-F27-A00427",
+            "G1-F27-A00428",
+            "G1-F27-A00429"
+          ],
+          "path": "expected.locations.per_parent",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00409"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00434"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00431",
+            "G1-F27-A00432"
+          ],
+          "path": "expected.semantics.parent_L",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F27-A00433"
+          ],
+          "path": "expected.semantics.parent_R",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 20,
+      "group": "G1-F27",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 679,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F28-A00663"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00664"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00631",
+            "G1-F28-A00632",
+            "G1-F28-A00633",
+            "G1-F28-A00634",
+            "G1-F28-A00635",
+            "G1-F28-A00636",
+            "G1-F28-A00637",
+            "G1-F28-A00638",
+            "G1-F28-A00639",
+            "G1-F28-A00640",
+            "G1-F28-A00641",
+            "G1-F28-A00642",
+            "G1-F28-A00643",
+            "G1-F28-A00644"
+          ],
+          "path": "expected.counts.per_parent",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00645"
+          ],
+          "path": "expected.counts.permitted_maximum",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00677"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00678"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00679"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00659"
+          ],
+          "path": "expected.history.branch_events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00661"
+          ],
+          "path": "expected.history.conflicting_bindings_preserved",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00660"
+          ],
+          "path": "expected.history.merge_conflict_detected",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00658"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00662"
+          ],
+          "path": "expected.history.winning_parent",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00648"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00646"
+          ],
+          "path": "expected.locations.parent_L",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00647"
+          ],
+          "path": "expected.locations.parent_R",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00630"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00653"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00649",
+            "G1-F28-A00650"
+          ],
+          "path": "expected.semantics.parent_L",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F28-A00651",
+            "G1-F28-A00652"
+          ],
+          "path": "expected.semantics.parent_R",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 19,
+      "group": "G1-F28",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 23,
+      "assertion_count": 272,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F29-A00263"
+          ],
+          "path": "expected.authorization.automatic_inheritance_across_retirement",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00260",
+            "G1-F29-A00261",
+            "G1-F29-A00262"
+          ],
+          "path": "expected.authorization.per_event_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00257",
+            "G1-F29-A00258",
+            "G1-F29-A00259"
+          ],
+          "path": "expected.authorization.references",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00221",
+            "G1-F29-A00222",
+            "G1-F29-A00223",
+            "G1-F29-A00224",
+            "G1-F29-A00225",
+            "G1-F29-A00226",
+            "G1-F29-A00227",
+            "G1-F29-A00228",
+            "G1-F29-A00229",
+            "G1-F29-A00230",
+            "G1-F29-A00231",
+            "G1-F29-A00232",
+            "G1-F29-A00233",
+            "G1-F29-A00234",
+            "G1-F29-A00235"
+          ],
+          "path": "expected.counts.per_event",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00219"
+          ],
+          "path": "expected.counts.window_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00218"
+          ],
+          "path": "expected.counts.window_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00220"
+          ],
+          "path": "expected.counts.window_signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00270"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00271"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00272"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00246"
+          ],
+          "path": "expected.history.current_episode_origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00245"
+          ],
+          "path": "expected.history.earliest_demonstrable_identifier_origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00249"
+          ],
+          "path": "expected.history.event_count",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00248"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00244"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00247"
+          ],
+          "path": "expected.history.retirement_boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00236"
+          ],
+          "path": "expected.locations.C0",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00237"
+          ],
+          "path": "expected.locations.C1",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00238"
+          ],
+          "path": "expected.locations.C2",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00217"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00239",
+            "G1-F29-A00240"
+          ],
+          "path": "expected.semantics.C0",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00241"
+          ],
+          "path": "expected.semantics.C1",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F29-A00242",
+            "G1-F29-A00243"
+          ],
+          "path": "expected.semantics.C2",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 23,
+      "group": "G1-F29",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 158,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F30-A00151"
+          ],
+          "path": "expected.authorization.acquisition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00152"
+          ],
+          "path": "expected.authorization.decision",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00149"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00150"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00138"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00137"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00140"
+          ],
+          "path": "expected.counts.occurrence_delta",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00139"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00154"
+          ],
+          "path": "expected.coverage.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00156"
+          ],
+          "path": "expected.coverage.authorization",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00153"
+          ],
+          "path": "expected.coverage.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00155"
+          ],
+          "path": "expected.coverage.history",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00158"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00157"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00148"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00147"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00142"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00141"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00136"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00144"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00143"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F30-A00145"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 22,
+      "group": "G1-F30",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 497,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F31-A00481",
+            "G1-F31-A00482",
+            "G1-F31-A00483",
+            "G1-F31-A00484"
+          ],
+          "path": "expected.authorization.per_event_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00477",
+            "G1-F31-A00478",
+            "G1-F31-A00479",
+            "G1-F31-A00480"
+          ],
+          "path": "expected.authorization.references",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00438",
+            "G1-F31-A00439",
+            "G1-F31-A00440",
+            "G1-F31-A00441",
+            "G1-F31-A00442",
+            "G1-F31-A00443",
+            "G1-F31-A00444",
+            "G1-F31-A00445",
+            "G1-F31-A00446",
+            "G1-F31-A00447",
+            "G1-F31-A00448",
+            "G1-F31-A00449",
+            "G1-F31-A00450",
+            "G1-F31-A00451",
+            "G1-F31-A00452",
+            "G1-F31-A00453",
+            "G1-F31-A00454",
+            "G1-F31-A00455",
+            "G1-F31-A00456",
+            "G1-F31-A00457",
+            "G1-F31-A00458",
+            "G1-F31-A00459"
+          ],
+          "path": "expected.counts.per_event",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00436"
+          ],
+          "path": "expected.counts.window_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00435"
+          ],
+          "path": "expected.counts.window_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00437"
+          ],
+          "path": "expected.counts.window_signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00494"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00495"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00496"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00476"
+          ],
+          "path": "expected.history.anchors_recoverable_after_current_path_changes",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00475"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00470"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00471",
+            "G1-F31-A00472",
+            "G1-F31-A00473",
+            "G1-F31-A00474"
+          ],
+          "path": "expected.history.origin_per_event",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00460"
+          ],
+          "path": "expected.locations.C0",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00461"
+          ],
+          "path": "expected.locations.C1",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00462"
+          ],
+          "path": "expected.locations.C2",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00463"
+          ],
+          "path": "expected.locations.C3",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00434"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00466"
+          ],
+          "path": "expected.semantics.each_event_equivalence",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F31-A00464",
+            "G1-F31-A00465"
+          ],
+          "path": "expected.semantics.each_state",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 20,
+      "group": "G1-F31",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 21,
+      "assertion_count": 276,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F32-A00267"
+          ],
+          "path": "expected.authorization.automatic_inheritance_across_retirement",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00264",
+            "G1-F32-A00265",
+            "G1-F32-A00266"
+          ],
+          "path": "expected.authorization.per_event_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00261",
+            "G1-F32-A00262",
+            "G1-F32-A00263"
+          ],
+          "path": "expected.authorization.references",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00221",
+            "G1-F32-A00222",
+            "G1-F32-A00223",
+            "G1-F32-A00224",
+            "G1-F32-A00225",
+            "G1-F32-A00226",
+            "G1-F32-A00227",
+            "G1-F32-A00228",
+            "G1-F32-A00229",
+            "G1-F32-A00230",
+            "G1-F32-A00231",
+            "G1-F32-A00232",
+            "G1-F32-A00233",
+            "G1-F32-A00234",
+            "G1-F32-A00235"
+          ],
+          "path": "expected.counts.per_event",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00219"
+          ],
+          "path": "expected.counts.window_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00218"
+          ],
+          "path": "expected.counts.window_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00220"
+          ],
+          "path": "expected.counts.window_signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00274"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00275"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00276"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00253"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00244"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00245",
+            "G1-F32-A00246",
+            "G1-F32-A00247",
+            "G1-F32-A00248",
+            "G1-F32-A00249",
+            "G1-F32-A00250",
+            "G1-F32-A00251"
+          ],
+          "path": "expected.history.origins",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00252"
+          ],
+          "path": "expected.history.retirement_boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00236"
+          ],
+          "path": "expected.locations.C0",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00237"
+          ],
+          "path": "expected.locations.C1",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00238"
+          ],
+          "path": "expected.locations.C2",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00217"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00239",
+            "G1-F32-A00240"
+          ],
+          "path": "expected.semantics.C0",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00241"
+          ],
+          "path": "expected.semantics.C1",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F32-A00242",
+            "G1-F32-A00243"
+          ],
+          "path": "expected.semantics.C2",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 21,
+      "group": "G1-F32",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 171,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F33-A00163"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00164"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00145"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00143"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00142"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00146"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00144"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00168"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00170"
+          ],
+          "path": "expected.gate.allowed_disposition_assessment_pairs",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00169"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00156",
+            "G1-F33-A00157",
+            "G1-F33-A00158",
+            "G1-F33-A00159",
+            "G1-F33-A00160"
+          ],
+          "path": "expected.history.claim_evidence_requires_full_revision_and_blob_ids",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00155"
+          ],
+          "path": "expected.history.claims",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00154"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00162"
+          ],
+          "path": "expected.history.later_claim_replaces_demonstrable_origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00153"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00161"
+          ],
+          "path": "expected.history.precedence_resolution",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00148"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00147"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00141"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00150"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00149"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F33-A00151"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 22,
+      "group": "G1-F33",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 24,
+      "assertion_count": 154,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F34-A00147"
+          ],
+          "path": "expected.authorization.reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00148"
+          ],
+          "path": "expected.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00134"
+          ],
+          "path": "expected.counts.added_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00132"
+          ],
+          "path": "expected.counts.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00131"
+          ],
+          "path": "expected.counts.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00135"
+          ],
+          "path": "expected.counts.removed_occurrences",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00133"
+          ],
+          "path": "expected.counts.signed_difference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00150"
+          ],
+          "path": "expected.coverage.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00149"
+          ],
+          "path": "expected.coverage.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00151"
+          ],
+          "path": "expected.coverage.history",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00153"
+          ],
+          "path": "expected.gate.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00152"
+          ],
+          "path": "expected.gate.disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00154"
+          ],
+          "path": "expected.gate.reason",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00144"
+          ],
+          "path": "expected.history.boundary",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00143"
+          ],
+          "path": "expected.history.earliest_observed",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00145"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00142"
+          ],
+          "path": "expected.history.origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00146"
+          ],
+          "path": "expected.history.replacement_root_is_proof_of_original_origin",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00137"
+          ],
+          "path": "expected.locations.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00136"
+          ],
+          "path": "expected.locations.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00130"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00139"
+          ],
+          "path": "expected.semantics.after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00138"
+          ],
+          "path": "expected.semantics.before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F34-A00140"
+          ],
+          "path": "expected.semantics.equivalence",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 24,
+      "group": "G1-F34",
+      "status": "PASS",
+      "unasserted_fields": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 286,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-F35-A00265",
+            "G1-F35-A00266",
+            "G1-F35-A00267",
+            "G1-F35-A00268",
+            "G1-F35-A00269",
+            "G1-F35-A00270",
+            "G1-F35-A00271"
+          ],
+          "path": "expected.authorization.per_namespace",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00250"
+          ],
+          "path": "expected.counts.cross_namespace_collision",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00235",
+            "G1-F35-A00236",
+            "G1-F35-A00237",
+            "G1-F35-A00238",
+            "G1-F35-A00239",
+            "G1-F35-A00240",
+            "G1-F35-A00241",
+            "G1-F35-A00242",
+            "G1-F35-A00243",
+            "G1-F35-A00244",
+            "G1-F35-A00245",
+            "G1-F35-A00246",
+            "G1-F35-A00247",
+            "G1-F35-A00248",
+            "G1-F35-A00249"
+          ],
+          "path": "expected.counts.per_namespace",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00278"
+          ],
+          "path": "expected.coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00279",
+            "G1-F35-A00280",
+            "G1-F35-A00281",
+            "G1-F35-A00282",
+            "G1-F35-A00283",
+            "G1-F35-A00284",
+            "G1-F35-A00285"
+          ],
+          "path": "expected.gate.per_namespace",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00286"
+          ],
+          "path": "expected.gate.suite_disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00262"
+          ],
+          "path": "expected.history.events",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00263"
+          ],
+          "path": "expected.history.origins.SYNTH-NS-ALPHA",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00264"
+          ],
+          "path": "expected.history.origins.SYNTH-NS-BETA",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00252"
+          ],
+          "path": "expected.locations.alpha_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00251"
+          ],
+          "path": "expected.locations.alpha_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00254"
+          ],
+          "path": "expected.locations.beta_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00253"
+          ],
+          "path": "expected.locations.beta_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00234"
+          ],
+          "path": "expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00257",
+            "G1-F35-A00258"
+          ],
+          "path": "expected.semantics.alpha_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00255",
+            "G1-F35-A00256"
+          ],
+          "path": "expected.semantics.alpha_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00260",
+            "G1-F35-A00261"
+          ],
+          "path": "expected.semantics.beta_after",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-F35-A00259"
+          ],
+          "path": "expected.semantics.beta_before",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "frozen_constraint_count": 18,
+      "group": "G1-F35",
+      "status": "PASS",
+      "unasserted_fields": []
+    }
+  ],
+  "relations": [
+    {
+      "assertion_count": 43,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M01-A00034"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00035"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00036"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00037"
+          ],
+          "path": "frozen.expected_invariant_fields[3]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00038"
+          ],
+          "path": "frozen.expected_invariant_fields[4]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00039"
+          ],
+          "path": "frozen.expected_invariant_fields[5]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00040"
+          ],
+          "path": "frozen.expected_invariant_fields[6]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00041"
+          ],
+          "path": "frozen.expected_invariant_fields[7]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00042"
+          ],
+          "path": "frozen.expected_invariant_fields[8]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M01-A00043"
+          ],
+          "path": "frozen.expected_invariant_fields[9]",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M01",
+      "status": "PASS",
+      "subcase_count": 3,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 31,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M02-A00023"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00024"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00025"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00026"
+          ],
+          "path": "frozen.expected_invariant_fields[3]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00027"
+          ],
+          "path": "frozen.expected_invariant_fields[4]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00028"
+          ],
+          "path": "frozen.expected_invariant_fields[5]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00029"
+          ],
+          "path": "frozen.expected_invariant_fields[6]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00030"
+          ],
+          "path": "frozen.expected_invariant_fields[7]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M02-A00031"
+          ],
+          "path": "frozen.expected_invariant_fields[8]",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M02",
+      "status": "PASS",
+      "subcase_count": 2,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 38,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M03-A00032"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M03-A00033"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M03-A00034"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M03-A00035"
+          ],
+          "path": "frozen.expected_invariant_fields[3]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M03-A00036"
+          ],
+          "path": "frozen.expected_invariant_fields[4]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M03-A00037"
+          ],
+          "path": "frozen.expected_invariant_fields[5]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M03-A00038"
+          ],
+          "path": "frozen.expected_invariant_fields[6]",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M03",
+      "status": "PASS",
+      "subcase_count": 1,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 141,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M04-A00133"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00134"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00135"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00136"
+          ],
+          "path": "frozen.expected_invariant_fields[3]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00137"
+          ],
+          "path": "frozen.expected_invariant_fields[4]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00138"
+          ],
+          "path": "frozen.expected_invariant_fields[5]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00139"
+          ],
+          "path": "frozen.expected_invariant_fields[6]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00140"
+          ],
+          "path": "frozen.expected_invariant_fields[7]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M04-A00141"
+          ],
+          "path": "frozen.expected_invariant_fields[8]",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M04",
+      "status": "PASS",
+      "subcase_count": 12,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 117,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M05-A00109"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00110"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00111"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00112"
+          ],
+          "path": "frozen.expected_invariant_fields[3]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00113"
+          ],
+          "path": "frozen.expected_invariant_fields[4]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00114"
+          ],
+          "path": "frozen.expected_invariant_fields[5]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00115"
+          ],
+          "path": "frozen.expected_invariant_fields[6]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00116"
+          ],
+          "path": "frozen.expected_variant_fields.authorization.status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M05-A00117"
+          ],
+          "path": "frozen.expected_variant_fields.gate.disposition",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M05",
+      "status": "PASS",
+      "subcase_count": 6,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 241,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M06-A00240"
+          ],
+          "path": "frozen.expected_full_history.G1-F10",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M06-A00241"
+          ],
+          "path": "frozen.expected_full_history.G1-F29",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M06-A00237"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M06-A00238"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M06-A00239"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M06",
+      "status": "PASS",
+      "subcase_count": 2,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 22545,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M07-A22535"
+          ],
+          "path": "frozen.expected_invariant_fields[0]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22545"
+          ],
+          "path": "frozen.expected_invariant_fields[10]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22536"
+          ],
+          "path": "frozen.expected_invariant_fields[1]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22537"
+          ],
+          "path": "frozen.expected_invariant_fields[2]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22538"
+          ],
+          "path": "frozen.expected_invariant_fields[3]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22539"
+          ],
+          "path": "frozen.expected_invariant_fields[4]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22540"
+          ],
+          "path": "frozen.expected_invariant_fields[5]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22541"
+          ],
+          "path": "frozen.expected_invariant_fields[6]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22542"
+          ],
+          "path": "frozen.expected_invariant_fields[7]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22543"
+          ],
+          "path": "frozen.expected_invariant_fields[8]",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M07-A22544"
+          ],
+          "path": "frozen.expected_invariant_fields[9]",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M07",
+      "status": "PASS",
+      "subcase_count": 35,
+      "unasserted_fields": []
+    },
+    {
+      "assertion_count": 83,
+      "constraint_coverage": [
+        {
+          "assertion_ids": [
+            "G1-M08-A00064"
+          ],
+          "path": "frozen.transformation_cases[0].expected.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00062"
+          ],
+          "path": "frozen.transformation_cases[0].expected.authorization_coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00061"
+          ],
+          "path": "frozen.transformation_cases[0].expected.authorization_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00063"
+          ],
+          "path": "frozen.transformation_cases[0].expected.gate_disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00060"
+          ],
+          "path": "frozen.transformation_cases[0].expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00070"
+          ],
+          "path": "frozen.transformation_cases[1].expected.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00072"
+          ],
+          "path": "frozen.transformation_cases[1].expected.authorization_constraint",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00071"
+          ],
+          "path": "frozen.transformation_cases[1].expected.authorization_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00066"
+          ],
+          "path": "frozen.transformation_cases[1].expected.counts_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00068"
+          ],
+          "path": "frozen.transformation_cases[1].expected.coverage_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00069"
+          ],
+          "path": "frozen.transformation_cases[1].expected.gate_disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00065"
+          ],
+          "path": "frozen.transformation_cases[1].expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00067"
+          ],
+          "path": "frozen.transformation_cases[1].expected.previous_semantic_reference",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00075"
+          ],
+          "path": "frozen.transformation_cases[2].expected.authorization_coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00074"
+          ],
+          "path": "frozen.transformation_cases[2].expected.authorization_status",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00077"
+          ],
+          "path": "frozen.transformation_cases[2].expected.denial_claim_after_removal",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00076"
+          ],
+          "path": "frozen.transformation_cases[2].expected.gate_disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00073"
+          ],
+          "path": "frozen.transformation_cases[2].expected.operation",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00083"
+          ],
+          "path": "frozen.transformation_cases[3].expected.assessment",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00078"
+          ],
+          "path": "frozen.transformation_cases[3].expected.counts_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00080"
+          ],
+          "path": "frozen.transformation_cases[3].expected.coverage_before",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00082"
+          ],
+          "path": "frozen.transformation_cases[3].expected.gate_disposition",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00081"
+          ],
+          "path": "frozen.transformation_cases[3].expected.history_coverage",
+          "status": "ASSERTED_PASS"
+        },
+        {
+          "assertion_ids": [
+            "G1-M08-A00079"
+          ],
+          "path": "frozen.transformation_cases[3].expected.original_assignment_commit",
+          "status": "ASSERTED_PASS"
+        }
+      ],
+      "group": "G1-M08",
+      "status": "PASS",
+      "subcase_count": 4,
+      "unasserted_fields": []
+    }
+  ],
+  "unasserted_fields": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "label": "method-layer-suite",
+    "repository": "method-layer",
+    "command": [
+      "/usr/bin/python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "seconds": 22.061
+  },
+  {
+    "label": "Simulators-suite",
+    "repository": "Simulators",
+    "command": [
+      "/usr/bin/python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "exit_code": 1,
+    "seconds": 62.327
+  },
+  {
+    "label": "Simulators-known-answer",
+    "repository": "Simulators",
+    "command": [
+      "/usr/bin/python3",
+      "tools/known_answer.py"
+    ],
+    "exit_code": 0,
+    "seconds": 1.264
+  },
+  {
+    "label": "Simulators-manifest",
+    "repository": "Simulators",
+    "command": [
+      "/usr/bin/python3",
+      "tools/run_manifest.py"
+    ],
+    "exit_code": 1,
+    "seconds": 11.94
+  },
+  {
+    "label": "Sensors-suite-python312",
+    "repository": "AI-Consciousness-Sensors",
+    "command": [
+      "/home/ubuntu/wo_m3_2026_12_02/test-env312/bin/python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "seconds": 26.468
+  }
+]

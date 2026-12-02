@@ -1,0 +1,592 @@
+{
+  "acceptance_complete": true,
+  "acquisition_count": 100,
+  "acquisition_exceptions": [],
+  "assertion_coverage_complete": true,
+  "assertions": {
+    "failed": 0,
+    "passed": 30497,
+    "total": 30497
+  },
+  "fixture_groups": {
+    "executed": 35,
+    "passed": 35,
+    "total": 35
+  },
+  "freeze": "f4e4fb1e52cbaaed2905f95e0097e395b6439086",
+  "input_and_tool_read_only": true,
+  "limitations": [
+    "Synthetic fixture evidence only; no real authority or section 15 policy established.",
+    "Original eleven routine selftests and unrelated real-repository regressions are parent-owned separate acceptance checks.",
+    "Supplied F25 copy-discovery hint is retained in the manifest; the fixed API has no copy-hint injection argument. Actual complete-state duplicate assertions are mandatory."
+  ],
+  "relation_groups": {
+    "executed": 8,
+    "passed": 8,
+    "total": 8
+  },
+  "unasserted_fields": [],
+  "verdict": "PASS",
+  "repository": "JinnZ2/Simulators",
+  "repository_freeze_commit": "2dd7d97678303e6fcb1c60aa934f3e6a4ef35e77",
+  "implementation_sha256": "00328438ac4794278e63e26030103c265133b87e47a81e0d5afee0e465773800",
+  "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+  "frozen_fixture_constraint_paths": 681,
+  "asserted_fixture_constraint_paths": 681,
+  "formal_relation_constraint_paths": 84,
+  "asserted_relation_constraint_paths": 84,
+  "fixture_results": [
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 164,
+      "failed": 0,
+      "frozen_constraint_count": 19,
+      "group": "G1-F01",
+      "passed": 164,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.gate.assessment",
+          "frozen_choice": "C05; must indicate assessed configured gate."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 126,
+      "failed": 0,
+      "frozen_constraint_count": 17,
+      "group": "G1-F02",
+      "passed": 126,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 160,
+      "failed": 0,
+      "frozen_constraint_count": 19,
+      "group": "G1-F03",
+      "passed": 160,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 156,
+      "failed": 0,
+      "frozen_constraint_count": 17,
+      "group": "G1-F04",
+      "passed": 156,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 157,
+      "failed": 0,
+      "frozen_constraint_count": 18,
+      "group": "G1-F05",
+      "passed": 157,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 186,
+      "failed": 0,
+      "frozen_constraint_count": 18,
+      "group": "G1-F06",
+      "passed": 186,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 127,
+      "failed": 0,
+      "frozen_constraint_count": 18,
+      "group": "G1-F07",
+      "passed": 127,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 159,
+      "failed": 0,
+      "frozen_constraint_count": 18,
+      "group": "G1-F08",
+      "passed": 159,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 161,
+      "failed": 0,
+      "frozen_constraint_count": 20,
+      "group": "G1-F09",
+      "passed": 161,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 16,
+      "assertion_count": 331,
+      "failed": 0,
+      "frozen_constraint_count": 16,
+      "group": "G1-F10",
+      "passed": 331,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.operation",
+          "frozen_choice": "No single branch-summary operation specified; both events below are mandatory."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 187,
+      "failed": 0,
+      "frozen_constraint_count": 19,
+      "group": "G1-F11",
+      "passed": 187,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 156,
+      "failed": 0,
+      "frozen_constraint_count": 17,
+      "group": "G1-F12",
+      "passed": 156,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 166,
+      "failed": 0,
+      "frozen_constraint_count": 17,
+      "group": "G1-F13",
+      "passed": 166,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 166,
+      "failed": 0,
+      "frozen_constraint_count": 17,
+      "group": "G1-F14",
+      "passed": 166,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 162,
+      "failed": 0,
+      "frozen_constraint_count": 19,
+      "group": "G1-F15",
+      "passed": 162,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 16,
+      "assertion_count": 165,
+      "failed": 0,
+      "frozen_constraint_count": 16,
+      "group": "G1-F16",
+      "passed": 165,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 21,
+      "assertion_count": 150,
+      "failed": 0,
+      "frozen_constraint_count": 21,
+      "group": "G1-F17",
+      "passed": 150,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.counts.occurrence_delta",
+          "frozen_choice": "Semantic binding deltas unavailable without extraction; raw identifier diff matches remain 0/0."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 116,
+      "failed": 0,
+      "frozen_constraint_count": 22,
+      "group": "G1-F18",
+      "passed": 116,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 152,
+      "failed": 0,
+      "frozen_constraint_count": 22,
+      "group": "G1-F19",
+      "passed": 152,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 236,
+      "failed": 0,
+      "frozen_constraint_count": 20,
+      "group": "G1-F20",
+      "passed": 236,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 75,
+      "failed": 0,
+      "frozen_constraint_count": 20,
+      "group": "G1-F21",
+      "passed": 75,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 25,
+      "assertion_count": 165,
+      "failed": 0,
+      "frozen_constraint_count": 25,
+      "group": "G1-F22",
+      "passed": 165,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 160,
+      "failed": 0,
+      "frozen_constraint_count": 19,
+      "group": "G1-F23",
+      "passed": 160,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 163,
+      "failed": 0,
+      "frozen_constraint_count": 20,
+      "group": "G1-F24",
+      "passed": 163,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 17,
+      "assertion_count": 192,
+      "failed": 0,
+      "frozen_constraint_count": 17,
+      "group": "G1-F25",
+      "passed": 192,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 21,
+      "assertion_count": 166,
+      "failed": 0,
+      "frozen_constraint_count": 21,
+      "group": "G1-F26",
+      "passed": 166,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 461,
+      "failed": 0,
+      "frozen_constraint_count": 20,
+      "group": "G1-F27",
+      "passed": 461,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.operation",
+          "frozen_choice": "C02; no aggregate merge-operation enum specified. No new CREATE attributed to M."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 19,
+      "assertion_count": 679,
+      "failed": 0,
+      "frozen_constraint_count": 19,
+      "group": "G1-F28",
+      "passed": 679,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 23,
+      "assertion_count": 272,
+      "failed": 0,
+      "frozen_constraint_count": 23,
+      "group": "G1-F29",
+      "passed": 272,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.operation",
+          "frozen_choice": "Both DELETE and CREATE records required; no single window enum specified."
+        },
+        {
+          "constraint": "expected.history.origin",
+          "frozen_choice": "C03: lifetime versus current episode scalar naming; retain both origins with explicit scope."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 158,
+      "failed": 0,
+      "frozen_constraint_count": 22,
+      "group": "G1-F30",
+      "passed": 158,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.gate.assessment",
+          "frozen_choice": "C05: structural assessment complete, permission assessment unavailable; retain both channel states."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 20,
+      "assertion_count": 497,
+      "failed": 0,
+      "frozen_constraint_count": 20,
+      "group": "G1-F31",
+      "passed": 497,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.operation",
+          "frozen_choice": "One RELOCATE record per transition; window-summary enum not prescribed."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 21,
+      "assertion_count": 276,
+      "failed": 0,
+      "frozen_constraint_count": 21,
+      "group": "G1-F32",
+      "passed": 276,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.operation",
+          "frozen_choice": "DELETE then CREATE, not a collapsed same-location REASSIGN."
+        },
+        {
+          "constraint": "expected.history.origin",
+          "frozen_choice": "C03: scalar origin must be scope-qualified; neither historical origin may be lost."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 22,
+      "assertion_count": 171,
+      "failed": 0,
+      "frozen_constraint_count": 22,
+      "group": "G1-F33",
+      "passed": 171,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.gate.disposition",
+          "frozen_choice": "C04: section 10 reference-only PASS versus unresolved historical-precedence evidence. Allowed PASS for structural G4 with explicit unresolved precedence, or HOLD/NOT_ASSESSED for required historical channel; never a fabricated precedence winner."
+        }
+      ]
+    },
+    {
+      "asserted_frozen_constraint_count": 24,
+      "assertion_count": 154,
+      "failed": 0,
+      "frozen_constraint_count": 24,
+      "group": "G1-F34",
+      "passed": 154,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 18,
+      "assertion_count": 286,
+      "failed": 0,
+      "frozen_constraint_count": 18,
+      "group": "G1-F35",
+      "passed": 286,
+      "status": "PASS",
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "expected.operation",
+          "frozen_choice": "Two namespace-specific records required, no flattened identifier-level operation."
+        }
+      ]
+    }
+  ],
+  "relation_results": [
+    {
+      "asserted_frozen_constraint_count": 10,
+      "assertion_count": 43,
+      "failed": 0,
+      "frozen_constraint_count": 10,
+      "group": "G1-M01",
+      "passed": 43,
+      "status": "PASS",
+      "subcase_count": 3,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 9,
+      "assertion_count": 31,
+      "failed": 0,
+      "frozen_constraint_count": 9,
+      "group": "G1-M02",
+      "passed": 31,
+      "status": "PASS",
+      "subcase_count": 2,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 7,
+      "assertion_count": 38,
+      "failed": 0,
+      "frozen_constraint_count": 7,
+      "group": "G1-M03",
+      "passed": 38,
+      "status": "PASS",
+      "subcase_count": 1,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 9,
+      "assertion_count": 141,
+      "failed": 0,
+      "frozen_constraint_count": 9,
+      "group": "G1-M04",
+      "passed": 141,
+      "status": "PASS",
+      "subcase_count": 12,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 9,
+      "assertion_count": 117,
+      "failed": 0,
+      "frozen_constraint_count": 9,
+      "group": "G1-M05",
+      "passed": 117,
+      "status": "PASS",
+      "subcase_count": 6,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 5,
+      "assertion_count": 241,
+      "failed": 0,
+      "frozen_constraint_count": 5,
+      "group": "G1-M06",
+      "passed": 241,
+      "status": "PASS",
+      "subcase_count": 2,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 11,
+      "assertion_count": 22545,
+      "failed": 0,
+      "frozen_constraint_count": 11,
+      "group": "G1-M07",
+      "passed": 22545,
+      "status": "PASS",
+      "subcase_count": 35,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": []
+    },
+    {
+      "asserted_frozen_constraint_count": 24,
+      "assertion_count": 83,
+      "failed": 0,
+      "frozen_constraint_count": 24,
+      "group": "G1-M08",
+      "passed": 83,
+      "status": "PASS",
+      "subcase_count": 4,
+      "unasserted_fields": [],
+      "unresolved_contract_choices": [
+        {
+          "constraint": "case-1-G1-F11.assessment",
+          "frozen_choice": "C05; preserve complete structural and unavailable permission channel states."
+        }
+      ]
+    }
+  ],
+  "review_status": {
+    "G9_owner_approval": "PENDING",
+    "GPT_blind_review": "NOT_PERFORMED",
+    "real_section_15_policies": "VOID",
+    "merge": "NOT_AUTHORIZED_DRAFT_ONLY"
+  }
+}

@@ -17,7 +17,7 @@ import argparse, json, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 
 from datetime import datetime
-import copy, hashlib, itertools, json
+import copy, hashlib, itertools
 from dataclasses import asdict, dataclass, fields
 
 TRAILERS = ["Agent", "Model", "Session", "Based-on", "Scope", "Not-checked"]
@@ -565,6 +565,34 @@ def _in_assignment_scope(path, ns):
           not _path_matches(path, ns.get("exclude", [])))
 
 
+def _acquire_assignment_blobs(acquisition, revisions, namespaces, declaration_path):
+  """Measure blob availability independently of assignment extraction syntax."""
+  evidence = {"scope": "DECLARED_ASSIGNMENT_PATHS_EXCLUDING_DECLARATION",
+              "revisions": sorted(set(revisions)), "required_blob_reads": [],
+              "unavailable": [], "status": "COMPLETE"}
+  for ns in namespaces:
+    if not isinstance(ns.get("paths"), list) or not isinstance(ns.get("exclude"), list):
+      evidence["unavailable"].append({"namespace": ns["namespace"], "reason": "path/exclusion scope unavailable"})
+  for revision in evidence["revisions"]:
+    tree = acquisition.tree(revision)
+    if tree is None:
+      evidence["unavailable"].append({"revision": revision, "path": VOID, "reason": "tree unavailable"})
+      continue
+    for path, entry in sorted(tree.items()):
+      owners = [ns["namespace"] for ns in namespaces if _in_assignment_scope(path, ns)]
+      if path == declaration_path or not owners:
+        continue
+      raw = acquisition.blob(revision, path)
+      item = {"revision": revision, "path": path, "blob": entry[2], "namespaces": owners,
+              "status": "AVAILABLE" if isinstance(raw, bytes) else "UNAVAILABLE"}
+      evidence["required_blob_reads"].append(item)
+      if not isinstance(raw, bytes):
+        evidence["unavailable"].append(dict(item, reason="required blob unavailable"))
+  if evidence["unavailable"] or not evidence["revisions"]:
+    evidence["status"] = "UNAVAILABLE"
+  return evidence
+
+
 def _line_at(text, offset):
   return text.count("\n", 0, offset) + 1
 
@@ -573,7 +601,7 @@ def _anchor(repository, revision, path, oid, locator, lines):
   return AssignmentLocation(repository, revision, path, oid, locator, lines).to_dict()
 
 
-def _parse_assignment_state(acquisition, revision, ns, repository, declaration_path):
+def _parse_assignment_state(acquisition, revision, ns, repository, declaration_path, namespaces=()):
   state = {"assignments": {}, "references": {}, "exclusions": [], "files": [],
            "unavailable_files": [], "errors": [], "identifiers_complete": True,
            "semantics_complete": True, "references_complete": True}
@@ -675,10 +703,30 @@ def _parse_assignment_state(acquisition, revision, ns, repository, declaration_p
         state["assignments"].setdefault(identifier, []).append(binding)
         assigned_ranges.append((start, end))
     reference_rx = rx.get("reference_pattern")
+    # A peer namespace's active assignment record is not a reference artifact
+    # for this namespace. Keep ordinary references and excluded historical
+    # quotations: only actual assignment ranges in active peer scope qualify.
+    peer_ranges = []
+    if not active and reference_rx:
+      for peer in namespaces:
+        if peer["namespace"] == ns["namespace"] or not _in_assignment_scope(path, peer):
+          continue
+        peer_assignment = peer["_regex"].get("assignment_pattern")
+        if peer_assignment is None or not _declared(peer.get("id_group")):
+          continue
+        peer_start = peer["_regex"].get("record_start_pattern")
+        starts = list(peer_start.finditer(text)) if peer_start else []
+        segments = [(m.start(), starts[i + 1].start() if i + 1 < len(starts) else len(text))
+                    for i, m in enumerate(starts)]
+        for match in peer_assignment.finditer(text):
+          bounds = [span for span in segments if span[0] <= match.start() < span[1]]
+          peer_ranges.extend(bounds or [(match.start(), match.end())])
     if reference_rx:
       referenced = []
       for match in reference_rx.finditer(text):
         if active and any(start <= match.start() < end for start, end in assigned_ranges):
+          continue
+        if any(start <= match.start() < end for start, end in peer_ranges):
           continue
         identifier = match.group(1) if reference_rx.groups else match.group(0)
         if identifier:
@@ -933,6 +981,11 @@ def _verify_authorization(provider, request, carried):
     return reference, VOID, evidence
   scope = response.get("scope")
   required = ("repository", "namespace", "identifier", "previous", "new", "operation", "revision")
+  # Unknown observations do not demonstrate a receipt's wrong scope. Preserve
+  # the independently acquired artifact, but leave its applicability VOID.
+  if request["previous"] == VOID or request["new"] == VOID or request["operation"] == VOID:
+    evidence["applicability"] = VOID
+    return reference, VOID, evidence
   if not isinstance(scope, dict) or any(k not in scope for k in required):
     evidence["scope_mismatches"] = [k for k in required if not isinstance(scope, dict) or k not in scope]
     return reference, "INVALID_SCOPE", evidence
@@ -940,9 +993,6 @@ def _verify_authorization(provider, request, carried):
   evidence["scope_mismatches"] = mismatches
   if mismatches:
     return reference, "INVALID_SCOPE", evidence
-  # An unobserved binding cannot be made applicable by an external statement.
-  if request["previous"] == VOID or request["new"] == VOID or request["operation"] == VOID:
-    return reference, VOID, evidence
   if response.get("decision") == "DENY":
     return reference, "EXPLICITLY_DENIED", evidence
   if response.get("decision") == "ALLOW":
@@ -1371,6 +1421,10 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
           "assessment_status": "NOT_ASSESSED", "candidate_adopted": False,
           "reason": "declaration migration requires separate review; pinned base rules remain operative"}
         result["declaration_migrations"].append(migration)
+  blob_revisions = order + [base_sha, head_sha] + [p for values in parents.values() for p in values]
+  blob_acquisition = _acquire_assignment_blobs(acquisition, blob_revisions, namespaces, declaration_path)
+  result["blob_acquisition"] = blob_acquisition
+  result["boundaries"].extend(blob_acquisition["unavailable"])
   states, identifiers_by_namespace, history_maps = {}, {}, {}
   configured, unconfigured = [], []
   for ns in namespaces:
@@ -1382,12 +1436,13 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
           record = _unknown_transition(repository, name, parent, revision, declaration_reference, digest,
                                        "assignment pattern or id_group absent")
           record["declaration_version"] = declaration["version"]
+          record["coverage_status"]["blobs"] = blob_acquisition["status"]
           result["records"].append(record)
       continue
     configured.append(name)
     identifiers = set()
     for revision in order:
-      state = _parse_assignment_state(acquisition, revision, ns, repository, declaration_path)
+      state = _parse_assignment_state(acquisition, revision, ns, repository, declaration_path, namespaces)
       states[(revision, name)] = state
       identifiers.update(state["assignments"])
       identifiers.update(state["references"])
@@ -1440,6 +1495,7 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
       "references": "COMPLETE" if all(s["references_complete"] for s in ns_states) else "UNAVAILABLE",
       "history": "COMPLETE" if graph_complete and all(s["identifiers_complete"] for s in ns_states) else "PARTIAL"}
   result["coverage_status"] = {"declaration": "COMPLETE", "namespaces": namespace_coverage,
+    "blobs": blob_acquisition["status"],
     "history": "COMPLETE" if graph_complete and all(v["history"] == "COMPLETE" for v in namespace_coverage.values()) else "PARTIAL",
     "assignment_assessment": "COMPLETE" if not unconfigured else "NOT_CONFIGURED"}
   result["unconfigured_namespaces"] = unconfigured

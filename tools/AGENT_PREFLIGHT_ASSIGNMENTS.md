@@ -22,6 +22,8 @@ Records retain complete before/after assignment collections and total multiplici
 
 Complete blobs, not only changed lines, establish assignment state. Added/removed occurrence diagnostics explicitly identify their raw-diff basis; they do not replace complete totals. Zero-net reassignment and delete/recreate histories remain observable. Unrelated line shifts do not establish relocation. Ambiguous pairings are not resolved by a minimum-change heuristic. Merge inheritance is distinguished from a newly introduced creation.
 
+Blob availability is also acquired when an assignment pattern is absent: `blob_acquisition` retains the declared-scope revision/path/blob read manifest, and `coverage_status.blobs` reports that channel independently. A complete blob channel does not configure identifiers, semantics, locations or authority. Active assignment records in an independently declared peer namespace are not manufactured into reference changes in this namespace; ordinary references and excluded historical quotations remain reference evidence.
+
 VOID means required evidence is unavailable or indeterminate; ABSENT means known absence under complete coverage. An unavailable parent is not an empty parent. Earliest observed is not proven original. Missing approval is not explicit denial. A HOLD merge disposition and NOT_ASSESSED assessment are independent fields.
 
 ## Declaration and authorization boundaries
@@ -29,6 +31,8 @@ VOID means required evidence is unavailable or indeterminate; ABSENT means known
 The declaration wire grammar is documented in the frozen integration contract. Extraction uses declared regular expressions on full record content; it never executes declaration code, uses fuzzy/LLM equivalence, or infers authoritative fields from prose. Unsupported or absent policy is not silently filled in.
 
 The Python API supports an explicitly caller-provisioned authorization verifier. The caller is responsible for independent trust bootstrap, source integrity, authority and validity. Git content, author identity, commit trailers, candidate-controlled configuration and self-asserted approval cannot provision that verifier. A verified response must cover repository, namespace, literal ID, before/after bindings, operation and full transition revision. Wrong applicable scope is INVALID_SCOPE; independently established matching denial is EXPLICITLY_DENIED; missing/unavailable/unverifiable evidence is VOID.
+
+If the observed previous/new bindings or operation are unknown, receipt applicability remains VOID. The independently acquired verifier artifact is preserved, but comparing its concrete scope against an unknown observation cannot establish a wrong-scope finding.
 
 No production authorization backend, network service, credential or authority list ships with WO-M3. The command-line interface does not trust an in-tree approval JSON. The synthetic tests inject only fictional independently provisioned authority outside each candidate repository. Their trust material and declarations cannot authorize real work.
 
