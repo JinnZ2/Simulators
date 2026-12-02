@@ -41,3 +41,9 @@ Based-on: aba60efa6931e9e4d44c759562e780ae2a97270c
 Scope: conflict-review/simulators-pr-249-20261202; planned model-relay/, optical-switching-constraint-chain/, scope-audit-lab/, tools/known_answer.py, tests/test_known_answer_gate.py.
 
 Not-checked: external sources, physical barrier measurements, whole-repository audit, independent review; local checks and CI pending.
+
+## Final review
+
+Status: RESOLUTION_DRAFT_WITH_OPEN_CHOICES; HOLD for catalogue adoption and review.
+
+See [FINAL_REVIEW.md](FINAL_REVIEW.md) for both-side changes, exact provenance, checks, failed attempts and limitations. The original claim above is preserved as the first-commit record; pending items are updated by the final review rather than silently overwritten.
