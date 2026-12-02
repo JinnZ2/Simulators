@@ -1,0 +1,2518 @@
+{
+  "case_identifier": "MG003-F08-SUBSTITUTION_RESPONSE",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A01",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "EXECUTED",
+      "observed": "EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A02",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "MATCH_WITHIN_TOLERANCE",
+      "observed": "MATCH_WITHIN_TOLERANCE",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A03",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A04",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C03.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A05",
+      "channel_identifier": "MG003-C04",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C04.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A06",
+      "channel_identifier": "MG003-C05",
+      "error": null,
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C05.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A07",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A08",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "m",
+      "observed": "m",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.physical_units",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A09",
+      "channel_identifier": "MG003-C04",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C04.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A10",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.measured_value.global_equivalence_established",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A11",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.R.state_space_dimension",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A12",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.R.step_sensitivity_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A13",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.R.analytical_reference_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A14",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.T.state_space_dimension",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A15",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.T.step_sensitivity_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A16",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.T.analytical_reference_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A17",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 0,
+      "observed": 0.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.R.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A18",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 0,
+      "observed": 0.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.T.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A19",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 0.4472135954999579,
+      "observed": 0.4472135954999579,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.R.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A20",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 0.1353352832366127,
+      "observed": 0.13533528323661292,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.T.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A21",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "constraint_substitution",
+      "observed": "constraint_substitution",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.interventions.SUBSTITUTE_CUBIC.type",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A22",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 0.3118783122633452,
+      "observed": 0.311878312263345,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG003-C02.measured_value.max_absolute_difference",
+      "tolerance": 1e-06
+    }
+  ],
+  "duration_seconds": 0.15007328987121582,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg003.py",
+    "--input",
+    "/tmp/mg-offline-1m4w_9mm/input.json",
+    "--output",
+    "/tmp/mg-offline-1m4w_9mm/output.json"
+  ],
+  "execution_status": "EXECUTED",
+  "exit_code": 0,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A01",
+      "channel_identifier": "execution_status",
+      "expected": "EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A02",
+      "channel_identifier": "MG003-C01",
+      "expected": "MATCH_WITHIN_TOLERANCE",
+      "operator": "equal",
+      "path": "channels.MG003-C01.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A03",
+      "channel_identifier": "MG003-C02",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C02.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A04",
+      "channel_identifier": "MG003-C03",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C03.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A05",
+      "channel_identifier": "MG003-C04",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG003-C04.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A06",
+      "channel_identifier": "MG003-C05",
+      "expected": "UNRESOLVED",
+      "operator": "equal",
+      "path": "channels.MG003-C05.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A07",
+      "channel_identifier": "MG003-C01",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG003-C01.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A08",
+      "channel_identifier": "MG003-C01",
+      "expected": "m",
+      "operator": "equal",
+      "path": "channels.MG003-C01.physical_units"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A09",
+      "channel_identifier": "MG003-C04",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG003-C04.measured_value"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A10",
+      "channel_identifier": "MG003-C02",
+      "expected": false,
+      "operator": "equal",
+      "path": "channels.MG003-C02.measured_value.global_equivalence_established"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A11",
+      "channel_identifier": "MG003-C02",
+      "expected": 1,
+      "operator": "equal",
+      "path": "raw.systems.R.state_space_dimension"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A12",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.R.step_sensitivity_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A13",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.R.analytical_reference_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A14",
+      "channel_identifier": "MG003-C02",
+      "expected": 1,
+      "operator": "equal",
+      "path": "raw.systems.T.state_space_dimension"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A15",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.T.step_sensitivity_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A16",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.T.analytical_reference_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A17",
+      "channel_identifier": "MG003-C01",
+      "expected": 0,
+      "operator": "approx",
+      "path": "raw.systems.R.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A18",
+      "channel_identifier": "MG003-C01",
+      "expected": 0,
+      "operator": "approx",
+      "path": "raw.systems.T.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A19",
+      "channel_identifier": "MG003-C02",
+      "expected": 0.4472135954999579,
+      "operator": "approx",
+      "path": "raw.systems.R.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A20",
+      "channel_identifier": "MG003-C02",
+      "expected": 0.1353352832366127,
+      "operator": "approx",
+      "path": "raw.systems.T.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A21",
+      "channel_identifier": "MG003-C03",
+      "expected": "constraint_substitution",
+      "operator": "equal",
+      "path": "raw.interventions.SUBSTITUTE_CUBIC.type"
+    },
+    {
+      "assertion_identifier": "MG003-F08-SUBSTITUTION_RESPONSE-A22",
+      "channel_identifier": "MG003-C02",
+      "expected": 0.3118783122633452,
+      "operator": "approx",
+      "path": "channels.MG003-C02.measured_value.max_absolute_difference",
+      "tolerance": 1e-06
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+  "fixture_identifier": "MG003-F08",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "aad595693cf5a8dd8b329c4011572e5ada449ec901cd1188d094268c9cb29595",
+  "instrument_identifier": "SIM-MG-003",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "calibration_observations": [],
+    "comparison_systems": [
+      "R",
+      "T"
+    ],
+    "comparisons": {
+      "constraints": {
+        "inventory_completeness": "declared model only",
+        "paired_roles": [
+          "restoring_process"
+        ],
+        "scope": "declared constraints and executed synthetic interventions only"
+      },
+      "dynamics": {
+        "compared_variables": [
+          "x"
+        ],
+        "coverage": "finite_transient_samples",
+        "full_state_mapping_established": true,
+        "requires_full_state": true,
+        "sampling_times": [
+          0,
+          1,
+          2
+        ],
+        "state_mapping": {
+          "domain": "all declared compared coordinates",
+          "inverse": {
+            "matrix": [
+              [
+                1.0
+              ]
+            ],
+            "offset": [
+              0.0
+            ]
+          },
+          "invertible": true,
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "offset": [
+            0
+          ],
+          "provenance": "explicit synthetic declaration",
+          "source": "T",
+          "source_units": [
+            "m"
+          ],
+          "target": "R",
+          "target_units": [
+            "m"
+          ],
+          "type": "affine"
+        },
+        "time_mapping": {
+          "domain": [
+            0,
+            2
+          ],
+          "inverse_offset": 0,
+          "inverse_scale": 1,
+          "offset": 0,
+          "scale": 1,
+          "source_units": "s",
+          "target_units": "s",
+          "type": "affine"
+        }
+      },
+      "geometry": {
+        "absolute_geometry": true,
+        "coordinate_frame": "shared absolute frame",
+        "mapping": {
+          "domain": "all declared compared coordinates",
+          "inverse": {
+            "matrix": [
+              [
+                1.0
+              ]
+            ],
+            "offset": [
+              0.0
+            ]
+          },
+          "invertible": true,
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "offset": [
+            0
+          ],
+          "provenance": "explicit synthetic declaration",
+          "source": "T",
+          "source_units": [
+            "m"
+          ],
+          "target": "R",
+          "target_units": [
+            "m"
+          ],
+          "type": "affine"
+        },
+        "physical_units": "m",
+        "representation": "analytical_stationary_set",
+        "required_dimensions": [
+          "x"
+        ]
+      },
+      "operation": null
+    },
+    "evidence_boundary": {
+      "candidate_inventory": "open-ended",
+      "data_origin": "SYNTHETIC",
+      "empirical_validation": "NOT_EXECUTED",
+      "fixture_truth": "PROPOSED",
+      "resource_observations": "unavailable",
+      "thermodynamic_observations": "unavailable"
+    },
+    "interventions": [
+      {
+        "affected_constraints": [
+          "restoring"
+        ],
+        "condition": "sustained",
+        "constraint_updates": {
+          "restoring": {
+            "active": true,
+            "equation": "dx/dt=-k3*x^3",
+            "parameter_identifiers": [
+              "k3"
+            ],
+            "role": "restoring_process"
+          }
+        },
+        "control_system_identifier": "T",
+        "data_origin": "SYNTHETIC",
+        "end_time": null,
+        "intervention_identifier": "SUBSTITUTE_CUBIC",
+        "physical_change": true,
+        "region_identifier": "R_synthetic_region",
+        "replacement_model": {
+          "equations": {
+            "x": "dx/dt = -(1)*(x-(0))^3"
+          },
+          "terms": [
+            {
+              "coefficient": -1,
+              "coefficient_units": "m^-2 s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 3
+              }
+            },
+            {
+              "coefficient": 0,
+              "coefficient_units": "m^-1 s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 2
+              }
+            },
+            {
+              "coefficient": 0,
+              "coefficient_units": "s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 1
+              }
+            },
+            {
+              "coefficient": 0,
+              "coefficient_units": "m/s",
+              "derivative": "x",
+              "powers": {}
+            }
+          ],
+          "time_domain": {
+            "end": null,
+            "physical_units": "s",
+            "start": 0
+          },
+          "type": "polynomial_ode"
+        },
+        "replacement_parameters": {
+          "center": {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "lower_inclusive": true,
+              "upper": null
+            },
+            "physical_units": "m",
+            "value": 0
+          },
+          "k3": {
+            "dimension": {
+              "T": -1,
+              "X": -2
+            },
+            "domain": {
+              "lower": 0,
+              "lower_inclusive": false,
+              "upper": null
+            },
+            "physical_units": "m^-2 s^-1",
+            "value": 1
+          }
+        },
+        "source_classification": "PROPOSED",
+        "system_identifier": "R",
+        "time": 0,
+        "time_units": "s",
+        "type": "constraint_substitution"
+      }
+    ],
+    "metrology": {
+      "comparison_rule": "absolute difference <= max(physical_difference_tolerance,pairwise_difference_resolution,pairwise_uncertainty_bound)",
+      "pairwise_difference_resolution": 1e-06,
+      "pairwise_uncertainty_bound": 0,
+      "parameter_uncertainty": {
+        "R": {
+          "center": 0,
+          "k": 0
+        },
+        "T": {
+          "center": 0,
+          "k": 0
+        }
+      },
+      "physical_difference_tolerance": 1e-06,
+      "physical_units": "m",
+      "uncertainty_representation": "deterministic interval bound; synthetic exact parameters unless stated"
+    },
+    "numerics": {
+      "analytical_reference_required": true,
+      "event_policy": "split at event; fixed regime for all RK4 stages of preceding step",
+      "floating_point_tolerance": 1e-12,
+      "integration_absolute_tolerance": 1e-06,
+      "requested_method": "RK4",
+      "status": "PROPOSED_NOT_RUN",
+      "step_h": 0.001,
+      "step_half_h": 0.0005,
+      "step_sensitivity_absolute_tolerance": 1e-06,
+      "time_units": "s"
+    },
+    "observation_boundary": {
+      "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+      "end": 2,
+      "observed_variables": [
+        "x"
+      ],
+      "right_censored": true,
+      "sampling_times": [
+        0,
+        1,
+        2
+      ],
+      "spatial_boundary": "declared lumped systems only",
+      "start": 0,
+      "time_units": "s"
+    },
+    "operations": [],
+    "requested_execution": "EXECUTE",
+    "systems": [
+      {
+        "basin": {
+          "domain": "all real x",
+          "equilibrium_claim_scope": "declared polynomial model only",
+          "initial_state_membership": true,
+          "type": "declared_model_basin"
+        },
+        "boundary_conditions": {
+          "coordinate_frame": "shared absolute displacement frame",
+          "physical_units": "m",
+          "reference": 0,
+          "spatial_domain": "no resolved spatial dimension",
+          "type": "lumped_environment_reference"
+        },
+        "constraints": [
+          {
+            "active": true,
+            "constraint_identifier": "restoring",
+            "equation": "f_restoring=-(1)*(x-(0))",
+            "parameter_identifiers": [
+              "k",
+              "center"
+            ],
+            "role": "restoring_process"
+          }
+        ],
+        "initial_state": {
+          "x": 1
+        },
+        "initial_time": 0,
+        "measurement_projection": {
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "observed_variables": [
+            "x"
+          ],
+          "offset": [
+            0
+          ],
+          "physical_units": [
+            "m"
+          ],
+          "unobserved_variables": []
+        },
+        "model": {
+          "equations": {
+            "x": "dx/dt = -(1)*(x-(0))"
+          },
+          "terms": [
+            {
+              "coefficient": -1,
+              "coefficient_units": "s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 1
+              }
+            },
+            {
+              "coefficient": 0,
+              "coefficient_units": "m/s",
+              "derivative": "x",
+              "powers": {}
+            }
+          ],
+          "time_domain": {
+            "end": null,
+            "physical_units": "s",
+            "start": 0
+          },
+          "type": "polynomial_ode"
+        },
+        "openness": {
+          "energy": "not represented",
+          "exchange_terms": [],
+          "material": "not represented",
+          "thermodynamic_boundary": "NOT_ESTABLISHED"
+        },
+        "parameters": {
+          "center": {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "lower_inclusive": true,
+              "upper": null
+            },
+            "physical_units": "m",
+            "value": 0
+          },
+          "k": {
+            "dimension": {
+              "T": -1
+            },
+            "domain": {
+              "lower": 0,
+              "lower_inclusive": false,
+              "upper": null
+            },
+            "physical_units": "s^-1",
+            "value": 1
+          }
+        },
+        "state_space_dimension": 1,
+        "state_variables": [
+          {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "upper": null
+            },
+            "identifier": "x",
+            "physical_units": "m"
+          }
+        ],
+        "substrate": "synthetic lumped displacement regulator",
+        "system_identifier": "R"
+      },
+      {
+        "basin": {
+          "domain": "all real x",
+          "equilibrium_claim_scope": "declared polynomial model only",
+          "initial_state_membership": true,
+          "type": "declared_model_basin"
+        },
+        "boundary_conditions": {
+          "coordinate_frame": "shared absolute displacement frame",
+          "physical_units": "m",
+          "reference": 0,
+          "spatial_domain": "no resolved spatial dimension",
+          "type": "lumped_environment_reference"
+        },
+        "constraints": [
+          {
+            "active": true,
+            "constraint_identifier": "restoring",
+            "equation": "f_restoring=-(1)*(x-(0))",
+            "parameter_identifiers": [
+              "k",
+              "center"
+            ],
+            "role": "restoring_process"
+          }
+        ],
+        "initial_state": {
+          "x": 1
+        },
+        "initial_time": 0,
+        "measurement_projection": {
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "observed_variables": [
+            "x"
+          ],
+          "offset": [
+            0
+          ],
+          "physical_units": [
+            "m"
+          ],
+          "unobserved_variables": []
+        },
+        "model": {
+          "equations": {
+            "x": "dx/dt = -(1)*(x-(0))"
+          },
+          "terms": [
+            {
+              "coefficient": -1,
+              "coefficient_units": "s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 1
+              }
+            },
+            {
+              "coefficient": 0,
+              "coefficient_units": "m/s",
+              "derivative": "x",
+              "powers": {}
+            }
+          ],
+          "time_domain": {
+            "end": null,
+            "physical_units": "s",
+            "start": 0
+          },
+          "type": "polynomial_ode"
+        },
+        "openness": {
+          "energy": "not represented",
+          "exchange_terms": [],
+          "material": "not represented",
+          "thermodynamic_boundary": "NOT_ESTABLISHED"
+        },
+        "parameters": {
+          "center": {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "lower_inclusive": true,
+              "upper": null
+            },
+            "physical_units": "m",
+            "value": 0
+          },
+          "k": {
+            "dimension": {
+              "T": -1
+            },
+            "domain": {
+              "lower": 0,
+              "lower_inclusive": false,
+              "upper": null
+            },
+            "physical_units": "s^-1",
+            "value": 1
+          }
+        },
+        "state_space_dimension": 1,
+        "state_variables": [
+          {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "upper": null
+            },
+            "identifier": "x",
+            "physical_units": "m"
+          }
+        ],
+        "substrate": "synthetic lumped displacement regulator",
+        "system_identifier": "T"
+      }
+    ]
+  },
+  "raw_output_text": "{\n  \"instrument_identifier\": \"SIM-MG-003\",\n  \"execution_status\": \"EXECUTED\",\n  \"channels\": {\n    \"MG003-C01\": {\n      \"channel_identifier\": \"MG003-C01\",\n      \"measured_value\": {\n        \"max_absolute_difference\": 0.0,\n        \"coordinate_differences\": [\n          0.0\n        ],\n        \"comparison_space\": \"shared absolute frame\",\n        \"mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"T\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"R\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"projected_dimensions\": [\n          \"x\"\n        ],\n        \"required_dimensions\": [\n          \"x\"\n        ],\n        \"representation\": \"analytical_stationary_set\",\n        \"full_state_mapping\": null,\n        \"geometry_values\": {\n          \"R\": [\n            0.0\n          ],\n          \"T\": [\n            0.0\n          ]\n        },\n        \"detection_threshold\": 1e-06\n      },\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"R\": {\n            \"center\": 0,\n            \"k\": 0\n          },\n          \"T\": {\n            \"center\": 0,\n            \"k\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": {\n        \"absolute_geometry\": true,\n        \"coordinate_frame\": \"shared absolute frame\",\n        \"mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"T\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"R\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"physical_units\": \"m\",\n        \"representation\": \"analytical_stationary_set\",\n        \"required_dimensions\": [\n          \"x\"\n        ]\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"MATCH_WITHIN_TOLERANCE\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C02\": {\n      \"channel_identifier\": \"MG003-C02\",\n      \"measured_value\": {\n        \"max_absolute_difference\": 0.311878312263345,\n        \"compared_samples\": [\n          {\n            \"target_time\": 0,\n            \"source_time\": 0.0,\n            \"target\": [\n              1\n            ],\n            \"mapped_source\": [\n              1\n            ],\n            \"coordinate_differences\": [\n              0\n            ]\n          },\n          {\n            \"target_time\": 1,\n            \"source_time\": 1.0,\n            \"target\": [\n              0.577350269189626\n            ],\n            \"mapped_source\": [\n              0.3678794411714422\n            ],\n            \"coordinate_differences\": [\n              0.20947082801818373\n            ]\n          },\n          {\n            \"target_time\": 2,\n            \"source_time\": 2.0,\n            \"target\": [\n              0.4472135954999579\n            ],\n            \"mapped_source\": [\n              0.13533528323661292\n            ],\n            \"coordinate_differences\": [\n              0.311878312263345\n            ]\n          }\n        ],\n        \"state_dimensions\": {\n          \"R\": 1,\n          \"T\": 1\n        },\n        \"state_mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"T\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"R\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"time_mapping\": {\n          \"domain\": [\n            0,\n            2\n          ],\n          \"inverse_offset\": 0,\n          \"inverse_scale\": 1,\n          \"offset\": 0,\n          \"scale\": 1,\n          \"source_units\": \"s\",\n          \"target_units\": \"s\",\n          \"type\": \"affine\"\n        },\n        \"full_state_correspondence\": \"DIFFERENCE_DETECTED\",\n        \"global_equivalence_established\": false,\n        \"detection_threshold\": 1e-06,\n        \"stability_evidence_references\": [\n          \"raw.systems.R.stability\",\n          \"raw.systems.T.stability\"\n        ],\n        \"intervention_evidence_references\": [\n          \"raw.interventions.SUBSTITUTE_CUBIC\"\n        ],\n        \"coverage\": \"finite_transient_samples\"\n      },\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"R\": {\n            \"center\": 0,\n            \"k\": 0\n          },\n          \"T\": {\n            \"center\": 0,\n            \"k\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": {\n        \"compared_variables\": [\n          \"x\"\n        ],\n        \"coverage\": \"finite_transient_samples\",\n        \"full_state_mapping_established\": true,\n        \"requires_full_state\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"state_mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"T\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"R\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"time_mapping\": {\n          \"domain\": [\n            0,\n            2\n          ],\n          \"inverse_offset\": 0,\n          \"inverse_scale\": 1,\n          \"offset\": 0,\n          \"scale\": 1,\n          \"source_units\": \"s\",\n          \"target_units\": \"s\",\n          \"type\": \"affine\"\n        }\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C03\": {\n      \"channel_identifier\": \"MG003-C03\",\n      \"measured_value\": {\n        \"declared_law_relation\": \"DIFFERENT_DECLARED_LAWS\",\n        \"parameter_difference_detected\": true,\n        \"boundary_difference_detected\": false,\n        \"constraint_pairing\": [\n          \"restoring_process\"\n        ],\n        \"effective_constraints\": {\n          \"R\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"restoring\",\n              \"equation\": \"dx/dt=-k3*x^3\",\n              \"parameter_identifiers\": [\n                \"k3\"\n              ],\n              \"role\": \"restoring_process\"\n            }\n          ],\n          \"T\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"restoring\",\n              \"equation\": \"f_restoring=-(1)*(x-(0))\",\n              \"parameter_identifiers\": [\n                \"k\",\n                \"center\"\n              ],\n              \"role\": \"restoring_process\"\n            }\n          ]\n        },\n        \"intervention_coverage\": [\n          \"SUBSTITUTE_CUBIC\"\n        ],\n        \"removal_responses\": {},\n        \"substitution_responses\": {\n          \"SUBSTITUTE_CUBIC\": {\n            \"endpoint_change\": 0.311878312263345,\n            \"max_trajectory_change\": 0.311878312263345,\n            \"status\": \"CALCULATED_WITHIN_SCOPE\",\n            \"control_system_identifier\": \"T\",\n            \"scope\": \"declared compared arms over observation boundary; not exclusive causal attribution\",\n            \"stationary_geometry_change\": 0.0\n          }\n        },\n        \"sham_responses\": {}\n      },\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"R\": {\n            \"center\": 0,\n            \"k\": 0\n          },\n          \"T\": {\n            \"center\": 0,\n            \"k\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": {\n        \"inventory_completeness\": \"declared model only\",\n        \"paired_roles\": [\n          \"restoring_process\"\n        ],\n        \"scope\": \"declared constraints and executed synthetic interventions only\"\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C04\": {\n      \"channel_identifier\": \"MG003-C04\",\n      \"measured_value\": null,\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"R\": {\n            \"center\": 0,\n            \"k\": 0\n          },\n          \"T\": {\n            \"center\": 0,\n            \"k\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": [],\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\",\n      \"outcome_status\": \"VOID\",\n      \"unresolved_variables\": [\n        \"candidate_inventory_completeness\",\n        \"global_dynamic_equivalence\",\n        \"resource_correspondence\",\n        \"thermodynamic_conditions\",\n        \"untested_or_unestablished_operations\"\n      ],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C05\": {\n      \"channel_identifier\": \"MG003-C05\",\n      \"measured_value\": {\n        \"variables\": [\n          \"candidate_inventory_completeness\",\n          \"global_dynamic_equivalence\",\n          \"resource_correspondence\",\n          \"thermodynamic_conditions\",\n          \"untested_or_unestablished_operations\"\n        ]\n      },\n      \"physical_units\": null,\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"R\": {\n            \"center\": 0,\n            \"k\": 0\n          },\n          \"T\": {\n            \"center\": 0,\n            \"k\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": \"inventory of missing evidence, not a numeric score\",\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"UNRESOLVED\",\n      \"unresolved_variables\": [\n        \"candidate_inventory_completeness\",\n        \"global_dynamic_equivalence\",\n        \"resource_correspondence\",\n        \"thermodynamic_conditions\",\n        \"untested_or_unestablished_operations\"\n      ],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    }\n  },\n  \"raw\": {\n    \"systems\": {\n      \"R\": {\n        \"basin\": {\n          \"domain\": \"all real x\",\n          \"equilibrium_claim_scope\": \"declared polynomial model only\",\n          \"initial_state_membership\": true,\n          \"type\": \"declared_model_basin\"\n        },\n        \"boundary_conditions\": {\n          \"coordinate_frame\": \"shared absolute displacement frame\",\n          \"physical_units\": \"m\",\n          \"reference\": 0,\n          \"spatial_domain\": \"no resolved spatial dimension\",\n          \"type\": \"lumped_environment_reference\"\n        },\n        \"constraints\": [\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"restoring\",\n            \"equation\": \"f_restoring=-(1)*(x-(0))\",\n            \"parameter_identifiers\": [\n              \"k\",\n              \"center\"\n            ],\n            \"role\": \"restoring_process\"\n          }\n        ],\n        \"initial_state\": {\n          \"x\": 1\n        },\n        \"initial_time\": 0,\n        \"measurement_projection\": {\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"observed_variables\": [\n            \"x\"\n          ],\n          \"offset\": [\n            0\n          ],\n          \"physical_units\": [\n            \"m\"\n          ],\n          \"unobserved_variables\": []\n        },\n        \"model\": {\n          \"equations\": {\n            \"x\": \"dx/dt = -(1)*(x-(0))\"\n          },\n          \"terms\": [\n            {\n              \"coefficient\": -1,\n              \"coefficient_units\": \"s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"coefficient\": 0,\n              \"coefficient_units\": \"m/s\",\n              \"derivative\": \"x\",\n              \"powers\": {}\n            }\n          ],\n          \"time_domain\": {\n            \"end\": null,\n            \"physical_units\": \"s\",\n            \"start\": 0\n          },\n          \"type\": \"polynomial_ode\"\n        },\n        \"openness\": {\n          \"energy\": \"not represented\",\n          \"exchange_terms\": [],\n          \"material\": \"not represented\",\n          \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n        },\n        \"parameters\": {\n          \"center\": {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"lower_inclusive\": true,\n              \"upper\": null\n            },\n            \"physical_units\": \"m\",\n            \"value\": 0\n          },\n          \"k\": {\n            \"dimension\": {\n              \"T\": -1\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"lower_inclusive\": false,\n              \"upper\": null\n            },\n            \"physical_units\": \"s^-1\",\n            \"value\": 1\n          }\n        },\n        \"state_space_dimension\": 1,\n        \"state_variables\": [\n          {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"upper\": null\n            },\n            \"identifier\": \"x\",\n            \"physical_units\": \"m\"\n          }\n        ],\n        \"substrate\": \"synthetic lumped displacement regulator\",\n        \"system_identifier\": \"R\",\n        \"equilibrium\": {\n          \"status\": \"MODEL_EQUILIBRIUM_ESTABLISHED\",\n          \"locations\": [\n            {\n              \"x\": 0.0\n            }\n          ],\n          \"assessment_scope\": \"declared terminal model and state domain only\"\n        },\n        \"stability\": {\n          \"status\": \"ASYMPTOTICALLY_STABLE_WITHIN_MODEL\",\n          \"basis\": {\n            \"method\": \"independent_scalar_closed_forms\",\n            \"laws\": [\n              {\n                \"type\": \"shifted_cubic\",\n                \"k\": 1.0,\n                \"center\": 0.0\n              }\n            ],\n            \"non_exponential_decay\": true\n          },\n          \"domain\": {\n            \"state_domains\": {\n              \"x\": {\n                \"lower\": null,\n                \"upper\": null\n              }\n            },\n            \"basin\": {\n              \"domain\": \"all real x\",\n              \"equilibrium_claim_scope\": \"declared polynomial model only\",\n              \"initial_state_membership\": true,\n              \"type\": \"declared_model_basin\"\n            }\n          }\n        },\n        \"observation_window_duration\": 2,\n        \"terminal_declaration\": {\n          \"basin\": {\n            \"domain\": \"all real x\",\n            \"equilibrium_claim_scope\": \"declared polynomial model only\",\n            \"initial_state_membership\": true,\n            \"type\": \"declared_model_basin\"\n          },\n          \"boundary_conditions\": {\n            \"coordinate_frame\": \"shared absolute displacement frame\",\n            \"physical_units\": \"m\",\n            \"reference\": 0,\n            \"spatial_domain\": \"no resolved spatial dimension\",\n            \"type\": \"lumped_environment_reference\"\n          },\n          \"constraints\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"restoring\",\n              \"equation\": \"dx/dt=-k3*x^3\",\n              \"parameter_identifiers\": [\n                \"k3\"\n              ],\n              \"role\": \"restoring_process\"\n            }\n          ],\n          \"initial_state\": {\n            \"x\": 1\n          },\n          \"initial_time\": 0,\n          \"measurement_projection\": {\n            \"matrix\": [\n              [\n                1\n              ]\n            ],\n            \"observed_variables\": [\n              \"x\"\n            ],\n            \"offset\": [\n              0\n            ],\n            \"physical_units\": [\n              \"m\"\n            ],\n            \"unobserved_variables\": []\n          },\n          \"model\": {\n            \"equations\": {\n              \"x\": \"dx/dt = -(1)*(x-(0))^3\"\n            },\n            \"terms\": [\n              {\n                \"coefficient\": -1,\n                \"coefficient_units\": \"m^-2 s^-1\",\n                \"derivative\": \"x\",\n                \"powers\": {\n                  \"x\": 3\n                }\n              },\n              {\n                \"coefficient\": 0,\n                \"coefficient_units\": \"m^-1 s^-1\",\n                \"derivative\": \"x\",\n                \"powers\": {\n                  \"x\": 2\n                }\n              },\n              {\n                \"coefficient\": 0,\n                \"coefficient_units\": \"s^-1\",\n                \"derivative\": \"x\",\n                \"powers\": {\n                  \"x\": 1\n                }\n              },\n              {\n                \"coefficient\": 0,\n                \"coefficient_units\": \"m/s\",\n                \"derivative\": \"x\",\n                \"powers\": {}\n              }\n            ],\n            \"time_domain\": {\n              \"end\": null,\n              \"physical_units\": \"s\",\n              \"start\": 0\n            },\n            \"type\": \"polynomial_ode\"\n          },\n          \"openness\": {\n            \"energy\": \"not represented\",\n            \"exchange_terms\": [],\n            \"material\": \"not represented\",\n            \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n          },\n          \"parameters\": {\n            \"center\": {\n              \"dimension\": {\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": null,\n                \"lower_inclusive\": true,\n                \"upper\": null\n              },\n              \"physical_units\": \"m\",\n              \"value\": 0\n            },\n            \"k3\": {\n              \"dimension\": {\n                \"T\": -1,\n                \"X\": -2\n              },\n              \"domain\": {\n                \"lower\": 0,\n                \"lower_inclusive\": false,\n                \"upper\": null\n              },\n              \"physical_units\": \"m^-2 s^-1\",\n              \"value\": 1\n            }\n          },\n          \"state_space_dimension\": 1,\n          \"state_variables\": [\n            {\n              \"dimension\": {\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": null,\n                \"upper\": null\n              },\n              \"identifier\": \"x\",\n              \"physical_units\": \"m\"\n            }\n          ],\n          \"substrate\": \"synthetic lumped displacement regulator\",\n          \"system_identifier\": \"R\"\n        },\n        \"prediction_provenance\": \"declared model calculation; not acquired observations\",\n        \"exchange\": {\n          \"material\": null,\n          \"energy\": null\n        },\n        \"exchange_units\": {\n          \"material\": {},\n          \"energy\": {}\n        },\n        \"trajectories\": {\n          \"h_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 0.5773502691896283\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 0.44721359549995904\n              }\n            }\n          ],\n          \"half_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 0.577350269189626\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 0.4472135954999579\n              }\n            }\n          ]\n        },\n        \"state_derivative_at_initial\": {\n          \"x\": -1.0\n        },\n        \"analytical_reference\": [\n          {\n            \"time\": 0,\n            \"state\": {\n              \"x\": 1\n            }\n          },\n          {\n            \"time\": 1,\n            \"state\": {\n              \"x\": 0.5773502691896258\n            }\n          },\n          {\n            \"time\": 2,\n            \"state\": {\n              \"x\": 0.4472135954999579\n            }\n          }\n        ],\n        \"supplemental_predictions\": [],\n        \"numerical_validity\": \"VALID_WITHIN_SCOPE\",\n        \"observables\": {}\n      },\n      \"T\": {\n        \"basin\": {\n          \"domain\": \"all real x\",\n          \"equilibrium_claim_scope\": \"declared polynomial model only\",\n          \"initial_state_membership\": true,\n          \"type\": \"declared_model_basin\"\n        },\n        \"boundary_conditions\": {\n          \"coordinate_frame\": \"shared absolute displacement frame\",\n          \"physical_units\": \"m\",\n          \"reference\": 0,\n          \"spatial_domain\": \"no resolved spatial dimension\",\n          \"type\": \"lumped_environment_reference\"\n        },\n        \"constraints\": [\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"restoring\",\n            \"equation\": \"f_restoring=-(1)*(x-(0))\",\n            \"parameter_identifiers\": [\n              \"k\",\n              \"center\"\n            ],\n            \"role\": \"restoring_process\"\n          }\n        ],\n        \"initial_state\": {\n          \"x\": 1\n        },\n        \"initial_time\": 0,\n        \"measurement_projection\": {\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"observed_variables\": [\n            \"x\"\n          ],\n          \"offset\": [\n            0\n          ],\n          \"physical_units\": [\n            \"m\"\n          ],\n          \"unobserved_variables\": []\n        },\n        \"model\": {\n          \"equations\": {\n            \"x\": \"dx/dt = -(1)*(x-(0))\"\n          },\n          \"terms\": [\n            {\n              \"coefficient\": -1,\n              \"coefficient_units\": \"s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"coefficient\": 0,\n              \"coefficient_units\": \"m/s\",\n              \"derivative\": \"x\",\n              \"powers\": {}\n            }\n          ],\n          \"time_domain\": {\n            \"end\": null,\n            \"physical_units\": \"s\",\n            \"start\": 0\n          },\n          \"type\": \"polynomial_ode\"\n        },\n        \"openness\": {\n          \"energy\": \"not represented\",\n          \"exchange_terms\": [],\n          \"material\": \"not represented\",\n          \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n        },\n        \"parameters\": {\n          \"center\": {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"lower_inclusive\": true,\n              \"upper\": null\n            },\n            \"physical_units\": \"m\",\n            \"value\": 0\n          },\n          \"k\": {\n            \"dimension\": {\n              \"T\": -1\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"lower_inclusive\": false,\n              \"upper\": null\n            },\n            \"physical_units\": \"s^-1\",\n            \"value\": 1\n          }\n        },\n        \"state_space_dimension\": 1,\n        \"state_variables\": [\n          {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"upper\": null\n            },\n            \"identifier\": \"x\",\n            \"physical_units\": \"m\"\n          }\n        ],\n        \"substrate\": \"synthetic lumped displacement regulator\",\n        \"system_identifier\": \"T\",\n        \"equilibrium\": {\n          \"status\": \"MODEL_EQUILIBRIUM_ESTABLISHED\",\n          \"locations\": [\n            {\n              \"x\": 0.0\n            }\n          ],\n          \"assessment_scope\": \"declared terminal model and state domain only\"\n        },\n        \"stability\": {\n          \"status\": \"ASYMPTOTICALLY_STABLE_WITHIN_MODEL\",\n          \"basis\": {\n            \"method\": \"independent_scalar_closed_forms\",\n            \"laws\": [\n              {\n                \"type\": \"affine\",\n                \"a\": -1.0,\n                \"b\": 0.0\n              }\n            ],\n            \"non_exponential_decay\": false\n          },\n          \"domain\": {\n            \"state_domains\": {\n              \"x\": {\n                \"lower\": null,\n                \"upper\": null\n              }\n            },\n            \"basin\": {\n              \"domain\": \"all real x\",\n              \"equilibrium_claim_scope\": \"declared polynomial model only\",\n              \"initial_state_membership\": true,\n              \"type\": \"declared_model_basin\"\n            }\n          }\n        },\n        \"observation_window_duration\": 2,\n        \"terminal_declaration\": {\n          \"basin\": {\n            \"domain\": \"all real x\",\n            \"equilibrium_claim_scope\": \"declared polynomial model only\",\n            \"initial_state_membership\": true,\n            \"type\": \"declared_model_basin\"\n          },\n          \"boundary_conditions\": {\n            \"coordinate_frame\": \"shared absolute displacement frame\",\n            \"physical_units\": \"m\",\n            \"reference\": 0,\n            \"spatial_domain\": \"no resolved spatial dimension\",\n            \"type\": \"lumped_environment_reference\"\n          },\n          \"constraints\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"restoring\",\n              \"equation\": \"f_restoring=-(1)*(x-(0))\",\n              \"parameter_identifiers\": [\n                \"k\",\n                \"center\"\n              ],\n              \"role\": \"restoring_process\"\n            }\n          ],\n          \"initial_state\": {\n            \"x\": 1\n          },\n          \"initial_time\": 0,\n          \"measurement_projection\": {\n            \"matrix\": [\n              [\n                1\n              ]\n            ],\n            \"observed_variables\": [\n              \"x\"\n            ],\n            \"offset\": [\n              0\n            ],\n            \"physical_units\": [\n              \"m\"\n            ],\n            \"unobserved_variables\": []\n          },\n          \"model\": {\n            \"equations\": {\n              \"x\": \"dx/dt = -(1)*(x-(0))\"\n            },\n            \"terms\": [\n              {\n                \"coefficient\": -1,\n                \"coefficient_units\": \"s^-1\",\n                \"derivative\": \"x\",\n                \"powers\": {\n                  \"x\": 1\n                }\n              },\n              {\n                \"coefficient\": 0,\n                \"coefficient_units\": \"m/s\",\n                \"derivative\": \"x\",\n                \"powers\": {}\n              }\n            ],\n            \"time_domain\": {\n              \"end\": null,\n              \"physical_units\": \"s\",\n              \"start\": 0\n            },\n            \"type\": \"polynomial_ode\"\n          },\n          \"openness\": {\n            \"energy\": \"not represented\",\n            \"exchange_terms\": [],\n            \"material\": \"not represented\",\n            \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n          },\n          \"parameters\": {\n            \"center\": {\n              \"dimension\": {\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": null,\n                \"lower_inclusive\": true,\n                \"upper\": null\n              },\n              \"physical_units\": \"m\",\n              \"value\": 0\n            },\n            \"k\": {\n              \"dimension\": {\n                \"T\": -1\n              },\n              \"domain\": {\n                \"lower\": 0,\n                \"lower_inclusive\": false,\n                \"upper\": null\n              },\n              \"physical_units\": \"s^-1\",\n              \"value\": 1\n            }\n          },\n          \"state_space_dimension\": 1,\n          \"state_variables\": [\n            {\n              \"dimension\": {\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": null,\n                \"upper\": null\n              },\n              \"identifier\": \"x\",\n              \"physical_units\": \"m\"\n            }\n          ],\n          \"substrate\": \"synthetic lumped displacement regulator\",\n          \"system_identifier\": \"T\"\n        },\n        \"prediction_provenance\": \"declared model calculation; not acquired observations\",\n        \"exchange\": {\n          \"material\": null,\n          \"energy\": null\n        },\n        \"exchange_units\": {\n          \"material\": {},\n          \"energy\": {}\n        },\n        \"trajectories\": {\n          \"h_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 0.36787944117144633\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 0.13533528323661526\n              }\n            }\n          ],\n          \"half_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 0.3678794411714422\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 0.13533528323661292\n              }\n            }\n          ]\n        },\n        \"state_derivative_at_initial\": {\n          \"x\": -1.0\n        },\n        \"analytical_reference\": [\n          {\n            \"time\": 0,\n            \"state\": {\n              \"x\": 1\n            }\n          },\n          {\n            \"time\": 1,\n            \"state\": {\n              \"x\": 0.36787944117144233\n            }\n          },\n          {\n            \"time\": 2,\n            \"state\": {\n              \"x\": 0.1353352832366127\n            }\n          }\n        ],\n        \"supplemental_predictions\": [],\n        \"numerical_validity\": \"VALID_WITHIN_SCOPE\",\n        \"observables\": {}\n      }\n    },\n    \"numerics\": {\n      \"R\": {\n        \"method\": \"RK4\",\n        \"h\": 0.001,\n        \"half_h\": 0.0005,\n        \"max_step_difference\": 2.3314683517128287e-15,\n        \"max_analytical_error_h\": 2.4424906541753444e-15,\n        \"max_analytical_error_half_h\": 1.1102230246251565e-16,\n        \"step_sensitivity_passed\": true,\n        \"analytical_reference_passed\": true,\n        \"h_step_count\": 2000,\n        \"half_step_count\": 4000,\n        \"error_assessment_scope\": \"requested samples and supplemental declared times in native state units\",\n        \"event_policy\": \"split at event; fixed regime for all RK4 stages of preceding step\"\n      },\n      \"T\": {\n        \"method\": \"RK4\",\n        \"h\": 0.001,\n        \"half_h\": 0.0005,\n        \"max_step_difference\": 4.107825191113079e-15,\n        \"max_analytical_error_h\": 3.9968028886505635e-15,\n        \"max_analytical_error_half_h\": 2.220446049250313e-16,\n        \"step_sensitivity_passed\": true,\n        \"analytical_reference_passed\": true,\n        \"h_step_count\": 2000,\n        \"half_step_count\": 4000,\n        \"error_assessment_scope\": \"requested samples and supplemental declared times in native state units\",\n        \"event_policy\": \"split at event; fixed regime for all RK4 stages of preceding step\"\n      }\n    },\n    \"interventions\": {\n      \"SUBSTITUTE_CUBIC\": {\n        \"affected_constraints\": [\n          \"restoring\"\n        ],\n        \"condition\": \"sustained\",\n        \"constraint_updates\": {\n          \"restoring\": {\n            \"active\": true,\n            \"equation\": \"dx/dt=-k3*x^3\",\n            \"parameter_identifiers\": [\n              \"k3\"\n            ],\n            \"role\": \"restoring_process\"\n          }\n        },\n        \"control_system_identifier\": \"T\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"end_time\": null,\n        \"intervention_identifier\": \"SUBSTITUTE_CUBIC\",\n        \"physical_change\": true,\n        \"region_identifier\": \"R_synthetic_region\",\n        \"replacement_model\": {\n          \"equations\": {\n            \"x\": \"dx/dt = -(1)*(x-(0))^3\"\n          },\n          \"terms\": [\n            {\n              \"coefficient\": -1,\n              \"coefficient_units\": \"m^-2 s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 3\n              }\n            },\n            {\n              \"coefficient\": 0,\n              \"coefficient_units\": \"m^-1 s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 2\n              }\n            },\n            {\n              \"coefficient\": 0,\n              \"coefficient_units\": \"s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 1\n              }\n            },\n            {\n              \"coefficient\": 0,\n              \"coefficient_units\": \"m/s\",\n              \"derivative\": \"x\",\n              \"powers\": {}\n            }\n          ],\n          \"time_domain\": {\n            \"end\": null,\n            \"physical_units\": \"s\",\n            \"start\": 0\n          },\n          \"type\": \"polynomial_ode\"\n        },\n        \"replacement_parameters\": {\n          \"center\": {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"lower_inclusive\": true,\n              \"upper\": null\n            },\n            \"physical_units\": \"m\",\n            \"value\": 0\n          },\n          \"k3\": {\n            \"dimension\": {\n              \"T\": -1,\n              \"X\": -2\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"lower_inclusive\": false,\n              \"upper\": null\n            },\n            \"physical_units\": \"m^-2 s^-1\",\n            \"value\": 1\n          }\n        },\n        \"source_classification\": \"PROPOSED\",\n        \"system_identifier\": \"R\",\n        \"time\": 0,\n        \"time_units\": \"s\",\n        \"type\": \"constraint_substitution\",\n        \"measured_response\": {\n          \"endpoint_change\": 0.311878312263345,\n          \"max_trajectory_change\": 0.311878312263345,\n          \"status\": \"CALCULATED_WITHIN_SCOPE\",\n          \"control_system_identifier\": \"T\",\n          \"scope\": \"declared compared arms over observation boundary; not exclusive causal attribution\",\n          \"stationary_geometry_change\": 0.0\n        }\n      }\n    },\n    \"candidate_compatibility\": {\n      \"endpoint\": {\n        \"R\": \"NOT_TESTED\",\n        \"T\": \"NOT_TESTED\"\n      },\n      \"transient\": {\n        \"R\": \"NOT_TESTED\",\n        \"T\": \"NOT_TESTED\"\n      }\n    },\n    \"candidate_selection\": null,\n    \"supporting\": {\n      \"thermodynamic_equilibrium\": \"NOT_ESTABLISHED\"\n    },\n    \"blockers\": [],\n    \"unexecuted_assertions\": [],\n    \"computational_provenance\": {\n      \"method\": \"local standard-library arithmetic from declared inputs\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"classification\": \"PROPOSED\",\n      \"empirical_validation\": \"NOT_EXECUTED\"\n    },\n    \"mapping_errors\": {},\n    \"evidence_boundary\": {\n      \"candidate_inventory\": \"open-ended\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"empirical_validation\": \"NOT_EXECUTED\",\n      \"fixture_truth\": \"PROPOSED\",\n      \"resource_observations\": \"unavailable\",\n      \"thermodynamic_observations\": \"unavailable\"\n    },\n    \"candidate_compatibility_evidence\": {\n      \"endpoint\": {\n        \"R\": [],\n        \"T\": []\n      },\n      \"transient\": {\n        \"R\": [],\n        \"T\": []\n      }\n    },\n    \"unresolved_variables\": [\n      \"candidate_inventory_completeness\",\n      \"global_dynamic_equivalence\",\n      \"resource_correspondence\",\n      \"thermodynamic_conditions\",\n      \"untested_or_unestablished_operations\"\n    ]\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG003-C01": {
+        "applicable_scope": {
+          "absolute_geometry": true,
+          "coordinate_frame": "shared absolute frame",
+          "mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "T",
+            "source_units": [
+              "m"
+            ],
+            "target": "R",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "physical_units": "m",
+          "representation": "analytical_stationary_set",
+          "required_dimensions": [
+            "x"
+          ]
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C01",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "comparison_space": "shared absolute frame",
+          "coordinate_differences": [
+            0.0
+          ],
+          "detection_threshold": 1e-06,
+          "full_state_mapping": null,
+          "geometry_values": {
+            "R": [
+              0.0
+            ],
+            "T": [
+              0.0
+            ]
+          },
+          "mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "T",
+            "source_units": [
+              "m"
+            ],
+            "target": "R",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "max_absolute_difference": 0.0,
+          "projected_dimensions": [
+            "x"
+          ],
+          "representation": "analytical_stationary_set",
+          "required_dimensions": [
+            "x"
+          ]
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "MATCH_WITHIN_TOLERANCE",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "R": {
+              "center": 0,
+              "k": 0
+            },
+            "T": {
+              "center": 0,
+              "k": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C02": {
+        "applicable_scope": {
+          "compared_variables": [
+            "x"
+          ],
+          "coverage": "finite_transient_samples",
+          "full_state_mapping_established": true,
+          "requires_full_state": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "state_mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "T",
+            "source_units": [
+              "m"
+            ],
+            "target": "R",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "time_mapping": {
+            "domain": [
+              0,
+              2
+            ],
+            "inverse_offset": 0,
+            "inverse_scale": 1,
+            "offset": 0,
+            "scale": 1,
+            "source_units": "s",
+            "target_units": "s",
+            "type": "affine"
+          }
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C02",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "compared_samples": [
+            {
+              "coordinate_differences": [
+                0
+              ],
+              "mapped_source": [
+                1
+              ],
+              "source_time": 0.0,
+              "target": [
+                1
+              ],
+              "target_time": 0
+            },
+            {
+              "coordinate_differences": [
+                0.20947082801818373
+              ],
+              "mapped_source": [
+                0.3678794411714422
+              ],
+              "source_time": 1.0,
+              "target": [
+                0.577350269189626
+              ],
+              "target_time": 1
+            },
+            {
+              "coordinate_differences": [
+                0.311878312263345
+              ],
+              "mapped_source": [
+                0.13533528323661292
+              ],
+              "source_time": 2.0,
+              "target": [
+                0.4472135954999579
+              ],
+              "target_time": 2
+            }
+          ],
+          "coverage": "finite_transient_samples",
+          "detection_threshold": 1e-06,
+          "full_state_correspondence": "DIFFERENCE_DETECTED",
+          "global_equivalence_established": false,
+          "intervention_evidence_references": [
+            "raw.interventions.SUBSTITUTE_CUBIC"
+          ],
+          "max_absolute_difference": 0.311878312263345,
+          "stability_evidence_references": [
+            "raw.systems.R.stability",
+            "raw.systems.T.stability"
+          ],
+          "state_dimensions": {
+            "R": 1,
+            "T": 1
+          },
+          "state_mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "T",
+            "source_units": [
+              "m"
+            ],
+            "target": "R",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "time_mapping": {
+            "domain": [
+              0,
+              2
+            ],
+            "inverse_offset": 0,
+            "inverse_scale": 1,
+            "offset": 0,
+            "scale": 1,
+            "source_units": "s",
+            "target_units": "s",
+            "type": "affine"
+          }
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "R": {
+              "center": 0,
+              "k": 0
+            },
+            "T": {
+              "center": 0,
+              "k": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C03": {
+        "applicable_scope": {
+          "inventory_completeness": "declared model only",
+          "paired_roles": [
+            "restoring_process"
+          ],
+          "scope": "declared constraints and executed synthetic interventions only"
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C03",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "boundary_difference_detected": false,
+          "constraint_pairing": [
+            "restoring_process"
+          ],
+          "declared_law_relation": "DIFFERENT_DECLARED_LAWS",
+          "effective_constraints": {
+            "R": [
+              {
+                "active": true,
+                "constraint_identifier": "restoring",
+                "equation": "dx/dt=-k3*x^3",
+                "parameter_identifiers": [
+                  "k3"
+                ],
+                "role": "restoring_process"
+              }
+            ],
+            "T": [
+              {
+                "active": true,
+                "constraint_identifier": "restoring",
+                "equation": "f_restoring=-(1)*(x-(0))",
+                "parameter_identifiers": [
+                  "k",
+                  "center"
+                ],
+                "role": "restoring_process"
+              }
+            ]
+          },
+          "intervention_coverage": [
+            "SUBSTITUTE_CUBIC"
+          ],
+          "parameter_difference_detected": true,
+          "removal_responses": {},
+          "sham_responses": {},
+          "substitution_responses": {
+            "SUBSTITUTE_CUBIC": {
+              "control_system_identifier": "T",
+              "endpoint_change": 0.311878312263345,
+              "max_trajectory_change": 0.311878312263345,
+              "scope": "declared compared arms over observation boundary; not exclusive causal attribution",
+              "stationary_geometry_change": 0.0,
+              "status": "CALCULATED_WITHIN_SCOPE"
+            }
+          }
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "R": {
+              "center": 0,
+              "k": 0
+            },
+            "T": {
+              "center": 0,
+              "k": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C04": {
+        "applicable_scope": [],
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C04",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": null,
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "VOID",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "R": {
+              "center": 0,
+              "k": 0
+            },
+            "T": {
+              "center": 0,
+              "k": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [
+          "candidate_inventory_completeness",
+          "global_dynamic_equivalence",
+          "resource_correspondence",
+          "thermodynamic_conditions",
+          "untested_or_unestablished_operations"
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG003-C05": {
+        "applicable_scope": "inventory of missing evidence, not a numeric score",
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C05",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "variables": [
+            "candidate_inventory_completeness",
+            "global_dynamic_equivalence",
+            "resource_correspondence",
+            "thermodynamic_conditions",
+            "untested_or_unestablished_operations"
+          ]
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "UNRESOLVED",
+        "physical_units": null,
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "R": {
+              "center": 0,
+              "k": 0
+            },
+            "T": {
+              "center": 0,
+              "k": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [
+          "candidate_inventory_completeness",
+          "global_dynamic_equivalence",
+          "resource_correspondence",
+          "thermodynamic_conditions",
+          "untested_or_unestablished_operations"
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      }
+    },
+    "execution_status": "EXECUTED",
+    "instrument_identifier": "SIM-MG-003",
+    "raw": {
+      "blockers": [],
+      "candidate_compatibility": {
+        "endpoint": {
+          "R": "NOT_TESTED",
+          "T": "NOT_TESTED"
+        },
+        "transient": {
+          "R": "NOT_TESTED",
+          "T": "NOT_TESTED"
+        }
+      },
+      "candidate_compatibility_evidence": {
+        "endpoint": {
+          "R": [],
+          "T": []
+        },
+        "transient": {
+          "R": [],
+          "T": []
+        }
+      },
+      "candidate_selection": null,
+      "computational_provenance": {
+        "classification": "PROPOSED",
+        "data_origin": "SYNTHETIC",
+        "empirical_validation": "NOT_EXECUTED",
+        "method": "local standard-library arithmetic from declared inputs"
+      },
+      "evidence_boundary": {
+        "candidate_inventory": "open-ended",
+        "data_origin": "SYNTHETIC",
+        "empirical_validation": "NOT_EXECUTED",
+        "fixture_truth": "PROPOSED",
+        "resource_observations": "unavailable",
+        "thermodynamic_observations": "unavailable"
+      },
+      "interventions": {
+        "SUBSTITUTE_CUBIC": {
+          "affected_constraints": [
+            "restoring"
+          ],
+          "condition": "sustained",
+          "constraint_updates": {
+            "restoring": {
+              "active": true,
+              "equation": "dx/dt=-k3*x^3",
+              "parameter_identifiers": [
+                "k3"
+              ],
+              "role": "restoring_process"
+            }
+          },
+          "control_system_identifier": "T",
+          "data_origin": "SYNTHETIC",
+          "end_time": null,
+          "intervention_identifier": "SUBSTITUTE_CUBIC",
+          "measured_response": {
+            "control_system_identifier": "T",
+            "endpoint_change": 0.311878312263345,
+            "max_trajectory_change": 0.311878312263345,
+            "scope": "declared compared arms over observation boundary; not exclusive causal attribution",
+            "stationary_geometry_change": 0.0,
+            "status": "CALCULATED_WITHIN_SCOPE"
+          },
+          "physical_change": true,
+          "region_identifier": "R_synthetic_region",
+          "replacement_model": {
+            "equations": {
+              "x": "dx/dt = -(1)*(x-(0))^3"
+            },
+            "terms": [
+              {
+                "coefficient": -1,
+                "coefficient_units": "m^-2 s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 3
+                }
+              },
+              {
+                "coefficient": 0,
+                "coefficient_units": "m^-1 s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 2
+                }
+              },
+              {
+                "coefficient": 0,
+                "coefficient_units": "s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 1
+                }
+              },
+              {
+                "coefficient": 0,
+                "coefficient_units": "m/s",
+                "derivative": "x",
+                "powers": {}
+              }
+            ],
+            "time_domain": {
+              "end": null,
+              "physical_units": "s",
+              "start": 0
+            },
+            "type": "polynomial_ode"
+          },
+          "replacement_parameters": {
+            "center": {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "lower_inclusive": true,
+                "upper": null
+              },
+              "physical_units": "m",
+              "value": 0
+            },
+            "k3": {
+              "dimension": {
+                "T": -1,
+                "X": -2
+              },
+              "domain": {
+                "lower": 0,
+                "lower_inclusive": false,
+                "upper": null
+              },
+              "physical_units": "m^-2 s^-1",
+              "value": 1
+            }
+          },
+          "source_classification": "PROPOSED",
+          "system_identifier": "R",
+          "time": 0,
+          "time_units": "s",
+          "type": "constraint_substitution"
+        }
+      },
+      "mapping_errors": {},
+      "numerics": {
+        "R": {
+          "analytical_reference_passed": true,
+          "error_assessment_scope": "requested samples and supplemental declared times in native state units",
+          "event_policy": "split at event; fixed regime for all RK4 stages of preceding step",
+          "h": 0.001,
+          "h_step_count": 2000,
+          "half_h": 0.0005,
+          "half_step_count": 4000,
+          "max_analytical_error_h": 2.4424906541753444e-15,
+          "max_analytical_error_half_h": 1.1102230246251565e-16,
+          "max_step_difference": 2.3314683517128287e-15,
+          "method": "RK4",
+          "step_sensitivity_passed": true
+        },
+        "T": {
+          "analytical_reference_passed": true,
+          "error_assessment_scope": "requested samples and supplemental declared times in native state units",
+          "event_policy": "split at event; fixed regime for all RK4 stages of preceding step",
+          "h": 0.001,
+          "h_step_count": 2000,
+          "half_h": 0.0005,
+          "half_step_count": 4000,
+          "max_analytical_error_h": 3.9968028886505635e-15,
+          "max_analytical_error_half_h": 2.220446049250313e-16,
+          "max_step_difference": 4.107825191113079e-15,
+          "method": "RK4",
+          "step_sensitivity_passed": true
+        }
+      },
+      "supporting": {
+        "thermodynamic_equilibrium": "NOT_ESTABLISHED"
+      },
+      "systems": {
+        "R": {
+          "analytical_reference": [
+            {
+              "state": {
+                "x": 1
+              },
+              "time": 0
+            },
+            {
+              "state": {
+                "x": 0.5773502691896258
+              },
+              "time": 1
+            },
+            {
+              "state": {
+                "x": 0.4472135954999579
+              },
+              "time": 2
+            }
+          ],
+          "basin": {
+            "domain": "all real x",
+            "equilibrium_claim_scope": "declared polynomial model only",
+            "initial_state_membership": true,
+            "type": "declared_model_basin"
+          },
+          "boundary_conditions": {
+            "coordinate_frame": "shared absolute displacement frame",
+            "physical_units": "m",
+            "reference": 0,
+            "spatial_domain": "no resolved spatial dimension",
+            "type": "lumped_environment_reference"
+          },
+          "constraints": [
+            {
+              "active": true,
+              "constraint_identifier": "restoring",
+              "equation": "f_restoring=-(1)*(x-(0))",
+              "parameter_identifiers": [
+                "k",
+                "center"
+              ],
+              "role": "restoring_process"
+            }
+          ],
+          "equilibrium": {
+            "assessment_scope": "declared terminal model and state domain only",
+            "locations": [
+              {
+                "x": 0.0
+              }
+            ],
+            "status": "MODEL_EQUILIBRIUM_ESTABLISHED"
+          },
+          "exchange": {
+            "energy": null,
+            "material": null
+          },
+          "exchange_units": {
+            "energy": {},
+            "material": {}
+          },
+          "initial_state": {
+            "x": 1
+          },
+          "initial_time": 0,
+          "measurement_projection": {
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "observed_variables": [
+              "x"
+            ],
+            "offset": [
+              0
+            ],
+            "physical_units": [
+              "m"
+            ],
+            "unobserved_variables": []
+          },
+          "model": {
+            "equations": {
+              "x": "dx/dt = -(1)*(x-(0))"
+            },
+            "terms": [
+              {
+                "coefficient": -1,
+                "coefficient_units": "s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 1
+                }
+              },
+              {
+                "coefficient": 0,
+                "coefficient_units": "m/s",
+                "derivative": "x",
+                "powers": {}
+              }
+            ],
+            "time_domain": {
+              "end": null,
+              "physical_units": "s",
+              "start": 0
+            },
+            "type": "polynomial_ode"
+          },
+          "numerical_validity": "VALID_WITHIN_SCOPE",
+          "observables": {},
+          "observation_window_duration": 2,
+          "openness": {
+            "energy": "not represented",
+            "exchange_terms": [],
+            "material": "not represented",
+            "thermodynamic_boundary": "NOT_ESTABLISHED"
+          },
+          "parameters": {
+            "center": {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "lower_inclusive": true,
+                "upper": null
+              },
+              "physical_units": "m",
+              "value": 0
+            },
+            "k": {
+              "dimension": {
+                "T": -1
+              },
+              "domain": {
+                "lower": 0,
+                "lower_inclusive": false,
+                "upper": null
+              },
+              "physical_units": "s^-1",
+              "value": 1
+            }
+          },
+          "prediction_provenance": "declared model calculation; not acquired observations",
+          "stability": {
+            "basis": {
+              "laws": [
+                {
+                  "center": 0.0,
+                  "k": 1.0,
+                  "type": "shifted_cubic"
+                }
+              ],
+              "method": "independent_scalar_closed_forms",
+              "non_exponential_decay": true
+            },
+            "domain": {
+              "basin": {
+                "domain": "all real x",
+                "equilibrium_claim_scope": "declared polynomial model only",
+                "initial_state_membership": true,
+                "type": "declared_model_basin"
+              },
+              "state_domains": {
+                "x": {
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            },
+            "status": "ASYMPTOTICALLY_STABLE_WITHIN_MODEL"
+          },
+          "state_derivative_at_initial": {
+            "x": -1.0
+          },
+          "state_space_dimension": 1,
+          "state_variables": [
+            {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "upper": null
+              },
+              "identifier": "x",
+              "physical_units": "m"
+            }
+          ],
+          "substrate": "synthetic lumped displacement regulator",
+          "supplemental_predictions": [],
+          "system_identifier": "R",
+          "terminal_declaration": {
+            "basin": {
+              "domain": "all real x",
+              "equilibrium_claim_scope": "declared polynomial model only",
+              "initial_state_membership": true,
+              "type": "declared_model_basin"
+            },
+            "boundary_conditions": {
+              "coordinate_frame": "shared absolute displacement frame",
+              "physical_units": "m",
+              "reference": 0,
+              "spatial_domain": "no resolved spatial dimension",
+              "type": "lumped_environment_reference"
+            },
+            "constraints": [
+              {
+                "active": true,
+                "constraint_identifier": "restoring",
+                "equation": "dx/dt=-k3*x^3",
+                "parameter_identifiers": [
+                  "k3"
+                ],
+                "role": "restoring_process"
+              }
+            ],
+            "initial_state": {
+              "x": 1
+            },
+            "initial_time": 0,
+            "measurement_projection": {
+              "matrix": [
+                [
+                  1
+                ]
+              ],
+              "observed_variables": [
+                "x"
+              ],
+              "offset": [
+                0
+              ],
+              "physical_units": [
+                "m"
+              ],
+              "unobserved_variables": []
+            },
+            "model": {
+              "equations": {
+                "x": "dx/dt = -(1)*(x-(0))^3"
+              },
+              "terms": [
+                {
+                  "coefficient": -1,
+                  "coefficient_units": "m^-2 s^-1",
+                  "derivative": "x",
+                  "powers": {
+                    "x": 3
+                  }
+                },
+                {
+                  "coefficient": 0,
+                  "coefficient_units": "m^-1 s^-1",
+                  "derivative": "x",
+                  "powers": {
+                    "x": 2
+                  }
+                },
+                {
+                  "coefficient": 0,
+                  "coefficient_units": "s^-1",
+                  "derivative": "x",
+                  "powers": {
+                    "x": 1
+                  }
+                },
+                {
+                  "coefficient": 0,
+                  "coefficient_units": "m/s",
+                  "derivative": "x",
+                  "powers": {}
+                }
+              ],
+              "time_domain": {
+                "end": null,
+                "physical_units": "s",
+                "start": 0
+              },
+              "type": "polynomial_ode"
+            },
+            "openness": {
+              "energy": "not represented",
+              "exchange_terms": [],
+              "material": "not represented",
+              "thermodynamic_boundary": "NOT_ESTABLISHED"
+            },
+            "parameters": {
+              "center": {
+                "dimension": {
+                  "X": 1
+                },
+                "domain": {
+                  "lower": null,
+                  "lower_inclusive": true,
+                  "upper": null
+                },
+                "physical_units": "m",
+                "value": 0
+              },
+              "k3": {
+                "dimension": {
+                  "T": -1,
+                  "X": -2
+                },
+                "domain": {
+                  "lower": 0,
+                  "lower_inclusive": false,
+                  "upper": null
+                },
+                "physical_units": "m^-2 s^-1",
+                "value": 1
+              }
+            },
+            "state_space_dimension": 1,
+            "state_variables": [
+              {
+                "dimension": {
+                  "X": 1
+                },
+                "domain": {
+                  "lower": null,
+                  "upper": null
+                },
+                "identifier": "x",
+                "physical_units": "m"
+              }
+            ],
+            "substrate": "synthetic lumped displacement regulator",
+            "system_identifier": "R"
+          },
+          "trajectories": {
+            "h_step": [
+              {
+                "state": {
+                  "x": 1
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 0.5773502691896283
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 0.44721359549995904
+                },
+                "time": 2
+              }
+            ],
+            "half_step": [
+              {
+                "state": {
+                  "x": 1
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 0.577350269189626
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 0.4472135954999579
+                },
+                "time": 2
+              }
+            ]
+          }
+        },
+        "T": {
+          "analytical_reference": [
+            {
+              "state": {
+                "x": 1
+              },
+              "time": 0
+            },
+            {
+              "state": {
+                "x": 0.36787944117144233
+              },
+              "time": 1
+            },
+            {
+              "state": {
+                "x": 0.1353352832366127
+              },
+              "time": 2
+            }
+          ],
+          "basin": {
+            "domain": "all real x",
+            "equilibrium_claim_scope": "declared polynomial model only",
+            "initial_state_membership": true,
+            "type": "declared_model_basin"
+          },
+          "boundary_conditions": {
+            "coordinate_frame": "shared absolute displacement frame",
+            "physical_units": "m",
+            "reference": 0,
+            "spatial_domain": "no resolved spatial dimension",
+            "type": "lumped_environment_reference"
+          },
+          "constraints": [
+            {
+              "active": true,
+              "constraint_identifier": "restoring",
+              "equation": "f_restoring=-(1)*(x-(0))",
+              "parameter_identifiers": [
+                "k",
+                "center"
+              ],
+              "role": "restoring_process"
+            }
+          ],
+          "equilibrium": {
+            "assessment_scope": "declared terminal model and state domain only",
+            "locations": [
+              {
+                "x": 0.0
+              }
+            ],
+            "status": "MODEL_EQUILIBRIUM_ESTABLISHED"
+          },
+          "exchange": {
+            "energy": null,
+            "material": null
+          },
+          "exchange_units": {
+            "energy": {},
+            "material": {}
+          },
+          "initial_state": {
+            "x": 1
+          },
+          "initial_time": 0,
+          "measurement_projection": {
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "observed_variables": [
+              "x"
+            ],
+            "offset": [
+              0
+            ],
+            "physical_units": [
+              "m"
+            ],
+            "unobserved_variables": []
+          },
+          "model": {
+            "equations": {
+              "x": "dx/dt = -(1)*(x-(0))"
+            },
+            "terms": [
+              {
+                "coefficient": -1,
+                "coefficient_units": "s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 1
+                }
+              },
+              {
+                "coefficient": 0,
+                "coefficient_units": "m/s",
+                "derivative": "x",
+                "powers": {}
+              }
+            ],
+            "time_domain": {
+              "end": null,
+              "physical_units": "s",
+              "start": 0
+            },
+            "type": "polynomial_ode"
+          },
+          "numerical_validity": "VALID_WITHIN_SCOPE",
+          "observables": {},
+          "observation_window_duration": 2,
+          "openness": {
+            "energy": "not represented",
+            "exchange_terms": [],
+            "material": "not represented",
+            "thermodynamic_boundary": "NOT_ESTABLISHED"
+          },
+          "parameters": {
+            "center": {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "lower_inclusive": true,
+                "upper": null
+              },
+              "physical_units": "m",
+              "value": 0
+            },
+            "k": {
+              "dimension": {
+                "T": -1
+              },
+              "domain": {
+                "lower": 0,
+                "lower_inclusive": false,
+                "upper": null
+              },
+              "physical_units": "s^-1",
+              "value": 1
+            }
+          },
+          "prediction_provenance": "declared model calculation; not acquired observations",
+          "stability": {
+            "basis": {
+              "laws": [
+                {
+                  "a": -1.0,
+                  "b": 0.0,
+                  "type": "affine"
+                }
+              ],
+              "method": "independent_scalar_closed_forms",
+              "non_exponential_decay": false
+            },
+            "domain": {
+              "basin": {
+                "domain": "all real x",
+                "equilibrium_claim_scope": "declared polynomial model only",
+                "initial_state_membership": true,
+                "type": "declared_model_basin"
+              },
+              "state_domains": {
+                "x": {
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            },
+            "status": "ASYMPTOTICALLY_STABLE_WITHIN_MODEL"
+          },
+          "state_derivative_at_initial": {
+            "x": -1.0
+          },
+          "state_space_dimension": 1,
+          "state_variables": [
+            {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "upper": null
+              },
+              "identifier": "x",
+              "physical_units": "m"
+            }
+          ],
+          "substrate": "synthetic lumped displacement regulator",
+          "supplemental_predictions": [],
+          "system_identifier": "T",
+          "terminal_declaration": {
+            "basin": {
+              "domain": "all real x",
+              "equilibrium_claim_scope": "declared polynomial model only",
+              "initial_state_membership": true,
+              "type": "declared_model_basin"
+            },
+            "boundary_conditions": {
+              "coordinate_frame": "shared absolute displacement frame",
+              "physical_units": "m",
+              "reference": 0,
+              "spatial_domain": "no resolved spatial dimension",
+              "type": "lumped_environment_reference"
+            },
+            "constraints": [
+              {
+                "active": true,
+                "constraint_identifier": "restoring",
+                "equation": "f_restoring=-(1)*(x-(0))",
+                "parameter_identifiers": [
+                  "k",
+                  "center"
+                ],
+                "role": "restoring_process"
+              }
+            ],
+            "initial_state": {
+              "x": 1
+            },
+            "initial_time": 0,
+            "measurement_projection": {
+              "matrix": [
+                [
+                  1
+                ]
+              ],
+              "observed_variables": [
+                "x"
+              ],
+              "offset": [
+                0
+              ],
+              "physical_units": [
+                "m"
+              ],
+              "unobserved_variables": []
+            },
+            "model": {
+              "equations": {
+                "x": "dx/dt = -(1)*(x-(0))"
+              },
+              "terms": [
+                {
+                  "coefficient": -1,
+                  "coefficient_units": "s^-1",
+                  "derivative": "x",
+                  "powers": {
+                    "x": 1
+                  }
+                },
+                {
+                  "coefficient": 0,
+                  "coefficient_units": "m/s",
+                  "derivative": "x",
+                  "powers": {}
+                }
+              ],
+              "time_domain": {
+                "end": null,
+                "physical_units": "s",
+                "start": 0
+              },
+              "type": "polynomial_ode"
+            },
+            "openness": {
+              "energy": "not represented",
+              "exchange_terms": [],
+              "material": "not represented",
+              "thermodynamic_boundary": "NOT_ESTABLISHED"
+            },
+            "parameters": {
+              "center": {
+                "dimension": {
+                  "X": 1
+                },
+                "domain": {
+                  "lower": null,
+                  "lower_inclusive": true,
+                  "upper": null
+                },
+                "physical_units": "m",
+                "value": 0
+              },
+              "k": {
+                "dimension": {
+                  "T": -1
+                },
+                "domain": {
+                  "lower": 0,
+                  "lower_inclusive": false,
+                  "upper": null
+                },
+                "physical_units": "s^-1",
+                "value": 1
+              }
+            },
+            "state_space_dimension": 1,
+            "state_variables": [
+              {
+                "dimension": {
+                  "X": 1
+                },
+                "domain": {
+                  "lower": null,
+                  "upper": null
+                },
+                "identifier": "x",
+                "physical_units": "m"
+              }
+            ],
+            "substrate": "synthetic lumped displacement regulator",
+            "system_identifier": "T"
+          },
+          "trajectories": {
+            "h_step": [
+              {
+                "state": {
+                  "x": 1
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 0.36787944117144633
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 0.13533528323661526
+                },
+                "time": 2
+              }
+            ],
+            "half_step": [
+              {
+                "state": {
+                  "x": 1
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 0.3678794411714422
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 0.13533528323661292
+                },
+                "time": 2
+              }
+            ]
+          }
+        }
+      },
+      "unexecuted_assertions": [],
+      "unresolved_variables": [
+        "candidate_inventory_completeness",
+        "global_dynamic_equivalence",
+        "resource_correspondence",
+        "thermodynamic_conditions",
+        "untested_or_unestablished_operations"
+      ]
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: PASS checks=5 failed=0\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG003-C01": [],
+    "MG003-C02": [],
+    "MG003-C03": [],
+    "MG003-C04": [
+      "candidate_inventory_completeness",
+      "global_dynamic_equivalence",
+      "resource_correspondence",
+      "thermodynamic_conditions",
+      "untested_or_unestablished_operations"
+    ],
+    "MG003-C05": [
+      "candidate_inventory_completeness",
+      "global_dynamic_equivalence",
+      "resource_correspondence",
+      "thermodynamic_conditions",
+      "untested_or_unestablished_operations"
+    ]
+  }
+}

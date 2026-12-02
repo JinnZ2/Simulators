@@ -1,0 +1,2496 @@
+{
+  "evidence_classification": "OBSERVED",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "source_chain_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "source_chain_digest": "6926993b565bd27bf0ceeaf4d9a247869a3d7e4fbc74ab6525f7f03872b9e693",
+  "execution_artifacts": [
+    {
+      "identifier": "formal_run_01/raw/MG001-F01-base-SIM-MG-001.json",
+      "sha256": "6dc093b75dfc8853b99a3b53534e8e727e9eac67e03087d78cd42f42af5e79ee",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F01-missing-boundary-SIM-MG-001.json",
+      "sha256": "8d637bd918a0f5dadffa7a1be127fe64b419135fceaec2eeb15bc44c5179e61f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F02-base-SIM-MG-001.json",
+      "sha256": "a6e725da6f594baa5a5f22cbeabd7bf9a20d914ebd2fdfb0f8d156dca1f0d90e",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F02-evidence-removed-SIM-MG-001.json",
+      "sha256": "5ee021e74bf0688be81a6db8cba59c1cc89f42bc3fcfa216c12fc7991e37de31",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F03-base-SIM-MG-001.json",
+      "sha256": "834f99c0479c9d6a237e05ab6a07ab2d3e590771fe6a6a1e1a9164665013596b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F04-base-SIM-MG-001.json",
+      "sha256": "5d4eaad343457e1744f53ffd18bf5d69c721be0d20d5686586b08cc64b6fa010",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F05-base-SIM-MG-001.json",
+      "sha256": "f4331080ef71c383ce5272fd5dc007c01b96cc0d30fe57bdc725d13b56684893",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F05-resolution-boundary-SIM-MG-001.json",
+      "sha256": "3a36c5a42d5a4f805b649daee063da1eaa01321de7dbb4e242d8819d78dad7b5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F05-fine-measurement-SIM-MG-001.json",
+      "sha256": "57a82b87902788d1857deb50daa1b7f1ec497bd560e94417ac65da51542325fc",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F05-widened-uncertainty-SIM-MG-001.json",
+      "sha256": "b0b2126c6269bcf20d08168b3d77076004030e0a2d8367e7969e43da36be8638",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F06-base-SIM-MG-001.json",
+      "sha256": "2cf1e2f58437b589db3ff045d9373f2861cf82a8fec7353116a0bbd58df992a2",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F06-independent-origin-control-SIM-MG-001.json",
+      "sha256": "7a1d03406f64241c7ce17017ccd8fb0f9819c8b3e50b18fd2262f5bc5fdbde32",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F07-base-SIM-MG-001.json",
+      "sha256": "cb43de0b7ae2a674e344debf7291406ba0a9fc0804e23efffeb8819e007efd5c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F07-EMPIRICAL-base-SIM-MG-001.json",
+      "sha256": "27c9d1124f5ccf8ae56cb1d77a0a37964e9460ba5c338b9b7e2a353766e586bb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F08-base-SIM-MG-001.json",
+      "sha256": "9ac20401e529cd43d436b492115f3cc5c894f0bc125e6c9c3e9257d486d559f7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F09-base-SIM-MG-001.json",
+      "sha256": "28db3b84af55b79900c161d4a85b5a9add1b9ae7cef0fbaf7b15e430dbd00b19",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F10-base-SIM-MG-001.json",
+      "sha256": "8e44955f583710c48e0996e846d95a2bae788d28d04de1b8f5b518eb43041d57",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F10-noisy-measurements-SIM-MG-001.json",
+      "sha256": "8ce5a8ab7000fa73f471e8df2721a3754bb3658b0dbdb306e95cfbf70ddd4796",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-F11-base-SIM-MG-001.json",
+      "sha256": "ba2de7a8a264a89d1056cbd907178d24a2b688e843d67ea28e6efcb66dd4f288",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F01-P1-SIM-MG-002.json",
+      "sha256": "74671ad7c4c24b46e4c345c343ceb74c3667f33928207262e4886f41b6fc046a",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F01-P2-SIM-MG-002.json",
+      "sha256": "d58bfc333161cb8fd1757657d5682cc9bc61b37fb0d48f532db401bdf4847c5d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F01-P3-SIM-MG-002.json",
+      "sha256": "10e58ecd1067398559f83d05a0f866da362598fc5fb94500602680665c24a1b2",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F01-P4-SIM-MG-002.json",
+      "sha256": "ab0ca50351e6654b157d687f02407ee1eec6d652f9bb48f953944e10aea47037",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F01-P1-EXTENDED-SIM-MG-002.json",
+      "sha256": "b9601679ee17b21e14dbcf8278bafe7ec992623fdf118ed84c7eede8f93a976b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F02-BASE-SIM-MG-002.json",
+      "sha256": "e2604fe2967bed283e42ff66bc50af94dc3e2b1ff4af6314fe8358e67c686bdd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F02-DUPLICATED-SIM-MG-002.json",
+      "sha256": "841a24757bec167d13c3f64442cba60b6a8dfd76bab0419750082fe7eac47a3c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F02-REORDERED-SIM-MG-002.json",
+      "sha256": "aa7c265218deb50df55fb75c7f402e5f9c8a76d280e46a6e87bebe34c44215b2",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F03-BASE-SIM-MG-002.json",
+      "sha256": "58adf05052f70c210b15399ba515ef49c26f747c217737167f37e2726067c1f4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F03-RENAMED-SIM-MG-002.json",
+      "sha256": "8351aabce832072cd9be2970530593f7caa2f70e72cae709118706788c561b5c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F04-UNKNOWN-SIM-MG-002.json",
+      "sha256": "417bc28d38f4a15c1f599c736445748031dc68974722938abd02ba26a0d6ed6b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F04-WITHDRAWN-INDEPENDENCE-SIM-MG-002.json",
+      "sha256": "1e6c200d50520a98a00610df5c5f8ace08c95504d0f7c76facdede94c7f43a16",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F05-BROWNIAN-SIM-MG-002.json",
+      "sha256": "2ed9a9e9eb096b68b2051699b4cf599fb5ca9558ec23cf866910ae02b6ff2af5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F05-MISSING_LENGTHS-CASE-SIM-MG-002.json",
+      "sha256": "44ae2ab342cac01bf99735a328bc746d69af9434caf9617fa92e6cb216d1676e",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F05-INCOMPATIBLE_MODEL-CASE-SIM-MG-002.json",
+      "sha256": "a0d68da189be9a2feec9e68cab68935abc561aca858157ab84103324fc60132c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F06-MAAS-SIM-MG-002.json",
+      "sha256": "9a9d717eb48b0185e06d48fc92605377536cf70d03344c915ec1cf6731c3e74b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F07-INHERITED-SIM-MG-002.json",
+      "sha256": "e11147d78ae36f186316a6434f309a0dbbe1243ba0423bd660f12768ab197b21",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F07-NEW-OBSERVATION-SIM-MG-002.json",
+      "sha256": "c633c6d7ef0b661f0f08d6518cc531ccf56559a98826b841df352a7ff1c1d355",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F08-REPEATED-SIM-MG-002.json",
+      "sha256": "cd0e69eae6e406cf6888cc598e59867427f9991a664917901e6b872039033328",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F08-SERIAL-SIM-MG-002.json",
+      "sha256": "8dae764402b0c0863e0ac4eb13f0b587266c3d3dd54f6dba0af789cf816bd83e",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F09-CORRECTED-SERIAL-SIM-MG-002.json",
+      "sha256": "4016aa681824050663f48a57ffe102cc687fb9b750a4eb75abbc10d37538a792",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F09-DISTORTING-REPEATED-SIM-MG-002.json",
+      "sha256": "491f54b75a5e92abe90be97c1ac2a6b8be8301ac575ac99c14e5936768567ca5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F10-COMPLETE-SIM-MG-002.json",
+      "sha256": "91fbfae3e749e46936054e329007e77bd0312d5704f43f64df4cf932c63d7afe",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F10-HALF-SIM-MG-002.json",
+      "sha256": "3dde9990fbeab72ffc9c224e888cdd3d4a59ca4b37d2cdcbe1a5f7d2889a4f5f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F10-HALF-SECONDS-SIM-MG-002.json",
+      "sha256": "55bf1224672ae8bd59ec018c4a60a3fd7510d0b4301efbc40b8f82837ed08fd8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F10-OPERATIONAL-GAP-SIM-MG-002.json",
+      "sha256": "2ef4b32153e566825d6cc9c26fd65741968fc41005ac8dcd0e105c42e58adedf",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F11-A-SIM-MG-002.json",
+      "sha256": "c90b7f9f43a4cdf09b86ae4bb5395445a104ce6e554b39bda826d0a379335e25",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F11-B-SIM-MG-002.json",
+      "sha256": "e9bfc2746d12bd8604d16066574f9385f63d4bbe43ac3234816d3d606055b4de",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F11-C-SIM-MG-002.json",
+      "sha256": "1a8a8514def003bde5ede10be01e27673fe3d658540a3ceac2d3078c7615bda4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F11-PH_MODEL-NOT_EXECUTED-SIM-MG-002.json",
+      "sha256": "0578aa60dc5c11508a9bad90c19ee2c8480fc1075f8794699da386194a719300",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F12-A-SIM-MG-002.json",
+      "sha256": "3cffee162baad502632f6be85874f960133662f46a7a712d36b5026d31896e4e",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F12-B-SIM-MG-002.json",
+      "sha256": "95a8a468467815c913ed8c077fd2a26346881cf0a735c23c746b0dd67dbff816",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F12-MIXED-OUTCOMES-SIM-MG-002.json",
+      "sha256": "f1aa60430b89d2536d8f0480ae7d6edf5ee859097a11abf1aee14afd0b9983f6",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F13-ORAL-SIM-MG-002.json",
+      "sha256": "ec276e742bace9365713fe29ddeb4fae5e97e3a223fc16f891bc00b74ae0d3b7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F13-WRITTEN-SIM-MG-002.json",
+      "sha256": "baa8a89295c7e3b82d578dca5cff1afe4e83b7c56c51581383e575d1a1e973ad",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F13-DIGITAL-SIM-MG-002.json",
+      "sha256": "46e46de6f59a8fbccd9c4d475dfa6f28421fea67674450ac3891f94dd116b48f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F13-INSTRUMENT_LOG-SIM-MG-002.json",
+      "sha256": "31dc56560cade121070ffb0dcefe5b79a99cd1b062e5a601326f026b800b24f6",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F14-LOW-SIM-MG-002.json",
+      "sha256": "6e81cde6963aaa45834130e116f8017bec0529074b28b1f674496b08717afea5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F14-HIGH-SIM-MG-002.json",
+      "sha256": "4e296d5b9da8278e5f118abd88bf44a0a169ac2879f075614fef99f51ef30e58",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-F14-SEGMENTATION-SIM-MG-002.json",
+      "sha256": "0916cfbb865578d2deb4d3d9c136f3bbc5bbdcd1750b3756f57d3593a5484418",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F01-AB-SIM-MG-003.json",
+      "sha256": "00e62172295abe7c04621ccdee05f640003fa65c6b6da97f78dd76d3809d640f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F01-AC-SIM-MG-003.json",
+      "sha256": "7a69927f2d78ebf4cd927143515391f827d304b6dbbb635ae854b01ab50aa7d2",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F01-BC-SIM-MG-003.json",
+      "sha256": "a26ad3772446a389c240390ecc91b93da724578f2f1e8da2a61b4c2f581022ab",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F02-INVERTIBLE_WITH_OPERATION-SIM-MG-003.json",
+      "sha256": "5c01e28e4f48278e6b26e756d1be4642b78154f0d8ab2c0afa183143a5d64418",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F02-INVERTIBLE_NO_OPERATION-SIM-MG-003.json",
+      "sha256": "6d08f8f499bed3dc4525fc1863278be671ee7eeec2d836f9e79f3d808e933738",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F02-MISSING_DYNAMICS-SIM-MG-003.json",
+      "sha256": "78a0f5e4fa412ad1f99ece430e773a0b56872efcf30b8337ea70763d4a1aa2ee",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F03-EXPLICIT_TRANSLATION-SIM-MG-003.json",
+      "sha256": "fb03b391b75c88b0ed9a3c2e52cc5351c938e4fe65df7c1fc5b2d96e177b7699",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F03-NO_TRANSLATION-SIM-MG-003.json",
+      "sha256": "e87f088d7c828c40ec3cf570115a904ee2bf57def1f8e157cc02ca6073dec5a5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F04-MULTI_INITIAL_BASIN-SIM-MG-003.json",
+      "sha256": "ad552ab129097deb7aa97fe4f35f5f4db54bf6cc8b045565c3626aec4f96c907",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F05-CONSTANT_WITH_EXCHANGE-SIM-MG-003.json",
+      "sha256": "c44ef03d6c964224ef13e441a34ddd6956ebd5fc2b935c5c94641a123ce01cbd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F06-REMOVE_INPUT_CONTROL-SIM-MG-003.json",
+      "sha256": "4b43f5e3ca36d9dc63445caf5a85251c581c0ed56793da85e4fdc306be2fc1d7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F07-REMOVE_REDUNDANT_RATE-SIM-MG-003.json",
+      "sha256": "eb56e2577964285822b6116f662c7f0215597cc49431a7e4c1061fa7c7286a6d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F08-SUBSTITUTION_RESPONSE-SIM-MG-003.json",
+      "sha256": "198729c287f8c94517fb2bd28fb6baa7e77daaf7f87bf42a1156d1f945a460ad",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F09-BOUNDARY_2_VS_5-SIM-MG-003.json",
+      "sha256": "8accaf0c0ba02cc62b6e8b9eba49af9cca185d2e630a06bb82a6a221855963d6",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F10-COARSE-SIM-MG-003.json",
+      "sha256": "4e131d9ebbd6087a9be9ae240925c8c2e2c81871f9a8f6f15b890f2f43479e1b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F10-FINE-SIM-MG-003.json",
+      "sha256": "60904c847d5b57743a4860901c05c0ca29a3423954cff83f58e67975920f36fb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F11-ENDPOINT_ONLY-SIM-MG-003.json",
+      "sha256": "b4c996f934235f99983dcd5a85316df7b8d45e0e8aeaf17d6ec58e1195424951",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F11-WITH_TRANSIENT-SIM-MG-003.json",
+      "sha256": "777f247cf89bab9642b8fb46f748edd735543c76bd2b14fd3512abd9089ecc47",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F12-PULSE_VS_SUSTAINED-SIM-MG-003.json",
+      "sha256": "b994af38dad5406a6996727987df4343be04c693474c5a511865959b54e8959e",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F13-SYNTHETIC_REMOVAL_CONTROL-SIM-MG-003.json",
+      "sha256": "aff0711ce27edaa719cb1a7f519326fe869a63037143486219a9cba17aad0809",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F14-SHAM_CONTROL-SIM-MG-003.json",
+      "sha256": "555da5ca24bf0f84bd80ea8e60878a5d6c4f4338cf2a75cc153eaf7e06205ba4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F15-POSITIVE_TARGET-SIM-MG-003.json",
+      "sha256": "9ba99b0b322cb3bbaae13d1457b8d626bbba82713557b9eb7781d45dca1e3e00",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F15-NEGATIVE_TARGET-SIM-MG-003.json",
+      "sha256": "3d2e5296a4a3b934ee6deb2cfcb3f39789efc606ba6853d9c8f039ab72586e2b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F15-ZERO_TARGET-SIM-MG-003.json",
+      "sha256": "42ea9b552757f2e394f83972a10b1575c58701404409769c43766656b6f5103d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-F16-HIDDEN_INTERNAL_PROJECTION-SIM-MG-003.json",
+      "sha256": "0de6a553e11c5fa76ef4afe9684d80d40e706990417c917ee4253bfaac9cb183",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X01-base-SIM-MG-001.json",
+      "sha256": "309c00bf6a7f4b43d9468d9586fab5c283209e5de8493806661b51022bbffe92",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X01-base-SIM-MG-002.json",
+      "sha256": "dd76fc18b5b14eff8f5c532d011ae445c5a2ed65f4780841eff373b995f60c4d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X01-context_changed-SIM-MG-001.json",
+      "sha256": "8610cb31d75ab3c05ac41f3a676ccd240abdc8258ee288a24bd0a0eedac98c10",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X01-context_changed-SIM-MG-002.json",
+      "sha256": "c70d964ad66736685f0258d2e93321bf71f2045fb117ead0e79a57cbc90f48a0",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X02-base-SIM-MG-001.json",
+      "sha256": "32dcb47d936ae95fa64b053803e87875899ce3925e3c2c4eaabbd3259ed0db54",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X02-base-SIM-MG-003.json",
+      "sha256": "9f25bff1828dbd4db5a8c14086ff885428f9eb5261f37399534de53df638ec03",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X02-context_changed-SIM-MG-001.json",
+      "sha256": "e0ced22404436f6a82225ca1d225d0841b52aafa09b412603c2aceb6f2601ffb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X02-context_changed-SIM-MG-003.json",
+      "sha256": "ad56a363593ee1ac0565d6de48f74a363f875f28b01f7ebae1b9097f4d007f14",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X03-base-SIM-MG-002.json",
+      "sha256": "65b7ef2673a4bd9b2dce6655b1a148f071c81f3cbc47b5b3c0924463dc9da3dd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X03-base-SIM-MG-003.json",
+      "sha256": "1fed332b526df62601d08cd43ab5b1d8fb8cfaa2bc9425d282a9fc80be15b2a4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X03-context_changed-SIM-MG-002.json",
+      "sha256": "b18104c59b9850e292a2b00657da60ee5762de55298f801268fb1669ea0244fc",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X03-context_changed-SIM-MG-003.json",
+      "sha256": "bc0b1e55efef73c304afb988d5f47062a725d5b4acf07c5600facf9d00baa046",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X04-base-SIM-MG-001.json",
+      "sha256": "469f59d7925fd30e54c443de1781d4cae998b776d454fd6e81a5c74679e54047",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X04-base-SIM-MG-002.json",
+      "sha256": "faf2d8ce281399eafc3bdd386c8b5e4d64f5b4889b67e9ec6427fc6e18fc5d5f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X04-base-SIM-MG-003.json",
+      "sha256": "5cbf4cb7e2892e1fd48627fd6a7b05ec3d379383426e1bd64607981f14e87f76",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X04-context_changed-SIM-MG-001.json",
+      "sha256": "c3d6351e7dc24c13ce0806cc29344f0b6cfa31f301d863c4d7ca6066b5509e26",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X04-context_changed-SIM-MG-002.json",
+      "sha256": "309cd5c7bb6c0fde712503550dcd8d26c10b169b60c34e98965381b95a86e2fa",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X04-context_changed-SIM-MG-003.json",
+      "sha256": "0143ed681fc5280bc47ec081650d4425e34e01d8c5d1a5e856567c9143b5309d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X05-base-SIM-MG-001.json",
+      "sha256": "89b1e3c973cf0a015f358741278c62bf2c0493d616ac22728f1e81e1a5a8b546",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X05-base-SIM-MG-002.json",
+      "sha256": "2619da73bee6b73852f6854503af2aa3f9b571bee1257f70472c43143449a3b8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X05-base-SIM-MG-003.json",
+      "sha256": "9008e8145c299e5c020cf24e6b2a5501a34dfaaeef6e22915cf99054adaa6434",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X05-context_changed-SIM-MG-001.json",
+      "sha256": "052942ef27f43d91d2ac4d141b59038c925c4b1e86af4ef4953bd867d0973512",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X05-context_changed-SIM-MG-002.json",
+      "sha256": "9712acdbf99c840648f70ecc4b6e4bca0fc2e5eeb3885028e1e090f10dc73ed8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG-X05-context_changed-SIM-MG-003.json",
+      "sha256": "d153ed82852935624e2a5aaf445b7eafcb6f07be007515cf33571e638cb38ff5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-META01-original-SIM-MG-001.json",
+      "sha256": "a248d6847010207c50528b2c586d59117f4914fe4b650c8ae9fd3f661c172d2a",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-META01-transformed-SIM-MG-001.json",
+      "sha256": "8f8aa71a0c6b2416b9bcdbad14ef2b322bb969ce35cfcc326ae01f2111ec3f41",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-META02-original-SIM-MG-001.json",
+      "sha256": "9f438d488c2f197fb0012add22a6a95a00f13d9ee79ce9c3a6f1f823e5e129ef",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-META02-transformed-SIM-MG-001.json",
+      "sha256": "84a0fc658200d9f0290cbc38350c59e5c39e287cf4a8abe2539a04aa38f9c4c7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-META03-original-SIM-MG-001.json",
+      "sha256": "15c0a01e964c75c504e8ae2d527d4bb2bc98768bf9c89dc8265c2c44d0fe5675",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG001-META03-transformed-SIM-MG-001.json",
+      "sha256": "45d3d68454b068c6c451d8a6f812c9a623ffb84cde55a707dc4ac06c19b7459d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-META01-original-SIM-MG-002.json",
+      "sha256": "90f0384b87286778004a141f56d1c944cbd1a4e272d973cd3752d531e40dfa76",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-META01-transformed-SIM-MG-002.json",
+      "sha256": "f2891ae001ccbd21324d15601d868b226a7f727f9b5965550d36fe4f87c9c8f1",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-META02-original-SIM-MG-002.json",
+      "sha256": "398def4360200f6377e8e9b83d29b5b711e13f34d5791bdb888fbe493c242e26",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-META02-transformed-SIM-MG-002.json",
+      "sha256": "cb66af4befcea1407dee45fecf8ee67711357347834a1b2db51306aad9e1bd42",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-META03-original-SIM-MG-002.json",
+      "sha256": "8f5d42a6a0af74af9d120b7b1783c5e1663296d0d8032c3884acd873d4b2a443",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG002-META03-transformed-SIM-MG-002.json",
+      "sha256": "91c727c7cfaffc77ce5e96985bcb964f29b714bdfa1b3f9a0bd18c783d5489b8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-META01-original-SIM-MG-003.json",
+      "sha256": "54acdabfe7486ed15d304469f50dfa5da3f3c2f818a2f22389a06d6e67862cba",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-META01-transformed-SIM-MG-003.json",
+      "sha256": "a1f8a337e91aadb8eb0f242b6fe7922a65455f3011650521a613826fa964fe69",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-META02-original-SIM-MG-003.json",
+      "sha256": "0dfa78d7b8748f27e58282e002f6cb2bb776dc670d1c03668f5684a6fc7595f8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_01/raw/MG003-META02-transformed-SIM-MG-003.json",
+      "sha256": "6c035837c791bf6adf9e6ecacf690aa94a44292bd0689ade481b78868324cf48",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F01-base-SIM-MG-001.json",
+      "sha256": "a40173ad67d41e2da1912dd791f417c1f6b4d8348d8f6ab19e38cfd2aba0718a",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F01-missing-boundary-SIM-MG-001.json",
+      "sha256": "c3a146d285a53cc13e054399f5919a81594f8ddf238fe469d0614f489d11a032",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F02-base-SIM-MG-001.json",
+      "sha256": "d799d2a48eec90a2a10a03caded547707bf3a472dda244a158a880b847f8f836",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F02-evidence-removed-SIM-MG-001.json",
+      "sha256": "32fbadcc4fb8cc5e73a175d2e2b4b5e06c9b6d7401fc5db4fb60249f930002de",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F03-base-SIM-MG-001.json",
+      "sha256": "a4ee5ca107f06973296a70b7233507abe9428a9c6ceef3c572635835c7742144",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F04-base-SIM-MG-001.json",
+      "sha256": "db0c8e8da5f2363f633444ea7d1e3a5aba788238978b85296283ac69a088e071",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F05-base-SIM-MG-001.json",
+      "sha256": "4b1bd0ce418ad28fe565ea008c2cd3c950a8db71449988e7fc7534a0381b7099",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F05-resolution-boundary-SIM-MG-001.json",
+      "sha256": "234f0b6fee34e9b6288c5d94b7d993aece42f30a52761d3aa74680f79b5b8d7b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F05-fine-measurement-SIM-MG-001.json",
+      "sha256": "46a428e9dc28750cd2e128b6568a203f6811a3e5c099b2d81b80d23412311f41",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F05-widened-uncertainty-SIM-MG-001.json",
+      "sha256": "8372ab481653c72adc5a255ec6263e2f98d33b4f3ffe247702bd6efa8bbfd095",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F06-base-SIM-MG-001.json",
+      "sha256": "61a9ba251aafeb9fb901c3907703c6050999fe4a877485c7557c5500938c867c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F06-independent-origin-control-SIM-MG-001.json",
+      "sha256": "f7e61eea5f78b009ea43a9694ebbcaaffebdec97a9bf7e074e7c529477ad8cfd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F07-base-SIM-MG-001.json",
+      "sha256": "82710b6e2e72918fc961c4fcaab0c7cc865b9cc44e5453c9acd503645e3f2a96",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F07-EMPIRICAL-base-SIM-MG-001.json",
+      "sha256": "4772847fd4788c8c0d416c177ed86a30911354e4d0b2a702d386cae1f381cee0",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F08-base-SIM-MG-001.json",
+      "sha256": "89e9c42c10e021a8a2f77a1f0c57fee1d1db5cdd49a2a5fdbeeb07d8b1e7a048",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F09-base-SIM-MG-001.json",
+      "sha256": "90099ed56b0ad6632ad3416055c1346d79f107c83b02cca0caa0d9b7b49a1bcb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F10-base-SIM-MG-001.json",
+      "sha256": "8c57a474c90ec23c45470aae3fb4045ee713c09b396003a2bf1a9d2f05837034",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F10-noisy-measurements-SIM-MG-001.json",
+      "sha256": "a68ddb6c8de4dc4baaff91831e8906503daccf53716c4822046bbb2814712bc5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-F11-base-SIM-MG-001.json",
+      "sha256": "a6201fae8429fce3ed752604afbc1fb491dc606f9a2052ae667777f9212264d2",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F01-P1-SIM-MG-002.json",
+      "sha256": "c529329c6523f89cb267459152ab80c60af3cca2aa9805ddcc56c956eb9f9aa0",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F01-P2-SIM-MG-002.json",
+      "sha256": "839075ed9f070f621b548f1470b1bc5defd3ebf82e0c3c20ea8a57d9c03f0d1e",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F01-P3-SIM-MG-002.json",
+      "sha256": "db63525cab8053e2c211db3b8f19c06713ebb0f0a7645057b723e6581a510440",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F01-P4-SIM-MG-002.json",
+      "sha256": "4d8c48978ab3e16df3930c6f63ab578fa834a046d0b95f20e756b2e7fa21fe1c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F01-P1-EXTENDED-SIM-MG-002.json",
+      "sha256": "727840bb1707e59f693453919837256e3a2e8f1dbe1d169cc97e340ed79f2593",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F02-BASE-SIM-MG-002.json",
+      "sha256": "683ab3a1cf5be8c77bbfd4425239dfe080e1aac73126f69d1b08d467b16bf4bd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F02-DUPLICATED-SIM-MG-002.json",
+      "sha256": "3fce84720714cb3a38299855d9ed32e59a2eaae403974ffc951bc8e19c04668f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F02-REORDERED-SIM-MG-002.json",
+      "sha256": "c1c643b8144d9008d4d347805f0de6fedacd73ba8757de938ba3da65bb7fea66",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F03-BASE-SIM-MG-002.json",
+      "sha256": "4323cd32aa85103a7ec59c1c4e45f4cec8afc4d95dcc292d9ee1035bfa58ce25",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F03-RENAMED-SIM-MG-002.json",
+      "sha256": "0f0791fcb63db3becea9209c4ff38f35087f619cdf9f605362634ee6179ae0c8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F04-UNKNOWN-SIM-MG-002.json",
+      "sha256": "534c41a468cef4a3e61d2454d45f579c03af52362d8aed8d7d9777a43cf900d4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F04-WITHDRAWN-INDEPENDENCE-SIM-MG-002.json",
+      "sha256": "b9c9f51f011e45d5f36529d333bcd4160b7af11c4d314ce0a7e93fcb1e701e38",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F05-BROWNIAN-SIM-MG-002.json",
+      "sha256": "2bd7256c6344427ee764ad2ffaaa5bf78c53bf26437c7cf41c31a291aebaf3c7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F05-MISSING_LENGTHS-CASE-SIM-MG-002.json",
+      "sha256": "f6731b373e08a7ed92b6df83ee96a6442af0571b14b83ff9ff3792f8ec4a4ffb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F05-INCOMPATIBLE_MODEL-CASE-SIM-MG-002.json",
+      "sha256": "83b2b9a03b76fa88421fa0ca082d8dc08108ca9a475bd9c14b58fa8f3c75650d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F06-MAAS-SIM-MG-002.json",
+      "sha256": "5a06daf878ef6c427625bdb6e7c8bc82eb5d87179e3a4b76e6dfe626c809e0d7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F07-INHERITED-SIM-MG-002.json",
+      "sha256": "6aa129d6ddd3ad98750952ad08cf31c3724d6eacd3ecb01ab598c456f7681026",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F07-NEW-OBSERVATION-SIM-MG-002.json",
+      "sha256": "e1ba76a6e36c1d3749907e3989743164ddeb7a98a1304144e8a3c44c4aa8c7e8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F08-REPEATED-SIM-MG-002.json",
+      "sha256": "71049c9c01eadb234334931a6d33b177e470a73195c69fd28754d11631979bb3",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F08-SERIAL-SIM-MG-002.json",
+      "sha256": "e6a1ad66ce37cdc71334eebdfe710301c4acd3fae26bbdea75502dfb22e88190",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F09-CORRECTED-SERIAL-SIM-MG-002.json",
+      "sha256": "0d5c2529c1ccc1b4b6aee4e715b4bb07b9587bba55e8cad505fb879243d0d485",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F09-DISTORTING-REPEATED-SIM-MG-002.json",
+      "sha256": "6e8e5ea2c4cc5955d55ce296d3852fc1bacb7271773b702d18453076169946ba",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F10-COMPLETE-SIM-MG-002.json",
+      "sha256": "bf9fbf98410fc942b987a6b4e1a46318bb86091657c4bdd82cfb7f3fbc2f639f",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F10-HALF-SIM-MG-002.json",
+      "sha256": "428ba144e77715eadd9708fabc80eef0450a75b86a12e46f5a3b923ac306790c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F10-HALF-SECONDS-SIM-MG-002.json",
+      "sha256": "7e8072e489fd49944d5b4261c856aaa8214dea4667298f1d9361e7ef41a7749c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F10-OPERATIONAL-GAP-SIM-MG-002.json",
+      "sha256": "f0483739be36e754e062f1bafc651771c6c51c5fbea202f2b685f46d381d2107",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F11-A-SIM-MG-002.json",
+      "sha256": "eb537a855033c6fb69042225199620017c687591a87478783fbd16f047c844a4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F11-B-SIM-MG-002.json",
+      "sha256": "1a2693f7f6a56f18ad3d1e81d1c12d0483cd694017b713c0fc576bc3edd63458",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F11-C-SIM-MG-002.json",
+      "sha256": "a3fe6b77b421bf3f95a4d885e9e2121a9517b6bedfeffae979af38133692501c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F11-PH_MODEL-NOT_EXECUTED-SIM-MG-002.json",
+      "sha256": "93e151fc3aab568261eaa5ce010ce28940fa75a2c2060b44caa61a195ffdd4e4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F12-A-SIM-MG-002.json",
+      "sha256": "1cb9071d4e3538654170fcf3831cd20356b6a3f38ab07d0414c4f94395410171",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F12-B-SIM-MG-002.json",
+      "sha256": "f046534471f861ab28b6dbe16e4d9195f0ea7d2fc6969e3215857cd8f7965b42",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F12-MIXED-OUTCOMES-SIM-MG-002.json",
+      "sha256": "e6e1addcf95db454328aa3fcfe8ecc54f44a0d23430e64793d60b30a87dabb2c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F13-ORAL-SIM-MG-002.json",
+      "sha256": "c27d4fdd48e77b7a84c468e8bc14fce2d075f1255525e6dbe18bc44167c43782",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F13-WRITTEN-SIM-MG-002.json",
+      "sha256": "08877be94a2a0bd0b33f5987cbb8828f9a1d4a40b1ced7efb986e32bca3b7c15",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F13-DIGITAL-SIM-MG-002.json",
+      "sha256": "1b770dabae4d3b22a1f870c5d461e8c71bafff67a2ac5765ea4a73d90cfc54e8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F13-INSTRUMENT_LOG-SIM-MG-002.json",
+      "sha256": "11bf21424344bf8c45b5ed53dfff7248c891bcd7eb3d898f4e91914480476188",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F14-LOW-SIM-MG-002.json",
+      "sha256": "1b5b6af38de3c4cef13cf602e41cdb47a0751ff2de417d3d3654ca70d310f6ef",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F14-HIGH-SIM-MG-002.json",
+      "sha256": "3dd9a4137398f4d90f2909361b0489d2253058f297cd2a43252a891633568d2a",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-F14-SEGMENTATION-SIM-MG-002.json",
+      "sha256": "f0163271f409edbd42c560d1fa416133547b88e780eefa4c78d9ecb1c3f0e308",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F01-AB-SIM-MG-003.json",
+      "sha256": "f21f41935acf98a9f0d2c05d982005afae6fc285884c4825e3ebd0a0f8c219b6",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F01-AC-SIM-MG-003.json",
+      "sha256": "b4493784aff0aa0fa8fbe1d4fe47099d53e9effc77a8038eb595a48841ec8d6d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F01-BC-SIM-MG-003.json",
+      "sha256": "37a07dc6caaddb9cc59d35f89e859ceac2ac211e02113f79025f91cad4509fab",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F02-INVERTIBLE_WITH_OPERATION-SIM-MG-003.json",
+      "sha256": "4ea9c3b9ec246620e24cf21532e9c378d639e8320afc329f5646d2986bc676fe",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F02-INVERTIBLE_NO_OPERATION-SIM-MG-003.json",
+      "sha256": "3e00759b1baa054b3fedd92f13b58f74f6df4b5523f26405db25f401abcbdd0a",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F02-MISSING_DYNAMICS-SIM-MG-003.json",
+      "sha256": "245a33585896b7b224c55aabddccaba26ca37431bdac2cf03a31892355937319",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F03-EXPLICIT_TRANSLATION-SIM-MG-003.json",
+      "sha256": "4930532dbf9f68e1bb52f140292233448eb314528f718108a8d725f754541598",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F03-NO_TRANSLATION-SIM-MG-003.json",
+      "sha256": "229114aabd077a7bb175047591e26634249bb778998d58054f74d8fae2528f41",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F04-MULTI_INITIAL_BASIN-SIM-MG-003.json",
+      "sha256": "c3973da3f04ba30ab56d82e012d36f992311e30ff18372cde4f132d8cb1856d8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F05-CONSTANT_WITH_EXCHANGE-SIM-MG-003.json",
+      "sha256": "22c431bd113b0dfd5f8556a15d56280201f3d1dfeb79a967d0d936ab90fc86f5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F06-REMOVE_INPUT_CONTROL-SIM-MG-003.json",
+      "sha256": "fd6f9f088d875b8b42c6013faf8a2b002594b00d21d49c3ddccd5deeb6847748",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F07-REMOVE_REDUNDANT_RATE-SIM-MG-003.json",
+      "sha256": "4352aa40cb94316318722a4e9eba806d76b1737d0d01b02479e47a856c758d69",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F08-SUBSTITUTION_RESPONSE-SIM-MG-003.json",
+      "sha256": "48660f43da1289d5fabadfddebc0d0a7d4fe4c96f72b782be885b7826df08d6b",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F09-BOUNDARY_2_VS_5-SIM-MG-003.json",
+      "sha256": "1e8452d59815d216c3101571162586972a97536d5003d89e1da6461f26a37de3",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F10-COARSE-SIM-MG-003.json",
+      "sha256": "17e0601cc453475c08f8c506f0d206d4df6112688f3bc329eb91e32c49115b88",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F10-FINE-SIM-MG-003.json",
+      "sha256": "78b38e36774db6a527daf1acc7ab87bb6a0091f337e3fa2894ee1e28b5ae2f4d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F11-ENDPOINT_ONLY-SIM-MG-003.json",
+      "sha256": "2986f0259bd217cebbad674af89e96e25ba0b0a180cb799b3086ec2d75757555",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F11-WITH_TRANSIENT-SIM-MG-003.json",
+      "sha256": "9931a8c9518c133ecb3e5f466b528fa0063c354c6f71e40bbf40f03adfb30074",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F12-PULSE_VS_SUSTAINED-SIM-MG-003.json",
+      "sha256": "fbe1683662675fa8e59663108fc349ec94107f2731306c4e408fec68d1720c2d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F13-SYNTHETIC_REMOVAL_CONTROL-SIM-MG-003.json",
+      "sha256": "ad5d28be9e255e9c9a9c3736c7998509299b0ea913bee9577535cd33d3c51527",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F14-SHAM_CONTROL-SIM-MG-003.json",
+      "sha256": "5752b4a6fce8b88c658c7b22c4ed481ebc55b8bbba461bd0660eaa6624b95382",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F15-POSITIVE_TARGET-SIM-MG-003.json",
+      "sha256": "1d2fb0750517362de384373c7f482d0b4da54244461b706b33f505a30ae5c772",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F15-NEGATIVE_TARGET-SIM-MG-003.json",
+      "sha256": "2b2d80a2c7cc04eea10f363c6dfaabf59ac712deccabb1deb11445f4cf268bd7",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F15-ZERO_TARGET-SIM-MG-003.json",
+      "sha256": "b67f818e7797122a54caf3366b8b913b881229511013d406a8d80330075eba24",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-F16-HIDDEN_INTERNAL_PROJECTION-SIM-MG-003.json",
+      "sha256": "7bea0be85000cf12c9b7681f3b790ea091669dabc4643f1b5f0ca55a02742565",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X01-base-SIM-MG-001.json",
+      "sha256": "102a604b90f2195ac906bb742e98891241c64c5d02d3ee87ba79f580ed2d5e98",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X01-base-SIM-MG-002.json",
+      "sha256": "53446fd2b1a08dc0538c052bba930c6637509bcb2edc79fdb5ed6722fb184a2d",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X01-context_changed-SIM-MG-001.json",
+      "sha256": "9c5ccf24ec9bed4df1766bef4ef56e53984637bf1f6f717a6a84e33836ca6b18",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X01-context_changed-SIM-MG-002.json",
+      "sha256": "55632565f637afd8451fcdbd7507d843022e01d0697234bfa785714c986bbc49",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X02-base-SIM-MG-001.json",
+      "sha256": "eb3645b00544353da85fe3cb16bce34d3d0242ff11b5ef5b751aca59f86433cd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X02-base-SIM-MG-003.json",
+      "sha256": "da97a5b5722ab08757af16a072f9c7ff9c7e3e0c6ddfaf22664dd41471eceb06",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X02-context_changed-SIM-MG-001.json",
+      "sha256": "25121d298b09a14f04c2f046546eb7615d3bcf720435eaf93c5f62e62b626c94",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X02-context_changed-SIM-MG-003.json",
+      "sha256": "030ead64086d5de6a4c46bb7f23d4d3dee81af8e92efedf7ecf43196aa9cb208",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X03-base-SIM-MG-002.json",
+      "sha256": "04a70d1cab3030ba2c7ee242dc32555856a7ce488bfde457fa0152e47a701f02",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X03-base-SIM-MG-003.json",
+      "sha256": "73850a32d3ffb4630fe968f3c3ada903f6c830dc52165fbd1dbad68161fed4b4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X03-context_changed-SIM-MG-002.json",
+      "sha256": "dd0670ba7e9f7d09d4ed877796f34efa5eda74b3e7891e496d66d43e423ae051",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X03-context_changed-SIM-MG-003.json",
+      "sha256": "d0e1a3aa3d3a4fe5c32e46f357270129892ed8eea0d910c5ad63a559d7327f66",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X04-base-SIM-MG-001.json",
+      "sha256": "8f2b386e58d7909de2208db967c18c82850ef90db000fad59e8e40e6b2a7cfc4",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X04-base-SIM-MG-002.json",
+      "sha256": "b1dd82e54953ded77904cd81da59668522b6e7e38f371b18d06ec821131d85f5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X04-base-SIM-MG-003.json",
+      "sha256": "5dba9dd55dec9544b9d04023b4930e2c80191ab244fc3acc727bd54b7f739f85",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X04-context_changed-SIM-MG-001.json",
+      "sha256": "4c6467a03046edd8993439e796cf88b6312cf8e004cb158d60f7e76181cfc043",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X04-context_changed-SIM-MG-002.json",
+      "sha256": "ee57337fec76ee46ba6a0364300fd3c31a20bedbc900222b5debd6913e69dc05",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X04-context_changed-SIM-MG-003.json",
+      "sha256": "c6b125dcabf9002f2abf778308232305ca6a2ea56296cd812e701aa5e65367e5",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X05-base-SIM-MG-001.json",
+      "sha256": "c89469c6701597950a9f14c8f5ed7788fae90f69c429b7e89cbe31b531d927f8",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X05-base-SIM-MG-002.json",
+      "sha256": "eea84ac05da37de34b0d06d00968e584c8a9194faa64c1fb5eaf3edd3456b9ec",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X05-base-SIM-MG-003.json",
+      "sha256": "9dc04163a9504a0d3a2614001b97329a4020a4a4a3ab864a40d886a87189ea5c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X05-context_changed-SIM-MG-001.json",
+      "sha256": "94b7c05535b397f736a3465559e3509af733eab89a68c26442b22bbc95930551",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X05-context_changed-SIM-MG-002.json",
+      "sha256": "20b3e436434239e447e9488b81f5a6746145ea42aa7204434c7243085527b46c",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG-X05-context_changed-SIM-MG-003.json",
+      "sha256": "a0dac7ab7e01704db52c9480cc76d407f181e96c656f8094d9a2dda20c720085",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-META01-original-SIM-MG-001.json",
+      "sha256": "ec498e3212040f453a4af78c01b684581b13ee52c397d4710406e390542a19ff",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-META01-transformed-SIM-MG-001.json",
+      "sha256": "fefab483771cacc967e0cdcea1d86aef42a5026c73a14c69c32a77aa800dbd74",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-META02-original-SIM-MG-001.json",
+      "sha256": "41d2df33333103e0698a59cee246b47a088d2b66af03f7b117d834dbf01c69fd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-META02-transformed-SIM-MG-001.json",
+      "sha256": "36e975ffb9c5174975f93acd762e5d8f62942c683a544fab7dd34eef4a5e7124",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-META03-original-SIM-MG-001.json",
+      "sha256": "c826a07e534d5bd245bec6064a7c2d6a3c57427837b0ff0918becfb85a71b8ae",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG001-META03-transformed-SIM-MG-001.json",
+      "sha256": "a9c7170f9b9ec65e69e354c3a110f8c7352cd68516f2acb1d7a1d900e5d5cd78",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-META01-original-SIM-MG-002.json",
+      "sha256": "3e722d16435296ed3d7452c9beb26ffef8fffb999f1718fda2d407286a49bb57",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-META01-transformed-SIM-MG-002.json",
+      "sha256": "734e3aba5766864ba3205c03b7274f118de9f53b7f8a6960393cae6c5d814efd",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-META02-original-SIM-MG-002.json",
+      "sha256": "e5ee261975c4eb6ba3d5994e84708398d24b7ba8092d07683fd3b49f0f86fadb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-META02-transformed-SIM-MG-002.json",
+      "sha256": "6f029e47bd2c3e7e3013d5d9e016cd479550237144db7ae81fe97d4fc9646afb",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-META03-original-SIM-MG-002.json",
+      "sha256": "d7eb53180e3c71132cd1d64a1da5ca6c31201e5c105f063132427067ba7bb495",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG002-META03-transformed-SIM-MG-002.json",
+      "sha256": "0296b1b88a2626a5b6b94ddbaa55338b06cbd46ec258e2419c2d10e33c80fe32",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-META01-original-SIM-MG-003.json",
+      "sha256": "aef98fd758e263f7cac68e19cd5bab159c4b6d2fd132349bb414050a874021d2",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-META01-transformed-SIM-MG-003.json",
+      "sha256": "503ea8ca42242811a88ba6a14ef9e37ff85c8acebe1330c4f2a77ff1588d8755",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-META02-original-SIM-MG-003.json",
+      "sha256": "c194bb86f359617bd83a77bb201f4e8280c10452e427f778810caa4379aa7993",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    },
+    {
+      "identifier": "formal_run_02/raw/MG003-META02-transformed-SIM-MG-003.json",
+      "sha256": "e6776148622506bf74b72f1d94ffb017f9a262aa4ff130ab7d7257a02eacd9d9",
+      "parent_evidence_references": [
+        "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+        "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185"
+      ],
+      "content_validity_status": "VALID_WITHIN_SCOPE",
+      "validation_scope": "Frozen synthetic calibration; not empirical/source validity"
+    }
+  ],
+  "publication_revision": "Recorded externally in the final PR body and report to avoid self-referential file hashes",
+  "independent_review": {
+    "execution_status": "NOT_EXECUTED",
+    "reviewer_model": "VOID",
+    "reviewer_operator": "VOID",
+    "assessment": "VOID"
+  }
+}

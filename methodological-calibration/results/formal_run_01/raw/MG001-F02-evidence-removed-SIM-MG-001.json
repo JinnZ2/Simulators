@@ -1,0 +1,3002 @@
+{
+  "case_identifier": "MG001-F02-evidence-removed",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A01",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "EXECUTED",
+      "observed": "EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A02",
+      "channel_identifier": "MG001-C04",
+      "error": null,
+      "expected": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "observed": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A03",
+      "channel_identifier": "MG001-C05",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C05.measured_value.rank",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A04",
+      "channel_identifier": "MG001-C05",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C05.measured_value.nullity",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A05",
+      "channel_identifier": "MG001-C06",
+      "error": null,
+      "expected": "NOT_DISCRIMINATED",
+      "observed": "NOT_DISCRIMINATED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C06.measured_value.practical_status",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.07717728614807129,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg001.py",
+    "--input",
+    "/tmp/mg-offline-t4rrpwif/input.json",
+    "--output",
+    "/tmp/mg-offline-t4rrpwif/output.json"
+  ],
+  "execution_status": "EXECUTED",
+  "exit_code": 0,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A01",
+      "channel_identifier": "execution_status",
+      "expected": "EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A02",
+      "channel_identifier": "MG001-C04",
+      "expected": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "operator": "equal",
+      "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A03",
+      "channel_identifier": "MG001-C05",
+      "expected": 1,
+      "operator": "equal",
+      "path": "channels.MG001-C05.measured_value.rank"
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A04",
+      "channel_identifier": "MG001-C05",
+      "expected": 2,
+      "operator": "equal",
+      "path": "channels.MG001-C05.measured_value.nullity"
+    },
+    {
+      "assertion_identifier": "MG001-F02-evidence-removed-A05",
+      "channel_identifier": "MG001-C06",
+      "expected": "NOT_DISCRIMINATED",
+      "operator": "equal",
+      "path": "channels.MG001-C06.measured_value.practical_status"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+  "fixture_identifier": "MG001-F02",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "b52bda3e7d86a48bcaf73a3f656baf3c72ec424d8c4557d5344e937fed766d6a",
+  "instrument_identifier": "SIM-MG-001",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "assertion_requests": [
+      {
+        "assertion_identifier": "MG001-F02-evidence-removed-U01",
+        "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+        "request_identifier": "REQ-ALL-CHANNELS",
+        "required_channels": [
+          "MG001-C01",
+          "MG001-C02",
+          "MG001-C03",
+          "MG001-C04",
+          "MG001-C05",
+          "MG001-C06",
+          "MG001-C07",
+          "MG001-C08",
+          "MG001-C09"
+        ]
+      }
+    ],
+    "balance": {
+      "accumulation_measurement_identifier": "m-accumulation",
+      "apply_calibration_corrections": false,
+      "boundary_flow_inventory": [
+        {
+          "coverage": "DECLARED_FULL",
+          "flow_identifier": "inflow",
+          "measurement_identifier": "m-inflow",
+          "role": "INFLOW"
+        },
+        {
+          "coverage": "DECLARED_FULL",
+          "flow_identifier": "outflow",
+          "measurement_identifier": "m-outflow",
+          "role": "OUTFLOW"
+        }
+      ],
+      "inflow_measurement_identifiers": [
+        "m-inflow"
+      ],
+      "known_unmeasured_exchanges": [
+        {
+          "coverage": "UNOBSERVED",
+          "term_identifier": "U",
+          "value": null
+        }
+      ],
+      "outflow_measurement_identifiers": [
+        "m-outflow"
+      ],
+      "sign_convention": "INFLOW_MINUS_OUTFLOW_MINUS_ACCUMULATION"
+    },
+    "candidate_inventory": {
+      "candidates": [
+        {
+          "candidate_identifier": "M1",
+          "candidate_provenance": {
+            "data_origin": "SYNTHETIC",
+            "evidence_classification": "PROPOSED",
+            "origin": "INVENTED_FOR_CALIBRATION",
+            "source_references": []
+          },
+          "candidate_specific_assumptions": [
+            "Only declared linear additive terms are represented; U remains unmeasured.",
+            "Assignment is a hypothesis, not measured construction truth."
+          ],
+          "expected_observable_consequences": {
+            "observable_equations_reference": "observations",
+            "prediction_rule": "LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR"
+          },
+          "mechanism_components": {
+            "A": "A",
+            "B": "B",
+            "L": "L"
+          },
+          "mechanism_equations": [
+            {
+              "coefficients": {
+                "A": "1",
+                "B": "1",
+                "L": "1"
+              },
+              "observable_identifier": "residual",
+              "offset": "0"
+            }
+          ],
+          "parameter_domains_reference": "model.parameter_domains",
+          "parameter_values": {
+            "A": "0",
+            "B": "0",
+            "L": "10"
+          },
+          "physical_feasibility_constraints": [
+            {
+              "operator": "greater_or_equal",
+              "parameter_identifier": "L",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "candidate_identifier": "M2",
+          "candidate_provenance": {
+            "data_origin": "SYNTHETIC",
+            "evidence_classification": "PROPOSED",
+            "origin": "INVENTED_FOR_CALIBRATION",
+            "source_references": []
+          },
+          "candidate_specific_assumptions": [
+            "Only declared linear additive terms are represented; U remains unmeasured.",
+            "Assignment is a hypothesis, not measured construction truth."
+          ],
+          "expected_observable_consequences": {
+            "observable_equations_reference": "observations",
+            "prediction_rule": "LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR"
+          },
+          "mechanism_components": {
+            "A": "A",
+            "B": "B",
+            "L": "L"
+          },
+          "mechanism_equations": [
+            {
+              "coefficients": {
+                "A": "1",
+                "B": "1",
+                "L": "1"
+              },
+              "observable_identifier": "residual",
+              "offset": "0"
+            }
+          ],
+          "parameter_domains_reference": "model.parameter_domains",
+          "parameter_values": {
+            "A": "0",
+            "B": "10",
+            "L": "0"
+          },
+          "physical_feasibility_constraints": [
+            {
+              "operator": "greater_or_equal",
+              "parameter_identifier": "L",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "candidate_identifier": "M3",
+          "candidate_provenance": {
+            "data_origin": "SYNTHETIC",
+            "evidence_classification": "PROPOSED",
+            "origin": "INVENTED_FOR_CALIBRATION",
+            "source_references": []
+          },
+          "candidate_specific_assumptions": [
+            "Only declared linear additive terms are represented; U remains unmeasured.",
+            "Assignment is a hypothesis, not measured construction truth."
+          ],
+          "expected_observable_consequences": {
+            "observable_equations_reference": "observations",
+            "prediction_rule": "LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR"
+          },
+          "mechanism_components": {
+            "A": "A",
+            "B": "B",
+            "L": "L"
+          },
+          "mechanism_equations": [
+            {
+              "coefficients": {
+                "A": "1",
+                "B": "1",
+                "L": "1"
+              },
+              "observable_identifier": "residual",
+              "offset": "0"
+            }
+          ],
+          "parameter_domains_reference": "model.parameter_domains",
+          "parameter_values": {
+            "A": "6",
+            "B": "0",
+            "L": "4"
+          },
+          "physical_feasibility_constraints": [
+            {
+              "operator": "greater_or_equal",
+              "parameter_identifier": "L",
+              "value": "0"
+            }
+          ]
+        }
+      ],
+      "completeness_verified": false,
+      "inventory_boundary": "OPEN_ENDED",
+      "omitted_mechanisms": [
+        {
+          "description": "Unspecified unrepresented contributions; no invented parameter value is admissible.",
+          "term_identifier": "U"
+        }
+      ]
+    },
+    "control_volume": {
+      "control_volume_identifier": "CV-SYNTHETIC",
+      "observation_window": {
+        "coverage_fraction": "1",
+        "end": "1",
+        "gaps": [],
+        "physical_units": "time_unit",
+        "start": "0"
+      },
+      "quantity_being_balanced": "quantity_flow_rate",
+      "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+      "storage_representation": "ACCUMULATION_RATE",
+      "unobserved_conditions": [
+        "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+      ]
+    },
+    "data_origin": "SYNTHETIC",
+    "discrimination": {
+      "closure_policy": {
+        "coverage_established": true,
+        "physical_units": "quantity_unit/time_unit",
+        "rule": "RESIDUAL_INTERVAL_INTERSECTS_ZERO_SENSITIVITY_BAND",
+        "window": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "zero_sensitivity_band": [
+          "-1/10",
+          "1/10"
+        ]
+      },
+      "independent_source_declarations": [],
+      "intervention_coverage": "NO_INTERVENTION_EXECUTED",
+      "interventions": [],
+      "observation_requests": [
+        {
+          "coefficients": {
+            "A": "0",
+            "B": "0",
+            "L": "1"
+          },
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "parameter_identifier": "L",
+          "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+          "required_resolution": "1/100",
+          "required_uncertainty_half_width": "1/100"
+        },
+        {
+          "coefficients": {
+            "A": "0",
+            "B": "1",
+            "L": "0"
+          },
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "parameter_identifier": "B",
+          "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+          "required_resolution": "1/100",
+          "required_uncertainty_half_width": "1/100"
+        },
+        {
+          "coefficients": {
+            "A": "1",
+            "B": "0",
+            "L": "0"
+          },
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "parameter_identifier": "A",
+          "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+          "required_resolution": "1/100",
+          "required_uncertainty_half_width": "1/100"
+        }
+      ],
+      "practical_pair_rule": "EXCLUSION_UNDER_INCLUSIVE_INTERVAL_AND_ADEQUATE_PHYSICAL_RESOLUTION",
+      "select_by_smallest_nominal_error": false,
+      "sham_interventions": []
+    },
+    "evidence_classification": "PROPOSED",
+    "input_schema_version": 1,
+    "instrument_identifier": "SIM-MG-001",
+    "measurements": [
+      {
+        "calibration_record": {
+          "bias_correction_applied": false,
+          "status": "PROPOSED_SYNTHETIC_SENSOR",
+          "systematic_bias_bounds": null
+        },
+        "data_origin": "SYNTHETIC",
+        "detection_sensitivity": "1/100",
+        "evidence_classification": "PROPOSED",
+        "measurement_identifier": "m-inflow",
+        "measurement_resolution": "1/100",
+        "observation_window": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "physical_units": "quantity_unit/time_unit",
+        "sampling_interval": "1",
+        "source_reference": "SRC-BALANCE",
+        "uncertainty": {
+          "coverage": "DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY",
+          "includes_quantization": true,
+          "interval": [
+            "1099/10",
+            "1101/10"
+          ],
+          "representation": "ABSOLUTE_INCLUSIVE_INTERVAL"
+        },
+        "value": "110"
+      },
+      {
+        "calibration_record": {
+          "bias_correction_applied": false,
+          "status": "EXACT_SYNTHETIC_REFERENCE",
+          "systematic_bias_bounds": null
+        },
+        "data_origin": "SYNTHETIC",
+        "detection_sensitivity": "0",
+        "evidence_classification": "PROPOSED",
+        "measurement_identifier": "m-outflow",
+        "measurement_resolution": "0",
+        "observation_window": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "physical_units": "quantity_unit/time_unit",
+        "sampling_interval": "1",
+        "source_reference": "SRC-REFERENCE-OUTFLOW",
+        "uncertainty": {
+          "coverage": "DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY",
+          "includes_quantization": true,
+          "interval": [
+            "100",
+            "100"
+          ],
+          "representation": "ABSOLUTE_INCLUSIVE_INTERVAL"
+        },
+        "value": "100"
+      },
+      {
+        "calibration_record": {
+          "bias_correction_applied": false,
+          "status": "EXACT_SYNTHETIC_REFERENCE",
+          "systematic_bias_bounds": null
+        },
+        "data_origin": "SYNTHETIC",
+        "detection_sensitivity": "0",
+        "evidence_classification": "PROPOSED",
+        "measurement_identifier": "m-accumulation",
+        "measurement_resolution": "0",
+        "observation_window": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "physical_units": "quantity_unit/time_unit",
+        "sampling_interval": "1",
+        "source_reference": "SRC-REFERENCE-STORAGE",
+        "uncertainty": {
+          "coverage": "DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY",
+          "includes_quantization": true,
+          "interval": [
+            "0",
+            "0"
+          ],
+          "representation": "ABSOLUTE_INCLUSIVE_INTERVAL"
+        },
+        "value": "0"
+      }
+    ],
+    "model": {
+      "model_class": "LINEAR_ADDITIVE",
+      "nullspace_applicability": "DECLARED_LINEAR_MODEL_ONLY",
+      "observable_variables": [
+        "residual"
+      ],
+      "offset": "0",
+      "parameter_domains": {
+        "A": {
+          "lower": "-1000",
+          "upper": "1000"
+        },
+        "B": {
+          "lower": "-1000",
+          "upper": "1000"
+        },
+        "L": {
+          "lower": "0",
+          "upper": "1000"
+        }
+      },
+      "parameter_identifiers": [
+        "L",
+        "B",
+        "A"
+      ],
+      "parameter_physical_units": {
+        "A": "quantity_unit/time_unit",
+        "B": "quantity_unit/time_unit",
+        "L": "quantity_unit/time_unit"
+      },
+      "residual_coefficients": {
+        "A": "1",
+        "B": "1",
+        "L": "1"
+      },
+      "scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+      "unrepresented_terms": [
+        {
+          "coverage": "UNOBSERVED",
+          "description": "Other unrepresented contributions, including omitted exchanges or interactions.",
+          "term_identifier": "U",
+          "value": null
+        }
+      ]
+    },
+    "observations": [
+      {
+        "admissible_for_analysis": true,
+        "coefficients": {
+          "A": "1",
+          "B": "1",
+          "L": "1"
+        },
+        "coverage": "DECLARED_FULL",
+        "lineage_roots": [
+          "SRC-BALANCE"
+        ],
+        "measured_from": {
+          "kind": "BALANCE"
+        },
+        "observable_identifier": "residual",
+        "observation_identifier": "OBS-R001",
+        "observation_window": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "offset": "0",
+        "physical_units": "quantity_unit/time_unit",
+        "transformation_parents": []
+      }
+    ],
+    "provenance": {
+      "data_origin": "SYNTHETIC",
+      "dependency_edges": [
+        {
+          "from": "OBS-R001",
+          "relationship": "DERIVED_FROM",
+          "to": "SRC-BALANCE"
+        }
+      ],
+      "evidence_classification": "PROPOSED",
+      "origin": "INVENTED_LOCAL_FIXTURE",
+      "source_motivation_ledger": [],
+      "source_nodes": [
+        {
+          "evidence_classification": "PROPOSED",
+          "kind": "INVENTED_SENSOR_LINEAGE",
+          "source_identifier": "SRC-BALANCE"
+        },
+        {
+          "evidence_classification": "PROPOSED",
+          "kind": "EXACT_SYNTHETIC_REFERENCE",
+          "source_identifier": "SRC-REFERENCE-OUTFLOW"
+        },
+        {
+          "evidence_classification": "PROPOSED",
+          "kind": "EXACT_SYNTHETIC_REFERENCE",
+          "source_identifier": "SRC-REFERENCE-STORAGE"
+        }
+      ],
+      "synthetic_construction_record": {
+        "admissible_measurement_evidence": false,
+        "purpose": "Fixture construction only; must not feed analyzer compatibility or attribution.",
+        "truth": null
+      }
+    },
+    "quantity": {
+      "dimensions": {
+        "quantity": 1,
+        "time": -1
+      },
+      "name": "quantity_flow_rate",
+      "physical_units": "quantity_unit/time_unit",
+      "unit_scale_to_reference": "1"
+    },
+    "uncertainty_model": {
+      "conditional_on": [
+        "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+        "No statistical confidence level is implied."
+      ],
+      "covariance": {
+        "blocks": [],
+        "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+      },
+      "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+      "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+      "representation": "CONDITIONAL_INTERVAL",
+      "systematic_coverage_complete": false,
+      "unbounded_systematic_terms": [
+        "B",
+        "A",
+        "U"
+      ]
+    }
+  },
+  "raw_output_text": "{\n  \"channels\": {\n    \"MG001-C01\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C01\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": 10,\n      \"measurement_resolution\": \"1/100\",\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"RESIDUAL_CALCULATED\",\n      \"physical_units\": \"quantity_unit/time_unit\",\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C02\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C02\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"measurement_resolution\": \"1/100\",\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"CONDITIONAL_INTERVAL_CALCULATED\",\n      \"physical_units\": {\n        \"half_width\": \"quantity_unit/time_unit\",\n        \"residual_interval\": \"quantity_unit/time_unit\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C03\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C03\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"assessment\": \"NONCLOSURE_DETECTED\",\n        \"mechanism_absence_established\": false\n      },\n      \"measurement_resolution\": \"1/100\",\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"NONCLOSURE_DETECTED\",\n      \"physical_units\": {\n        \"assessment\": \"dimensionless\",\n        \"mechanism_absence_established\": \"dimensionless\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C04\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C04\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"compatible_candidate_identifiers\": [\n          \"M1\",\n          \"M2\",\n          \"M3\"\n        ],\n        \"records\": {\n          \"M1\": {\n            \"active_terms\": [\n              \"L\"\n            ],\n            \"assumptions\": [\n              \"Only declared linear additive terms are represented; U remains unmeasured.\",\n              \"Assignment is a hypothesis, not measured construction truth.\"\n            ],\n            \"candidate_provenance\": {\n              \"data_origin\": \"SYNTHETIC\",\n              \"evidence_classification\": \"PROPOSED\",\n              \"origin\": \"INVENTED_FOR_CALIBRATION\",\n              \"source_references\": []\n            },\n            \"evidence_references\": [],\n            \"exclusions\": [],\n            \"predicted_observations\": {\n              \"OBS-R001\": \"10\"\n            },\n            \"status\": \"COMPATIBLE\"\n          },\n          \"M2\": {\n            \"active_terms\": [\n              \"B\"\n            ],\n            \"assumptions\": [\n              \"Only declared linear additive terms are represented; U remains unmeasured.\",\n              \"Assignment is a hypothesis, not measured construction truth.\"\n            ],\n            \"candidate_provenance\": {\n              \"data_origin\": \"SYNTHETIC\",\n              \"evidence_classification\": \"PROPOSED\",\n              \"origin\": \"INVENTED_FOR_CALIBRATION\",\n              \"source_references\": []\n            },\n            \"evidence_references\": [],\n            \"exclusions\": [],\n            \"predicted_observations\": {\n              \"OBS-R001\": \"10\"\n            },\n            \"status\": \"COMPATIBLE\"\n          },\n          \"M3\": {\n            \"active_terms\": [\n              \"A\",\n              \"L\"\n            ],\n            \"assumptions\": [\n              \"Only declared linear additive terms are represented; U remains unmeasured.\",\n              \"Assignment is a hypothesis, not measured construction truth.\"\n            ],\n            \"candidate_provenance\": {\n              \"data_origin\": \"SYNTHETIC\",\n              \"evidence_classification\": \"PROPOSED\",\n              \"origin\": \"INVENTED_FOR_CALIBRATION\",\n              \"source_references\": []\n            },\n            \"evidence_references\": [],\n            \"exclusions\": [],\n            \"predicted_observations\": {\n              \"OBS-R001\": \"10\"\n            },\n            \"status\": \"COMPATIBLE\"\n          }\n        },\n        \"unique_within_inventory\": null\n      },\n      \"measurement_resolution\": {\n        \"m-accumulation\": \"0\",\n        \"m-inflow\": \"1/100\",\n        \"m-outflow\": \"0\"\n      },\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"CANDIDATE_COMPATIBILITY_WITHIN_DECLARED_MODEL\",\n      \"physical_units\": {\n        \"active_terms\": \"parameter identifiers\",\n        \"predicted_observations\": \"quantity_unit/time_unit\",\n        \"status\": \"dimensionless\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C05\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C05\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"equivalence_classes\": [\n          [\n            \"M1\",\n            \"M2\",\n            \"M3\"\n          ]\n        ],\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"nominal_solution\": null,\n        \"nullity\": 2,\n        \"nullspace_basis\": [\n          [\n            \"-1\",\n            \"1\",\n            \"0\"\n          ],\n          [\n            \"-1\",\n            \"0\",\n            \"1\"\n          ]\n        ],\n        \"observation_count\": 1,\n        \"parameter_dimension\": 3,\n        \"rank\": 1,\n        \"solution_intervals\": null,\n        \"structural_status\": \"NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL\"\n      },\n      \"measurement_resolution\": {\n        \"m-accumulation\": \"0\",\n        \"m-inflow\": \"1/100\",\n        \"m-outflow\": \"0\"\n      },\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL\",\n      \"physical_units\": {\n        \"nominal_solution\": {\n          \"A\": \"quantity_unit/time_unit\",\n          \"B\": \"quantity_unit/time_unit\",\n          \"L\": \"quantity_unit/time_unit\"\n        },\n        \"nullity\": \"dimensionless\",\n        \"nullspace_basis\": \"dimensionless\",\n        \"observation_count\": \"dimensionless\",\n        \"parameter_dimension\": \"dimensionless\",\n        \"rank\": \"dimensionless\",\n        \"solution_intervals\": {\n          \"A\": \"quantity_unit/time_unit\",\n          \"B\": \"quantity_unit/time_unit\",\n          \"L\": \"quantity_unit/time_unit\"\n        }\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C06\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C06\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"component_detection\": {\n          \"A\": \"VOID\",\n          \"B\": \"VOID\",\n          \"L\": \"VOID\"\n        },\n        \"distinguishable_candidate_pairs\": [],\n        \"minimum_supplemental_separation\": null,\n        \"observation_count\": 1,\n        \"practical_status\": \"NOT_DISCRIMINATED\",\n        \"unresolved_candidate_pairs\": [\n          [\n            \"M1\",\n            \"M2\"\n          ],\n          [\n            \"M1\",\n            \"M3\"\n          ],\n          [\n            \"M2\",\n            \"M3\"\n          ]\n        ]\n      },\n      \"measurement_resolution\": {\n        \"m-accumulation\": \"0\",\n        \"m-inflow\": \"1/100\",\n        \"m-outflow\": \"0\"\n      },\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"NOT_DISCRIMINATED\",\n      \"physical_units\": {\n        \"component_detection\": \"dimensionless\",\n        \"minimum_supplemental_separation\": \"quantity_unit/time_unit\",\n        \"observation_count\": \"dimensionless\",\n        \"practical_status\": \"dimensionless\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C07\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C07\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"added_independent_origin_count\": 0,\n        \"added_structural_rank\": 0,\n        \"candidate_set_after\": [\n          \"M1\",\n          \"M2\",\n          \"M3\"\n        ],\n        \"candidate_set_before\": [\n          \"M1\",\n          \"M2\",\n          \"M3\"\n        ],\n        \"independent_lineage_count\": 1,\n        \"independent_observation_direction_count\": 1,\n        \"recorded_observation_count\": 1,\n        \"shared_dependency_groups\": []\n      },\n      \"measurement_resolution\": {\n        \"m-accumulation\": \"0\",\n        \"m-inflow\": \"1/100\",\n        \"m-outflow\": \"0\"\n      },\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"INDEPENDENT_ORIGIN_CONTRIBUTION_WITHIN_DECLARED_PROVENANCE\",\n      \"physical_units\": {\n        \"added_independent_origin_count\": \"dimensionless\",\n        \"added_structural_rank\": \"dimensionless\",\n        \"independent_lineage_count\": \"dimensionless\",\n        \"independent_observation_direction_count\": \"dimensionless\",\n        \"recorded_observation_count\": \"dimensionless\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C08\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C08\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"omitted_mechanisms\": [\n          {\n            \"description\": \"Unspecified unrepresented contributions; no invented parameter value is admissible.\",\n            \"term_identifier\": \"U\"\n          }\n        ],\n        \"unique_physical_attribution_established\": false,\n        \"unresolved_terms\": [\n          \"U\"\n        ]\n      },\n      \"measurement_resolution\": {\n        \"m-accumulation\": \"0\",\n        \"m-inflow\": \"1/100\",\n        \"m-outflow\": \"0\"\n      },\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"OPEN_INVENTORY_UNRESOLVED\",\n      \"physical_units\": {\n        \"inventory_boundary\": \"dimensionless\",\n        \"unique_physical_attribution_established\": \"dimensionless\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG001-C09\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"model_scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ]\n      },\n      \"assumptions\": {\n        \"calibration_records\": {\n          \"m-accumulation\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-inflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"m-outflow\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          }\n        },\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"conditional_on\": [\n            \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n            \"No statistical confidence level is implied.\"\n          ],\n          \"covariance\": {\n            \"blocks\": [],\n            \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n          },\n          \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n          \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n          \"representation\": \"CONDITIONAL_INTERVAL\",\n          \"systematic_coverage_complete\": false,\n          \"unbounded_systematic_terms\": [\n            \"B\",\n            \"A\",\n            \"U\"\n          ]\n        }\n      },\n      \"channel_identifier\": \"MG001-C09\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"OBS-R001\",\n        \"m-accumulation\",\n        \"m-inflow\",\n        \"m-outflow\"\n      ],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": {\n        \"requests\": [\n          {\n            \"branch_differences\": [\n              {\n                \"candidate_pair\": [\n                  \"M1\",\n                  \"M2\"\n                ],\n                \"predicted_difference\": \"10\",\n                \"proposed_sensitivity_adequate\": true\n              },\n              {\n                \"candidate_pair\": [\n                  \"M1\",\n                  \"M3\"\n                ],\n                \"predicted_difference\": \"6\",\n                \"proposed_sensitivity_adequate\": true\n              },\n              {\n                \"candidate_pair\": [\n                  \"M2\",\n                  \"M3\"\n                ],\n                \"predicted_difference\": \"4\",\n                \"proposed_sensitivity_adequate\": true\n              }\n            ],\n            \"coefficients\": {\n              \"A\": \"0\",\n              \"B\": \"0\",\n              \"L\": \"1\"\n            },\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"parameter_identifier\": \"L\",\n            \"predicted_branch_values\": {\n              \"M1\": \"10\",\n              \"M2\": \"0\",\n              \"M3\": \"4\"\n            },\n            \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n            \"required_mutual_independence_from\": [\n              \"SRC-BALANCE\"\n            ],\n            \"required_resolution\": \"1/100\",\n            \"required_uncertainty_half_width\": \"1/100\"\n          },\n          {\n            \"branch_differences\": [\n              {\n                \"candidate_pair\": [\n                  \"M1\",\n                  \"M2\"\n                ],\n                \"predicted_difference\": \"10\",\n                \"proposed_sensitivity_adequate\": true\n              },\n              {\n                \"candidate_pair\": [\n                  \"M2\",\n                  \"M3\"\n                ],\n                \"predicted_difference\": \"10\",\n                \"proposed_sensitivity_adequate\": true\n              }\n            ],\n            \"coefficients\": {\n              \"A\": \"0\",\n              \"B\": \"1\",\n              \"L\": \"0\"\n            },\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"parameter_identifier\": \"B\",\n            \"predicted_branch_values\": {\n              \"M1\": \"0\",\n              \"M2\": \"10\",\n              \"M3\": \"0\"\n            },\n            \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n            \"required_mutual_independence_from\": [\n              \"SRC-BALANCE\"\n            ],\n            \"required_resolution\": \"1/100\",\n            \"required_uncertainty_half_width\": \"1/100\"\n          },\n          {\n            \"branch_differences\": [\n              {\n                \"candidate_pair\": [\n                  \"M1\",\n                  \"M3\"\n                ],\n                \"predicted_difference\": \"6\",\n                \"proposed_sensitivity_adequate\": true\n              },\n              {\n                \"candidate_pair\": [\n                  \"M2\",\n                  \"M3\"\n                ],\n                \"predicted_difference\": \"6\",\n                \"proposed_sensitivity_adequate\": true\n              }\n            ],\n            \"coefficients\": {\n              \"A\": \"1\",\n              \"B\": \"0\",\n              \"L\": \"0\"\n            },\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"parameter_identifier\": \"A\",\n            \"predicted_branch_values\": {\n              \"M1\": \"0\",\n              \"M2\": \"0\",\n              \"M3\": \"6\"\n            },\n            \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n            \"required_mutual_independence_from\": [\n              \"SRC-BALANCE\"\n            ],\n            \"required_resolution\": \"1/100\",\n            \"required_uncertainty_half_width\": \"1/100\"\n          },\n          {\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"request_kind\": \"UNREPRESENTED_BOUNDARY_AUDIT\",\n            \"required_independence\": \"Audit shared sensors, calibration, upstream data, and exchanges before interpreting attribution.\",\n            \"required_resolution\": null,\n            \"required_uncertainty_half_width\": null,\n            \"unresolved_terms\": [\n              \"U\"\n            ]\n          }\n        ]\n      },\n      \"measurement_resolution\": {\n        \"m-accumulation\": \"0\",\n        \"m-inflow\": \"1/100\",\n        \"m-outflow\": \"0\"\n      },\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"outcome_status\": \"PROPOSED_NOT_EXECUTED\",\n      \"physical_units\": {\n        \"predicted_branch_values\": \"quantity_unit/time_unit\",\n        \"required_resolution\": \"quantity_unit/time_unit\",\n        \"required_uncertainty_half_width\": \"quantity_unit/time_unit\"\n      },\n      \"uncertainty\": {\n        \"half_width\": \"1/10\",\n        \"residual_interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"systematic_coverage_complete\": false,\n        \"uncertainty_kind\": \"CONDITIONAL_INTERVAL\"\n      },\n      \"unresolved_variables\": [\n        \"A\",\n        \"B\",\n        \"U\",\n        \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    }\n  },\n  \"execution_status\": \"EXECUTED\",\n  \"instrument_identifier\": \"SIM-MG-001\",\n  \"raw\": {\n    \"balance_components\": {\n      \"m-accumulation\": {\n        \"interval\": [\n          \"0\",\n          \"0\"\n        ],\n        \"sign\": -1,\n        \"signed_interval\": [\n          \"0\",\n          \"0\"\n        ],\n        \"value\": \"0\"\n      },\n      \"m-inflow\": {\n        \"interval\": [\n          \"1099/10\",\n          \"1101/10\"\n        ],\n        \"sign\": 1,\n        \"signed_interval\": [\n          \"1099/10\",\n          \"1101/10\"\n        ],\n        \"value\": \"110\"\n      },\n      \"m-outflow\": {\n        \"interval\": [\n          \"100\",\n          \"100\"\n        ],\n        \"sign\": -1,\n        \"signed_interval\": [\n          \"-100\",\n          \"-100\"\n        ],\n        \"value\": \"100\"\n      }\n    },\n    \"blockers\": [],\n    \"candidate_identifiers\": [\n      \"M1\",\n      \"M2\",\n      \"M3\"\n    ],\n    \"component_detection_boundaries\": {\n      \"A\": [],\n      \"B\": [],\n      \"L\": []\n    },\n    \"conditional_uncertainty\": {\n      \"conditional_on\": [\n        \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n        \"No statistical confidence level is implied.\"\n      ],\n      \"covariance\": {\n        \"blocks\": [],\n        \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n      },\n      \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n      \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n      \"representation\": \"CONDITIONAL_INTERVAL\",\n      \"systematic_coverage_complete\": false,\n      \"unbounded_systematic_terms\": [\n        \"B\",\n        \"A\",\n        \"U\"\n      ]\n    },\n    \"coverage_diagnostics\": {\n      \"m-accumulation\": {\n        \"coverage_fraction\": \"1\",\n        \"end\": \"1\",\n        \"gaps\": [],\n        \"physical_units\": \"time_unit\",\n        \"start\": \"0\"\n      },\n      \"m-inflow\": {\n        \"coverage_fraction\": \"1\",\n        \"end\": \"1\",\n        \"gaps\": [],\n        \"physical_units\": \"time_unit\",\n        \"start\": \"0\"\n      },\n      \"m-outflow\": {\n        \"coverage_fraction\": \"1\",\n        \"end\": \"1\",\n        \"gaps\": [],\n        \"physical_units\": \"time_unit\",\n        \"start\": \"0\"\n      }\n    },\n    \"input_data\": {\n      \"assertion_requests\": [\n        {\n          \"assertion_identifier\": \"MG001-F02-evidence-removed-U01\",\n          \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n          \"request_identifier\": \"REQ-ALL-CHANNELS\",\n          \"required_channels\": [\n            \"MG001-C01\",\n            \"MG001-C02\",\n            \"MG001-C03\",\n            \"MG001-C04\",\n            \"MG001-C05\",\n            \"MG001-C06\",\n            \"MG001-C07\",\n            \"MG001-C08\",\n            \"MG001-C09\"\n          ]\n        }\n      ],\n      \"balance\": {\n        \"accumulation_measurement_identifier\": \"m-accumulation\",\n        \"apply_calibration_corrections\": false,\n        \"boundary_flow_inventory\": [\n          {\n            \"coverage\": \"DECLARED_FULL\",\n            \"flow_identifier\": \"inflow\",\n            \"measurement_identifier\": \"m-inflow\",\n            \"role\": \"INFLOW\"\n          },\n          {\n            \"coverage\": \"DECLARED_FULL\",\n            \"flow_identifier\": \"outflow\",\n            \"measurement_identifier\": \"m-outflow\",\n            \"role\": \"OUTFLOW\"\n          }\n        ],\n        \"inflow_measurement_identifiers\": [\n          \"m-inflow\"\n        ],\n        \"known_unmeasured_exchanges\": [\n          {\n            \"coverage\": \"UNOBSERVED\",\n            \"term_identifier\": \"U\",\n            \"value\": null\n          }\n        ],\n        \"outflow_measurement_identifiers\": [\n          \"m-outflow\"\n        ],\n        \"sign_convention\": \"INFLOW_MINUS_OUTFLOW_MINUS_ACCUMULATION\"\n      },\n      \"candidate_inventory\": {\n        \"candidates\": [\n          {\n            \"candidate_identifier\": \"M1\",\n            \"candidate_provenance\": {\n              \"data_origin\": \"SYNTHETIC\",\n              \"evidence_classification\": \"PROPOSED\",\n              \"origin\": \"INVENTED_FOR_CALIBRATION\",\n              \"source_references\": []\n            },\n            \"candidate_specific_assumptions\": [\n              \"Only declared linear additive terms are represented; U remains unmeasured.\",\n              \"Assignment is a hypothesis, not measured construction truth.\"\n            ],\n            \"expected_observable_consequences\": {\n              \"observable_equations_reference\": \"observations\",\n              \"prediction_rule\": \"LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR\"\n            },\n            \"mechanism_components\": {\n              \"A\": \"A\",\n              \"B\": \"B\",\n              \"L\": \"L\"\n            },\n            \"mechanism_equations\": [\n              {\n                \"coefficients\": {\n                  \"A\": \"1\",\n                  \"B\": \"1\",\n                  \"L\": \"1\"\n                },\n                \"observable_identifier\": \"residual\",\n                \"offset\": \"0\"\n              }\n            ],\n            \"parameter_domains_reference\": \"model.parameter_domains\",\n            \"parameter_values\": {\n              \"A\": \"0\",\n              \"B\": \"0\",\n              \"L\": \"10\"\n            },\n            \"physical_feasibility_constraints\": [\n              {\n                \"operator\": \"greater_or_equal\",\n                \"parameter_identifier\": \"L\",\n                \"value\": \"0\"\n              }\n            ]\n          },\n          {\n            \"candidate_identifier\": \"M2\",\n            \"candidate_provenance\": {\n              \"data_origin\": \"SYNTHETIC\",\n              \"evidence_classification\": \"PROPOSED\",\n              \"origin\": \"INVENTED_FOR_CALIBRATION\",\n              \"source_references\": []\n            },\n            \"candidate_specific_assumptions\": [\n              \"Only declared linear additive terms are represented; U remains unmeasured.\",\n              \"Assignment is a hypothesis, not measured construction truth.\"\n            ],\n            \"expected_observable_consequences\": {\n              \"observable_equations_reference\": \"observations\",\n              \"prediction_rule\": \"LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR\"\n            },\n            \"mechanism_components\": {\n              \"A\": \"A\",\n              \"B\": \"B\",\n              \"L\": \"L\"\n            },\n            \"mechanism_equations\": [\n              {\n                \"coefficients\": {\n                  \"A\": \"1\",\n                  \"B\": \"1\",\n                  \"L\": \"1\"\n                },\n                \"observable_identifier\": \"residual\",\n                \"offset\": \"0\"\n              }\n            ],\n            \"parameter_domains_reference\": \"model.parameter_domains\",\n            \"parameter_values\": {\n              \"A\": \"0\",\n              \"B\": \"10\",\n              \"L\": \"0\"\n            },\n            \"physical_feasibility_constraints\": [\n              {\n                \"operator\": \"greater_or_equal\",\n                \"parameter_identifier\": \"L\",\n                \"value\": \"0\"\n              }\n            ]\n          },\n          {\n            \"candidate_identifier\": \"M3\",\n            \"candidate_provenance\": {\n              \"data_origin\": \"SYNTHETIC\",\n              \"evidence_classification\": \"PROPOSED\",\n              \"origin\": \"INVENTED_FOR_CALIBRATION\",\n              \"source_references\": []\n            },\n            \"candidate_specific_assumptions\": [\n              \"Only declared linear additive terms are represented; U remains unmeasured.\",\n              \"Assignment is a hypothesis, not measured construction truth.\"\n            ],\n            \"expected_observable_consequences\": {\n              \"observable_equations_reference\": \"observations\",\n              \"prediction_rule\": \"LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR\"\n            },\n            \"mechanism_components\": {\n              \"A\": \"A\",\n              \"B\": \"B\",\n              \"L\": \"L\"\n            },\n            \"mechanism_equations\": [\n              {\n                \"coefficients\": {\n                  \"A\": \"1\",\n                  \"B\": \"1\",\n                  \"L\": \"1\"\n                },\n                \"observable_identifier\": \"residual\",\n                \"offset\": \"0\"\n              }\n            ],\n            \"parameter_domains_reference\": \"model.parameter_domains\",\n            \"parameter_values\": {\n              \"A\": \"6\",\n              \"B\": \"0\",\n              \"L\": \"4\"\n            },\n            \"physical_feasibility_constraints\": [\n              {\n                \"operator\": \"greater_or_equal\",\n                \"parameter_identifier\": \"L\",\n                \"value\": \"0\"\n              }\n            ]\n          }\n        ],\n        \"completeness_verified\": false,\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"omitted_mechanisms\": [\n          {\n            \"description\": \"Unspecified unrepresented contributions; no invented parameter value is admissible.\",\n            \"term_identifier\": \"U\"\n          }\n        ]\n      },\n      \"control_volume\": {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"quantity_being_balanced\": \"quantity_flow_rate\",\n        \"spatial_boundary\": \"Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.\",\n        \"storage_representation\": \"ACCUMULATION_RATE\",\n        \"unobserved_conditions\": [\n          \"Unrepresented exchanges U and unbounded systematic errors are not directly monitored.\"\n        ]\n      },\n      \"data_origin\": \"SYNTHETIC\",\n      \"discrimination\": {\n        \"closure_policy\": {\n          \"coverage_established\": true,\n          \"physical_units\": \"quantity_unit/time_unit\",\n          \"rule\": \"RESIDUAL_INTERVAL_INTERSECTS_ZERO_SENSITIVITY_BAND\",\n          \"window\": {\n            \"coverage_fraction\": \"1\",\n            \"end\": \"1\",\n            \"gaps\": [],\n            \"physical_units\": \"time_unit\",\n            \"start\": \"0\"\n          },\n          \"zero_sensitivity_band\": [\n            \"-1/10\",\n            \"1/10\"\n          ]\n        },\n        \"independent_source_declarations\": [],\n        \"intervention_coverage\": \"NO_INTERVENTION_EXECUTED\",\n        \"interventions\": [],\n        \"observation_requests\": [\n          {\n            \"coefficients\": {\n              \"A\": \"0\",\n              \"B\": \"0\",\n              \"L\": \"1\"\n            },\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"parameter_identifier\": \"L\",\n            \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n            \"required_resolution\": \"1/100\",\n            \"required_uncertainty_half_width\": \"1/100\"\n          },\n          {\n            \"coefficients\": {\n              \"A\": \"0\",\n              \"B\": \"1\",\n              \"L\": \"0\"\n            },\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"parameter_identifier\": \"B\",\n            \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n            \"required_resolution\": \"1/100\",\n            \"required_uncertainty_half_width\": \"1/100\"\n          },\n          {\n            \"coefficients\": {\n              \"A\": \"1\",\n              \"B\": \"0\",\n              \"L\": \"0\"\n            },\n            \"control_volume_identifier\": \"CV-SYNTHETIC\",\n            \"evidence_classification\": \"PROPOSED\",\n            \"execution_status\": \"NOT_EXECUTED\",\n            \"observation_window\": {\n              \"coverage_fraction\": \"1\",\n              \"end\": \"1\",\n              \"gaps\": [],\n              \"physical_units\": \"time_unit\",\n              \"start\": \"0\"\n            },\n            \"parameter_identifier\": \"A\",\n            \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n            \"required_resolution\": \"1/100\",\n            \"required_uncertainty_half_width\": \"1/100\"\n          }\n        ],\n        \"practical_pair_rule\": \"EXCLUSION_UNDER_INCLUSIVE_INTERVAL_AND_ADEQUATE_PHYSICAL_RESOLUTION\",\n        \"select_by_smallest_nominal_error\": false,\n        \"sham_interventions\": []\n      },\n      \"evidence_classification\": \"PROPOSED\",\n      \"input_schema_version\": 1,\n      \"instrument_identifier\": \"SIM-MG-001\",\n      \"measurements\": [\n        {\n          \"calibration_record\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"PROPOSED_SYNTHETIC_SENSOR\",\n            \"systematic_bias_bounds\": null\n          },\n          \"data_origin\": \"SYNTHETIC\",\n          \"detection_sensitivity\": \"1/100\",\n          \"evidence_classification\": \"PROPOSED\",\n          \"measurement_identifier\": \"m-inflow\",\n          \"measurement_resolution\": \"1/100\",\n          \"observation_window\": {\n            \"coverage_fraction\": \"1\",\n            \"end\": \"1\",\n            \"gaps\": [],\n            \"physical_units\": \"time_unit\",\n            \"start\": \"0\"\n          },\n          \"physical_units\": \"quantity_unit/time_unit\",\n          \"sampling_interval\": \"1\",\n          \"source_reference\": \"SRC-BALANCE\",\n          \"uncertainty\": {\n            \"coverage\": \"DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY\",\n            \"includes_quantization\": true,\n            \"interval\": [\n              \"1099/10\",\n              \"1101/10\"\n            ],\n            \"representation\": \"ABSOLUTE_INCLUSIVE_INTERVAL\"\n          },\n          \"value\": \"110\"\n        },\n        {\n          \"calibration_record\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"data_origin\": \"SYNTHETIC\",\n          \"detection_sensitivity\": \"0\",\n          \"evidence_classification\": \"PROPOSED\",\n          \"measurement_identifier\": \"m-outflow\",\n          \"measurement_resolution\": \"0\",\n          \"observation_window\": {\n            \"coverage_fraction\": \"1\",\n            \"end\": \"1\",\n            \"gaps\": [],\n            \"physical_units\": \"time_unit\",\n            \"start\": \"0\"\n          },\n          \"physical_units\": \"quantity_unit/time_unit\",\n          \"sampling_interval\": \"1\",\n          \"source_reference\": \"SRC-REFERENCE-OUTFLOW\",\n          \"uncertainty\": {\n            \"coverage\": \"DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY\",\n            \"includes_quantization\": true,\n            \"interval\": [\n              \"100\",\n              \"100\"\n            ],\n            \"representation\": \"ABSOLUTE_INCLUSIVE_INTERVAL\"\n          },\n          \"value\": \"100\"\n        },\n        {\n          \"calibration_record\": {\n            \"bias_correction_applied\": false,\n            \"status\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"systematic_bias_bounds\": null\n          },\n          \"data_origin\": \"SYNTHETIC\",\n          \"detection_sensitivity\": \"0\",\n          \"evidence_classification\": \"PROPOSED\",\n          \"measurement_identifier\": \"m-accumulation\",\n          \"measurement_resolution\": \"0\",\n          \"observation_window\": {\n            \"coverage_fraction\": \"1\",\n            \"end\": \"1\",\n            \"gaps\": [],\n            \"physical_units\": \"time_unit\",\n            \"start\": \"0\"\n          },\n          \"physical_units\": \"quantity_unit/time_unit\",\n          \"sampling_interval\": \"1\",\n          \"source_reference\": \"SRC-REFERENCE-STORAGE\",\n          \"uncertainty\": {\n            \"coverage\": \"DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY\",\n            \"includes_quantization\": true,\n            \"interval\": [\n              \"0\",\n              \"0\"\n            ],\n            \"representation\": \"ABSOLUTE_INCLUSIVE_INTERVAL\"\n          },\n          \"value\": \"0\"\n        }\n      ],\n      \"model\": {\n        \"model_class\": \"LINEAR_ADDITIVE\",\n        \"nullspace_applicability\": \"DECLARED_LINEAR_MODEL_ONLY\",\n        \"observable_variables\": [\n          \"residual\"\n        ],\n        \"offset\": \"0\",\n        \"parameter_domains\": {\n          \"A\": {\n            \"lower\": \"-1000\",\n            \"upper\": \"1000\"\n          },\n          \"B\": {\n            \"lower\": \"-1000\",\n            \"upper\": \"1000\"\n          },\n          \"L\": {\n            \"lower\": \"0\",\n            \"upper\": \"1000\"\n          }\n        },\n        \"parameter_identifiers\": [\n          \"L\",\n          \"B\",\n          \"A\"\n        ],\n        \"parameter_physical_units\": {\n          \"A\": \"quantity_unit/time_unit\",\n          \"B\": \"quantity_unit/time_unit\",\n          \"L\": \"quantity_unit/time_unit\"\n        },\n        \"residual_coefficients\": {\n          \"A\": \"1\",\n          \"B\": \"1\",\n          \"L\": \"1\"\n        },\n        \"scope\": \"Identifiability of L, B, A only, conditional on the declared observation equations.\",\n        \"unrepresented_terms\": [\n          {\n            \"coverage\": \"UNOBSERVED\",\n            \"description\": \"Other unrepresented contributions, including omitted exchanges or interactions.\",\n            \"term_identifier\": \"U\",\n            \"value\": null\n          }\n        ]\n      },\n      \"observations\": [\n        {\n          \"admissible_for_analysis\": true,\n          \"coefficients\": {\n            \"A\": \"1\",\n            \"B\": \"1\",\n            \"L\": \"1\"\n          },\n          \"coverage\": \"DECLARED_FULL\",\n          \"lineage_roots\": [\n            \"SRC-BALANCE\"\n          ],\n          \"measured_from\": {\n            \"kind\": \"BALANCE\"\n          },\n          \"observable_identifier\": \"residual\",\n          \"observation_identifier\": \"OBS-R001\",\n          \"observation_window\": {\n            \"coverage_fraction\": \"1\",\n            \"end\": \"1\",\n            \"gaps\": [],\n            \"physical_units\": \"time_unit\",\n            \"start\": \"0\"\n          },\n          \"offset\": \"0\",\n          \"physical_units\": \"quantity_unit/time_unit\",\n          \"transformation_parents\": []\n        }\n      ],\n      \"provenance\": {\n        \"data_origin\": \"SYNTHETIC\",\n        \"dependency_edges\": [\n          {\n            \"from\": \"OBS-R001\",\n            \"relationship\": \"DERIVED_FROM\",\n            \"to\": \"SRC-BALANCE\"\n          }\n        ],\n        \"evidence_classification\": \"PROPOSED\",\n        \"origin\": \"INVENTED_LOCAL_FIXTURE\",\n        \"source_motivation_ledger\": [],\n        \"source_nodes\": [\n          {\n            \"evidence_classification\": \"PROPOSED\",\n            \"kind\": \"INVENTED_SENSOR_LINEAGE\",\n            \"source_identifier\": \"SRC-BALANCE\"\n          },\n          {\n            \"evidence_classification\": \"PROPOSED\",\n            \"kind\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"source_identifier\": \"SRC-REFERENCE-OUTFLOW\"\n          },\n          {\n            \"evidence_classification\": \"PROPOSED\",\n            \"kind\": \"EXACT_SYNTHETIC_REFERENCE\",\n            \"source_identifier\": \"SRC-REFERENCE-STORAGE\"\n          }\n        ],\n        \"synthetic_construction_record\": {\n          \"admissible_measurement_evidence\": false,\n          \"purpose\": \"Fixture construction only; must not feed analyzer compatibility or attribution.\",\n          \"truth\": null\n        }\n      },\n      \"quantity\": {\n        \"dimensions\": {\n          \"quantity\": 1,\n          \"time\": -1\n        },\n        \"name\": \"quantity_flow_rate\",\n        \"physical_units\": \"quantity_unit/time_unit\",\n        \"unit_scale_to_reference\": \"1\"\n      },\n      \"uncertainty_model\": {\n        \"conditional_on\": [\n          \"Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.\",\n          \"No statistical confidence level is implied.\"\n        ],\n        \"covariance\": {\n          \"blocks\": [],\n          \"status\": \"NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS\"\n        },\n        \"propagation\": \"SIGNED_INTERVAL_ARITHMETIC\",\n        \"repeated_observation_noise_model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n        \"representation\": \"CONDITIONAL_INTERVAL\",\n        \"systematic_coverage_complete\": false,\n        \"unbounded_systematic_terms\": [\n          \"B\",\n          \"A\",\n          \"U\"\n        ]\n      }\n    },\n    \"noise_reduction\": {\n      \"factor\": \"1\",\n      \"model\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n      \"status\": \"NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION\",\n      \"uncertainty_half_width_retained\": \"1/10\"\n    },\n    \"nominal_equations_consistent\": true,\n    \"observations\": {\n      \"OBS-R001\": {\n        \"coefficients\": {\n          \"A\": \"1\",\n          \"B\": \"1\",\n          \"L\": \"1\"\n        },\n        \"interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"measurement_identifier\": null,\n        \"measurement_resolution\": \"1/100\",\n        \"offset\": \"0\",\n        \"value\": \"10\"\n      }\n    },\n    \"practical_pair_diagnostics\": [\n      {\n        \"adequate_resolution\": false,\n        \"candidate_pair\": [\n          \"M1\",\n          \"M2\"\n        ],\n        \"inclusive_interval_exclusion\": false,\n        \"interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"measurement_resolution\": \"1/100\",\n        \"observation_identifier\": \"OBS-R001\",\n        \"predicted_difference\": \"0\"\n      },\n      {\n        \"adequate_resolution\": false,\n        \"candidate_pair\": [\n          \"M1\",\n          \"M3\"\n        ],\n        \"inclusive_interval_exclusion\": false,\n        \"interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"measurement_resolution\": \"1/100\",\n        \"observation_identifier\": \"OBS-R001\",\n        \"predicted_difference\": \"0\"\n      },\n      {\n        \"adequate_resolution\": false,\n        \"candidate_pair\": [\n          \"M2\",\n          \"M3\"\n        ],\n        \"inclusive_interval_exclusion\": false,\n        \"interval\": [\n          \"99/10\",\n          \"101/10\"\n        ],\n        \"measurement_resolution\": \"1/100\",\n        \"observation_identifier\": \"OBS-R001\",\n        \"predicted_difference\": \"0\"\n      }\n    ],\n    \"provenance\": {\n      \"dependency_edges\": [\n        {\n          \"from\": \"OBS-R001\",\n          \"relationship\": \"DERIVED_FROM\",\n          \"to\": \"SRC-BALANCE\"\n        }\n      ],\n      \"excluded_exact_reference_roots\": [\n        \"SRC-REFERENCE-OUTFLOW\",\n        \"SRC-REFERENCE-STORAGE\"\n      ],\n      \"mutual_independence_diagnostics\": [],\n      \"observation_lineage_roots\": {\n        \"OBS-R001\": [\n          \"SRC-BALANCE\"\n        ]\n      },\n      \"origin_count_scope\": \"Equation-observation origins only; exact reference components are not added origins.\",\n      \"source_nodes\": [\n        {\n          \"evidence_classification\": \"PROPOSED\",\n          \"kind\": \"INVENTED_SENSOR_LINEAGE\",\n          \"source_identifier\": \"SRC-BALANCE\"\n        },\n        {\n          \"evidence_classification\": \"PROPOSED\",\n          \"kind\": \"EXACT_SYNTHETIC_REFERENCE\",\n          \"source_identifier\": \"SRC-REFERENCE-OUTFLOW\"\n        },\n        {\n          \"evidence_classification\": \"PROPOSED\",\n          \"kind\": \"EXACT_SYNTHETIC_REFERENCE\",\n          \"source_identifier\": \"SRC-REFERENCE-STORAGE\"\n        }\n      ],\n      \"unestablished_independence_pairs\": [],\n      \"unknown_dependency_edges\": []\n    },\n    \"residual_exact\": \"10\",\n    \"residual_interval\": [\n      \"99/10\",\n      \"101/10\"\n    ],\n    \"resolution_diagnostics\": {\n      \"m-accumulation\": \"0\",\n      \"m-inflow\": \"1/100\",\n      \"m-outflow\": \"0\"\n    },\n    \"solution_intervals\": null,\n    \"unexecuted_assertions\": [],\n    \"unexecuted_interventions\": [],\n    \"unexecuted_observations\": [],\n    \"unexecuted_requests\": [\n      {\n        \"branch_differences\": [\n          {\n            \"candidate_pair\": [\n              \"M1\",\n              \"M2\"\n            ],\n            \"predicted_difference\": \"10\",\n            \"proposed_sensitivity_adequate\": true\n          },\n          {\n            \"candidate_pair\": [\n              \"M1\",\n              \"M3\"\n            ],\n            \"predicted_difference\": \"6\",\n            \"proposed_sensitivity_adequate\": true\n          },\n          {\n            \"candidate_pair\": [\n              \"M2\",\n              \"M3\"\n            ],\n            \"predicted_difference\": \"4\",\n            \"proposed_sensitivity_adequate\": true\n          }\n        ],\n        \"coefficients\": {\n          \"A\": \"0\",\n          \"B\": \"0\",\n          \"L\": \"1\"\n        },\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"evidence_classification\": \"PROPOSED\",\n        \"execution_status\": \"NOT_EXECUTED\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"parameter_identifier\": \"L\",\n        \"predicted_branch_values\": {\n          \"M1\": \"10\",\n          \"M2\": \"0\",\n          \"M3\": \"4\"\n        },\n        \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n        \"required_mutual_independence_from\": [\n          \"SRC-BALANCE\"\n        ],\n        \"required_resolution\": \"1/100\",\n        \"required_uncertainty_half_width\": \"1/100\"\n      },\n      {\n        \"branch_differences\": [\n          {\n            \"candidate_pair\": [\n              \"M1\",\n              \"M2\"\n            ],\n            \"predicted_difference\": \"10\",\n            \"proposed_sensitivity_adequate\": true\n          },\n          {\n            \"candidate_pair\": [\n              \"M2\",\n              \"M3\"\n            ],\n            \"predicted_difference\": \"10\",\n            \"proposed_sensitivity_adequate\": true\n          }\n        ],\n        \"coefficients\": {\n          \"A\": \"0\",\n          \"B\": \"1\",\n          \"L\": \"0\"\n        },\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"evidence_classification\": \"PROPOSED\",\n        \"execution_status\": \"NOT_EXECUTED\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"parameter_identifier\": \"B\",\n        \"predicted_branch_values\": {\n          \"M1\": \"0\",\n          \"M2\": \"10\",\n          \"M3\": \"0\"\n        },\n        \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n        \"required_mutual_independence_from\": [\n          \"SRC-BALANCE\"\n        ],\n        \"required_resolution\": \"1/100\",\n        \"required_uncertainty_half_width\": \"1/100\"\n      },\n      {\n        \"branch_differences\": [\n          {\n            \"candidate_pair\": [\n              \"M1\",\n              \"M3\"\n            ],\n            \"predicted_difference\": \"6\",\n            \"proposed_sensitivity_adequate\": true\n          },\n          {\n            \"candidate_pair\": [\n              \"M2\",\n              \"M3\"\n            ],\n            \"predicted_difference\": \"6\",\n            \"proposed_sensitivity_adequate\": true\n          }\n        ],\n        \"coefficients\": {\n          \"A\": \"1\",\n          \"B\": \"0\",\n          \"L\": \"0\"\n        },\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"evidence_classification\": \"PROPOSED\",\n        \"execution_status\": \"NOT_EXECUTED\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"parameter_identifier\": \"A\",\n        \"predicted_branch_values\": {\n          \"M1\": \"0\",\n          \"M2\": \"0\",\n          \"M3\": \"6\"\n        },\n        \"required_independence\": \"NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE\",\n        \"required_mutual_independence_from\": [\n          \"SRC-BALANCE\"\n        ],\n        \"required_resolution\": \"1/100\",\n        \"required_uncertainty_half_width\": \"1/100\"\n      },\n      {\n        \"control_volume_identifier\": \"CV-SYNTHETIC\",\n        \"evidence_classification\": \"PROPOSED\",\n        \"execution_status\": \"NOT_EXECUTED\",\n        \"observation_window\": {\n          \"coverage_fraction\": \"1\",\n          \"end\": \"1\",\n          \"gaps\": [],\n          \"physical_units\": \"time_unit\",\n          \"start\": \"0\"\n        },\n        \"request_kind\": \"UNREPRESENTED_BOUNDARY_AUDIT\",\n        \"required_independence\": \"Audit shared sensors, calibration, upstream data, and exchanges before interpreting attribution.\",\n        \"required_resolution\": null,\n        \"required_uncertainty_half_width\": null,\n        \"unresolved_terms\": [\n          \"U\"\n        ]\n      }\n    ],\n    \"unexecuted_sham_interventions\": []\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG001-C01": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C01",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": 10,
+        "measurement_resolution": "1/100",
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "RESIDUAL_CALCULATED",
+        "physical_units": "quantity_unit/time_unit",
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C02": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C02",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "measurement_resolution": "1/100",
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "CONDITIONAL_INTERVAL_CALCULATED",
+        "physical_units": {
+          "half_width": "quantity_unit/time_unit",
+          "residual_interval": "quantity_unit/time_unit"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C03": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C03",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "assessment": "NONCLOSURE_DETECTED",
+          "mechanism_absence_established": false
+        },
+        "measurement_resolution": "1/100",
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "NONCLOSURE_DETECTED",
+        "physical_units": {
+          "assessment": "dimensionless",
+          "mechanism_absence_established": "dimensionless"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C04": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C04",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "compatible_candidate_identifiers": [
+            "M1",
+            "M2",
+            "M3"
+          ],
+          "records": {
+            "M1": {
+              "active_terms": [
+                "L"
+              ],
+              "assumptions": [
+                "Only declared linear additive terms are represented; U remains unmeasured.",
+                "Assignment is a hypothesis, not measured construction truth."
+              ],
+              "candidate_provenance": {
+                "data_origin": "SYNTHETIC",
+                "evidence_classification": "PROPOSED",
+                "origin": "INVENTED_FOR_CALIBRATION",
+                "source_references": []
+              },
+              "evidence_references": [],
+              "exclusions": [],
+              "predicted_observations": {
+                "OBS-R001": "10"
+              },
+              "status": "COMPATIBLE"
+            },
+            "M2": {
+              "active_terms": [
+                "B"
+              ],
+              "assumptions": [
+                "Only declared linear additive terms are represented; U remains unmeasured.",
+                "Assignment is a hypothesis, not measured construction truth."
+              ],
+              "candidate_provenance": {
+                "data_origin": "SYNTHETIC",
+                "evidence_classification": "PROPOSED",
+                "origin": "INVENTED_FOR_CALIBRATION",
+                "source_references": []
+              },
+              "evidence_references": [],
+              "exclusions": [],
+              "predicted_observations": {
+                "OBS-R001": "10"
+              },
+              "status": "COMPATIBLE"
+            },
+            "M3": {
+              "active_terms": [
+                "A",
+                "L"
+              ],
+              "assumptions": [
+                "Only declared linear additive terms are represented; U remains unmeasured.",
+                "Assignment is a hypothesis, not measured construction truth."
+              ],
+              "candidate_provenance": {
+                "data_origin": "SYNTHETIC",
+                "evidence_classification": "PROPOSED",
+                "origin": "INVENTED_FOR_CALIBRATION",
+                "source_references": []
+              },
+              "evidence_references": [],
+              "exclusions": [],
+              "predicted_observations": {
+                "OBS-R001": "10"
+              },
+              "status": "COMPATIBLE"
+            }
+          },
+          "unique_within_inventory": null
+        },
+        "measurement_resolution": {
+          "m-accumulation": "0",
+          "m-inflow": "1/100",
+          "m-outflow": "0"
+        },
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "CANDIDATE_COMPATIBILITY_WITHIN_DECLARED_MODEL",
+        "physical_units": {
+          "active_terms": "parameter identifiers",
+          "predicted_observations": "quantity_unit/time_unit",
+          "status": "dimensionless"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C05": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C05",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "equivalence_classes": [
+            [
+              "M1",
+              "M2",
+              "M3"
+            ]
+          ],
+          "model_class": "LINEAR_ADDITIVE",
+          "nominal_solution": null,
+          "nullity": 2,
+          "nullspace_basis": [
+            [
+              "-1",
+              "1",
+              "0"
+            ],
+            [
+              "-1",
+              "0",
+              "1"
+            ]
+          ],
+          "observation_count": 1,
+          "parameter_dimension": 3,
+          "rank": 1,
+          "solution_intervals": null,
+          "structural_status": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL"
+        },
+        "measurement_resolution": {
+          "m-accumulation": "0",
+          "m-inflow": "1/100",
+          "m-outflow": "0"
+        },
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+        "physical_units": {
+          "nominal_solution": {
+            "A": "quantity_unit/time_unit",
+            "B": "quantity_unit/time_unit",
+            "L": "quantity_unit/time_unit"
+          },
+          "nullity": "dimensionless",
+          "nullspace_basis": "dimensionless",
+          "observation_count": "dimensionless",
+          "parameter_dimension": "dimensionless",
+          "rank": "dimensionless",
+          "solution_intervals": {
+            "A": "quantity_unit/time_unit",
+            "B": "quantity_unit/time_unit",
+            "L": "quantity_unit/time_unit"
+          }
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C06": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C06",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "component_detection": {
+            "A": "VOID",
+            "B": "VOID",
+            "L": "VOID"
+          },
+          "distinguishable_candidate_pairs": [],
+          "minimum_supplemental_separation": null,
+          "observation_count": 1,
+          "practical_status": "NOT_DISCRIMINATED",
+          "unresolved_candidate_pairs": [
+            [
+              "M1",
+              "M2"
+            ],
+            [
+              "M1",
+              "M3"
+            ],
+            [
+              "M2",
+              "M3"
+            ]
+          ]
+        },
+        "measurement_resolution": {
+          "m-accumulation": "0",
+          "m-inflow": "1/100",
+          "m-outflow": "0"
+        },
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "NOT_DISCRIMINATED",
+        "physical_units": {
+          "component_detection": "dimensionless",
+          "minimum_supplemental_separation": "quantity_unit/time_unit",
+          "observation_count": "dimensionless",
+          "practical_status": "dimensionless"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C07": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C07",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "added_independent_origin_count": 0,
+          "added_structural_rank": 0,
+          "candidate_set_after": [
+            "M1",
+            "M2",
+            "M3"
+          ],
+          "candidate_set_before": [
+            "M1",
+            "M2",
+            "M3"
+          ],
+          "independent_lineage_count": 1,
+          "independent_observation_direction_count": 1,
+          "recorded_observation_count": 1,
+          "shared_dependency_groups": []
+        },
+        "measurement_resolution": {
+          "m-accumulation": "0",
+          "m-inflow": "1/100",
+          "m-outflow": "0"
+        },
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "INDEPENDENT_ORIGIN_CONTRIBUTION_WITHIN_DECLARED_PROVENANCE",
+        "physical_units": {
+          "added_independent_origin_count": "dimensionless",
+          "added_structural_rank": "dimensionless",
+          "independent_lineage_count": "dimensionless",
+          "independent_observation_direction_count": "dimensionless",
+          "recorded_observation_count": "dimensionless"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C08": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C08",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "inventory_boundary": "OPEN_ENDED",
+          "omitted_mechanisms": [
+            {
+              "description": "Unspecified unrepresented contributions; no invented parameter value is admissible.",
+              "term_identifier": "U"
+            }
+          ],
+          "unique_physical_attribution_established": false,
+          "unresolved_terms": [
+            "U"
+          ]
+        },
+        "measurement_resolution": {
+          "m-accumulation": "0",
+          "m-inflow": "1/100",
+          "m-outflow": "0"
+        },
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "OPEN_INVENTORY_UNRESOLVED",
+        "physical_units": {
+          "inventory_boundary": "dimensionless",
+          "unique_physical_attribution_established": "dimensionless"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG001-C09": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "data_origin": "SYNTHETIC",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "LINEAR_ADDITIVE",
+          "model_scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ]
+        },
+        "assumptions": {
+          "calibration_records": {
+            "m-accumulation": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "m-inflow": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "m-outflow": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            }
+          },
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "conditional_on": [
+              "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+              "No statistical confidence level is implied."
+            ],
+            "covariance": {
+              "blocks": [],
+              "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+            },
+            "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+            "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+            "representation": "CONDITIONAL_INTERVAL",
+            "systematic_coverage_complete": false,
+            "unbounded_systematic_terms": [
+              "B",
+              "A",
+              "U"
+            ]
+          }
+        },
+        "channel_identifier": "MG001-C09",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "OBS-R001",
+          "m-accumulation",
+          "m-inflow",
+          "m-outflow"
+        ],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": {
+          "requests": [
+            {
+              "branch_differences": [
+                {
+                  "candidate_pair": [
+                    "M1",
+                    "M2"
+                  ],
+                  "predicted_difference": "10",
+                  "proposed_sensitivity_adequate": true
+                },
+                {
+                  "candidate_pair": [
+                    "M1",
+                    "M3"
+                  ],
+                  "predicted_difference": "6",
+                  "proposed_sensitivity_adequate": true
+                },
+                {
+                  "candidate_pair": [
+                    "M2",
+                    "M3"
+                  ],
+                  "predicted_difference": "4",
+                  "proposed_sensitivity_adequate": true
+                }
+              ],
+              "coefficients": {
+                "A": "0",
+                "B": "0",
+                "L": "1"
+              },
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "parameter_identifier": "L",
+              "predicted_branch_values": {
+                "M1": "10",
+                "M2": "0",
+                "M3": "4"
+              },
+              "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+              "required_mutual_independence_from": [
+                "SRC-BALANCE"
+              ],
+              "required_resolution": "1/100",
+              "required_uncertainty_half_width": "1/100"
+            },
+            {
+              "branch_differences": [
+                {
+                  "candidate_pair": [
+                    "M1",
+                    "M2"
+                  ],
+                  "predicted_difference": "10",
+                  "proposed_sensitivity_adequate": true
+                },
+                {
+                  "candidate_pair": [
+                    "M2",
+                    "M3"
+                  ],
+                  "predicted_difference": "10",
+                  "proposed_sensitivity_adequate": true
+                }
+              ],
+              "coefficients": {
+                "A": "0",
+                "B": "1",
+                "L": "0"
+              },
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "parameter_identifier": "B",
+              "predicted_branch_values": {
+                "M1": "0",
+                "M2": "10",
+                "M3": "0"
+              },
+              "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+              "required_mutual_independence_from": [
+                "SRC-BALANCE"
+              ],
+              "required_resolution": "1/100",
+              "required_uncertainty_half_width": "1/100"
+            },
+            {
+              "branch_differences": [
+                {
+                  "candidate_pair": [
+                    "M1",
+                    "M3"
+                  ],
+                  "predicted_difference": "6",
+                  "proposed_sensitivity_adequate": true
+                },
+                {
+                  "candidate_pair": [
+                    "M2",
+                    "M3"
+                  ],
+                  "predicted_difference": "6",
+                  "proposed_sensitivity_adequate": true
+                }
+              ],
+              "coefficients": {
+                "A": "1",
+                "B": "0",
+                "L": "0"
+              },
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "parameter_identifier": "A",
+              "predicted_branch_values": {
+                "M1": "0",
+                "M2": "0",
+                "M3": "6"
+              },
+              "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+              "required_mutual_independence_from": [
+                "SRC-BALANCE"
+              ],
+              "required_resolution": "1/100",
+              "required_uncertainty_half_width": "1/100"
+            },
+            {
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "request_kind": "UNREPRESENTED_BOUNDARY_AUDIT",
+              "required_independence": "Audit shared sensors, calibration, upstream data, and exchanges before interpreting attribution.",
+              "required_resolution": null,
+              "required_uncertainty_half_width": null,
+              "unresolved_terms": [
+                "U"
+              ]
+            }
+          ]
+        },
+        "measurement_resolution": {
+          "m-accumulation": "0",
+          "m-inflow": "1/100",
+          "m-outflow": "0"
+        },
+        "observation_boundary": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "outcome_status": "PROPOSED_NOT_EXECUTED",
+        "physical_units": {
+          "predicted_branch_values": "quantity_unit/time_unit",
+          "required_resolution": "quantity_unit/time_unit",
+          "required_uncertainty_half_width": "quantity_unit/time_unit"
+        },
+        "uncertainty": {
+          "half_width": "1/10",
+          "residual_interval": [
+            "99/10",
+            "101/10"
+          ],
+          "systematic_coverage_complete": false,
+          "uncertainty_kind": "CONDITIONAL_INTERVAL"
+        },
+        "unresolved_variables": [
+          "A",
+          "B",
+          "U",
+          "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      }
+    },
+    "execution_status": "EXECUTED",
+    "instrument_identifier": "SIM-MG-001",
+    "raw": {
+      "balance_components": {
+        "m-accumulation": {
+          "interval": [
+            "0",
+            "0"
+          ],
+          "sign": -1,
+          "signed_interval": [
+            "0",
+            "0"
+          ],
+          "value": "0"
+        },
+        "m-inflow": {
+          "interval": [
+            "1099/10",
+            "1101/10"
+          ],
+          "sign": 1,
+          "signed_interval": [
+            "1099/10",
+            "1101/10"
+          ],
+          "value": "110"
+        },
+        "m-outflow": {
+          "interval": [
+            "100",
+            "100"
+          ],
+          "sign": -1,
+          "signed_interval": [
+            "-100",
+            "-100"
+          ],
+          "value": "100"
+        }
+      },
+      "blockers": [],
+      "candidate_identifiers": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "component_detection_boundaries": {
+        "A": [],
+        "B": [],
+        "L": []
+      },
+      "conditional_uncertainty": {
+        "conditional_on": [
+          "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+          "No statistical confidence level is implied."
+        ],
+        "covariance": {
+          "blocks": [],
+          "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+        },
+        "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+        "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+        "representation": "CONDITIONAL_INTERVAL",
+        "systematic_coverage_complete": false,
+        "unbounded_systematic_terms": [
+          "B",
+          "A",
+          "U"
+        ]
+      },
+      "coverage_diagnostics": {
+        "m-accumulation": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "m-inflow": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        },
+        "m-outflow": {
+          "coverage_fraction": "1",
+          "end": "1",
+          "gaps": [],
+          "physical_units": "time_unit",
+          "start": "0"
+        }
+      },
+      "input_data": {
+        "assertion_requests": [
+          {
+            "assertion_identifier": "MG001-F02-evidence-removed-U01",
+            "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+            "request_identifier": "REQ-ALL-CHANNELS",
+            "required_channels": [
+              "MG001-C01",
+              "MG001-C02",
+              "MG001-C03",
+              "MG001-C04",
+              "MG001-C05",
+              "MG001-C06",
+              "MG001-C07",
+              "MG001-C08",
+              "MG001-C09"
+            ]
+          }
+        ],
+        "balance": {
+          "accumulation_measurement_identifier": "m-accumulation",
+          "apply_calibration_corrections": false,
+          "boundary_flow_inventory": [
+            {
+              "coverage": "DECLARED_FULL",
+              "flow_identifier": "inflow",
+              "measurement_identifier": "m-inflow",
+              "role": "INFLOW"
+            },
+            {
+              "coverage": "DECLARED_FULL",
+              "flow_identifier": "outflow",
+              "measurement_identifier": "m-outflow",
+              "role": "OUTFLOW"
+            }
+          ],
+          "inflow_measurement_identifiers": [
+            "m-inflow"
+          ],
+          "known_unmeasured_exchanges": [
+            {
+              "coverage": "UNOBSERVED",
+              "term_identifier": "U",
+              "value": null
+            }
+          ],
+          "outflow_measurement_identifiers": [
+            "m-outflow"
+          ],
+          "sign_convention": "INFLOW_MINUS_OUTFLOW_MINUS_ACCUMULATION"
+        },
+        "candidate_inventory": {
+          "candidates": [
+            {
+              "candidate_identifier": "M1",
+              "candidate_provenance": {
+                "data_origin": "SYNTHETIC",
+                "evidence_classification": "PROPOSED",
+                "origin": "INVENTED_FOR_CALIBRATION",
+                "source_references": []
+              },
+              "candidate_specific_assumptions": [
+                "Only declared linear additive terms are represented; U remains unmeasured.",
+                "Assignment is a hypothesis, not measured construction truth."
+              ],
+              "expected_observable_consequences": {
+                "observable_equations_reference": "observations",
+                "prediction_rule": "LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR"
+              },
+              "mechanism_components": {
+                "A": "A",
+                "B": "B",
+                "L": "L"
+              },
+              "mechanism_equations": [
+                {
+                  "coefficients": {
+                    "A": "1",
+                    "B": "1",
+                    "L": "1"
+                  },
+                  "observable_identifier": "residual",
+                  "offset": "0"
+                }
+              ],
+              "parameter_domains_reference": "model.parameter_domains",
+              "parameter_values": {
+                "A": "0",
+                "B": "0",
+                "L": "10"
+              },
+              "physical_feasibility_constraints": [
+                {
+                  "operator": "greater_or_equal",
+                  "parameter_identifier": "L",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "candidate_identifier": "M2",
+              "candidate_provenance": {
+                "data_origin": "SYNTHETIC",
+                "evidence_classification": "PROPOSED",
+                "origin": "INVENTED_FOR_CALIBRATION",
+                "source_references": []
+              },
+              "candidate_specific_assumptions": [
+                "Only declared linear additive terms are represented; U remains unmeasured.",
+                "Assignment is a hypothesis, not measured construction truth."
+              ],
+              "expected_observable_consequences": {
+                "observable_equations_reference": "observations",
+                "prediction_rule": "LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR"
+              },
+              "mechanism_components": {
+                "A": "A",
+                "B": "B",
+                "L": "L"
+              },
+              "mechanism_equations": [
+                {
+                  "coefficients": {
+                    "A": "1",
+                    "B": "1",
+                    "L": "1"
+                  },
+                  "observable_identifier": "residual",
+                  "offset": "0"
+                }
+              ],
+              "parameter_domains_reference": "model.parameter_domains",
+              "parameter_values": {
+                "A": "0",
+                "B": "10",
+                "L": "0"
+              },
+              "physical_feasibility_constraints": [
+                {
+                  "operator": "greater_or_equal",
+                  "parameter_identifier": "L",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "candidate_identifier": "M3",
+              "candidate_provenance": {
+                "data_origin": "SYNTHETIC",
+                "evidence_classification": "PROPOSED",
+                "origin": "INVENTED_FOR_CALIBRATION",
+                "source_references": []
+              },
+              "candidate_specific_assumptions": [
+                "Only declared linear additive terms are represented; U remains unmeasured.",
+                "Assignment is a hypothesis, not measured construction truth."
+              ],
+              "expected_observable_consequences": {
+                "observable_equations_reference": "observations",
+                "prediction_rule": "LINEAR_COEFFICIENT_DOT_PARAMETER_VECTOR"
+              },
+              "mechanism_components": {
+                "A": "A",
+                "B": "B",
+                "L": "L"
+              },
+              "mechanism_equations": [
+                {
+                  "coefficients": {
+                    "A": "1",
+                    "B": "1",
+                    "L": "1"
+                  },
+                  "observable_identifier": "residual",
+                  "offset": "0"
+                }
+              ],
+              "parameter_domains_reference": "model.parameter_domains",
+              "parameter_values": {
+                "A": "6",
+                "B": "0",
+                "L": "4"
+              },
+              "physical_feasibility_constraints": [
+                {
+                  "operator": "greater_or_equal",
+                  "parameter_identifier": "L",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "completeness_verified": false,
+          "inventory_boundary": "OPEN_ENDED",
+          "omitted_mechanisms": [
+            {
+              "description": "Unspecified unrepresented contributions; no invented parameter value is admissible.",
+              "term_identifier": "U"
+            }
+          ]
+        },
+        "control_volume": {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "quantity_being_balanced": "quantity_flow_rate",
+          "spatial_boundary": "Declared closed bookkeeping surface around one invented vessel; unmeasured exchanges remain possible.",
+          "storage_representation": "ACCUMULATION_RATE",
+          "unobserved_conditions": [
+            "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+          ]
+        },
+        "data_origin": "SYNTHETIC",
+        "discrimination": {
+          "closure_policy": {
+            "coverage_established": true,
+            "physical_units": "quantity_unit/time_unit",
+            "rule": "RESIDUAL_INTERVAL_INTERSECTS_ZERO_SENSITIVITY_BAND",
+            "window": {
+              "coverage_fraction": "1",
+              "end": "1",
+              "gaps": [],
+              "physical_units": "time_unit",
+              "start": "0"
+            },
+            "zero_sensitivity_band": [
+              "-1/10",
+              "1/10"
+            ]
+          },
+          "independent_source_declarations": [],
+          "intervention_coverage": "NO_INTERVENTION_EXECUTED",
+          "interventions": [],
+          "observation_requests": [
+            {
+              "coefficients": {
+                "A": "0",
+                "B": "0",
+                "L": "1"
+              },
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "parameter_identifier": "L",
+              "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+              "required_resolution": "1/100",
+              "required_uncertainty_half_width": "1/100"
+            },
+            {
+              "coefficients": {
+                "A": "0",
+                "B": "1",
+                "L": "0"
+              },
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "parameter_identifier": "B",
+              "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+              "required_resolution": "1/100",
+              "required_uncertainty_half_width": "1/100"
+            },
+            {
+              "coefficients": {
+                "A": "1",
+                "B": "0",
+                "L": "0"
+              },
+              "control_volume_identifier": "CV-SYNTHETIC",
+              "evidence_classification": "PROPOSED",
+              "execution_status": "NOT_EXECUTED",
+              "observation_window": {
+                "coverage_fraction": "1",
+                "end": "1",
+                "gaps": [],
+                "physical_units": "time_unit",
+                "start": "0"
+              },
+              "parameter_identifier": "A",
+              "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+              "required_resolution": "1/100",
+              "required_uncertainty_half_width": "1/100"
+            }
+          ],
+          "practical_pair_rule": "EXCLUSION_UNDER_INCLUSIVE_INTERVAL_AND_ADEQUATE_PHYSICAL_RESOLUTION",
+          "select_by_smallest_nominal_error": false,
+          "sham_interventions": []
+        },
+        "evidence_classification": "PROPOSED",
+        "input_schema_version": 1,
+        "instrument_identifier": "SIM-MG-001",
+        "measurements": [
+          {
+            "calibration_record": {
+              "bias_correction_applied": false,
+              "status": "PROPOSED_SYNTHETIC_SENSOR",
+              "systematic_bias_bounds": null
+            },
+            "data_origin": "SYNTHETIC",
+            "detection_sensitivity": "1/100",
+            "evidence_classification": "PROPOSED",
+            "measurement_identifier": "m-inflow",
+            "measurement_resolution": "1/100",
+            "observation_window": {
+              "coverage_fraction": "1",
+              "end": "1",
+              "gaps": [],
+              "physical_units": "time_unit",
+              "start": "0"
+            },
+            "physical_units": "quantity_unit/time_unit",
+            "sampling_interval": "1",
+            "source_reference": "SRC-BALANCE",
+            "uncertainty": {
+              "coverage": "DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY",
+              "includes_quantization": true,
+              "interval": [
+                "1099/10",
+                "1101/10"
+              ],
+              "representation": "ABSOLUTE_INCLUSIVE_INTERVAL"
+            },
+            "value": "110"
+          },
+          {
+            "calibration_record": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "data_origin": "SYNTHETIC",
+            "detection_sensitivity": "0",
+            "evidence_classification": "PROPOSED",
+            "measurement_identifier": "m-outflow",
+            "measurement_resolution": "0",
+            "observation_window": {
+              "coverage_fraction": "1",
+              "end": "1",
+              "gaps": [],
+              "physical_units": "time_unit",
+              "start": "0"
+            },
+            "physical_units": "quantity_unit/time_unit",
+            "sampling_interval": "1",
+            "source_reference": "SRC-REFERENCE-OUTFLOW",
+            "uncertainty": {
+              "coverage": "DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY",
+              "includes_quantization": true,
+              "interval": [
+                "100",
+                "100"
+              ],
+              "representation": "ABSOLUTE_INCLUSIVE_INTERVAL"
+            },
+            "value": "100"
+          },
+          {
+            "calibration_record": {
+              "bias_correction_applied": false,
+              "status": "EXACT_SYNTHETIC_REFERENCE",
+              "systematic_bias_bounds": null
+            },
+            "data_origin": "SYNTHETIC",
+            "detection_sensitivity": "0",
+            "evidence_classification": "PROPOSED",
+            "measurement_identifier": "m-accumulation",
+            "measurement_resolution": "0",
+            "observation_window": {
+              "coverage_fraction": "1",
+              "end": "1",
+              "gaps": [],
+              "physical_units": "time_unit",
+              "start": "0"
+            },
+            "physical_units": "quantity_unit/time_unit",
+            "sampling_interval": "1",
+            "source_reference": "SRC-REFERENCE-STORAGE",
+            "uncertainty": {
+              "coverage": "DECLARED_SYNTHETIC_BOUNDED_ERROR_ONLY",
+              "includes_quantization": true,
+              "interval": [
+                "0",
+                "0"
+              ],
+              "representation": "ABSOLUTE_INCLUSIVE_INTERVAL"
+            },
+            "value": "0"
+          }
+        ],
+        "model": {
+          "model_class": "LINEAR_ADDITIVE",
+          "nullspace_applicability": "DECLARED_LINEAR_MODEL_ONLY",
+          "observable_variables": [
+            "residual"
+          ],
+          "offset": "0",
+          "parameter_domains": {
+            "A": {
+              "lower": "-1000",
+              "upper": "1000"
+            },
+            "B": {
+              "lower": "-1000",
+              "upper": "1000"
+            },
+            "L": {
+              "lower": "0",
+              "upper": "1000"
+            }
+          },
+          "parameter_identifiers": [
+            "L",
+            "B",
+            "A"
+          ],
+          "parameter_physical_units": {
+            "A": "quantity_unit/time_unit",
+            "B": "quantity_unit/time_unit",
+            "L": "quantity_unit/time_unit"
+          },
+          "residual_coefficients": {
+            "A": "1",
+            "B": "1",
+            "L": "1"
+          },
+          "scope": "Identifiability of L, B, A only, conditional on the declared observation equations.",
+          "unrepresented_terms": [
+            {
+              "coverage": "UNOBSERVED",
+              "description": "Other unrepresented contributions, including omitted exchanges or interactions.",
+              "term_identifier": "U",
+              "value": null
+            }
+          ]
+        },
+        "observations": [
+          {
+            "admissible_for_analysis": true,
+            "coefficients": {
+              "A": "1",
+              "B": "1",
+              "L": "1"
+            },
+            "coverage": "DECLARED_FULL",
+            "lineage_roots": [
+              "SRC-BALANCE"
+            ],
+            "measured_from": {
+              "kind": "BALANCE"
+            },
+            "observable_identifier": "residual",
+            "observation_identifier": "OBS-R001",
+            "observation_window": {
+              "coverage_fraction": "1",
+              "end": "1",
+              "gaps": [],
+              "physical_units": "time_unit",
+              "start": "0"
+            },
+            "offset": "0",
+            "physical_units": "quantity_unit/time_unit",
+            "transformation_parents": []
+          }
+        ],
+        "provenance": {
+          "data_origin": "SYNTHETIC",
+          "dependency_edges": [
+            {
+              "from": "OBS-R001",
+              "relationship": "DERIVED_FROM",
+              "to": "SRC-BALANCE"
+            }
+          ],
+          "evidence_classification": "PROPOSED",
+          "origin": "INVENTED_LOCAL_FIXTURE",
+          "source_motivation_ledger": [],
+          "source_nodes": [
+            {
+              "evidence_classification": "PROPOSED",
+              "kind": "INVENTED_SENSOR_LINEAGE",
+              "source_identifier": "SRC-BALANCE"
+            },
+            {
+              "evidence_classification": "PROPOSED",
+              "kind": "EXACT_SYNTHETIC_REFERENCE",
+              "source_identifier": "SRC-REFERENCE-OUTFLOW"
+            },
+            {
+              "evidence_classification": "PROPOSED",
+              "kind": "EXACT_SYNTHETIC_REFERENCE",
+              "source_identifier": "SRC-REFERENCE-STORAGE"
+            }
+          ],
+          "synthetic_construction_record": {
+            "admissible_measurement_evidence": false,
+            "purpose": "Fixture construction only; must not feed analyzer compatibility or attribution.",
+            "truth": null
+          }
+        },
+        "quantity": {
+          "dimensions": {
+            "quantity": 1,
+            "time": -1
+          },
+          "name": "quantity_flow_rate",
+          "physical_units": "quantity_unit/time_unit",
+          "unit_scale_to_reference": "1"
+        },
+        "uncertainty_model": {
+          "conditional_on": [
+            "Declared sensor bounded-error intervals; unestablished global systematic contributions are not included.",
+            "No statistical confidence level is implied."
+          ],
+          "covariance": {
+            "blocks": [],
+            "status": "NOT_ESTABLISHED_NOT_REQUIRED_FOR_INTERVAL_BOUNDS"
+          },
+          "propagation": "SIGNED_INTERVAL_ARITHMETIC",
+          "repeated_observation_noise_model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+          "representation": "CONDITIONAL_INTERVAL",
+          "systematic_coverage_complete": false,
+          "unbounded_systematic_terms": [
+            "B",
+            "A",
+            "U"
+          ]
+        }
+      },
+      "noise_reduction": {
+        "factor": "1",
+        "model": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+        "status": "NO_STATISTICAL_NOISE_REDUCTION_ASSUMPTION",
+        "uncertainty_half_width_retained": "1/10"
+      },
+      "nominal_equations_consistent": true,
+      "observations": {
+        "OBS-R001": {
+          "coefficients": {
+            "A": "1",
+            "B": "1",
+            "L": "1"
+          },
+          "interval": [
+            "99/10",
+            "101/10"
+          ],
+          "measurement_identifier": null,
+          "measurement_resolution": "1/100",
+          "offset": "0",
+          "value": "10"
+        }
+      },
+      "practical_pair_diagnostics": [
+        {
+          "adequate_resolution": false,
+          "candidate_pair": [
+            "M1",
+            "M2"
+          ],
+          "inclusive_interval_exclusion": false,
+          "interval": [
+            "99/10",
+            "101/10"
+          ],
+          "measurement_resolution": "1/100",
+          "observation_identifier": "OBS-R001",
+          "predicted_difference": "0"
+        },
+        {
+          "adequate_resolution": false,
+          "candidate_pair": [
+            "M1",
+            "M3"
+          ],
+          "inclusive_interval_exclusion": false,
+          "interval": [
+            "99/10",
+            "101/10"
+          ],
+          "measurement_resolution": "1/100",
+          "observation_identifier": "OBS-R001",
+          "predicted_difference": "0"
+        },
+        {
+          "adequate_resolution": false,
+          "candidate_pair": [
+            "M2",
+            "M3"
+          ],
+          "inclusive_interval_exclusion": false,
+          "interval": [
+            "99/10",
+            "101/10"
+          ],
+          "measurement_resolution": "1/100",
+          "observation_identifier": "OBS-R001",
+          "predicted_difference": "0"
+        }
+      ],
+      "provenance": {
+        "dependency_edges": [
+          {
+            "from": "OBS-R001",
+            "relationship": "DERIVED_FROM",
+            "to": "SRC-BALANCE"
+          }
+        ],
+        "excluded_exact_reference_roots": [
+          "SRC-REFERENCE-OUTFLOW",
+          "SRC-REFERENCE-STORAGE"
+        ],
+        "mutual_independence_diagnostics": [],
+        "observation_lineage_roots": {
+          "OBS-R001": [
+            "SRC-BALANCE"
+          ]
+        },
+        "origin_count_scope": "Equation-observation origins only; exact reference components are not added origins.",
+        "source_nodes": [
+          {
+            "evidence_classification": "PROPOSED",
+            "kind": "INVENTED_SENSOR_LINEAGE",
+            "source_identifier": "SRC-BALANCE"
+          },
+          {
+            "evidence_classification": "PROPOSED",
+            "kind": "EXACT_SYNTHETIC_REFERENCE",
+            "source_identifier": "SRC-REFERENCE-OUTFLOW"
+          },
+          {
+            "evidence_classification": "PROPOSED",
+            "kind": "EXACT_SYNTHETIC_REFERENCE",
+            "source_identifier": "SRC-REFERENCE-STORAGE"
+          }
+        ],
+        "unestablished_independence_pairs": [],
+        "unknown_dependency_edges": []
+      },
+      "residual_exact": "10",
+      "residual_interval": [
+        "99/10",
+        "101/10"
+      ],
+      "resolution_diagnostics": {
+        "m-accumulation": "0",
+        "m-inflow": "1/100",
+        "m-outflow": "0"
+      },
+      "solution_intervals": null,
+      "unexecuted_assertions": [],
+      "unexecuted_interventions": [],
+      "unexecuted_observations": [],
+      "unexecuted_requests": [
+        {
+          "branch_differences": [
+            {
+              "candidate_pair": [
+                "M1",
+                "M2"
+              ],
+              "predicted_difference": "10",
+              "proposed_sensitivity_adequate": true
+            },
+            {
+              "candidate_pair": [
+                "M1",
+                "M3"
+              ],
+              "predicted_difference": "6",
+              "proposed_sensitivity_adequate": true
+            },
+            {
+              "candidate_pair": [
+                "M2",
+                "M3"
+              ],
+              "predicted_difference": "4",
+              "proposed_sensitivity_adequate": true
+            }
+          ],
+          "coefficients": {
+            "A": "0",
+            "B": "0",
+            "L": "1"
+          },
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "parameter_identifier": "L",
+          "predicted_branch_values": {
+            "M1": "10",
+            "M2": "0",
+            "M3": "4"
+          },
+          "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+          "required_mutual_independence_from": [
+            "SRC-BALANCE"
+          ],
+          "required_resolution": "1/100",
+          "required_uncertainty_half_width": "1/100"
+        },
+        {
+          "branch_differences": [
+            {
+              "candidate_pair": [
+                "M1",
+                "M2"
+              ],
+              "predicted_difference": "10",
+              "proposed_sensitivity_adequate": true
+            },
+            {
+              "candidate_pair": [
+                "M2",
+                "M3"
+              ],
+              "predicted_difference": "10",
+              "proposed_sensitivity_adequate": true
+            }
+          ],
+          "coefficients": {
+            "A": "0",
+            "B": "1",
+            "L": "0"
+          },
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "parameter_identifier": "B",
+          "predicted_branch_values": {
+            "M1": "0",
+            "M2": "10",
+            "M3": "0"
+          },
+          "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+          "required_mutual_independence_from": [
+            "SRC-BALANCE"
+          ],
+          "required_resolution": "1/100",
+          "required_uncertainty_half_width": "1/100"
+        },
+        {
+          "branch_differences": [
+            {
+              "candidate_pair": [
+                "M1",
+                "M3"
+              ],
+              "predicted_difference": "6",
+              "proposed_sensitivity_adequate": true
+            },
+            {
+              "candidate_pair": [
+                "M2",
+                "M3"
+              ],
+              "predicted_difference": "6",
+              "proposed_sensitivity_adequate": true
+            }
+          ],
+          "coefficients": {
+            "A": "1",
+            "B": "0",
+            "L": "0"
+          },
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "parameter_identifier": "A",
+          "predicted_branch_values": {
+            "M1": "0",
+            "M2": "0",
+            "M3": "6"
+          },
+          "required_independence": "NO_SHARED_UPSTREAM_SENSOR_WITH_CURRENT_BALANCE",
+          "required_mutual_independence_from": [
+            "SRC-BALANCE"
+          ],
+          "required_resolution": "1/100",
+          "required_uncertainty_half_width": "1/100"
+        },
+        {
+          "control_volume_identifier": "CV-SYNTHETIC",
+          "evidence_classification": "PROPOSED",
+          "execution_status": "NOT_EXECUTED",
+          "observation_window": {
+            "coverage_fraction": "1",
+            "end": "1",
+            "gaps": [],
+            "physical_units": "time_unit",
+            "start": "0"
+          },
+          "request_kind": "UNREPRESENTED_BOUNDARY_AUDIT",
+          "required_independence": "Audit shared sensors, calibration, upstream data, and exchanges before interpreting attribution.",
+          "required_resolution": null,
+          "required_uncertainty_half_width": null,
+          "unresolved_terms": [
+            "U"
+          ]
+        }
+      ],
+      "unexecuted_sham_interventions": []
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: PASS checks=19 failed=0\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG001-C01": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C02": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C03": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C04": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C05": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C06": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C07": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C08": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ],
+    "MG001-C09": [
+      "A",
+      "B",
+      "U",
+      "Unrepresented exchanges U and unbounded systematic errors are not directly monitored."
+    ]
+  }
+}
