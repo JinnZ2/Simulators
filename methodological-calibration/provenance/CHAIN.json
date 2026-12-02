@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "evidence_classification": "OBSERVED",
+  "artifacts": [
+    {
+      "identifier": "SIM-AUD-02",
+      "repository": "JinnZ2/Simulators",
+      "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+      "original_path": "audit/outside-review/SIM-AUD-02_gpt_2026-12-02/SIM-AUD-02.txt",
+      "url": "https://github.com/JinnZ2/Simulators/blob/7f8ce9a06010616c630f11164b8ced1e80dbc691/audit/outside-review/SIM-AUD-02_gpt_2026-12-02/SIM-AUD-02.txt",
+      "local_path": "provenance/SIM-AUD-02.txt",
+      "sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+      "parent_evidence_references": [],
+      "acquisition_method": "GitHub API contents or git show at pinned revision; K1 bytes retrieved at dispatch 12e28aa and compared to its reported historical digest.",
+      "source_license": "CC0",
+      "publication_licences": "VOID",
+      "date_as_supplied": "2026-12-02",
+      "modification_history": "BYTE_PRESERVED; no upstream artifact edits",
+      "current_validity_status": "NOT_ASSESSED",
+      "content_integrity_status": "SHA256_VERIFIED"
+    },
+    {
+      "identifier": "K1",
+      "repository": "JinnZ2/JinnZ2",
+      "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+      "original_path": "audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt",
+      "url": "https://github.com/JinnZ2/JinnZ2/blob/5e232e5b108e7fe8b586e1715d182694f1385ccc/audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt",
+      "local_path": "provenance/K1_RETURN_Kimi-K3.txt",
+      "sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+      "parent_evidence_references": [
+        "SIM-AUD-02"
+      ],
+      "acquisition_method": "GitHub API contents or git show at pinned revision; K1 bytes retrieved at dispatch 12e28aa and compared to its reported historical digest.",
+      "source_license": "VOID",
+      "publication_licences": "VOID",
+      "date_as_supplied": "2026-12-03",
+      "modification_history": "BYTE_PRESERVED; no upstream artifact edits",
+      "current_validity_status": "NOT_ASSESSED",
+      "content_integrity_status": "SHA256_VERIFIED"
+    },
+    {
+      "identifier": "WO-G2",
+      "repository": "JinnZ2/JinnZ2",
+      "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+      "original_path": "audit/work-orders/2026-12-02/WO-G2_DESIGN_GPT-6.2.txt",
+      "url": "https://github.com/JinnZ2/JinnZ2/blob/12e28aab15a0bd37f105e90553fc3e500182b946/audit/work-orders/2026-12-02/WO-G2_DESIGN_GPT-6.2.txt",
+      "local_path": "provenance/WO-G2_DESIGN_GPT-6.2.txt",
+      "sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+      "parent_evidence_references": [
+        "SIM-AUD-02",
+        "K1"
+      ],
+      "acquisition_method": "GitHub API contents or git show at pinned revision; K1 bytes retrieved at dispatch 12e28aa and compared to its reported historical digest.",
+      "source_license": "CC0",
+      "publication_licences": "VOID",
+      "date_as_supplied": "2026-12-02",
+      "modification_history": "BYTE_PRESERVED; no upstream artifact edits",
+      "current_validity_status": "NOT_ASSESSED",
+      "content_integrity_status": "SHA256_VERIFIED"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/EXPECTED_RESULTS.json",
+      "local_path": "EXPECTED_RESULTS.json",
+      "sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/FIXTURE_MANIFEST.json",
+      "local_path": "FIXTURE_MANIFEST.json",
+      "sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:fixtures/cross.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/fixtures/cross.json",
+      "local_path": "fixtures/cross.json",
+      "sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/fixtures/metamorphic.json",
+      "local_path": "fixtures/metamorphic.json",
+      "sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/fixtures/mg001.json",
+      "local_path": "fixtures/mg001.json",
+      "sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/fixtures/mg002.json",
+      "local_path": "fixtures/mg002.json",
+      "sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    },
+    {
+      "identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+      "repository": "JinnZ2/Simulators",
+      "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+      "original_path": "methodological-calibration/fixtures/mg003.json",
+      "local_path": "fixtures/mg003.json",
+      "sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+      "parent_evidence_references": [
+        "WO-G2",
+        "K1"
+      ],
+      "acquisition_method": "Fixture-only git commit preceding implementation",
+      "date_as_supplied": "2026-12-02T20:57:07Z",
+      "modification_history": "FROZEN_ORIGINAL; no amendments",
+      "current_validity_status": "NOT_ASSESSED",
+      "source_license": "CC0",
+      "publication_licences": "VOID"
+    }
+  ],
+  "fixture_freeze_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "modification_policy": "Verbatim upstream artifacts and original frozen expectations are never overwritten; versioned amendments only.",
+  "independent_blind_review": "NOT_EXECUTED",
+  "original_publications": "NOT_ACQUIRED"
+}
