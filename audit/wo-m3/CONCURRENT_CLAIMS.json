@@ -1,0 +1,42 @@
+[
+  {
+    "repository": "JinnZ2/JinnZ2",
+    "url": "https://github.com/JinnZ2/JinnZ2/pull/67",
+    "head": "265ee51374c87d7e69ddd64584a1709b2f9eb3b0",
+    "branch": "manus/preflight/wo-m3-dxx8td3s",
+    "tool_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+    "disposition": "UNRECONCILED_DUPLICATE_CLAIM_OWNER_DECISION",
+    "correctness_review": "NOT_PERFORMED",
+    "other_branch_modified": false
+  },
+  {
+    "repository": "JinnZ2/Simulators",
+    "url": "https://github.com/JinnZ2/Simulators/pull/359",
+    "head": "5382c1f3ccd3b52776e5faeabd1018b691e8d053",
+    "branch": "manus/preflight/wo-m3-dxx8td3s",
+    "tool_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+    "disposition": "UNRECONCILED_DUPLICATE_CLAIM_OWNER_DECISION",
+    "correctness_review": "NOT_PERFORMED",
+    "other_branch_modified": false
+  },
+  {
+    "repository": "JinnZ2/AI-Consciousness-Sensors",
+    "url": "https://github.com/JinnZ2/AI-Consciousness-Sensors/pull/97",
+    "head": "e5e91e9e9592bada10de9002e10644dc7b654821",
+    "branch": "manus/preflight/wo-m3-dxx8td3s",
+    "tool_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+    "disposition": "UNRECONCILED_DUPLICATE_CLAIM_OWNER_DECISION",
+    "correctness_review": "NOT_PERFORMED",
+    "other_branch_modified": false
+  },
+  {
+    "repository": "JinnZ2/method-layer",
+    "url": "https://github.com/JinnZ2/method-layer/pull/66",
+    "head": "21a281355cdf23f29dae61e7966b5d5bc401433e",
+    "branch": "manus/preflight/wo-m3-dxx8td3s",
+    "tool_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+    "disposition": "UNRECONCILED_DUPLICATE_CLAIM_OWNER_DECISION",
+    "correctness_review": "NOT_PERFORMED",
+    "other_branch_modified": false
+  }
+]

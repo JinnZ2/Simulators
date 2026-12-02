@@ -1,0 +1,12 @@
+PASS
+ - G4 assignment-evidence: configuration=NOT_CONFIGURED, disposition=VOID, assessment=NOT_CONFIGURED; NOT_CONFIGURED merge policy=VOID
+ - G3 open PR #359 (manus/preflight/wo-m3-dxx8td3s, draft) touches: tools/agent_preflight.py -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 open PR #260 (claude/meander-ledger-on-f633fb9, draft) touches: README.md -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 open PR #248 (claude/reversible-loop-triage-rubric-2vu4tt) touches: README.md -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 branch origin/archive/aos-constraint-chain-corpus also touches: README.md (name it in the PR or reconcile)
+ - G3 branch origin/claude/aos-constraint-chain-corpus also touches: README.md (name it in the PR or reconcile)
+ - G3 branch origin/claude/reversible-loop-triage-rubric-2vu4tt also touches: README.md (name it in the PR or reconcile)
+ - G3 branch origin/manus/preflight/wo-m3-dxx8td3s also touches: tools/agent_preflight.py (name it in the PR or reconcile)
+ - G4 legacy-count channel=NOT_CONFIGURED; independent of declaration-based assignment evidence
+ - gates: G1=PASS, G3=PASS, G4=NOT_CONFIGURED(merge-policy VOID), G5=PASS
+ - G2 CI, G6 repo rules, G7 destructive ops, G8 user decisions: checked by the agent, not here

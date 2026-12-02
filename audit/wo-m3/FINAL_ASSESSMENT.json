@@ -587,6 +587,19 @@
     "G9_owner_approval": "PENDING",
     "GPT_blind_review": "NOT_PERFORMED",
     "real_section_15_policies": "VOID",
-    "merge": "NOT_AUTHORIZED_DRAFT_ONLY"
+    "merge": "HOLD_DRAFT_ONLY",
+    "duplicate_implementation_reconciliation": "OPEN_OWNER_DECISION"
+  },
+  "validated_source_commit": "3394fdb09c8f3af70d8560abb106704528498f16",
+  "tested_navigation_head": "32f1106f93400be4cae01cf1998b362b8a6de3ab",
+  "concurrent_claim": {
+    "repository": "JinnZ2/Simulators",
+    "url": "https://github.com/JinnZ2/Simulators/pull/359",
+    "head": "5382c1f3ccd3b52776e5faeabd1018b691e8d053",
+    "branch": "manus/preflight/wo-m3-dxx8td3s",
+    "tool_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+    "disposition": "UNRECONCILED_DUPLICATE_CLAIM_OWNER_DECISION",
+    "correctness_review": "NOT_PERFORMED",
+    "other_branch_modified": false
   }
 }

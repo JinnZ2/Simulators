@@ -2,6 +2,8 @@
 
 Manus implemented the WO-G1 assignment-location, semantic-ownership and authorization-record mechanism in `tools/agent_preflight.py`. The four copies in JinnZ2, Simulators, AI-Consciousness-Sensors and method-layer are byte-identical, SHA-256 `00328438ac4794278e63e26030103c265133b87e47a81e0d5afee0e465773800`. This is an opt-in evidence mechanism, not adoption of real repository assignment policies. All four pull requests remain drafts. No merge, permission approval or GPT blind review has occurred.
 
+Live local preflights and the observed GitHub checks are green, with real G4 explicitly NOT_CONFIGURED. A second Manus task has also published overlapping WO-M3 drafts: [JinnZ2 #67](https://github.com/JinnZ2/JinnZ2/pull/67), [Simulators #359](https://github.com/JinnZ2/Simulators/pull/359), [Sensors #97](https://github.com/JinnZ2/AI-Consciousness-Sensors/pull/97) and [method-layer #66](https://github.com/JinnZ2/method-layer/pull/66). Its measured tool hash differs from this implementation. Both histories are preserved, and duplicate-claim reconciliation remains OPEN for the owner. No correctness comparison or independent GPT review of that task is claimed. See the [submission checkpoint](FINAL_PREFLIGHT.md). **Merge disposition remains HOLD despite green automated checks.**
+
 ## Frozen inputs and published chronology
 
 The dispatch is JinnZ2/JinnZ2 commit `38afe1a42731493308984df74dd59c1a5b7110a8`, `audit/work-orders/2026-12-02/README.md`, section WO-M3. The verbatim GPT-6.2 design has SHA-256 `a5467b88c4f690cde08a2d8f1da4cd60f7d6483754957f1676a2c00cc7b398d6`. The expectation JSON has SHA-256 `765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d` in every target.
