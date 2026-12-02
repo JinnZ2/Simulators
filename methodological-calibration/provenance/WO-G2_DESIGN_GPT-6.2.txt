@@ -1,0 +1,2297 @@
+WO-G2 — Independent Methodological Calibration Instruments
+
+SIM-MG-001 · SIM-MG-002 · SIM-MG-003
+
+Model: GPT-6.2
+Agent: GPT
+Date: 2026-12-02
+Status: PROPOSED — DESIGN ONLY
+Implementation recipient: Manus
+Predecessor: SIM-AUD-02
+Literature input: K1_RETURN_Kimi-K3
+License: CC0
+Merge disposition: HOLD MERGE
+
+⸻
+
+1. Acquisition and provenance
+
+OBSERVED: Both requested source artifacts were acquired through the GitHub connector.
+
+Repository: JinnZ2/JinnZ2
+
+Branch supplied: claude/work-orders/2026-12-02-dispatch
+
+Revision requested and used: 5e232e5
+
+Directory: audit/work-orders/2026-12-02/
+
+Artifacts:
+
+* K1_RETURN_Kimi-K3.txt
+* README.md, section WO-G2
+
+OBSERVED: The acquired K1 return was independently hashed.
+
+Bytes: 12,917
+
+SHA-256:
+
+dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd
+
+Hash correspondence: EXACT MATCH.
+
+Git blob:
+
+d16f9a29e25d5f3ee4471e06df93e965fe0fd9b9
+
+README Git blob:
+
+4cc9c031488fbd2afa1e8a5930b917a327e329bb
+
+OBSERVED: The original instrument proposals were recovered from:
+
+Repository: JinnZ2/Simulators
+
+Revision:
+
+7f8ce9a06010616c630f11164b8ced1e80dbc691
+
+Path:
+
+audit/outside-review/SIM-AUD-02_gpt_2026-12-02/SIM-AUD-02.txt
+
+OBSERVED: Kimi reports a run date of 2026-12-03. The dispatch records the owner’s contemporaneous clock as 2026-12-02, 14:22 CST.
+
+Both timestamps are retained. No cause for the discrepancy is assigned.
+
+OBSERVED: K1 contains 17 literature entries with differing acquisition and reading conditions.
+
+OBSERVED: The literature assessment below is based on Kimi’s returned record. The original publications were not independently reread by GPT during WO-G2.
+
+DERIVED: Verification of the K1 artifact’s integrity establishes correspondence with the supplied artifact, not the correctness of every literature claim within it.
+
+⸻
+
+2. Common instrument architecture
+
+2.1 Governing separation
+
+PROPOSED: The instruments remain independently executable and independently interpretable.
+
+SIM-MG-001 investigates residual identifiability.
+
+SIM-MG-002 investigates persistence, perturbation exposure and observational independence.
+
+SIM-MG-003 investigates correspondence between geometry, generating dynamics, constraints and operations.
+
+No composite score.
+
+No weighted aggregation.
+
+No ranking between instruments.
+
+No automatic promotion from one instrument’s successful result to another instrument’s validity.
+
+DERIVED: These instruments address different information losses:
+
+* MG-001: loss of mechanistic information through aggregation into a residual.
+* MG-002: loss of exposure and provenance information through aggregation into duration or observation count.
+* MG-003: loss of dynamical information through aggregation into an observed geometry or endpoint.
+
+Their mathematical structures may be related without their measurement channels being interchangeable.
+
+2.2 Common result structure
+
+PROPOSED: Each output channel shall carry its own:
+
+* channel_identifier
+* measured_value
+* physical_units
+* uncertainty
+* measurement_resolution
+* applicable_scope
+* observation_boundary
+* assumptions
+* evidence_references
+* validity_status
+* outcome_status
+* unresolved_variables
+* expiry_condition
+
+A measurement may be available while its interpretation remains unresolved.
+
+A valid result may report non-identifiability.
+
+An unsuccessful discrimination experiment is not necessarily an invalid experiment.
+
+2.3 Status semantics
+
+PROPOSED: Evidence classifications:
+
+OBSERVED — directly acquired measurement or execution evidence, with source provenance.
+
+DERIVED — result calculated from declared inputs and assumptions.
+
+PROPOSED — unexecuted design, candidate mechanism, fixture or analytical extension.
+
+VOID — required information unavailable or insufficiently established.
+
+PROPOSED: Execution statuses:
+
+* NOT_EXECUTED
+* EXECUTED
+* PARTIALLY_EXECUTED
+* BLOCKED
+
+PROPOSED: Validity statuses:
+
+* VALID_WITHIN_SCOPE
+* INVALID
+* PARTIAL
+* NOT_ASSESSED
+
+PROPOSED: Use ABSENT_AT_SENSITIVITY only when the applicable detection sensitivity, observation window and coverage are explicitly established.
+
+Otherwise retain VOID.
+
+2.4 Literature evidence boundaries
+
+PROPOSED: Preserve four distinct source fields:
+
+1. Kimi’s reported evidence classification.
+2. Kimi’s reported reading status.
+3. GPT’s acquisition status.
+4. Permitted use within the instrument.
+
+Do not replace Kimi’s source classification with GPT’s fixture classification.
+
+A source marked OBSERVED by Kimi may nevertheless support only a PROPOSED fixture when the underlying measurements were not acquired.
+
+Synthetic fixture truth is not empirical truth.
+
+A known-answer fixture establishes whether the implementation recovers a deliberately constructed condition.
+
+It does not establish whether that condition is prevalent in nature.
+
+2.5 Implementation boundaries
+
+PROPOSED:
+
+* Python standard library.
+* Local execution.
+* No runtime network calls.
+* Synthetic or explicitly acquired and licensed data.
+* No external experimental deployment.
+* Frozen fixture expectations before implementation.
+* Independent reproduction.
+* No modification of unrelated frozen baselines.
+* Preserve source-specific licensing separately from the CC0 specification.
+
+⸻
+
+3. SIM-MG-001 — Residual identifiability
+
+3.1 Measurement target
+
+PROPOSED: Determine what an observed residual constrains without allowing the residual alone to name its generating mechanism.
+
+3.2 Mathematical contract
+
+DERIVED: For a specified control volume, measured balance and sign convention:
+
+R = measured inflow − measured outflow − measured accumulation.
+
+Where measurements or model terms are incomplete:
+
+R = L + B + A + U
+
+Under the fixture’s declared sign convention:
+
+* L = unmeasured material leakage.
+* B = aggregate measurement bias.
+* A = accumulation-estimation error.
+* U = other unrepresented contributions.
+
+The decomposition is not unique unless additional evidence constrains the terms.
+
+DERIVED: The residual is an observable or calculated discrepancy.
+
+Its decomposition is an inverse problem.
+
+For the synthetic linear case:
+
+R = L + B + A
+
+The residual observation corresponds to one equation in three unknowns.
+
+The observation matrix has rank one.
+
+The unconstrained null-space dimension is two.
+
+Distinct mechanism combinations therefore produce identical residuals.
+
+PROPOSED: Rank and null-space diagnostics may be used for declared linear models.
+
+They must not be generalized automatically to nonlinear, discontinuous or incompletely specified systems.
+
+3.3 Required inputs
+
+PROPOSED:
+
+Boundary inputs
+
+* Control-volume identifier.
+* Spatial boundary.
+* Temporal boundary.
+* Physical quantity being balanced.
+* Units.
+* Sign convention.
+* Storage or accumulation representation.
+* Boundary-flow inventory.
+* Known unmeasured exchanges.
+
+Measurement inputs
+
+* Observed inflows.
+* Observed outflows.
+* Accumulation measurements.
+* Sensor resolution.
+* Calibration records.
+* Sampling intervals.
+* Measurement uncertainties.
+* Shared sensor dependencies.
+* Error covariance, where established.
+
+Candidate-mechanism inputs
+
+* Candidate identifier.
+* Mechanism equations.
+* Parameter domains.
+* Physical feasibility constraints.
+* Expected observable consequences.
+* Candidate-specific assumptions.
+* Candidate provenance.
+
+Discrimination inputs
+
+* Independent measurements.
+* Perturbation descriptions.
+* Intervention timing.
+* Expected responses.
+* Placebo or sham interventions.
+* Observation sensitivity.
+* Unobserved conditions.
+
+PROPOSED: The candidate inventory must declare whether it is exhaustive, conditionally exhaustive or open-ended.
+
+The default for an unverified inventory is open-ended.
+
+3.4 Independent output channels
+
+PROPOSED:
+
+MG001-C01 — Residual magnitude
+
+* Signed residual.
+* Residual units.
+* Observation interval.
+* Calculation provenance.
+
+MG001-C02 — Balance uncertainty
+
+* Measurement uncertainty.
+* Propagated uncertainty.
+* Covariance assumptions.
+* Systematic-error inventory.
+* Residual interval or uncertainty representation.
+
+MG001-C03 — Closure assessment
+
+Possible outcomes:
+
+* CLOSURE_COMPATIBLE_AT_SENSITIVITY
+* NONCLOSURE_DETECTED
+* VOID
+
+A residual compatible with zero does not establish the absence of opposing unmeasured terms.
+
+MG001-C04 — Candidate compatibility
+
+Return one record per candidate:
+
+* COMPATIBLE
+* INCOMPATIBLE_WITH_DECLARED_MODEL
+* NOT_DISCRIMINATED
+* VOID
+
+Retain the evidence supporting every exclusion.
+
+Do not force a candidate selection.
+
+MG001-C05 — Structural identifiability
+
+* Model class.
+* Observable variables.
+* Parameter or mechanism dimension.
+* Rank or equivalent diagnostic.
+* Equivalence classes.
+* Null-space representation, where applicable.
+* Structural identifiability status.
+
+MG001-C06 — Practical discrimination
+
+* Measurement resolution.
+* Noise conditions.
+* Available observation count.
+* Intervention coverage.
+* Distinguishable candidate pairs.
+* Unresolved candidate pairs.
+
+MG001-C07 — Independent evidence contribution
+
+* Evidence origin.
+* Shared dependencies.
+* Additional constraints introduced.
+* Change in the compatible candidate set.
+
+MG001-C08 — Unrepresented mechanism coverage
+
+* Candidate inventory boundary.
+* Omitted mechanisms.
+* Unmeasured interactions.
+* Unresolved decomposition terms.
+
+A unique compatible candidate within a restricted inventory does not establish unique physical causation.
+
+MG001-C09 — Proposed discriminating observation
+
+Return candidate-specific measurements or interventions capable of distinguishing currently compatible branches.
+
+This channel is PROPOSED until the intervention is executed.
+
+3.5 Known-answer fixtures
+
+PROPOSED: Freeze all synthetic values and expected outcomes before implementation.
+
+MG001-F01 — Original residual-equivalence fixture
+
+Observed residual: 10 quantity units per time unit.
+
+Mechanism	Leakage	Bias	Accumulation error
+M1	10	0	0
+M2	0	10	0
+M3	4	0	6
+
+DERIVED: All produce residual 10.
+
+Expected:
+
+All three remain compatible with the residual observation alone.
+
+No unique mechanism attribution.
+
+MG001-F02 — Independent leakage measurement
+
+Extend F01 with an independently acquired synthetic leakage measurement of 4, with uncertainty sufficiently narrow to exclude 0 and 10.
+
+Expected:
+
+M3 remains compatible among the three declared candidates.
+
+M1 and M2 become incompatible with the added observation.
+
+Mechanisms outside the declared inventory remain unresolved.
+
+MG001-F03 — Sensor calibration
+
+Provide synthetic evidence of bias equal to 10 and zero leakage and accumulation error within declared sensitivity.
+
+Expected:
+
+M2 remains compatible within the fixture inventory.
+
+The result is conditional on the independence and coverage of the added measurements.
+
+MG001-F04 — Mixed mechanisms
+
+Construct:
+
+Leakage = 3.
+
+Bias = 2.
+
+Accumulation error = 5.
+
+Residual = 10.
+
+Expected:
+
+Retain the combined mechanism.
+
+Do not require one exclusive mechanism to explain the residual.
+
+MG001-F05 — Resolution boundary
+
+Construct candidates whose predicted supplemental measurements differ by less than the declared measurement uncertainty.
+
+Expected:
+
+NOT_DISCRIMINATED.
+
+Do not select the candidate with the smallest nominal error unless a separate, justified decision rule exists.
+
+MG001-F06 — Shared measurement dependency
+
+Construct two nominally separate measurements derived from one biased sensor.
+
+Expected:
+
+Two recorded observations.
+
+One shared measurement lineage.
+
+Do not treat the observations as independent confirmations.
+
+MG001-F07 — Global Carbon Budget analogue
+
+K1 source: Friedlingstein et al. 2023.
+
+OBSERVED: Kimi reports a real carbon-budget imbalance remaining unattributed within the budget representation, with discrepancies reaching approximately 1 Gt C per year on annual to semi-decadal scales.
+
+This is a report of Kimi’s acquired source summary, not independently acquired carbon-budget data.
+
+PROPOSED: Construct a synthetic carbon-budget-shaped fixture with:
+
+* Estimated emissions.
+* Atmospheric accumulation.
+* Estimated land uptake.
+* Estimated ocean uptake.
+* A nonzero balance residual.
+* Multiple compatible uncertainty and missing-process explanations.
+
+Expected:
+
+Preserve the imbalance as an unattributed residual.
+
+Do not assign it to one carbon-cycle mechanism without supplementary evidence.
+
+PROPOSED: A subsequent empirical reproduction may use a pinned Global Carbon Budget dataset with its uncertainty and provenance records.
+
+That empirical fixture is currently NOT_ACQUIRED.
+
+MG001-F08 — Cancellation null
+
+Construct:
+
+Leakage contribution = +5.
+
+Bias contribution = −5.
+
+Residual = 0.
+
+Expected:
+
+Closure compatible with zero.
+
+Mechanism absence not established.
+
+MG001-F09 — Unknown candidate
+
+Generate the residual using a mechanism absent from the candidate inventory.
+
+Expected:
+
+The instrument reports inventory limitations.
+
+It must not manufacture a physically unsupported candidate or declare the nearest supplied candidate proven.
+
+MG001-F10 — Orthogonal observations
+
+For the linear synthetic model, add independent observations of L and B to the residual equation.
+
+DERIVED: The resulting three independent equations can resolve L, B and A under the declared model.
+
+Expected:
+
+Structural discrimination within scope.
+
+Practical discrimination remains conditional on measurement uncertainty.
+
+MG001-F11 — Repeated equation
+
+Repeat the same residual equation 100 times without introducing a new independent observation direction.
+
+Expected:
+
+Observation count increases.
+
+Structural rank remains unchanged.
+
+Noise reduction, if applicable, is separately reported.
+
+3.6 Null and metamorphic checks
+
+PROPOSED:
+
+* Reordering candidate mechanisms must not alter compatibility.
+* Renaming mechanism labels must not alter the result.
+* Consistent unit conversion must preserve physical correspondence.
+* Repeating dependent measurements must not create additional structural rank.
+* Widening uncertainty cannot exclude a candidate previously compatible under otherwise identical interval assumptions.
+* Removing evidence cannot produce stronger established discrimination.
+* Zero residual must not imply zero unrepresented contributions.
+* Reversing the sign convention consistently must preserve physical interpretation.
+* Splitting one contribution into algebraically equivalent subterms must not produce an artificial increase in identifiability.
+* Structural and practical identifiability must remain separate.
+
+3.7 Acceptance boundary
+
+PROPOSED: MG-001 passes calibration when it correctly preserves unresolved mechanism branches, rejects incompatible branches under stated assumptions and detects when additional evidence changes the discrimination boundary.
+
+Passing does not establish that the candidate inventory describes every possible physical mechanism.
+
+⸻
+
+4. SIM-MG-002 — Persistence, perturbation exposure and independent observations
+
+4.1 Measurement target
+
+PROPOSED: Separate persistence duration from the disturbances encountered, their diversity, their dependence structure, recovery behavior and the independence of observations.
+
+Preserve historical and orally transmitted evidence within the same provenance-sensitive measurement framework.
+
+No transmission medium receives automatic evidentiary superiority.
+
+4.2 Governing distinctions
+
+DERIVED: Persistence duration is a temporal quantity.
+
+Perturbation exposure is an event or process history.
+
+Observation count is a count of recorded observations.
+
+Observation independence is a relational property of their generation and provenance.
+
+These quantities cannot substitute for one another.
+
+DERIVED: A thousand records derived from one original observation may preserve, transmit or modify information without establishing a thousand independently generated observations.
+
+DERIVED: Conversely, multiple observations from the same observer need not always be identical or fully dependent.
+
+Independence must be scoped to the claim, phenomenon and generation process.
+
+4.3 Required inputs
+
+PROPOSED:
+
+Persistence inputs
+
+* System identifier.
+* Operational persistence criterion.
+* Observation start.
+* Observation end.
+* Time units.
+* Known interruptions.
+* Left-truncation conditions.
+* Right-censoring conditions.
+* Observation gaps.
+* Failure or termination definition.
+
+Exposure inputs
+
+* Perturbation event identifier.
+* Onset time.
+* Duration.
+* Magnitude.
+* Physical units.
+* Spatial extent.
+* Perturbation type.
+* Source.
+* Shared generating process.
+* Event overlap.
+* Recovery observation window.
+
+Recovery inputs
+
+* Pre-perturbation state.
+* Perturbed state.
+* Post-perturbation trajectory.
+* Recovery criterion.
+* Recovery time.
+* Residual state change.
+* Failure-boundary evidence.
+* Unobserved recovery intervals.
+
+Observation provenance inputs
+
+* Observation identifier.
+* Claim or measured phenomenon.
+* Originating observation event.
+* Observer or measurement process.
+* Transmission parent.
+* Shared instrument.
+* Shared upstream data.
+* Transformation history.
+* Transmission time.
+* Recorded uncertainty.
+* Provenance completeness.
+
+4.4 Provenance representation
+
+PROPOSED: Represent observation relationships as a directed provenance graph.
+
+Nodes may represent:
+
+* Original observations.
+* Measurements.
+* Testimonies.
+* Documents.
+* Derived reports.
+* Copies.
+* Interpretations.
+* Composite observations.
+
+Edges shall distinguish:
+
+* DERIVED_FROM
+* COPIED_FROM
+* OBSERVED_INDEPENDENTLY
+* SHARES_INSTRUMENT
+* SHARES_UPSTREAM_DATA
+* TRANSMITTED_FROM
+* TRANSFORMED_FROM
+* DEPENDENCY_UNKNOWN
+
+PROPOSED: The graph shall permit multiple parents and unknown parents.
+
+Do not force arbitrary transmission networks into a tree.
+
+PROPOSED: Cyclic provenance declarations require investigation.
+
+Where time-resolved records support successive feedback or transmission, preserve those events separately rather than treating a cycle as proof of fabrication.
+
+4.5 Independent output channels
+
+PROPOSED:
+
+MG002-C01 — Persistence duration
+
+* Observed duration.
+* Observation gaps.
+* Censoring.
+* Persistence criterion.
+
+MG002-C02 — Perturbation count
+
+* Distinct observed events.
+* Event-definition rule.
+* Survived events.
+* Failed events.
+* Unobserved outcomes.
+
+A zero observed count is not proof of zero actual exposure.
+
+MG002-C03 — Perturbation magnitude
+
+Return magnitudes by type and physical units.
+
+Do not combine quantities of incompatible dimensions.
+
+MG002-C04 — Perturbation diversity
+
+* Declared event categories.
+* Category counts.
+* Observed category coverage.
+* Novel perturbation types.
+
+Diversity remains conditional on the declared classification.
+
+MG002-C05 — Perturbation dependence
+
+* Shared generating processes.
+* Temporal dependence.
+* Spatial dependence.
+* Correlation estimates where justified.
+* Unknown dependence.
+
+Do not treat 100 correlated disturbances as 100 independent exposures.
+
+MG002-C06 — Exposure frequency
+
+* Events per observed time.
+* Time at risk.
+* Exposure gaps.
+* Exposure-duration distribution.
+
+MG002-C07 — Recovery behavior
+
+* Recovery trajectory.
+* Recovery time.
+* Return criterion.
+* Persistent change.
+* Incomplete recovery.
+
+MG002-C08 — Failure-boundary proximity
+
+* Declared boundary.
+* Physical or operational margin.
+* Applicable units.
+* Boundary uncertainty.
+
+Where the boundary has not been established: VOID.
+
+Survival does not independently establish distance from failure.
+
+MG002-C09 — Observation count
+
+Number of recorded observation events or artifacts, explicitly distinguished.
+
+MG002-C10 — Independent origin count
+
+Number of established independently originating observations under the specified provenance assumptions.
+
+Retain:
+
+* Identified distinct origins.
+* Established dependent records.
+* Unresolved lineage.
+* Conditional lower and upper bounds, where defensible.
+
+If the independence assumptions cannot be established, the exact independent-origin count remains VOID.
+
+MG002-C11 — Shared dependency inventory
+
+Return the observation graph and common upstream dependencies.
+
+MG002-C12 — Statistical independence diagnostic
+
+Where an explicit statistical model exists:
+
+* Covariance structure.
+* Independent contrasts.
+* Effective sample-size definition.
+* Model assumptions.
+* Computed result.
+
+Do not equate effective sample size, contrast count, independent origin count and observation count.
+
+MG002-C13 — Transmission and transformation
+
+* Chain length.
+* Transmission depth.
+* Content retained.
+* Content changed.
+* Novel independently acquired information.
+* Unresolved transformations.
+
+Content change alone does not establish which version is correct.
+
+MG002-C14 — Unobserved conditions
+
+* Missing exposure history.
+* Missing provenance.
+* Unknown disturbance magnitudes.
+* Unobserved recovery.
+* Unestablished failure boundaries.
+
+4.6 Known-answer fixtures
+
+MG002-F01 — Equal persistence, different exposure
+
+PROPOSED: Preserve the original SIM-AUD-02 fixture.
+
+System	Duration	Perturbations	Survived
+P1	1,000	0	0
+P2	1,000	100 unspecified	100
+P3	1,000	100 correlated	100
+P4	1,000	100 diverse	100
+
+The synthetic fixture shall specify complete observation coverage for P1.
+
+For P2, perturbation magnitude and dependence remain VOID.
+
+For P3, explicitly construct a shared disturbance generator.
+
+For P4, explicitly construct multiple disturbance categories.
+
+DERIVED: Equal duration does not establish equal perturbation exposure.
+
+PROPOSED: Expected:
+
+Identical persistence output.
+
+Different exposure output.
+
+No inferred ordering of robustness from the supplied counts alone.
+
+MG002-F02 — Dependent observation multiplication
+
+Generate one originating observation followed by 99 derived records.
+
+Expected:
+
+Observation-artifact count = 100.
+
+Independent originating observation count = 1.
+
+The 99 derived records remain present in the provenance graph.
+
+MG002-F03 — Independent-origin positive control
+
+Generate 100 observations using explicitly independent synthetic observation processes.
+
+Expected:
+
+Observation count = 100.
+
+Independent-origin count = 100 under the declared fixture conditions.
+
+Do not transfer this independence assumption to external datasets.
+
+MG002-F04 — Unknown provenance
+
+Generate 100 records without supplying their origin relations.
+
+Expected:
+
+Observation count = 100.
+
+Exact independent-origin count = VOID.
+
+Do not substitute either 1 or 100.
+
+MG002-F05 — Felsenstein contrast fixture
+
+K1 source: Felsenstein 1985.
+
+Reading status: bibliographic record and pedagogical reconstructions.
+
+PROPOSED: Construct a fully specified four-tip rooted bifurcating tree with positive branch lengths and an explicitly assumed Brownian character-change model.
+
+Under the standard independent-contrast construction, a fully resolved tree with four tips produces three contrasts.
+
+Expected:
+
+Tip count = 4.
+
+Contrast count = 3.
+
+Root-origin count and independent witness count are separate channels.
+
+DERIVED: The n−1 rule concerns contrasts under a specified phylogenetic model.
+
+It does not establish that arbitrary systems with n observations contain n−1 independent sources.
+
+PROPOSED: Include a companion fixture with missing branch lengths or an incompatible model.
+
+Expected:
+
+Contrast validity becomes VOID or INVALID.
+
+Do not apply the formula merely because a tree-shaped object exists.
+
+MG002-F06 — Maas derived-witness fixture
+
+K1 source: Maas 1958.
+
+Reading status: excerpts, not full.
+
+PROPOSED: Construct:
+
+* Witness A: originating source.
+* Witness B: exclusive copy of A.
+* Witness C: exclusive copy of B.
+* Witness D: independent source.
+
+Expected:
+
+Recorded witnesses = 4.
+
+Established independent origins = 2 under the fixture assumptions.
+
+B and C contribute no additional independent origin for the inherited claim.
+
+B and C remain preserved as evidence of transmission and transformation.
+
+The exclusion applies to independent-origin counting, not to archival retention or general evidentiary admissibility.
+
+MG002-F07 — Contaminated transmission graph
+
+Construct a witness derived jointly from two independently originating records, plus a newly acquired observation.
+
+Expected:
+
+Multiple parent relations retained.
+
+Inherited material does not create a new origin.
+
+The newly acquired observation is represented separately.
+
+Do not classify the entire witness as either wholly independent or wholly dependent.
+
+MG002-F08 — Serial versus repeated reproduction
+
+K1 source: Roediger et al. 2014.
+
+Reading status: abstract only.
+
+PROPOSED: Construct two synthetic arms with identical observation schedules.
+
+Arm A: repeated reproduction by the same source.
+
+Arm B: serial reproduction through successive recipients.
+
+Freeze synthetic content-retention values before implementation.
+
+For example:
+
+Repeated: 10, 10, 10, 10.
+
+Serial: 10, 8, 6, 4.
+
+These values are synthetic, not extracted from Roediger.
+
+Expected:
+
+Different transmission and transformation histories.
+
+Separate persistence and content-retention outputs.
+
+No general conclusion that serial or oral transmission must degrade.
+
+MG002-F09 — Reversed reproduction control
+
+Construct a serial chain with error correction and externally verified additions.
+
+Construct a repeated-reproduction arm with progressively increasing distortion.
+
+Expected:
+
+Instrument measures the supplied behavior rather than reproducing a literature-derived expectation regardless of input.
+
+MG002-F10 — Exposure censoring
+
+Construct two equal-duration systems.
+
+System A: complete disturbance monitoring.
+
+System B: disturbance monitoring unavailable during half of the observed interval.
+
+Expected:
+
+Equal persistence duration.
+
+Different exposure coverage.
+
+Unobserved intervals remain unresolved.
+
+MG002-F11 — Survival and exposure model
+
+K1 source: Cox 1972.
+
+Reading status: substantial excerpts including discussion.
+
+PROPOSED: Construct systems with identical observed survival times but different recorded time-varying exposure conditions.
+
+Include right-censored observations.
+
+Expected:
+
+Duration, censoring and exposure remain independent fields.
+
+A proportional-hazards model is optional and requires its own declared assumptions.
+
+No hazard ratio shall be converted into a universal robustness score.
+
+MG002-F12 — Identical event count, different recovery
+
+Construct systems surviving ten perturbations each.
+
+System A returns to its declared operating region between every perturbation.
+
+System B accumulates state changes without complete recovery.
+
+Expected:
+
+Equal event and survival counts.
+
+Different recovery outputs.
+
+Failure-boundary proximity remains VOID if not independently supplied.
+
+MG002-F13 — Historical and oral transmission
+
+Construct equivalent provenance structures carried through:
+
+* Oral testimony.
+* Written documents.
+* Digital records.
+* Instrument logs.
+
+Expected:
+
+Equivalent structural provenance receives equivalent independence treatment.
+
+Medium alone does not alter independence classification.
+
+MG002-F14 — Repeated exposure, increasing load
+
+Construct equal event counts with different magnitudes and event overlap.
+
+Expected:
+
+Magnitude and temporal overlap remain separately visible.
+
+Do not infer equivalent exposure from event count alone.
+
+4.7 Null and metamorphic checks
+
+PROPOSED:
+
+* Duplicating an existing record increases artifact count but not established independent-origin count.
+* Reordering provenance nodes must not change the substantive graph result.
+* Renaming observers must not change independence classification.
+* Changing transmission medium alone must not change provenance classification.
+* Adding an independent observation must not increase an established dependent-copy count.
+* Removing provenance evidence must reduce coverage or widen defensible bounds.
+* Extending observation duration without adding exposure must not fabricate perturbation events.
+* Equivalent time-unit conversion must preserve physical duration and frequency.
+* Adding censored observations must not convert them into observed failures.
+* Changing the event segmentation rule must expose the resulting count sensitivity.
+* Correlation estimates must remain separate from perturbation diversity.
+* Identical retained content must not establish identical transmission history.
+
+4.8 Acceptance boundary
+
+PROPOSED: MG-002 passes calibration when persistence, exposure, recovery, source lineage and statistical dependence remain independently inspectable.
+
+No observation is discarded solely because it is historically transmitted, orally transmitted, derived or technologically mediated.
+
+Its contribution is assessed relative to the specific claim and provenance structure.
+
+⸻
+
+5. SIM-MG-003 — Cross-substrate correspondence
+
+5.1 Measurement target
+
+PROPOSED: Distinguish shared equilibrium geometry from shared trajectories, generating constraints and operational behavior.
+
+A common observed endpoint is a correspondence condition, not a complete description of the mechanisms producing it.
+
+5.2 Governing distinctions
+
+DERIVED: The following properties are not interchangeable:
+
+* Equilibrium location.
+* Equilibrium stability.
+* Steady-state flux.
+* Transient dynamics.
+* State-space dimension.
+* Basin of attraction.
+* Boundary conditions.
+* Constraint dependence.
+* Response to perturbation.
+* Operational behavior.
+
+An open system can maintain a stationary observed state while exchanging material or energy with its environment.
+
+Zero observed state derivative does not necessarily imply zero exchange.
+
+5.3 Original analytical fixture
+
+OBSERVED: SIM-AUD-02 proposed three systems.
+
+System A:
+
+dx/dt = −k₁x
+
+System B:
+
+dx/dt = −k₃x³
+
+System C:
+
+d²x/dt² + γ(dx/dt) + ω²x = 0
+
+DERIVED: For positive k₁, k₃, γ and ω, the declared idealized systems can converge toward x = 0 under their respective conditions.
+
+They do not share the same governing dynamics.
+
+For System A:
+
+x(t) = x₀ exp(−k₁t)
+
+For System B:
+
+x(t) = x₀ / sqrt(1 + 2k₃x₀²t)
+
+System C includes velocity as an additional state variable.
+
+For displacement dimension X and time dimension T:
+
+* k₁ has dimension T⁻¹.
+* k₃ has dimension X⁻²T⁻¹.
+* γ has dimension T⁻¹.
+* ω has dimension T⁻¹.
+
+DERIVED: Linear and cubic coefficients cannot be numerically substituted for one another without accounting for their dimensions and the mapping conditions.
+
+5.4 Required inputs
+
+PROPOSED:
+
+System representation
+
+* System identifier.
+* Substrate.
+* State variables.
+* State-space dimension.
+* State-variable units.
+* Governing equations or observed process description.
+* Parameter domains.
+* Initial conditions.
+* Boundary conditions.
+* Constraint inventory.
+* System openness and exchange channels.
+* Measurement projection.
+
+Geometry inputs
+
+* Observed geometric representation.
+* Coordinate system.
+* Spatial or state-space units.
+* Geometric mapping.
+* Mapping provenance.
+* Measurement tolerance.
+* Geometry acquisition interval.
+
+Dynamic inputs
+
+* Time-resolved state observations.
+* Sampling interval.
+* Governing dynamics.
+* Transient response.
+* Stability evidence.
+* Recovery behavior.
+* Unobserved state variables.
+
+Intervention inputs
+
+* Perturbation type.
+* Perturbation magnitude.
+* Pulse or sustained condition.
+* Constraint removal.
+* Constraint substitution.
+* Boundary variation.
+* Control condition.
+* Intervention timing.
+* Measurement coverage.
+
+Operational inputs
+
+* Declared operation.
+* Required input conditions.
+* Required output conditions.
+* Resource requirements.
+* Functional tolerance.
+* Applicable operational domain.
+
+5.5 Independent output channels
+
+PROPOSED: Preserve all five original SIM-AUD-02 correspondence channels.
+
+MG003-C01 — GEOMETRIC_CORRESPONDENCE
+
+* Geometry descriptors.
+* Mapping used.
+* Mapping domain.
+* Geometry difference.
+* Measurement tolerance.
+* Unrepresented geometric dimensions.
+
+Possible results:
+
+* MATCH_WITHIN_TOLERANCE
+* DIFFERENCE_DETECTED
+* PARTIAL_CORRESPONDENCE
+* VOID
+
+A projected geometric match must not be promoted to full state-space equivalence.
+
+MG003-C02 — DYNAMIC_CORRESPONDENCE
+
+* State-space dimensions.
+* Trajectory comparison.
+* Time mapping.
+* Stability comparison.
+* Transient response.
+* Recovery behavior.
+* Perturbation-response difference.
+* Unobserved dynamic states.
+
+A finite set of matching trajectories does not establish global dynamical equivalence.
+
+MG003-C03 — CONSTRAINT_CORRESPONDENCE
+
+* Shared declared constraints.
+* Different constraints.
+* Constraint-dependence evidence.
+* Removal response.
+* Substitution response.
+* Boundary-condition dependence.
+* Unidentified constraints.
+
+A constraint-removal effect establishes dependence within the tested conditions, not necessarily exclusive causation.
+
+MG003-C04 — OPERATIONAL_CORRESPONDENCE
+
+* Declared functional requirement.
+* Operating domain.
+* Input-output correspondence.
+* Resource requirements.
+* Relevant tolerance.
+* Failure conditions.
+* Tested operation coverage.
+
+Systems may satisfy the same operational requirement while using different physical mechanisms.
+
+MG003-C05 — UNRESOLVED_CORRESPONDENCE
+
+* Missing state variables.
+* Missing dynamics.
+* Unobserved constraints.
+* Untested perturbation conditions.
+* Unestablished mappings.
+* Unknown operating conditions.
+
+This is an unresolved-variable inventory, not a fifth numerical equivalence score.
+
+5.6 Supporting measurement channels
+
+PROPOSED: Retain separately:
+
+* Equilibrium or steady-state assessment.
+* Material exchange.
+* Energy exchange.
+* Entropy-production information, where established.
+* State derivative.
+* Observation-window duration.
+* Measurement resolution.
+* Stability evidence.
+* Intervention coverage.
+
+Do not infer thermodynamic equilibrium solely from constant observed geometry.
+
+5.7 Known-answer fixtures
+
+MG003-F01 — Same endpoint, different dynamics
+
+Use Systems A, B and C from the original analytical fixture.
+
+Expected:
+
+Shared equilibrium location.
+
+Different generating equations.
+
+Different transient dynamics.
+
+System C has an additional dynamic state.
+
+No full dynamical correspondence claim.
+
+MG003-F02 — Identical generating dynamics
+
+Construct two equivalent representations of System A with explicitly invertible coordinate and unit mappings.
+
+Expected:
+
+Geometric and dynamic correspondence within the declared mapping.
+
+Constraint correspondence conditional on the supplied constraints.
+
+Operational correspondence requires its own declared operation.
+
+MG003-F03 — Different geometry, partially shared dynamics
+
+Construct:
+
+dx/dt = −k(x − a)
+
+dy/dt = −k(y − b)
+
+with a ≠ b.
+
+Expected:
+
+Different equilibrium locations in a shared absolute coordinate system.
+
+Corresponding relaxation dynamics under an explicitly declared translation.
+
+No silent coordinate normalization.
+
+MG003-F04 — Equifinality within one system
+
+K1 source: Bertalanffy, An Outline of General System Theory.
+
+Reading status: substantial excerpts.
+
+PROPOSED: Run one stable synthetic dynamical system from several initial conditions within a declared basin.
+
+Expected:
+
+Different trajectories.
+
+Convergence to the same equilibrium within numerical tolerance.
+
+The result is conditional on the model and basin.
+
+It does not establish universal equifinality of open systems.
+
+MG003-F05 — Stationary state with exchange
+
+K1 source: Bertalanffy, The Theory of Open Systems in Physics and Biology.
+
+Reading status: bibliographic record, not full.
+
+PROPOSED: Construct:
+
+System A: isolated constant inventory.
+
+System B: equal, nonzero inflow and outflow maintaining the same constant inventory.
+
+Expected:
+
+Matching inventory trajectories.
+
+Different exchange channels.
+
+Different generating conditions.
+
+Do not infer full thermodynamic equilibrium for either system from the inventory variable alone.
+
+MG003-F06 — Constraint removal changes endpoint
+
+Construct:
+
+dx/dt = u − kx
+
+with positive k and a positive constant input u.
+
+Initial stationary value: u/k.
+
+Remove input u while retaining k.
+
+Expected:
+
+Equilibrium changes to zero.
+
+The original nonzero stationary state depended on the input under the declared model.
+
+MG003-F07 — Constraint removal without endpoint disappearance
+
+Construct:
+
+dx/dt = −(k₁ + k₂)x
+
+with positive coefficients.
+
+Remove k₂ while retaining k₁.
+
+Expected:
+
+Equilibrium x = 0 persists.
+
+Relaxation dynamics change.
+
+Endpoint persistence does not establish that the removed constraint was dynamically irrelevant.
+
+MG003-F08 — Constraint substitution
+
+Replace a linear restoring process with a cubic restoring process while retaining equilibrium x = 0.
+
+Expected:
+
+Geometry preserved.
+
+Generating constraint or mechanism changed.
+
+Perturbation response differs.
+
+MG003-F09 — Boundary-condition variation
+
+Construct one declared dynamical family under different boundary conditions producing different stationary values.
+
+Expected:
+
+Geometry changes while part of the generating law remains shared.
+
+No automatic inference of entirely different mechanisms.
+
+MG003-F10 — Limited measurement resolution
+
+Construct two trajectories differing by less than the available resolution over a specified observation interval.
+
+Expected:
+
+MATCH_WITHIN_TOLERANCE or NOT_DISCRIMINATED at that resolution.
+
+Global dynamical equivalence remains unresolved.
+
+Increase measurement sensitivity in a second arm.
+
+Expected:
+
+Previously concealed differences become detectable where the synthetic values permit.
+
+MG003-F11 — Beven model-equifinality analogue
+
+K1 source: Beven 2006.
+
+Reading status: substantial excerpts, effectively the principal argument.
+
+PROPOSED: Construct several model structures that reproduce the same finite endpoint dataset within declared uncertainty.
+
+Add transient observations or a controlled input variation.
+
+Expected:
+
+Multiple models remain compatible with endpoint data.
+
+Some become incompatible after discriminating observations.
+
+Any remaining compatible model branches are preserved.
+
+No best model is selected through an undeclared complexity or familiarity preference.
+
+MG003-F12 — Pulse and sustained perturbation
+
+K1 source: Bender, Case and Gilpin 1984.
+
+Reading status: bibliographic record; full text not retrieved.
+
+PROPOSED: Construct one short-duration input disturbance and one sustained input change.
+
+Expected:
+
+Different intervention records.
+
+Separate transient and sustained responses.
+
+No empirical validation attributed to the unread source.
+
+MG003-F13 — Paine constraint-removal analogue
+
+K1 source: Paine 1966.
+
+Reading status: substantial excerpts.
+
+OBSERVED: Kimi reports a predator-removal intervention with an adjacent control and a change from 15 to eight species in the reported removal system.
+
+Kimi also records that the source describes the system as not having reached equilibrium.
+
+PROPOSED: Construct a synthetic ecological-state fixture containing:
+
+* Intervention region.
+* Control region.
+* Pre-intervention state.
+* Post-intervention trajectory.
+* Removed constraint.
+* Observation timing.
+* Species-count channel.
+* Unobserved mechanisms.
+
+Expected:
+
+A constraint-removal response is distinguishable from an unperturbed control condition.
+
+Equilibrium status remains NOT_ESTABLISHED.
+
+Do not invent numerical control observations from Kimi’s memo.
+
+A source-motivated synthetic control shall be explicitly labeled synthetic.
+
+MG003-F14 — Intervention placebo
+
+Apply an intervention record that changes no generating parameter or physical constraint.
+
+Expected:
+
+No intervention-induced difference beyond declared numerical and measurement tolerances.
+
+MG003-F15 — Equivalent operation, different mechanisms
+
+Construct two synthetic regulators that keep the same observed variable within a declared operating band under a defined input range.
+
+One uses linear correction.
+
+The other uses nonlinear correction.
+
+Expected:
+
+Operational correspondence within the tested input domain.
+
+Dynamic differences remain visible.
+
+Resource and exchange correspondence require additional observations.
+
+MG003-F16 — Hidden dynamic state
+
+Construct two systems with identical observed x(t) but distinct unobserved internal states.
+
+Expected:
+
+Observed projection correspondence.
+
+Full state-space correspondence remains VOID.
+
+5.8 Null and metamorphic checks
+
+PROPOSED:
+
+* Identical inputs and equations must reproduce equivalent substantive results.
+* Consistent unit conversion must preserve physical correspondence.
+* Changing initial conditions within a declared basin must not change the analytically specified equilibrium.
+* Initial conditions outside the basin must not inherit the same convergence claim automatically.
+* Changing observation resolution must alter detection coverage where appropriate.
+* Reversing system labels must preserve symmetric correspondence results.
+* Asymmetric operational mappings must preserve their direction.
+* Removing an irrelevant synthetic constraint must not fabricate a response.
+* Removing a redundant constraint may preserve endpoint geometry while changing dynamics.
+* Adding unobserved internal dimensions must not improve full-system equivalence claims.
+* Endpoint equality must not overwrite detected trajectory differences.
+* Finite-window stability must not be promoted automatically to asymptotic stability.
+* Constant observed inventory must not establish absence of material or energy exchange.
+
+5.9 Acceptance boundary
+
+PROPOSED: MG-003 passes calibration when it preserves correspondence in one channel while simultaneously reporting difference or unresolved conditions in other channels.
+
+The instrument must not force systems into an overall equivalence or nonequivalence classification.
+
+⸻
+
+6. K1 source ledger and permissible use
+
+OBSERVED: The following classifications and reading statuses are reproduced from Kimi’s return in summarized form.
+
+PROPOSED: All fixture uses specified below remain proposals until implementation and execution.
+
+MG-001 sources
+
+K1-01 — Bellman and Åström, 1970
+
+On structural identifiability.
+
+DOI: 10.1016/0025-5564(70)90132-X
+
+Kimi classification: PROPOSED.
+
+Read status: abstract only.
+
+Permitted use:
+
+Proposed structural-identifiability fixtures.
+
+Does not establish:
+
+* Practical identifiability under finite noisy measurements.
+* Which mechanism produced a real residual.
+* Universal applicability outside the declared model class.
+
+K1-02 — Ljung and Glad, 1994
+
+On global identifiability for arbitrary model parametrizations.
+
+DOI: 10.1016/0005-1098(94)90029-9
+
+Kimi classification: PROPOSED.
+
+Read status: bibliographic record and secondary summaries; full text unavailable.
+
+Permitted use:
+
+Proposed nonlinear-identifiability extensions.
+
+Does not establish:
+
+Practical discrimination in the presence of finite sampling, measurement uncertainty or unknown model structure.
+
+K1-03 — Sargent, 1976
+
+Observational equivalence of macroeconomic theories.
+
+DOI: 10.1086/260465
+
+Kimi classification: DERIVED.
+
+Read status: bibliographic record and later discussions; not full.
+
+Permitted use:
+
+Proposed observational-equivalence fixtures.
+
+Does not establish:
+
+Universal equivalence across physical systems or discrimination outside the examined observation regime.
+
+K1-04 — Friedlingstein et al., 2023
+
+Global Carbon Budget 2023.
+
+Data DOI: 10.18160/GCP-2023
+
+Kimi classification: mixed OBSERVED and DERIVED.
+
+Read status: abstract acquired; full text not read in full.
+
+Permitted use:
+
+Proposed real-world-shaped unattributed-residual fixture and subsequent pinned empirical dataset acquisition.
+
+Does not establish:
+
+Which specific unrepresented contribution generated the reported imbalance.
+
+Raw measurement reproduction: NOT_ACQUIRED.
+
+MG-002 sources
+
+K1-05 — Naroll, 1961
+
+Two Solutions to Galton’s Problem.
+
+DOI: 10.1086/287778
+
+Kimi classification: DERIVED.
+
+Read status: abstract only.
+
+Permitted use:
+
+Proposed shared-descent and diffusion fixtures.
+
+Does not establish:
+
+That removing spatial or linguistic clustering guarantees independent observations or valid functional inference.
+
+K1-06 — Felsenstein, 1985
+
+Phylogenies and the Comparative Method.
+
+DOI: 10.1086/284325
+
+Kimi classification: PROPOSED.
+
+Read status: bibliographic record and pedagogical reconstructions.
+
+Permitted use:
+
+Proposed independent-contrast known-answer fixture under explicitly declared tree and character-change assumptions.
+
+Does not establish:
+
+Universal n−1 independent-origin counting.
+
+K1-07 — Cox, 1972
+
+Regression Models and Life-Tables.
+
+DOI: 10.1111/j.2517-6161.1972.tb00899.x
+
+Kimi classification: PROPOSED.
+
+Read status: substantial excerpts including discussion.
+
+Permitted use:
+
+Exposure, duration, censoring and conditional survival-model fixtures.
+
+Does not establish:
+
+That persistence duration alone measures robustness or that proportional hazards holds for arbitrary systems.
+
+K1-08 — Vansina, 1985
+
+Oral Tradition as History.
+
+ISBN: 9780299102142
+
+Kimi classification: DERIVED.
+
+Read status: table of contents and secondary analyses; full text not read.
+
+Permitted use:
+
+Proposed testimony-chain and transmission-provenance fixtures.
+
+Does not establish:
+
+That oral tradition has one universal transmission topology, that transmission necessarily degrades information, or that oral evidence is inherently less valid.
+
+K1-09 — Bartlett, 1932
+
+Remembering: A Study in Experimental and Social Psychology.
+
+Kimi classification: OBSERVED, informal.
+
+Read status: excerpts and modern reviews.
+
+Permitted use:
+
+Proposed repeated-versus-serial reproduction fixtures.
+
+Does not establish:
+
+A universal distortion rate, precise aggregate effect size or general law of cultural transmission.
+
+K1-10 — Allport and Postman, 1947
+
+The Psychology of Rumor.
+
+Kimi classification: OBSERVED.
+
+Read status: not retrieved; details reported through another source.
+
+Permitted use:
+
+Proposed transmission-fixture motivation only.
+
+Does not establish:
+
+Any independently verified numerical parameter or reproducible experiment for WO-G2.
+
+K1-11 — Roediger et al., 2014
+
+Bartlett revisited: Direct comparison of repeated reproduction and serial reproduction techniques.
+
+Article identifier: S2211368114000485
+
+Kimi classification: OBSERVED.
+
+Read status: abstract.
+
+Permitted use:
+
+Proposed comparative reproduction fixtures.
+
+Does not establish:
+
+A universal difference between transmission modes or a calibrated degradation function.
+
+Reported numerical fixture data: VOID.
+
+Journal identification: not verified by Kimi.
+
+K1-12 — Maas, 1958
+
+Textual Criticism.
+
+Kimi classification: PROPOSED.
+
+Read status: excerpts, not full.
+
+Permitted use:
+
+Derived-copy independence-counting fixtures.
+
+Does not establish:
+
+That arbitrary source relations are tree-shaped or that derived witnesses should be erased from the evidence archive.
+
+MG-003 sources
+
+K1-13 — Bertalanffy, 1950
+
+The Theory of Open Systems in Physics and Biology.
+
+DOI: 10.1126/science.111.2872.23
+
+Kimi classification: PROPOSED.
+
+Read status: bibliographic record; not full.
+
+Permitted use:
+
+Proposed stationary-state and exchange-separation fixtures.
+
+Does not establish:
+
+That any particular constant observed state is thermodynamic equilibrium or that all open systems are equifinal.
+
+K1-14 — Bertalanffy, 1950
+
+An Outline of General System Theory.
+
+Kimi classification: PROPOSED.
+
+Read status: substantial excerpts.
+
+Permitted use:
+
+Conditional equifinality and steady-state fixture construction.
+
+Does not establish:
+
+Universal behavior outside the stated kinetic and system conditions.
+
+K1-15 — Beven, 2006
+
+A manifesto for the equifinality thesis.
+
+DOI: 10.1016/j.jhydrol.2005.07.007
+
+Kimi classification: PROPOSED with DERIVED examples.
+
+Read status: substantial excerpts covering the principal argument.
+
+Permitted use:
+
+Model-equivalence and discriminating-observation fixtures.
+
+Does not establish:
+
+That all models matching the same endpoint are physically equivalent or that one should be preferred without a declared discrimination rule.
+
+K1-16 — Bender, Case and Gilpin, 1984
+
+Perturbation experiments in community ecology: theory and practice.
+
+DOI: 10.2307/1939452
+
+Kimi classification: OBSERVED and DERIVED.
+
+Read status: bibliographic record; full text not retrieved.
+
+Permitted use:
+
+Proposed pulse and sustained-perturbation fixtures only.
+
+Does not establish:
+
+An empirically calibrated ecological response or verified quantitative perturbation model.
+
+K1-17 — Paine, 1966
+
+Food Web Complexity and Species Diversity.
+
+Stable source: jstor.org/stable/2459379
+
+Kimi classification: OBSERVED.
+
+Read status: substantial excerpts.
+
+Permitted use:
+
+Constraint-removal, adjacent-control and non-equilibrium intervention fixtures.
+
+Does not establish:
+
+* A universal food-web mechanism.
+* Replicated causal-effect estimates.
+* An equilibrium endpoint.
+* Complete correspondence between different ecological systems.
+* Exact control-series values not supplied in K1.
+
+6.1 Missing source inventory
+
+OBSERVED: Kimi records missing historic-geographic primary texts associated with Krohn and von Sydow.
+
+Allport and Postman full text remains unavailable.
+
+Bender, Case and Gilpin full text remains unavailable.
+
+Paine publisher DOI remains unverified.
+
+PROPOSED: These missing sources remain acquisition targets, not synthetic replacements for evidence.
+
+No fixture execution may be reported as filling a missing literature source.
+
+⸻
+
+7. Cross-instrument isolation tests
+
+PROPOSED: Although the instruments remain independent, include cross-instrument noninterference fixtures.
+
+MG-X01 — Residual and duration
+
+Construct a long-persisting system with an unattributed residual.
+
+Expected:
+
+MG-002 reports persistence.
+
+MG-001 retains unresolved residual mechanisms.
+
+Persistence must not improve residual attribution automatically.
+
+MG-X02 — Geometry and residual
+
+Construct two systems with identical observed geometry and identical residual magnitude but distinct generating mechanisms.
+
+Expected:
+
+MG-003 may report geometric correspondence.
+
+MG-001 preserves mechanism ambiguity.
+
+Neither result establishes dynamic correspondence.
+
+MG-X03 — Repeated correspondence claim
+
+Generate 100 reports of one observed geometric correspondence.
+
+Expected:
+
+MG-003 evaluates the original geometric evidence.
+
+MG-002 retains one originating observation where the dependency is established.
+
+Report multiplication does not strengthen the independent measurement count.
+
+MG-X04 — Perturbation and identifiability
+
+Supply a controlled perturbation that distinguishes two residual mechanisms.
+
+Expected:
+
+MG-001 records the additional discrimination.
+
+MG-002 records the exposure and recovery conditions.
+
+MG-003 records the applicable dynamical response.
+
+The shared intervention is referenced by all relevant instruments without merging their outputs.
+
+MG-X05 — Missing evidence propagation
+
+Remove a shared upstream measurement.
+
+Expected:
+
+Each instrument independently determines which of its channels loses coverage.
+
+An unresolved result in one instrument must not erase valid evidence in unrelated channels.
+
+⸻
+
+8. Numerical and measurement validity
+
+PROPOSED: Manus shall preserve separate tolerances for:
+
+* Floating-point computation.
+* Numerical integration.
+* Physical measurement resolution.
+* Parameter uncertainty.
+* Observation-window limitations.
+* Source acquisition completeness.
+
+Numerical tolerance must not be used as a substitute for physical uncertainty.
+
+PROPOSED: Analytical known-answer fixtures should use exact values or independently derived analytical expressions wherever feasible.
+
+For numerical dynamic fixtures:
+
+* Declare integration method.
+* Declare step size.
+* Perform step-size sensitivity checks.
+* Compare against analytical solutions where available.
+* Record instability and convergence failures.
+* Preserve raw trajectories.
+
+Do not adjust acceptance tolerances after observing implementation errors without a separately versioned amendment.
+
+⸻
+
+9. Historical precedence and anchor resilience
+
+PROPOSED: Preserve the provenance chain:
+
+SIM-AUD-02 original proposal
+→ K1 literature return
+→ WO-G2 design
+→ Frozen fixture expectations
+→ Manus implementation
+→ Execution evidence
+→ Independent blind review.
+
+Each artifact shall retain:
+
+* Original identifier.
+* Full revision SHA.
+* File digest.
+* Parent evidence references.
+* Acquisition method.
+* Date as supplied.
+* Modification history.
+* Current validity status.
+
+PROPOSED: Earlier fixture expectations remain independently retrievable after implementation changes.
+
+Corrections shall append or supersede through explicit versioned records.
+
+Do not silently overwrite original expectations.
+
+DERIVED: Historical precedence identifies a demonstrable sequence of records. It does not independently establish the correctness of the earlier record.
+
+PROPOSED: Include alternate acquisition and reconstruction checks for:
+
+* Changed file paths.
+* Missing branch names.
+* Unavailable repository navigation.
+* Partial repository acquisition.
+* Missing upstream source.
+* Missing manifest.
+
+If an earlier artifact cannot be recovered, its content remains VOID.
+
+A later summary is not a substitute for the earlier artifact.
+
+⸻
+
+10. Proposed implementation layout
+
+PROPOSED: Manus may implement the instruments in separate directories.
+
+Suggested root:
+
+studies/methodological-calibration/
+
+Suggested components:
+
+* MG-001/
+* MG-002/
+* MG-003/
+* common/
+* fixtures/
+* source-ledger/
+* review/
+
+Common components may handle deterministic input validation, evidence records, serialization and unit declarations.
+
+Common components must not introduce a shared outcome score.
+
+Each instrument shall support independent invocation and independent result export.
+
+PROPOSED: Suggested artifacts:
+
+* SPECIFICATION.md
+* INPUT_CONTRACT.json
+* OUTPUT_CONTRACT.json
+* SOURCE_LEDGER.json
+* FIXTURE_MANIFEST.json
+* EXPECTED_RESULTS.json
+* EXECUTION_RECORD.json
+* LIMITATIONS.md
+
+These filenames and paths are proposed. Repository-specific placement must be reconciled before implementation.
+
+⸻
+
+11. Test execution and reporting contract
+
+PROPOSED: Every executed fixture shall record:
+
+* fixture_identifier
+* fixture_revision
+* fixture_digest
+* expected_result_revision
+* expected_result_digest
+* implementation_revision
+* interpreter_version
+* environment_manifest
+* execution_command
+* execution_status
+* raw_inputs
+* raw_outputs
+* expected_outputs
+* channel_specific_comparison
+* stdout
+* stderr
+* exit_code
+* unexecuted_assertions
+* unexpected_behavior
+* unresolved_conditions
+
+PROPOSED: A fixture may contain several independent assertions.
+
+A correct HOLD, VOID or unresolved-mechanism result constitutes a successful assertion when that is the frozen expectation.
+
+Report assertions by identifier and channel.
+
+A process exit code shall communicate execution or test-suite status, not a composite measure of scientific validity.
+
+⸻
+
+12. Blind independent review protocol
+
+PROPOSED: Freeze the expected outputs in a commit preceding implementation.
+
+The independent reviewer shall receive:
+
+1. Instrument specification.
+2. Frozen input fixtures.
+3. Frozen expectations.
+4. Raw execution records.
+5. Implementation revision.
+
+The implementer’s interpretation shall be withheld until the independent reviewer has recorded its own assessment.
+
+Where practicable, include a separate arm in which the reviewer derives expected results from the fixture inputs before seeing the registered expectations.
+
+Preserve both assessments.
+
+PROPOSED: Independent review must distinguish:
+
+* Static inspection.
+* Analytical reproduction.
+* Runtime reproduction.
+* Source verification.
+* Empirical replication.
+
+None may be silently substituted for another.
+
+Different model families do not alone establish independence if they share source material, prior conclusions or test construction.
+
+⸻
+
+13. Manus acceptance criteria
+
+PROPOSED: Acceptance requires:
+
+1. Three separately executable instruments.
+2. No composite score or cross-instrument ranking.
+3. Preservation of the original SIM-MG fixture conditions.
+4. Frozen known-answer expectations.
+5. Explicit source-reading classifications.
+6. No promotion of abstract-only or unread sources into empirical validation.
+7. Separate outcome and validity statuses.
+8. Explicit missing-evidence handling.
+9. Independent uncertainty and observation-resolution fields.
+10. Complete raw fixture evidence.
+11. Null and metamorphic checks.
+12. Cross-instrument noninterference checks.
+13. Historical precedence and anchor resilience.
+14. Independent reproduction.
+15. No unrelated baseline modifications.
+16. No automatic merge.
+
+PROPOSED: Any fixture that cannot be represented under the selected implementation model remains BLOCKED or NOT_EXECUTED.
+
+Do not omit it from the fixture ledger to improve apparent completion.
+
+⸻
+
+14. Open decisions and unresolved boundaries
+
+OBSERVED: The work order does not supply universal definitions for several instrument-dependent conditions.
+
+PROPOSED: Retain the following as per-experiment declarations:
+
+* Acceptable closure uncertainty.
+* Candidate-inventory completeness.
+* Physical perturbation event segmentation.
+* Perturbation diversity taxonomy.
+* Statistical independence model.
+* Operational persistence criterion.
+* Recovery criterion.
+* Failure-boundary representation.
+* Geometry correspondence mapping.
+* Dynamic correspondence mapping.
+* Functional equivalence tolerance.
+* Empirical dataset selection.
+* Applicable thermodynamic system boundary.
+
+There shall be no universal default that silently establishes these properties.
+
+PROPOSED: Synthetic fixtures may supply complete, explicitly invented conditions for calibration.
+
+Those conditions must not become defaults for interpreting field observations.
+
+⸻
+
+15. Source acquisition references
+
+OBSERVED: Work order and K1 return:
+
+https://github.com/JinnZ2/JinnZ2/blob/5e232e5/audit/work-orders/2026-12-02/README.md
+
+https://github.com/JinnZ2/JinnZ2/blob/5e232e5/audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt
+
+Original instrument proposals:
+
+https://github.com/JinnZ2/Simulators/blob/7f8ce9a06010616c630f11164b8ced1e80dbc691/audit/outside-review/SIM-AUD-02_gpt_2026-12-02/SIM-AUD-02.txt
+
+OBSERVED: No original publication was directly acquired or independently reviewed by GPT for WO-G2.
+
+The source ledger preserves Kimi’s reported acquisition conditions.
+
+⸻
+
+16. Handoff record
+
+OBSERVED:
+
+* Work order: WO-G2.
+* Agent: GPT.
+* Model: GPT-6.2.
+* Exact internal build identifier: VOID.
+* Deliverable: Design specification.
+* K1 integrity: SHA-256 matched.
+* Original instrument proposals: ACQUIRED.
+* Implementation code written: None.
+* Repository writes: None.
+* Instrument fixtures executed: None.
+* Original empirical datasets acquired: None.
+* Independent literature reproduction: NOT_EXECUTED.
+* PR URL: NOT_APPLICABLE.
+* Implementation head SHA: NOT_APPLICABLE.
+* WO-P1b results inspected: No.
+* WO-M2b results inspected: No.
+* Merge disposition: HOLD MERGE.
+
+OBSERVED: Repository synchronization, local preflight, branch creation and pull-request creation were not performed because the work order explicitly requests a relayed design artifact.
+
+PROPOSED: Suggested provenance trailers for the relayed design:
+
+Agent: GPT
+
+Model: GPT-6.2
+
+Session: VOID
+
+Based-on: JinnZ2/JinnZ2@5e232e5; Simulators@7f8ce9a06010616c630f11164b8ced1e80dbc691; K1 SHA-256 dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd
+
+Scope: WO-G2 independent methodological calibration instrument design
+
+Not-checked: Implementation; instrument runtime; original publication verification; empirical dataset reproduction; external applicability
+
+Relayed-from: GPT via repository owner; K1 literature return from Kimi K3
+
+⸻
+
+17. Governing distinctions
+
+DERIVED:
+
+A residual can constrain a mechanism without identifying it.
+
+Persistence can establish continued existence without establishing disturbance exposure.
+
+Transmission can preserve information without multiplying independent observations.
+
+Independent contrasts are not necessarily independent originating sources.
+
+A shared equilibrium can conceal different generating dynamics.
+
+A shared operation can be realized through different constraints.
+
+A successful test can establish correspondence within its tested conditions without establishing universal applicability.
+
+Each distinction must remain independently measurable.
+
+The unresolved dimensions are part of the instrument output, not defects to be hidden through aggregation.
+
+END WO-G2 — PROPOSED DESIGN

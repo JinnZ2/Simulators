@@ -1,0 +1,1163 @@
+{
+  "schema_version": 1,
+  "evidence_classification": "PROPOSED",
+  "required_spec_fixture_identifiers": [
+    "MG001-F01",
+    "MG001-F02",
+    "MG001-F03",
+    "MG001-F04",
+    "MG001-F05",
+    "MG001-F06",
+    "MG001-F07",
+    "MG001-F08",
+    "MG001-F09",
+    "MG001-F10",
+    "MG001-F11",
+    "MG002-F01",
+    "MG002-F02",
+    "MG002-F03",
+    "MG002-F04",
+    "MG002-F05",
+    "MG002-F06",
+    "MG002-F07",
+    "MG002-F08",
+    "MG002-F09",
+    "MG002-F10",
+    "MG002-F11",
+    "MG002-F12",
+    "MG002-F13",
+    "MG002-F14",
+    "MG003-F01",
+    "MG003-F02",
+    "MG003-F03",
+    "MG003-F04",
+    "MG003-F05",
+    "MG003-F06",
+    "MG003-F07",
+    "MG003-F08",
+    "MG003-F09",
+    "MG003-F10",
+    "MG003-F11",
+    "MG003-F12",
+    "MG003-F13",
+    "MG003-F14",
+    "MG003-F15",
+    "MG003-F16",
+    "MG-X01",
+    "MG-X02",
+    "MG-X03",
+    "MG-X04",
+    "MG-X05"
+  ],
+  "all_required_fixtures_present": true,
+  "fixture_count": 58,
+  "fixture_rows": [
+    {
+      "fixture_identifier": "MG001-F01",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F01-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 8
+        },
+        {
+          "case_identifier": "MG001-F01-missing-boundary",
+          "expected_execution_status": "BLOCKED",
+          "assertion_count": 6
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F02",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F02-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 8
+        },
+        {
+          "case_identifier": "MG001-F02-evidence-removed",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 5
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F03",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F03-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 9
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F04",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F04-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 5
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F05",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F05-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 5
+        },
+        {
+          "case_identifier": "MG001-F05-resolution-boundary",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 5
+        },
+        {
+          "case_identifier": "MG001-F05-fine-measurement",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 5
+        },
+        {
+          "case_identifier": "MG001-F05-widened-uncertainty",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 5
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F06",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F06-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 6
+        },
+        {
+          "case_identifier": "MG001-F06-independent-origin-control",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 6
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F07",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F07-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 7
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F07-EMPIRICAL",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F07-EMPIRICAL-base",
+          "expected_execution_status": "NOT_EXECUTED",
+          "assertion_count": 14
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F08",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F08-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 6
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F09",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F09-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 7
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F10",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F10-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 9
+        },
+        {
+          "case_identifier": "MG001-F10-noisy-measurements",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 9
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-F11",
+      "spec_section": "3.5",
+      "fixture_file": "fixtures/mg001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG001-F11-base",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 9
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F01",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F01-P1",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        },
+        {
+          "case_identifier": "MG002-F01-P2",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 75
+        },
+        {
+          "case_identifier": "MG002-F01-P3",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        },
+        {
+          "case_identifier": "MG002-F01-P4",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 72
+        },
+        {
+          "case_identifier": "MG002-F01-P1-EXTENDED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F02",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F02-BASE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F02-DUPLICATED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F02-REORDERED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F03",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F03-BASE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F03-RENAMED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F04",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F04-UNKNOWN",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 67
+        },
+        {
+          "case_identifier": "MG002-F04-WITHDRAWN-INDEPENDENCE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 67
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F05",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F05-BROWNIAN",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 88
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F05-MISSING_LENGTHS",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F05-MISSING_LENGTHS-CASE",
+          "expected_execution_status": "BLOCKED",
+          "assertion_count": 70
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F05-INCOMPATIBLE_MODEL",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F05-INCOMPATIBLE_MODEL-CASE",
+          "expected_execution_status": "BLOCKED",
+          "assertion_count": 70
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F06",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F06-MAAS",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F07",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F07-INHERITED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 70
+        },
+        {
+          "case_identifier": "MG002-F07-NEW-OBSERVATION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 72
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F08",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F08-REPEATED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 70
+        },
+        {
+          "case_identifier": "MG002-F08-SERIAL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F09",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F09-CORRECTED-SERIAL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 73
+        },
+        {
+          "case_identifier": "MG002-F09-DISTORTING-REPEATED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 70
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F10",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F10-COMPLETE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 67
+        },
+        {
+          "case_identifier": "MG002-F10-HALF",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 67
+        },
+        {
+          "case_identifier": "MG002-F10-HALF-SECONDS",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 68
+        },
+        {
+          "case_identifier": "MG002-F10-OPERATIONAL-GAP",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F11",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F11-A",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F11-B",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F11-C",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F11-PH_MODEL",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED",
+          "expected_execution_status": "NOT_EXECUTED",
+          "assertion_count": 76
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F12",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F12-A",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F12-B",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 69
+        },
+        {
+          "case_identifier": "MG002-F12-MIXED-OUTCOMES",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 66
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F13",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F13-ORAL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        },
+        {
+          "case_identifier": "MG002-F13-WRITTEN",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        },
+        {
+          "case_identifier": "MG002-F13-DIGITAL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        },
+        {
+          "case_identifier": "MG002-F13-INSTRUMENT_LOG",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 71
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-F14",
+      "spec_section": "4.6",
+      "fixture_file": "fixtures/mg002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG002-F14-LOW",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 74
+        },
+        {
+          "case_identifier": "MG002-F14-HIGH",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 74
+        },
+        {
+          "case_identifier": "MG002-F14-SEGMENTATION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 70
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F01",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F01-AB",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 24
+        },
+        {
+          "case_identifier": "MG003-F01-AC",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 27
+        },
+        {
+          "case_identifier": "MG003-F01-BC",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 27
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F02",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F02-INVERTIBLE_WITH_OPERATION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        },
+        {
+          "case_identifier": "MG003-F02-INVERTIBLE_NO_OPERATION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 21
+        },
+        {
+          "case_identifier": "MG003-F02-MISSING_DYNAMICS",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 18
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F03",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F03-EXPLICIT_TRANSLATION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        },
+        {
+          "case_identifier": "MG003-F03-NO_TRANSLATION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 21
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F04",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F04-MULTI_INITIAL_BASIN",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 34
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F05",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F05-CONSTANT_WITH_EXCHANGE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 24
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F06",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F06-REMOVE_INPUT_CONTROL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 25
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F07",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F07-REMOVE_REDUNDANT_RATE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 23
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F08",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F08-SUBSTITUTION_RESPONSE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F09",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F09-BOUNDARY_2_VS_5",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F10",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F10-COARSE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 23
+        },
+        {
+          "case_identifier": "MG003-F10-FINE",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 23
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F11",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F11-ENDPOINT_ONLY",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 31
+        },
+        {
+          "case_identifier": "MG003-F11-WITH_TRANSIENT",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 31
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F12",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F12-PULSE_VS_SUSTAINED",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 26
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F13",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 26
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F14",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F14-SHAM_CONTROL",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F15",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F15-POSITIVE_TARGET",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        },
+        {
+          "case_identifier": "MG003-F15-NEGATIVE_TARGET",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        },
+        {
+          "case_identifier": "MG003-F15-ZERO_TARGET",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 22
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-F16",
+      "spec_section": "5.7",
+      "fixture_file": "fixtures/mg003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG003-F16-HIDDEN_INTERNAL_PROJECTION",
+          "expected_execution_status": "EXECUTED",
+          "assertion_count": 24
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG-X01",
+      "spec_section": "7",
+      "fixture_file": "fixtures/cross.json",
+      "instrument_identifier": "ISOLATION_ONLY",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG-X01-base",
+          "assertion_count": 10,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        },
+        {
+          "case_identifier": "MG-X01-context_changed",
+          "assertion_count": 10,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG-X02",
+      "spec_section": "7",
+      "fixture_file": "fixtures/cross.json",
+      "instrument_identifier": "ISOLATION_ONLY",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG-X02-base",
+          "assertion_count": 10,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        },
+        {
+          "case_identifier": "MG-X02-context_changed",
+          "assertion_count": 10,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG-X03",
+      "spec_section": "7",
+      "fixture_file": "fixtures/cross.json",
+      "instrument_identifier": "ISOLATION_ONLY",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG-X03-base",
+          "assertion_count": 12,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        },
+        {
+          "case_identifier": "MG-X03-context_changed",
+          "assertion_count": 12,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG-X04",
+      "spec_section": "7",
+      "fixture_file": "fixtures/cross.json",
+      "instrument_identifier": "ISOLATION_ONLY",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG-X04-base",
+          "assertion_count": 17,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        },
+        {
+          "case_identifier": "MG-X04-context_changed",
+          "assertion_count": 17,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG-X05",
+      "spec_section": "7",
+      "fixture_file": "fixtures/cross.json",
+      "instrument_identifier": "ISOLATION_ONLY",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "cases": [
+        {
+          "case_identifier": "MG-X05-base",
+          "assertion_count": 15,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        },
+        {
+          "case_identifier": "MG-X05-context_changed",
+          "assertion_count": 15,
+          "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-META01",
+      "spec_section": "3.6",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG001-META01",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 3
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-META02",
+      "spec_section": "3.6",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG001-META02",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 2
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG001-META03",
+      "spec_section": "3.6",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-001",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG001-META03",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 3
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-META01",
+      "spec_section": "4.7",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG002-META01",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 2
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-META02",
+      "spec_section": "4.7",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG002-META02",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 2
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG002-META03",
+      "spec_section": "4.7",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-002",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG002-META03",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 2
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-META01",
+      "spec_section": "5.8",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG003-META01",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 3
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "MG003-META02",
+      "spec_section": "5.8",
+      "fixture_file": "fixtures/metamorphic.json",
+      "instrument_identifier": "SIM-MG-003",
+      "data_origin": "SYNTHETIC",
+      "evidence_classification": "PROPOSED",
+      "expected_relation": "EQUAL_AT_DECLARED_TOLERANCE",
+      "cases": [
+        {
+          "case_identifier": "MG003-META02",
+          "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS",
+          "assertion_count": 3
+        }
+      ]
+    }
+  ],
+  "pre_implementation_sha256": {
+    "fixtures/cross.json": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+    "fixtures/metamorphic.json": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+    "fixtures/mg001.json": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+    "fixtures/mg002.json": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+    "fixtures/mg003.json": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17"
+  },
+  "expected_results_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "missing_empirical_data_policy": "Preserve NOT_EXECUTED/BLOCKED rows; no runtime network or synthetic replacement for unavailable source evidence."
+}

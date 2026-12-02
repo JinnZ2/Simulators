@@ -1,0 +1,2605 @@
+{
+  "case_identifier": "MG003-F09-BOUNDARY_2_VS_5",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A01",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "EXECUTED",
+      "observed": "EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A02",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A03",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A04",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C03.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A05",
+      "channel_identifier": "MG003-C04",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C04.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A06",
+      "channel_identifier": "MG003-C05",
+      "error": null,
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C05.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A07",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A08",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "m",
+      "observed": "m",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.physical_units",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A09",
+      "channel_identifier": "MG003-C04",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C04.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A10",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.measured_value.global_equivalence_established",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A11",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.B2.state_space_dimension",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A12",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.B2.step_sensitivity_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A13",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.B2.analytical_reference_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A14",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.B5.state_space_dimension",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A15",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.B5.step_sensitivity_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A16",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": true,
+      "observed": true,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.numerics.B5.analytical_reference_passed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A17",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 2,
+      "observed": 2.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.B2.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A18",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 5,
+      "observed": 5.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.B5.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A19",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 2.135335283236613,
+      "observed": 2.1353352832366106,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.B2.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A20",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 5.135335283236612,
+      "observed": 5.1353352832366115,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.B5.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A21",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 3,
+      "observed": 3.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG003-C01.measured_value.max_absolute_difference",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A22",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "boundary_variation",
+      "observed": "boundary_variation",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.interventions.BOUNDARY_VARIATION.type",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.1596372127532959,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg003.py",
+    "--input",
+    "/tmp/mg-offline-m7zy0by8/input.json",
+    "--output",
+    "/tmp/mg-offline-m7zy0by8/output.json"
+  ],
+  "execution_status": "EXECUTED",
+  "exit_code": 0,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A01",
+      "channel_identifier": "execution_status",
+      "expected": "EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A02",
+      "channel_identifier": "MG003-C01",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C01.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A03",
+      "channel_identifier": "MG003-C02",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C02.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A04",
+      "channel_identifier": "MG003-C03",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C03.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A05",
+      "channel_identifier": "MG003-C04",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG003-C04.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A06",
+      "channel_identifier": "MG003-C05",
+      "expected": "UNRESOLVED",
+      "operator": "equal",
+      "path": "channels.MG003-C05.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A07",
+      "channel_identifier": "MG003-C01",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG003-C01.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A08",
+      "channel_identifier": "MG003-C01",
+      "expected": "m",
+      "operator": "equal",
+      "path": "channels.MG003-C01.physical_units"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A09",
+      "channel_identifier": "MG003-C04",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG003-C04.measured_value"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A10",
+      "channel_identifier": "MG003-C02",
+      "expected": false,
+      "operator": "equal",
+      "path": "channels.MG003-C02.measured_value.global_equivalence_established"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A11",
+      "channel_identifier": "MG003-C02",
+      "expected": 1,
+      "operator": "equal",
+      "path": "raw.systems.B2.state_space_dimension"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A12",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.B2.step_sensitivity_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A13",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.B2.analytical_reference_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A14",
+      "channel_identifier": "MG003-C02",
+      "expected": 1,
+      "operator": "equal",
+      "path": "raw.systems.B5.state_space_dimension"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A15",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.B5.step_sensitivity_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A16",
+      "channel_identifier": "MG003-C02",
+      "expected": true,
+      "operator": "equal",
+      "path": "raw.numerics.B5.analytical_reference_passed"
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A17",
+      "channel_identifier": "MG003-C01",
+      "expected": 2,
+      "operator": "approx",
+      "path": "raw.systems.B2.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A18",
+      "channel_identifier": "MG003-C01",
+      "expected": 5,
+      "operator": "approx",
+      "path": "raw.systems.B5.equilibrium.locations.0.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A19",
+      "channel_identifier": "MG003-C02",
+      "expected": 2.135335283236613,
+      "operator": "approx",
+      "path": "raw.systems.B2.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A20",
+      "channel_identifier": "MG003-C02",
+      "expected": 5.135335283236612,
+      "operator": "approx",
+      "path": "raw.systems.B5.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A21",
+      "channel_identifier": "MG003-C01",
+      "expected": 3,
+      "operator": "approx",
+      "path": "channels.MG003-C01.measured_value.max_absolute_difference",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F09-BOUNDARY_2_VS_5-A22",
+      "channel_identifier": "MG003-C03",
+      "expected": "boundary_variation",
+      "operator": "equal",
+      "path": "raw.interventions.BOUNDARY_VARIATION.type"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+  "fixture_identifier": "MG003-F09",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "aad595693cf5a8dd8b329c4011572e5ada449ec901cd1188d094268c9cb29595",
+  "instrument_identifier": "SIM-MG-003",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "calibration_observations": [],
+    "comparison_systems": [
+      "B2",
+      "B5"
+    ],
+    "comparisons": {
+      "constraints": {
+        "inventory_completeness": "declared model only",
+        "paired_roles": [
+          "sustained_external_input",
+          "outflow"
+        ],
+        "scope": "declared constraints and executed synthetic interventions only",
+        "shared_law_family": "dx/dt=u-k*x"
+      },
+      "dynamics": {
+        "compared_variables": [
+          "x"
+        ],
+        "coverage": "finite_transient_samples",
+        "full_state_mapping_established": true,
+        "requires_full_state": true,
+        "sampling_times": [
+          0,
+          1,
+          2
+        ],
+        "state_mapping": {
+          "domain": "all declared compared coordinates",
+          "inverse": {
+            "matrix": [
+              [
+                1.0
+              ]
+            ],
+            "offset": [
+              0.0
+            ]
+          },
+          "invertible": true,
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "offset": [
+            0
+          ],
+          "provenance": "explicit synthetic declaration",
+          "source": "B5",
+          "source_units": [
+            "m"
+          ],
+          "target": "B2",
+          "target_units": [
+            "m"
+          ],
+          "type": "affine"
+        },
+        "time_mapping": {
+          "domain": [
+            0,
+            2
+          ],
+          "inverse_offset": 0,
+          "inverse_scale": 1,
+          "offset": 0,
+          "scale": 1,
+          "source_units": "s",
+          "target_units": "s",
+          "type": "affine"
+        }
+      },
+      "geometry": {
+        "absolute_geometry": true,
+        "coordinate_frame": "shared absolute frame",
+        "mapping": {
+          "domain": "all declared compared coordinates",
+          "inverse": {
+            "matrix": [
+              [
+                1.0
+              ]
+            ],
+            "offset": [
+              0.0
+            ]
+          },
+          "invertible": true,
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "offset": [
+            0
+          ],
+          "provenance": "explicit synthetic declaration",
+          "source": "B5",
+          "source_units": [
+            "m"
+          ],
+          "target": "B2",
+          "target_units": [
+            "m"
+          ],
+          "type": "affine"
+        },
+        "physical_units": "m",
+        "representation": "analytical_stationary_set",
+        "required_dimensions": [
+          "x"
+        ]
+      },
+      "operation": null
+    },
+    "evidence_boundary": {
+      "candidate_inventory": "open-ended",
+      "data_origin": "SYNTHETIC",
+      "empirical_validation": "NOT_EXECUTED",
+      "fixture_truth": "PROPOSED",
+      "resource_observations": "unavailable",
+      "thermodynamic_observations": "unavailable"
+    },
+    "interventions": [
+      {
+        "affected_constraints": [
+          "input"
+        ],
+        "application": "arm_assignment_at_initial_time; B5 already carries u=5 m/s",
+        "boundary_values": [
+          2,
+          5
+        ],
+        "condition": "sustained",
+        "control_system_identifier": "B2",
+        "data_origin": "SYNTHETIC",
+        "intervention_identifier": "BOUNDARY_VARIATION",
+        "physical_change": true,
+        "physical_units": "m/s",
+        "replacement_model": null,
+        "source_classification": "PROPOSED",
+        "system_identifier": "B5",
+        "time": 0,
+        "time_units": "s",
+        "type": "boundary_variation"
+      }
+    ],
+    "metrology": {
+      "comparison_rule": "absolute difference <= max(physical_difference_tolerance,pairwise_difference_resolution,pairwise_uncertainty_bound)",
+      "pairwise_difference_resolution": 1e-06,
+      "pairwise_uncertainty_bound": 0,
+      "parameter_uncertainty": {
+        "B2": {
+          "k": 0,
+          "u": 0
+        },
+        "B5": {
+          "k": 0,
+          "u": 0
+        }
+      },
+      "physical_difference_tolerance": 1e-06,
+      "physical_units": "m",
+      "uncertainty_representation": "deterministic interval bound; synthetic exact parameters unless stated"
+    },
+    "numerics": {
+      "analytical_reference_required": true,
+      "event_policy": "split at event; fixed regime for all RK4 stages of preceding step",
+      "floating_point_tolerance": 1e-12,
+      "integration_absolute_tolerance": 1e-06,
+      "requested_method": "RK4",
+      "status": "PROPOSED_NOT_RUN",
+      "step_h": 0.001,
+      "step_half_h": 0.0005,
+      "step_sensitivity_absolute_tolerance": 1e-06,
+      "time_units": "s"
+    },
+    "observation_boundary": {
+      "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+      "end": 2,
+      "observed_variables": [
+        "x"
+      ],
+      "right_censored": true,
+      "sampling_times": [
+        0,
+        1,
+        2
+      ],
+      "spatial_boundary": "declared lumped systems only",
+      "start": 0,
+      "time_units": "s"
+    },
+    "operations": [],
+    "requested_execution": "EXECUTE",
+    "systems": [
+      {
+        "basin": {
+          "domain": "x>=0 for nonnegative u",
+          "equilibrium_claim_scope": "declared polynomial model only",
+          "initial_state_membership": true,
+          "type": "declared_model_basin"
+        },
+        "boundary_conditions": {
+          "coordinate_frame": "shared absolute inventory coordinate",
+          "cross_sectional_area": {
+            "dimension": {
+              "X": 2
+            },
+            "physical_units": "m^2",
+            "uncertainty": 0,
+            "value": 1
+          },
+          "physical_units": "m/s",
+          "reference": 2,
+          "spatial_domain": "lumped tank control boundary",
+          "type": "prescribed_inflow"
+        },
+        "constraints": [
+          {
+            "active": true,
+            "constraint_identifier": "input",
+            "equation": "qin=u",
+            "parameter_identifiers": [
+              "u"
+            ],
+            "role": "sustained_external_input"
+          },
+          {
+            "active": true,
+            "constraint_identifier": "outlet",
+            "equation": "qout=k*x",
+            "parameter_identifiers": [
+              "k"
+            ],
+            "role": "outflow"
+          }
+        ],
+        "initial_state": {
+          "x": 3
+        },
+        "initial_time": 0,
+        "measurement_projection": {
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "observed_variables": [
+            "x"
+          ],
+          "offset": [
+            0
+          ],
+          "physical_units": [
+            "m"
+          ],
+          "unobserved_variables": []
+        },
+        "model": {
+          "equations": {
+            "x": "dx/dt=u-k*x"
+          },
+          "terms": [
+            {
+              "coefficient": 2,
+              "coefficient_units": "m/s",
+              "derivative": "x",
+              "powers": {}
+            },
+            {
+              "coefficient": -1,
+              "coefficient_units": "s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 1
+              }
+            }
+          ],
+          "time_domain": {
+            "end": null,
+            "physical_units": "s",
+            "start": 0
+          },
+          "type": "polynomial_ode"
+        },
+        "openness": {
+          "energy": "not represented",
+          "exchange_representation": "depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux",
+          "exchange_terms": [
+            {
+              "constant": 2,
+              "direction": "in",
+              "identifier": "qin",
+              "physical_units": "m/s",
+              "quantity": "material",
+              "state_coefficients": {}
+            },
+            {
+              "constant": 0,
+              "direction": "out",
+              "identifier": "qout",
+              "physical_units": "m/s",
+              "quantity": "material",
+              "state_coefficients": {
+                "x": 1
+              }
+            }
+          ],
+          "material": "open",
+          "thermodynamic_boundary": "NOT_ESTABLISHED"
+        },
+        "parameters": {
+          "k": {
+            "dimension": {
+              "T": -1
+            },
+            "domain": {
+              "lower": 0,
+              "lower_inclusive": false,
+              "upper": null
+            },
+            "physical_units": "s^-1",
+            "value": 1
+          },
+          "u": {
+            "dimension": {
+              "T": -1,
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "lower_inclusive": true,
+              "upper": null
+            },
+            "physical_units": "m/s",
+            "value": 2
+          }
+        },
+        "state_space_dimension": 1,
+        "state_variables": [
+          {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": 0,
+              "upper": null
+            },
+            "identifier": "x",
+            "physical_quantity": "liquid-column inventory depth",
+            "physical_units": "m"
+          }
+        ],
+        "substrate": "synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2",
+        "system_identifier": "B2"
+      },
+      {
+        "basin": {
+          "domain": "x>=0 for nonnegative u",
+          "equilibrium_claim_scope": "declared polynomial model only",
+          "initial_state_membership": true,
+          "type": "declared_model_basin"
+        },
+        "boundary_conditions": {
+          "coordinate_frame": "shared absolute inventory coordinate",
+          "cross_sectional_area": {
+            "dimension": {
+              "X": 2
+            },
+            "physical_units": "m^2",
+            "uncertainty": 0,
+            "value": 1
+          },
+          "physical_units": "m/s",
+          "reference": 5,
+          "spatial_domain": "lumped tank control boundary",
+          "type": "prescribed_inflow"
+        },
+        "constraints": [
+          {
+            "active": true,
+            "constraint_identifier": "input",
+            "equation": "qin=u",
+            "parameter_identifiers": [
+              "u"
+            ],
+            "role": "sustained_external_input"
+          },
+          {
+            "active": true,
+            "constraint_identifier": "outlet",
+            "equation": "qout=k*x",
+            "parameter_identifiers": [
+              "k"
+            ],
+            "role": "outflow"
+          }
+        ],
+        "initial_state": {
+          "x": 6
+        },
+        "initial_time": 0,
+        "measurement_projection": {
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "observed_variables": [
+            "x"
+          ],
+          "offset": [
+            0
+          ],
+          "physical_units": [
+            "m"
+          ],
+          "unobserved_variables": []
+        },
+        "model": {
+          "equations": {
+            "x": "dx/dt=u-k*x"
+          },
+          "terms": [
+            {
+              "coefficient": 5,
+              "coefficient_units": "m/s",
+              "derivative": "x",
+              "powers": {}
+            },
+            {
+              "coefficient": -1,
+              "coefficient_units": "s^-1",
+              "derivative": "x",
+              "powers": {
+                "x": 1
+              }
+            }
+          ],
+          "time_domain": {
+            "end": null,
+            "physical_units": "s",
+            "start": 0
+          },
+          "type": "polynomial_ode"
+        },
+        "openness": {
+          "energy": "not represented",
+          "exchange_representation": "depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux",
+          "exchange_terms": [
+            {
+              "constant": 5,
+              "direction": "in",
+              "identifier": "qin",
+              "physical_units": "m/s",
+              "quantity": "material",
+              "state_coefficients": {}
+            },
+            {
+              "constant": 0,
+              "direction": "out",
+              "identifier": "qout",
+              "physical_units": "m/s",
+              "quantity": "material",
+              "state_coefficients": {
+                "x": 1
+              }
+            }
+          ],
+          "material": "open",
+          "thermodynamic_boundary": "NOT_ESTABLISHED"
+        },
+        "parameters": {
+          "k": {
+            "dimension": {
+              "T": -1
+            },
+            "domain": {
+              "lower": 0,
+              "lower_inclusive": false,
+              "upper": null
+            },
+            "physical_units": "s^-1",
+            "value": 1
+          },
+          "u": {
+            "dimension": {
+              "T": -1,
+              "X": 1
+            },
+            "domain": {
+              "lower": null,
+              "lower_inclusive": true,
+              "upper": null
+            },
+            "physical_units": "m/s",
+            "value": 5
+          }
+        },
+        "state_space_dimension": 1,
+        "state_variables": [
+          {
+            "dimension": {
+              "X": 1
+            },
+            "domain": {
+              "lower": 0,
+              "upper": null
+            },
+            "identifier": "x",
+            "physical_quantity": "liquid-column inventory depth",
+            "physical_units": "m"
+          }
+        ],
+        "substrate": "synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2",
+        "system_identifier": "B5"
+      }
+    ]
+  },
+  "raw_output_text": "{\n  \"instrument_identifier\": \"SIM-MG-003\",\n  \"execution_status\": \"EXECUTED\",\n  \"channels\": {\n    \"MG003-C01\": {\n      \"channel_identifier\": \"MG003-C01\",\n      \"measured_value\": {\n        \"max_absolute_difference\": 3.0,\n        \"coordinate_differences\": [\n          3.0\n        ],\n        \"comparison_space\": \"shared absolute frame\",\n        \"mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"B5\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"B2\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"projected_dimensions\": [\n          \"x\"\n        ],\n        \"required_dimensions\": [\n          \"x\"\n        ],\n        \"representation\": \"analytical_stationary_set\",\n        \"full_state_mapping\": null,\n        \"geometry_values\": {\n          \"B2\": [\n            2.0\n          ],\n          \"B5\": [\n            5.0\n          ]\n        },\n        \"detection_threshold\": 1e-06\n      },\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"B2\": {\n            \"k\": 0,\n            \"u\": 0\n          },\n          \"B5\": {\n            \"k\": 0,\n            \"u\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": {\n        \"absolute_geometry\": true,\n        \"coordinate_frame\": \"shared absolute frame\",\n        \"mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"B5\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"B2\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"physical_units\": \"m\",\n        \"representation\": \"analytical_stationary_set\",\n        \"required_dimensions\": [\n          \"x\"\n        ]\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C02\": {\n      \"channel_identifier\": \"MG003-C02\",\n      \"measured_value\": {\n        \"max_absolute_difference\": 3.000000000000007,\n        \"compared_samples\": [\n          {\n            \"target_time\": 0,\n            \"source_time\": 0.0,\n            \"target\": [\n              3\n            ],\n            \"mapped_source\": [\n              6\n            ],\n            \"coordinate_differences\": [\n              3\n            ]\n          },\n          {\n            \"target_time\": 1,\n            \"source_time\": 1.0,\n            \"target\": [\n              2.3678794411714454\n            ],\n            \"mapped_source\": [\n              5.3678794411714525\n            ],\n            \"coordinate_differences\": [\n              3.000000000000007\n            ]\n          },\n          {\n            \"target_time\": 2,\n            \"source_time\": 2.0,\n            \"target\": [\n              2.1353352832366106\n            ],\n            \"mapped_source\": [\n              5.1353352832366115\n            ],\n            \"coordinate_differences\": [\n              3.000000000000001\n            ]\n          }\n        ],\n        \"state_dimensions\": {\n          \"B2\": 1,\n          \"B5\": 1\n        },\n        \"state_mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"B5\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"B2\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"time_mapping\": {\n          \"domain\": [\n            0,\n            2\n          ],\n          \"inverse_offset\": 0,\n          \"inverse_scale\": 1,\n          \"offset\": 0,\n          \"scale\": 1,\n          \"source_units\": \"s\",\n          \"target_units\": \"s\",\n          \"type\": \"affine\"\n        },\n        \"full_state_correspondence\": \"DIFFERENCE_DETECTED\",\n        \"global_equivalence_established\": false,\n        \"detection_threshold\": 1e-06,\n        \"stability_evidence_references\": [\n          \"raw.systems.B2.stability\",\n          \"raw.systems.B5.stability\"\n        ],\n        \"intervention_evidence_references\": [\n          \"raw.interventions.BOUNDARY_VARIATION\"\n        ],\n        \"coverage\": \"finite_transient_samples\"\n      },\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"B2\": {\n            \"k\": 0,\n            \"u\": 0\n          },\n          \"B5\": {\n            \"k\": 0,\n            \"u\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": {\n        \"compared_variables\": [\n          \"x\"\n        ],\n        \"coverage\": \"finite_transient_samples\",\n        \"full_state_mapping_established\": true,\n        \"requires_full_state\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"state_mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"B5\",\n          \"source_units\": [\n            \"m\"\n          ],\n          \"target\": \"B2\",\n          \"target_units\": [\n            \"m\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"time_mapping\": {\n          \"domain\": [\n            0,\n            2\n          ],\n          \"inverse_offset\": 0,\n          \"inverse_scale\": 1,\n          \"offset\": 0,\n          \"scale\": 1,\n          \"source_units\": \"s\",\n          \"target_units\": \"s\",\n          \"type\": \"affine\"\n        }\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C03\": {\n      \"channel_identifier\": \"MG003-C03\",\n      \"measured_value\": {\n        \"declared_law_relation\": \"DIFFERENT_DECLARED_LAWS\",\n        \"parameter_difference_detected\": true,\n        \"boundary_difference_detected\": true,\n        \"constraint_pairing\": [\n          \"sustained_external_input\",\n          \"outflow\"\n        ],\n        \"effective_constraints\": {\n          \"B2\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"input\",\n              \"equation\": \"qin=u\",\n              \"parameter_identifiers\": [\n                \"u\"\n              ],\n              \"role\": \"sustained_external_input\"\n            },\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"outlet\",\n              \"equation\": \"qout=k*x\",\n              \"parameter_identifiers\": [\n                \"k\"\n              ],\n              \"role\": \"outflow\"\n            }\n          ],\n          \"B5\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"input\",\n              \"equation\": \"qin=u\",\n              \"parameter_identifiers\": [\n                \"u\"\n              ],\n              \"role\": \"sustained_external_input\"\n            },\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"outlet\",\n              \"equation\": \"qout=k*x\",\n              \"parameter_identifiers\": [\n                \"k\"\n              ],\n              \"role\": \"outflow\"\n            }\n          ]\n        },\n        \"intervention_coverage\": [\n          \"BOUNDARY_VARIATION\"\n        ],\n        \"removal_responses\": {},\n        \"substitution_responses\": {},\n        \"sham_responses\": {}\n      },\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"B2\": {\n            \"k\": 0,\n            \"u\": 0\n          },\n          \"B5\": {\n            \"k\": 0,\n            \"u\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": {\n        \"inventory_completeness\": \"declared model only\",\n        \"paired_roles\": [\n          \"sustained_external_input\",\n          \"outflow\"\n        ],\n        \"scope\": \"declared constraints and executed synthetic interventions only\",\n        \"shared_law_family\": \"dx/dt=u-k*x\"\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C04\": {\n      \"channel_identifier\": \"MG003-C04\",\n      \"measured_value\": null,\n      \"physical_units\": \"m\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"B2\": {\n            \"k\": 0,\n            \"u\": 0\n          },\n          \"B5\": {\n            \"k\": 0,\n            \"u\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": [],\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\",\n      \"outcome_status\": \"VOID\",\n      \"unresolved_variables\": [\n        \"candidate_inventory_completeness\",\n        \"global_dynamic_equivalence\",\n        \"resource_correspondence\",\n        \"thermodynamic_conditions\",\n        \"untested_or_unestablished_operations\"\n      ],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C05\": {\n      \"channel_identifier\": \"MG003-C05\",\n      \"measured_value\": {\n        \"variables\": [\n          \"candidate_inventory_completeness\",\n          \"global_dynamic_equivalence\",\n          \"resource_correspondence\",\n          \"thermodynamic_conditions\",\n          \"untested_or_unestablished_operations\"\n        ]\n      },\n      \"physical_units\": null,\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"B2\": {\n            \"k\": 0,\n            \"u\": 0\n          },\n          \"B5\": {\n            \"k\": 0,\n            \"u\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1e-06\n      },\n      \"applicable_scope\": \"inventory of missing evidence, not a numeric score\",\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 2,\n        \"observed_variables\": [\n          \"x\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"s\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"UNRESOLVED\",\n      \"unresolved_variables\": [\n        \"candidate_inventory_completeness\",\n        \"global_dynamic_equivalence\",\n        \"resource_correspondence\",\n        \"thermodynamic_conditions\",\n        \"untested_or_unestablished_operations\"\n      ],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    }\n  },\n  \"raw\": {\n    \"systems\": {\n      \"B2\": {\n        \"basin\": {\n          \"domain\": \"x>=0 for nonnegative u\",\n          \"equilibrium_claim_scope\": \"declared polynomial model only\",\n          \"initial_state_membership\": true,\n          \"type\": \"declared_model_basin\"\n        },\n        \"boundary_conditions\": {\n          \"coordinate_frame\": \"shared absolute inventory coordinate\",\n          \"cross_sectional_area\": {\n            \"dimension\": {\n              \"X\": 2\n            },\n            \"physical_units\": \"m^2\",\n            \"uncertainty\": 0,\n            \"value\": 1\n          },\n          \"physical_units\": \"m/s\",\n          \"reference\": 2,\n          \"spatial_domain\": \"lumped tank control boundary\",\n          \"type\": \"prescribed_inflow\"\n        },\n        \"constraints\": [\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"input\",\n            \"equation\": \"qin=u\",\n            \"parameter_identifiers\": [\n              \"u\"\n            ],\n            \"role\": \"sustained_external_input\"\n          },\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"outlet\",\n            \"equation\": \"qout=k*x\",\n            \"parameter_identifiers\": [\n              \"k\"\n            ],\n            \"role\": \"outflow\"\n          }\n        ],\n        \"initial_state\": {\n          \"x\": 3\n        },\n        \"initial_time\": 0,\n        \"measurement_projection\": {\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"observed_variables\": [\n            \"x\"\n          ],\n          \"offset\": [\n            0\n          ],\n          \"physical_units\": [\n            \"m\"\n          ],\n          \"unobserved_variables\": []\n        },\n        \"model\": {\n          \"equations\": {\n            \"x\": \"dx/dt=u-k*x\"\n          },\n          \"terms\": [\n            {\n              \"coefficient\": 2,\n              \"coefficient_units\": \"m/s\",\n              \"derivative\": \"x\",\n              \"powers\": {}\n            },\n            {\n              \"coefficient\": -1,\n              \"coefficient_units\": \"s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 1\n              }\n            }\n          ],\n          \"time_domain\": {\n            \"end\": null,\n            \"physical_units\": \"s\",\n            \"start\": 0\n          },\n          \"type\": \"polynomial_ode\"\n        },\n        \"openness\": {\n          \"energy\": \"not represented\",\n          \"exchange_representation\": \"depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux\",\n          \"exchange_terms\": [\n            {\n              \"constant\": 2,\n              \"direction\": \"in\",\n              \"identifier\": \"qin\",\n              \"physical_units\": \"m/s\",\n              \"quantity\": \"material\",\n              \"state_coefficients\": {}\n            },\n            {\n              \"constant\": 0,\n              \"direction\": \"out\",\n              \"identifier\": \"qout\",\n              \"physical_units\": \"m/s\",\n              \"quantity\": \"material\",\n              \"state_coefficients\": {\n                \"x\": 1\n              }\n            }\n          ],\n          \"material\": \"open\",\n          \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n        },\n        \"parameters\": {\n          \"k\": {\n            \"dimension\": {\n              \"T\": -1\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"lower_inclusive\": false,\n              \"upper\": null\n            },\n            \"physical_units\": \"s^-1\",\n            \"value\": 1\n          },\n          \"u\": {\n            \"dimension\": {\n              \"T\": -1,\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"lower_inclusive\": true,\n              \"upper\": null\n            },\n            \"physical_units\": \"m/s\",\n            \"value\": 2\n          }\n        },\n        \"state_space_dimension\": 1,\n        \"state_variables\": [\n          {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"upper\": null\n            },\n            \"identifier\": \"x\",\n            \"physical_quantity\": \"liquid-column inventory depth\",\n            \"physical_units\": \"m\"\n          }\n        ],\n        \"substrate\": \"synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2\",\n        \"system_identifier\": \"B2\",\n        \"equilibrium\": {\n          \"status\": \"MODEL_EQUILIBRIUM_ESTABLISHED\",\n          \"locations\": [\n            {\n              \"x\": 2.0\n            }\n          ],\n          \"assessment_scope\": \"declared terminal model and state domain only\"\n        },\n        \"stability\": {\n          \"status\": \"ASYMPTOTICALLY_STABLE_WITHIN_MODEL\",\n          \"basis\": {\n            \"method\": \"independent_scalar_closed_forms\",\n            \"laws\": [\n              {\n                \"type\": \"affine\",\n                \"a\": -1.0,\n                \"b\": 2.0\n              }\n            ],\n            \"non_exponential_decay\": false\n          },\n          \"domain\": {\n            \"state_domains\": {\n              \"x\": {\n                \"lower\": 0,\n                \"upper\": null\n              }\n            },\n            \"basin\": {\n              \"domain\": \"x>=0 for nonnegative u\",\n              \"equilibrium_claim_scope\": \"declared polynomial model only\",\n              \"initial_state_membership\": true,\n              \"type\": \"declared_model_basin\"\n            }\n          }\n        },\n        \"observation_window_duration\": 2,\n        \"terminal_declaration\": {\n          \"basin\": {\n            \"domain\": \"x>=0 for nonnegative u\",\n            \"equilibrium_claim_scope\": \"declared polynomial model only\",\n            \"initial_state_membership\": true,\n            \"type\": \"declared_model_basin\"\n          },\n          \"boundary_conditions\": {\n            \"coordinate_frame\": \"shared absolute inventory coordinate\",\n            \"cross_sectional_area\": {\n              \"dimension\": {\n                \"X\": 2\n              },\n              \"physical_units\": \"m^2\",\n              \"uncertainty\": 0,\n              \"value\": 1\n            },\n            \"physical_units\": \"m/s\",\n            \"reference\": 2,\n            \"spatial_domain\": \"lumped tank control boundary\",\n            \"type\": \"prescribed_inflow\"\n          },\n          \"constraints\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"input\",\n              \"equation\": \"qin=u\",\n              \"parameter_identifiers\": [\n                \"u\"\n              ],\n              \"role\": \"sustained_external_input\"\n            },\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"outlet\",\n              \"equation\": \"qout=k*x\",\n              \"parameter_identifiers\": [\n                \"k\"\n              ],\n              \"role\": \"outflow\"\n            }\n          ],\n          \"initial_state\": {\n            \"x\": 3\n          },\n          \"initial_time\": 0,\n          \"measurement_projection\": {\n            \"matrix\": [\n              [\n                1\n              ]\n            ],\n            \"observed_variables\": [\n              \"x\"\n            ],\n            \"offset\": [\n              0\n            ],\n            \"physical_units\": [\n              \"m\"\n            ],\n            \"unobserved_variables\": []\n          },\n          \"model\": {\n            \"equations\": {\n              \"x\": \"dx/dt=u-k*x\"\n            },\n            \"terms\": [\n              {\n                \"coefficient\": 2,\n                \"coefficient_units\": \"m/s\",\n                \"derivative\": \"x\",\n                \"powers\": {}\n              },\n              {\n                \"coefficient\": -1,\n                \"coefficient_units\": \"s^-1\",\n                \"derivative\": \"x\",\n                \"powers\": {\n                  \"x\": 1\n                }\n              }\n            ],\n            \"time_domain\": {\n              \"end\": null,\n              \"physical_units\": \"s\",\n              \"start\": 0\n            },\n            \"type\": \"polynomial_ode\"\n          },\n          \"openness\": {\n            \"energy\": \"not represented\",\n            \"exchange_representation\": \"depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux\",\n            \"exchange_terms\": [\n              {\n                \"constant\": 2,\n                \"direction\": \"in\",\n                \"identifier\": \"qin\",\n                \"physical_units\": \"m/s\",\n                \"quantity\": \"material\",\n                \"state_coefficients\": {}\n              },\n              {\n                \"constant\": 0,\n                \"direction\": \"out\",\n                \"identifier\": \"qout\",\n                \"physical_units\": \"m/s\",\n                \"quantity\": \"material\",\n                \"state_coefficients\": {\n                  \"x\": 1\n                }\n              }\n            ],\n            \"material\": \"open\",\n            \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n          },\n          \"parameters\": {\n            \"k\": {\n              \"dimension\": {\n                \"T\": -1\n              },\n              \"domain\": {\n                \"lower\": 0,\n                \"lower_inclusive\": false,\n                \"upper\": null\n              },\n              \"physical_units\": \"s^-1\",\n              \"value\": 1\n            },\n            \"u\": {\n              \"dimension\": {\n                \"T\": -1,\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": null,\n                \"lower_inclusive\": true,\n                \"upper\": null\n              },\n              \"physical_units\": \"m/s\",\n              \"value\": 2\n            }\n          },\n          \"state_space_dimension\": 1,\n          \"state_variables\": [\n            {\n              \"dimension\": {\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": 0,\n                \"upper\": null\n              },\n              \"identifier\": \"x\",\n              \"physical_quantity\": \"liquid-column inventory depth\",\n              \"physical_units\": \"m\"\n            }\n          ],\n          \"substrate\": \"synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2\",\n          \"system_identifier\": \"B2\"\n        },\n        \"prediction_provenance\": \"declared model calculation; not acquired observations\",\n        \"exchange\": {\n          \"material\": {\n            \"qin\": 2,\n            \"qout\": 3\n          },\n          \"energy\": null\n        },\n        \"exchange_units\": {\n          \"material\": {\n            \"qin\": \"m/s\",\n            \"qout\": \"m/s\"\n          },\n          \"energy\": {}\n        },\n        \"trajectories\": {\n          \"h_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 3\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 2.3678794411714423\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 2.1353352832366155\n              }\n            }\n          ],\n          \"half_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 3\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 2.3678794411714454\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 2.1353352832366106\n              }\n            }\n          ]\n        },\n        \"state_derivative_at_initial\": {\n          \"x\": -1.0\n        },\n        \"analytical_reference\": [\n          {\n            \"time\": 0,\n            \"state\": {\n              \"x\": 3\n            }\n          },\n          {\n            \"time\": 1,\n            \"state\": {\n              \"x\": 2.3678794411714423\n            }\n          },\n          {\n            \"time\": 2,\n            \"state\": {\n              \"x\": 2.135335283236613\n            }\n          }\n        ],\n        \"supplemental_predictions\": [],\n        \"numerical_validity\": \"VALID_WITHIN_SCOPE\",\n        \"observables\": {}\n      },\n      \"B5\": {\n        \"basin\": {\n          \"domain\": \"x>=0 for nonnegative u\",\n          \"equilibrium_claim_scope\": \"declared polynomial model only\",\n          \"initial_state_membership\": true,\n          \"type\": \"declared_model_basin\"\n        },\n        \"boundary_conditions\": {\n          \"coordinate_frame\": \"shared absolute inventory coordinate\",\n          \"cross_sectional_area\": {\n            \"dimension\": {\n              \"X\": 2\n            },\n            \"physical_units\": \"m^2\",\n            \"uncertainty\": 0,\n            \"value\": 1\n          },\n          \"physical_units\": \"m/s\",\n          \"reference\": 5,\n          \"spatial_domain\": \"lumped tank control boundary\",\n          \"type\": \"prescribed_inflow\"\n        },\n        \"constraints\": [\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"input\",\n            \"equation\": \"qin=u\",\n            \"parameter_identifiers\": [\n              \"u\"\n            ],\n            \"role\": \"sustained_external_input\"\n          },\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"outlet\",\n            \"equation\": \"qout=k*x\",\n            \"parameter_identifiers\": [\n              \"k\"\n            ],\n            \"role\": \"outflow\"\n          }\n        ],\n        \"initial_state\": {\n          \"x\": 6\n        },\n        \"initial_time\": 0,\n        \"measurement_projection\": {\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"observed_variables\": [\n            \"x\"\n          ],\n          \"offset\": [\n            0\n          ],\n          \"physical_units\": [\n            \"m\"\n          ],\n          \"unobserved_variables\": []\n        },\n        \"model\": {\n          \"equations\": {\n            \"x\": \"dx/dt=u-k*x\"\n          },\n          \"terms\": [\n            {\n              \"coefficient\": 5,\n              \"coefficient_units\": \"m/s\",\n              \"derivative\": \"x\",\n              \"powers\": {}\n            },\n            {\n              \"coefficient\": -1,\n              \"coefficient_units\": \"s^-1\",\n              \"derivative\": \"x\",\n              \"powers\": {\n                \"x\": 1\n              }\n            }\n          ],\n          \"time_domain\": {\n            \"end\": null,\n            \"physical_units\": \"s\",\n            \"start\": 0\n          },\n          \"type\": \"polynomial_ode\"\n        },\n        \"openness\": {\n          \"energy\": \"not represented\",\n          \"exchange_representation\": \"depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux\",\n          \"exchange_terms\": [\n            {\n              \"constant\": 5,\n              \"direction\": \"in\",\n              \"identifier\": \"qin\",\n              \"physical_units\": \"m/s\",\n              \"quantity\": \"material\",\n              \"state_coefficients\": {}\n            },\n            {\n              \"constant\": 0,\n              \"direction\": \"out\",\n              \"identifier\": \"qout\",\n              \"physical_units\": \"m/s\",\n              \"quantity\": \"material\",\n              \"state_coefficients\": {\n                \"x\": 1\n              }\n            }\n          ],\n          \"material\": \"open\",\n          \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n        },\n        \"parameters\": {\n          \"k\": {\n            \"dimension\": {\n              \"T\": -1\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"lower_inclusive\": false,\n              \"upper\": null\n            },\n            \"physical_units\": \"s^-1\",\n            \"value\": 1\n          },\n          \"u\": {\n            \"dimension\": {\n              \"T\": -1,\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": null,\n              \"lower_inclusive\": true,\n              \"upper\": null\n            },\n            \"physical_units\": \"m/s\",\n            \"value\": 5\n          }\n        },\n        \"state_space_dimension\": 1,\n        \"state_variables\": [\n          {\n            \"dimension\": {\n              \"X\": 1\n            },\n            \"domain\": {\n              \"lower\": 0,\n              \"upper\": null\n            },\n            \"identifier\": \"x\",\n            \"physical_quantity\": \"liquid-column inventory depth\",\n            \"physical_units\": \"m\"\n          }\n        ],\n        \"substrate\": \"synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2\",\n        \"system_identifier\": \"B5\",\n        \"equilibrium\": {\n          \"status\": \"MODEL_EQUILIBRIUM_ESTABLISHED\",\n          \"locations\": [\n            {\n              \"x\": 5.0\n            }\n          ],\n          \"assessment_scope\": \"declared terminal model and state domain only\"\n        },\n        \"stability\": {\n          \"status\": \"ASYMPTOTICALLY_STABLE_WITHIN_MODEL\",\n          \"basis\": {\n            \"method\": \"independent_scalar_closed_forms\",\n            \"laws\": [\n              {\n                \"type\": \"affine\",\n                \"a\": -1.0,\n                \"b\": 5.0\n              }\n            ],\n            \"non_exponential_decay\": false\n          },\n          \"domain\": {\n            \"state_domains\": {\n              \"x\": {\n                \"lower\": 0,\n                \"upper\": null\n              }\n            },\n            \"basin\": {\n              \"domain\": \"x>=0 for nonnegative u\",\n              \"equilibrium_claim_scope\": \"declared polynomial model only\",\n              \"initial_state_membership\": true,\n              \"type\": \"declared_model_basin\"\n            }\n          }\n        },\n        \"observation_window_duration\": 2,\n        \"terminal_declaration\": {\n          \"basin\": {\n            \"domain\": \"x>=0 for nonnegative u\",\n            \"equilibrium_claim_scope\": \"declared polynomial model only\",\n            \"initial_state_membership\": true,\n            \"type\": \"declared_model_basin\"\n          },\n          \"boundary_conditions\": {\n            \"coordinate_frame\": \"shared absolute inventory coordinate\",\n            \"cross_sectional_area\": {\n              \"dimension\": {\n                \"X\": 2\n              },\n              \"physical_units\": \"m^2\",\n              \"uncertainty\": 0,\n              \"value\": 1\n            },\n            \"physical_units\": \"m/s\",\n            \"reference\": 5,\n            \"spatial_domain\": \"lumped tank control boundary\",\n            \"type\": \"prescribed_inflow\"\n          },\n          \"constraints\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"input\",\n              \"equation\": \"qin=u\",\n              \"parameter_identifiers\": [\n                \"u\"\n              ],\n              \"role\": \"sustained_external_input\"\n            },\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"outlet\",\n              \"equation\": \"qout=k*x\",\n              \"parameter_identifiers\": [\n                \"k\"\n              ],\n              \"role\": \"outflow\"\n            }\n          ],\n          \"initial_state\": {\n            \"x\": 6\n          },\n          \"initial_time\": 0,\n          \"measurement_projection\": {\n            \"matrix\": [\n              [\n                1\n              ]\n            ],\n            \"observed_variables\": [\n              \"x\"\n            ],\n            \"offset\": [\n              0\n            ],\n            \"physical_units\": [\n              \"m\"\n            ],\n            \"unobserved_variables\": []\n          },\n          \"model\": {\n            \"equations\": {\n              \"x\": \"dx/dt=u-k*x\"\n            },\n            \"terms\": [\n              {\n                \"coefficient\": 5,\n                \"coefficient_units\": \"m/s\",\n                \"derivative\": \"x\",\n                \"powers\": {}\n              },\n              {\n                \"coefficient\": -1,\n                \"coefficient_units\": \"s^-1\",\n                \"derivative\": \"x\",\n                \"powers\": {\n                  \"x\": 1\n                }\n              }\n            ],\n            \"time_domain\": {\n              \"end\": null,\n              \"physical_units\": \"s\",\n              \"start\": 0\n            },\n            \"type\": \"polynomial_ode\"\n          },\n          \"openness\": {\n            \"energy\": \"not represented\",\n            \"exchange_representation\": \"depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux\",\n            \"exchange_terms\": [\n              {\n                \"constant\": 5,\n                \"direction\": \"in\",\n                \"identifier\": \"qin\",\n                \"physical_units\": \"m/s\",\n                \"quantity\": \"material\",\n                \"state_coefficients\": {}\n              },\n              {\n                \"constant\": 0,\n                \"direction\": \"out\",\n                \"identifier\": \"qout\",\n                \"physical_units\": \"m/s\",\n                \"quantity\": \"material\",\n                \"state_coefficients\": {\n                  \"x\": 1\n                }\n              }\n            ],\n            \"material\": \"open\",\n            \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n          },\n          \"parameters\": {\n            \"k\": {\n              \"dimension\": {\n                \"T\": -1\n              },\n              \"domain\": {\n                \"lower\": 0,\n                \"lower_inclusive\": false,\n                \"upper\": null\n              },\n              \"physical_units\": \"s^-1\",\n              \"value\": 1\n            },\n            \"u\": {\n              \"dimension\": {\n                \"T\": -1,\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": null,\n                \"lower_inclusive\": true,\n                \"upper\": null\n              },\n              \"physical_units\": \"m/s\",\n              \"value\": 5\n            }\n          },\n          \"state_space_dimension\": 1,\n          \"state_variables\": [\n            {\n              \"dimension\": {\n                \"X\": 1\n              },\n              \"domain\": {\n                \"lower\": 0,\n                \"upper\": null\n              },\n              \"identifier\": \"x\",\n              \"physical_quantity\": \"liquid-column inventory depth\",\n              \"physical_units\": \"m\"\n            }\n          ],\n          \"substrate\": \"synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2\",\n          \"system_identifier\": \"B5\"\n        },\n        \"prediction_provenance\": \"declared model calculation; not acquired observations\",\n        \"exchange\": {\n          \"material\": {\n            \"qin\": 5,\n            \"qout\": 6\n          },\n          \"energy\": null\n        },\n        \"exchange_units\": {\n          \"material\": {\n            \"qin\": \"m/s\",\n            \"qout\": \"m/s\"\n          },\n          \"energy\": {}\n        },\n        \"trajectories\": {\n          \"h_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 6\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 5.367879441171447\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 5.135335283236626\n              }\n            }\n          ],\n          \"half_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 6\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 5.3678794411714525\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 5.1353352832366115\n              }\n            }\n          ]\n        },\n        \"state_derivative_at_initial\": {\n          \"x\": -1.0\n        },\n        \"analytical_reference\": [\n          {\n            \"time\": 0,\n            \"state\": {\n              \"x\": 6\n            }\n          },\n          {\n            \"time\": 1,\n            \"state\": {\n              \"x\": 5.367879441171443\n            }\n          },\n          {\n            \"time\": 2,\n            \"state\": {\n              \"x\": 5.135335283236612\n            }\n          }\n        ],\n        \"supplemental_predictions\": [],\n        \"numerical_validity\": \"VALID_WITHIN_SCOPE\",\n        \"observables\": {}\n      }\n    },\n    \"numerics\": {\n      \"B2\": {\n        \"method\": \"RK4\",\n        \"h\": 0.001,\n        \"half_h\": 0.0005,\n        \"max_step_difference\": 4.884981308350689e-15,\n        \"max_analytical_error_h\": 2.6645352591003757e-15,\n        \"max_analytical_error_half_h\": 3.1086244689504383e-15,\n        \"step_sensitivity_passed\": true,\n        \"analytical_reference_passed\": true,\n        \"h_step_count\": 2000,\n        \"half_step_count\": 4000,\n        \"error_assessment_scope\": \"requested samples and supplemental declared times in native state units\",\n        \"event_policy\": \"split at event; fixed regime for all RK4 stages of preceding step\"\n      },\n      \"B5\": {\n        \"method\": \"RK4\",\n        \"h\": 0.001,\n        \"half_h\": 0.0005,\n        \"max_step_difference\": 1.4210854715202004e-14,\n        \"max_analytical_error_h\": 1.3322676295501878e-14,\n        \"max_analytical_error_half_h\": 9.769962616701378e-15,\n        \"step_sensitivity_passed\": true,\n        \"analytical_reference_passed\": true,\n        \"h_step_count\": 2000,\n        \"half_step_count\": 4000,\n        \"error_assessment_scope\": \"requested samples and supplemental declared times in native state units\",\n        \"event_policy\": \"split at event; fixed regime for all RK4 stages of preceding step\"\n      }\n    },\n    \"interventions\": {\n      \"BOUNDARY_VARIATION\": {\n        \"affected_constraints\": [\n          \"input\"\n        ],\n        \"application\": \"arm_assignment_at_initial_time; B5 already carries u=5 m/s\",\n        \"boundary_values\": [\n          2,\n          5\n        ],\n        \"condition\": \"sustained\",\n        \"control_system_identifier\": \"B2\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"intervention_identifier\": \"BOUNDARY_VARIATION\",\n        \"physical_change\": true,\n        \"physical_units\": \"m/s\",\n        \"replacement_model\": null,\n        \"source_classification\": \"PROPOSED\",\n        \"system_identifier\": \"B5\",\n        \"time\": 0,\n        \"time_units\": \"s\",\n        \"type\": \"boundary_variation\",\n        \"measured_response\": {\n          \"endpoint_change\": 3.000000000000001,\n          \"max_trajectory_change\": 3.000000000000007,\n          \"status\": \"CALCULATED_WITHIN_SCOPE\",\n          \"control_system_identifier\": \"B2\",\n          \"scope\": \"declared compared arms over observation boundary; not exclusive causal attribution\",\n          \"stationary_geometry_change\": 3.0\n        }\n      }\n    },\n    \"candidate_compatibility\": {\n      \"endpoint\": {\n        \"B2\": \"NOT_TESTED\",\n        \"B5\": \"NOT_TESTED\"\n      },\n      \"transient\": {\n        \"B2\": \"NOT_TESTED\",\n        \"B5\": \"NOT_TESTED\"\n      }\n    },\n    \"candidate_selection\": null,\n    \"supporting\": {\n      \"thermodynamic_equilibrium\": \"NOT_ESTABLISHED\"\n    },\n    \"blockers\": [],\n    \"unexecuted_assertions\": [],\n    \"computational_provenance\": {\n      \"method\": \"local standard-library arithmetic from declared inputs\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"classification\": \"PROPOSED\",\n      \"empirical_validation\": \"NOT_EXECUTED\"\n    },\n    \"mapping_errors\": {},\n    \"evidence_boundary\": {\n      \"candidate_inventory\": \"open-ended\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"empirical_validation\": \"NOT_EXECUTED\",\n      \"fixture_truth\": \"PROPOSED\",\n      \"resource_observations\": \"unavailable\",\n      \"thermodynamic_observations\": \"unavailable\"\n    },\n    \"candidate_compatibility_evidence\": {\n      \"endpoint\": {\n        \"B2\": [],\n        \"B5\": []\n      },\n      \"transient\": {\n        \"B2\": [],\n        \"B5\": []\n      }\n    },\n    \"unresolved_variables\": [\n      \"candidate_inventory_completeness\",\n      \"global_dynamic_equivalence\",\n      \"resource_correspondence\",\n      \"thermodynamic_conditions\",\n      \"untested_or_unestablished_operations\"\n    ]\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG003-C01": {
+        "applicable_scope": {
+          "absolute_geometry": true,
+          "coordinate_frame": "shared absolute frame",
+          "mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "B5",
+            "source_units": [
+              "m"
+            ],
+            "target": "B2",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "physical_units": "m",
+          "representation": "analytical_stationary_set",
+          "required_dimensions": [
+            "x"
+          ]
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C01",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "comparison_space": "shared absolute frame",
+          "coordinate_differences": [
+            3.0
+          ],
+          "detection_threshold": 1e-06,
+          "full_state_mapping": null,
+          "geometry_values": {
+            "B2": [
+              2.0
+            ],
+            "B5": [
+              5.0
+            ]
+          },
+          "mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "B5",
+            "source_units": [
+              "m"
+            ],
+            "target": "B2",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "max_absolute_difference": 3.0,
+          "projected_dimensions": [
+            "x"
+          ],
+          "representation": "analytical_stationary_set",
+          "required_dimensions": [
+            "x"
+          ]
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "B2": {
+              "k": 0,
+              "u": 0
+            },
+            "B5": {
+              "k": 0,
+              "u": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C02": {
+        "applicable_scope": {
+          "compared_variables": [
+            "x"
+          ],
+          "coverage": "finite_transient_samples",
+          "full_state_mapping_established": true,
+          "requires_full_state": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "state_mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "B5",
+            "source_units": [
+              "m"
+            ],
+            "target": "B2",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "time_mapping": {
+            "domain": [
+              0,
+              2
+            ],
+            "inverse_offset": 0,
+            "inverse_scale": 1,
+            "offset": 0,
+            "scale": 1,
+            "source_units": "s",
+            "target_units": "s",
+            "type": "affine"
+          }
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C02",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "compared_samples": [
+            {
+              "coordinate_differences": [
+                3
+              ],
+              "mapped_source": [
+                6
+              ],
+              "source_time": 0.0,
+              "target": [
+                3
+              ],
+              "target_time": 0
+            },
+            {
+              "coordinate_differences": [
+                3.000000000000007
+              ],
+              "mapped_source": [
+                5.3678794411714525
+              ],
+              "source_time": 1.0,
+              "target": [
+                2.3678794411714454
+              ],
+              "target_time": 1
+            },
+            {
+              "coordinate_differences": [
+                3.000000000000001
+              ],
+              "mapped_source": [
+                5.1353352832366115
+              ],
+              "source_time": 2.0,
+              "target": [
+                2.1353352832366106
+              ],
+              "target_time": 2
+            }
+          ],
+          "coverage": "finite_transient_samples",
+          "detection_threshold": 1e-06,
+          "full_state_correspondence": "DIFFERENCE_DETECTED",
+          "global_equivalence_established": false,
+          "intervention_evidence_references": [
+            "raw.interventions.BOUNDARY_VARIATION"
+          ],
+          "max_absolute_difference": 3.000000000000007,
+          "stability_evidence_references": [
+            "raw.systems.B2.stability",
+            "raw.systems.B5.stability"
+          ],
+          "state_dimensions": {
+            "B2": 1,
+            "B5": 1
+          },
+          "state_mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "B5",
+            "source_units": [
+              "m"
+            ],
+            "target": "B2",
+            "target_units": [
+              "m"
+            ],
+            "type": "affine"
+          },
+          "time_mapping": {
+            "domain": [
+              0,
+              2
+            ],
+            "inverse_offset": 0,
+            "inverse_scale": 1,
+            "offset": 0,
+            "scale": 1,
+            "source_units": "s",
+            "target_units": "s",
+            "type": "affine"
+          }
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "B2": {
+              "k": 0,
+              "u": 0
+            },
+            "B5": {
+              "k": 0,
+              "u": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C03": {
+        "applicable_scope": {
+          "inventory_completeness": "declared model only",
+          "paired_roles": [
+            "sustained_external_input",
+            "outflow"
+          ],
+          "scope": "declared constraints and executed synthetic interventions only",
+          "shared_law_family": "dx/dt=u-k*x"
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C03",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "boundary_difference_detected": true,
+          "constraint_pairing": [
+            "sustained_external_input",
+            "outflow"
+          ],
+          "declared_law_relation": "DIFFERENT_DECLARED_LAWS",
+          "effective_constraints": {
+            "B2": [
+              {
+                "active": true,
+                "constraint_identifier": "input",
+                "equation": "qin=u",
+                "parameter_identifiers": [
+                  "u"
+                ],
+                "role": "sustained_external_input"
+              },
+              {
+                "active": true,
+                "constraint_identifier": "outlet",
+                "equation": "qout=k*x",
+                "parameter_identifiers": [
+                  "k"
+                ],
+                "role": "outflow"
+              }
+            ],
+            "B5": [
+              {
+                "active": true,
+                "constraint_identifier": "input",
+                "equation": "qin=u",
+                "parameter_identifiers": [
+                  "u"
+                ],
+                "role": "sustained_external_input"
+              },
+              {
+                "active": true,
+                "constraint_identifier": "outlet",
+                "equation": "qout=k*x",
+                "parameter_identifiers": [
+                  "k"
+                ],
+                "role": "outflow"
+              }
+            ]
+          },
+          "intervention_coverage": [
+            "BOUNDARY_VARIATION"
+          ],
+          "parameter_difference_detected": true,
+          "removal_responses": {},
+          "sham_responses": {},
+          "substitution_responses": {}
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "B2": {
+              "k": 0,
+              "u": 0
+            },
+            "B5": {
+              "k": 0,
+              "u": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C04": {
+        "applicable_scope": [],
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C04",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": null,
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "VOID",
+        "physical_units": "m",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "B2": {
+              "k": 0,
+              "u": 0
+            },
+            "B5": {
+              "k": 0,
+              "u": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [
+          "candidate_inventory_completeness",
+          "global_dynamic_equivalence",
+          "resource_correspondence",
+          "thermodynamic_conditions",
+          "untested_or_unestablished_operations"
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG003-C05": {
+        "applicable_scope": "inventory of missing evidence, not a numeric score",
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C05",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "variables": [
+            "candidate_inventory_completeness",
+            "global_dynamic_equivalence",
+            "resource_correspondence",
+            "thermodynamic_conditions",
+            "untested_or_unestablished_operations"
+          ]
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1e-06
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 2,
+          "observed_variables": [
+            "x"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "s"
+        },
+        "outcome_status": "UNRESOLVED",
+        "physical_units": null,
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "B2": {
+              "k": 0,
+              "u": 0
+            },
+            "B5": {
+              "k": 0,
+              "u": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [
+          "candidate_inventory_completeness",
+          "global_dynamic_equivalence",
+          "resource_correspondence",
+          "thermodynamic_conditions",
+          "untested_or_unestablished_operations"
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      }
+    },
+    "execution_status": "EXECUTED",
+    "instrument_identifier": "SIM-MG-003",
+    "raw": {
+      "blockers": [],
+      "candidate_compatibility": {
+        "endpoint": {
+          "B2": "NOT_TESTED",
+          "B5": "NOT_TESTED"
+        },
+        "transient": {
+          "B2": "NOT_TESTED",
+          "B5": "NOT_TESTED"
+        }
+      },
+      "candidate_compatibility_evidence": {
+        "endpoint": {
+          "B2": [],
+          "B5": []
+        },
+        "transient": {
+          "B2": [],
+          "B5": []
+        }
+      },
+      "candidate_selection": null,
+      "computational_provenance": {
+        "classification": "PROPOSED",
+        "data_origin": "SYNTHETIC",
+        "empirical_validation": "NOT_EXECUTED",
+        "method": "local standard-library arithmetic from declared inputs"
+      },
+      "evidence_boundary": {
+        "candidate_inventory": "open-ended",
+        "data_origin": "SYNTHETIC",
+        "empirical_validation": "NOT_EXECUTED",
+        "fixture_truth": "PROPOSED",
+        "resource_observations": "unavailable",
+        "thermodynamic_observations": "unavailable"
+      },
+      "interventions": {
+        "BOUNDARY_VARIATION": {
+          "affected_constraints": [
+            "input"
+          ],
+          "application": "arm_assignment_at_initial_time; B5 already carries u=5 m/s",
+          "boundary_values": [
+            2,
+            5
+          ],
+          "condition": "sustained",
+          "control_system_identifier": "B2",
+          "data_origin": "SYNTHETIC",
+          "intervention_identifier": "BOUNDARY_VARIATION",
+          "measured_response": {
+            "control_system_identifier": "B2",
+            "endpoint_change": 3.000000000000001,
+            "max_trajectory_change": 3.000000000000007,
+            "scope": "declared compared arms over observation boundary; not exclusive causal attribution",
+            "stationary_geometry_change": 3.0,
+            "status": "CALCULATED_WITHIN_SCOPE"
+          },
+          "physical_change": true,
+          "physical_units": "m/s",
+          "replacement_model": null,
+          "source_classification": "PROPOSED",
+          "system_identifier": "B5",
+          "time": 0,
+          "time_units": "s",
+          "type": "boundary_variation"
+        }
+      },
+      "mapping_errors": {},
+      "numerics": {
+        "B2": {
+          "analytical_reference_passed": true,
+          "error_assessment_scope": "requested samples and supplemental declared times in native state units",
+          "event_policy": "split at event; fixed regime for all RK4 stages of preceding step",
+          "h": 0.001,
+          "h_step_count": 2000,
+          "half_h": 0.0005,
+          "half_step_count": 4000,
+          "max_analytical_error_h": 2.6645352591003757e-15,
+          "max_analytical_error_half_h": 3.1086244689504383e-15,
+          "max_step_difference": 4.884981308350689e-15,
+          "method": "RK4",
+          "step_sensitivity_passed": true
+        },
+        "B5": {
+          "analytical_reference_passed": true,
+          "error_assessment_scope": "requested samples and supplemental declared times in native state units",
+          "event_policy": "split at event; fixed regime for all RK4 stages of preceding step",
+          "h": 0.001,
+          "h_step_count": 2000,
+          "half_h": 0.0005,
+          "half_step_count": 4000,
+          "max_analytical_error_h": 1.3322676295501878e-14,
+          "max_analytical_error_half_h": 9.769962616701378e-15,
+          "max_step_difference": 1.4210854715202004e-14,
+          "method": "RK4",
+          "step_sensitivity_passed": true
+        }
+      },
+      "supporting": {
+        "thermodynamic_equilibrium": "NOT_ESTABLISHED"
+      },
+      "systems": {
+        "B2": {
+          "analytical_reference": [
+            {
+              "state": {
+                "x": 3
+              },
+              "time": 0
+            },
+            {
+              "state": {
+                "x": 2.3678794411714423
+              },
+              "time": 1
+            },
+            {
+              "state": {
+                "x": 2.135335283236613
+              },
+              "time": 2
+            }
+          ],
+          "basin": {
+            "domain": "x>=0 for nonnegative u",
+            "equilibrium_claim_scope": "declared polynomial model only",
+            "initial_state_membership": true,
+            "type": "declared_model_basin"
+          },
+          "boundary_conditions": {
+            "coordinate_frame": "shared absolute inventory coordinate",
+            "cross_sectional_area": {
+              "dimension": {
+                "X": 2
+              },
+              "physical_units": "m^2",
+              "uncertainty": 0,
+              "value": 1
+            },
+            "physical_units": "m/s",
+            "reference": 2,
+            "spatial_domain": "lumped tank control boundary",
+            "type": "prescribed_inflow"
+          },
+          "constraints": [
+            {
+              "active": true,
+              "constraint_identifier": "input",
+              "equation": "qin=u",
+              "parameter_identifiers": [
+                "u"
+              ],
+              "role": "sustained_external_input"
+            },
+            {
+              "active": true,
+              "constraint_identifier": "outlet",
+              "equation": "qout=k*x",
+              "parameter_identifiers": [
+                "k"
+              ],
+              "role": "outflow"
+            }
+          ],
+          "equilibrium": {
+            "assessment_scope": "declared terminal model and state domain only",
+            "locations": [
+              {
+                "x": 2.0
+              }
+            ],
+            "status": "MODEL_EQUILIBRIUM_ESTABLISHED"
+          },
+          "exchange": {
+            "energy": null,
+            "material": {
+              "qin": 2,
+              "qout": 3
+            }
+          },
+          "exchange_units": {
+            "energy": {},
+            "material": {
+              "qin": "m/s",
+              "qout": "m/s"
+            }
+          },
+          "initial_state": {
+            "x": 3
+          },
+          "initial_time": 0,
+          "measurement_projection": {
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "observed_variables": [
+              "x"
+            ],
+            "offset": [
+              0
+            ],
+            "physical_units": [
+              "m"
+            ],
+            "unobserved_variables": []
+          },
+          "model": {
+            "equations": {
+              "x": "dx/dt=u-k*x"
+            },
+            "terms": [
+              {
+                "coefficient": 2,
+                "coefficient_units": "m/s",
+                "derivative": "x",
+                "powers": {}
+              },
+              {
+                "coefficient": -1,
+                "coefficient_units": "s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 1
+                }
+              }
+            ],
+            "time_domain": {
+              "end": null,
+              "physical_units": "s",
+              "start": 0
+            },
+            "type": "polynomial_ode"
+          },
+          "numerical_validity": "VALID_WITHIN_SCOPE",
+          "observables": {},
+          "observation_window_duration": 2,
+          "openness": {
+            "energy": "not represented",
+            "exchange_representation": "depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux",
+            "exchange_terms": [
+              {
+                "constant": 2,
+                "direction": "in",
+                "identifier": "qin",
+                "physical_units": "m/s",
+                "quantity": "material",
+                "state_coefficients": {}
+              },
+              {
+                "constant": 0,
+                "direction": "out",
+                "identifier": "qout",
+                "physical_units": "m/s",
+                "quantity": "material",
+                "state_coefficients": {
+                  "x": 1
+                }
+              }
+            ],
+            "material": "open",
+            "thermodynamic_boundary": "NOT_ESTABLISHED"
+          },
+          "parameters": {
+            "k": {
+              "dimension": {
+                "T": -1
+              },
+              "domain": {
+                "lower": 0,
+                "lower_inclusive": false,
+                "upper": null
+              },
+              "physical_units": "s^-1",
+              "value": 1
+            },
+            "u": {
+              "dimension": {
+                "T": -1,
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "lower_inclusive": true,
+                "upper": null
+              },
+              "physical_units": "m/s",
+              "value": 2
+            }
+          },
+          "prediction_provenance": "declared model calculation; not acquired observations",
+          "stability": {
+            "basis": {
+              "laws": [
+                {
+                  "a": -1.0,
+                  "b": 2.0,
+                  "type": "affine"
+                }
+              ],
+              "method": "independent_scalar_closed_forms",
+              "non_exponential_decay": false
+            },
+            "domain": {
+              "basin": {
+                "domain": "x>=0 for nonnegative u",
+                "equilibrium_claim_scope": "declared polynomial model only",
+                "initial_state_membership": true,
+                "type": "declared_model_basin"
+              },
+              "state_domains": {
+                "x": {
+                  "lower": 0,
+                  "upper": null
+                }
+              }
+            },
+            "status": "ASYMPTOTICALLY_STABLE_WITHIN_MODEL"
+          },
+          "state_derivative_at_initial": {
+            "x": -1.0
+          },
+          "state_space_dimension": 1,
+          "state_variables": [
+            {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": 0,
+                "upper": null
+              },
+              "identifier": "x",
+              "physical_quantity": "liquid-column inventory depth",
+              "physical_units": "m"
+            }
+          ],
+          "substrate": "synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2",
+          "supplemental_predictions": [],
+          "system_identifier": "B2",
+          "terminal_declaration": {
+            "basin": {
+              "domain": "x>=0 for nonnegative u",
+              "equilibrium_claim_scope": "declared polynomial model only",
+              "initial_state_membership": true,
+              "type": "declared_model_basin"
+            },
+            "boundary_conditions": {
+              "coordinate_frame": "shared absolute inventory coordinate",
+              "cross_sectional_area": {
+                "dimension": {
+                  "X": 2
+                },
+                "physical_units": "m^2",
+                "uncertainty": 0,
+                "value": 1
+              },
+              "physical_units": "m/s",
+              "reference": 2,
+              "spatial_domain": "lumped tank control boundary",
+              "type": "prescribed_inflow"
+            },
+            "constraints": [
+              {
+                "active": true,
+                "constraint_identifier": "input",
+                "equation": "qin=u",
+                "parameter_identifiers": [
+                  "u"
+                ],
+                "role": "sustained_external_input"
+              },
+              {
+                "active": true,
+                "constraint_identifier": "outlet",
+                "equation": "qout=k*x",
+                "parameter_identifiers": [
+                  "k"
+                ],
+                "role": "outflow"
+              }
+            ],
+            "initial_state": {
+              "x": 3
+            },
+            "initial_time": 0,
+            "measurement_projection": {
+              "matrix": [
+                [
+                  1
+                ]
+              ],
+              "observed_variables": [
+                "x"
+              ],
+              "offset": [
+                0
+              ],
+              "physical_units": [
+                "m"
+              ],
+              "unobserved_variables": []
+            },
+            "model": {
+              "equations": {
+                "x": "dx/dt=u-k*x"
+              },
+              "terms": [
+                {
+                  "coefficient": 2,
+                  "coefficient_units": "m/s",
+                  "derivative": "x",
+                  "powers": {}
+                },
+                {
+                  "coefficient": -1,
+                  "coefficient_units": "s^-1",
+                  "derivative": "x",
+                  "powers": {
+                    "x": 1
+                  }
+                }
+              ],
+              "time_domain": {
+                "end": null,
+                "physical_units": "s",
+                "start": 0
+              },
+              "type": "polynomial_ode"
+            },
+            "openness": {
+              "energy": "not represented",
+              "exchange_representation": "depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux",
+              "exchange_terms": [
+                {
+                  "constant": 2,
+                  "direction": "in",
+                  "identifier": "qin",
+                  "physical_units": "m/s",
+                  "quantity": "material",
+                  "state_coefficients": {}
+                },
+                {
+                  "constant": 0,
+                  "direction": "out",
+                  "identifier": "qout",
+                  "physical_units": "m/s",
+                  "quantity": "material",
+                  "state_coefficients": {
+                    "x": 1
+                  }
+                }
+              ],
+              "material": "open",
+              "thermodynamic_boundary": "NOT_ESTABLISHED"
+            },
+            "parameters": {
+              "k": {
+                "dimension": {
+                  "T": -1
+                },
+                "domain": {
+                  "lower": 0,
+                  "lower_inclusive": false,
+                  "upper": null
+                },
+                "physical_units": "s^-1",
+                "value": 1
+              },
+              "u": {
+                "dimension": {
+                  "T": -1,
+                  "X": 1
+                },
+                "domain": {
+                  "lower": null,
+                  "lower_inclusive": true,
+                  "upper": null
+                },
+                "physical_units": "m/s",
+                "value": 2
+              }
+            },
+            "state_space_dimension": 1,
+            "state_variables": [
+              {
+                "dimension": {
+                  "X": 1
+                },
+                "domain": {
+                  "lower": 0,
+                  "upper": null
+                },
+                "identifier": "x",
+                "physical_quantity": "liquid-column inventory depth",
+                "physical_units": "m"
+              }
+            ],
+            "substrate": "synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2",
+            "system_identifier": "B2"
+          },
+          "trajectories": {
+            "h_step": [
+              {
+                "state": {
+                  "x": 3
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 2.3678794411714423
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 2.1353352832366155
+                },
+                "time": 2
+              }
+            ],
+            "half_step": [
+              {
+                "state": {
+                  "x": 3
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 2.3678794411714454
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 2.1353352832366106
+                },
+                "time": 2
+              }
+            ]
+          }
+        },
+        "B5": {
+          "analytical_reference": [
+            {
+              "state": {
+                "x": 6
+              },
+              "time": 0
+            },
+            {
+              "state": {
+                "x": 5.367879441171443
+              },
+              "time": 1
+            },
+            {
+              "state": {
+                "x": 5.135335283236612
+              },
+              "time": 2
+            }
+          ],
+          "basin": {
+            "domain": "x>=0 for nonnegative u",
+            "equilibrium_claim_scope": "declared polynomial model only",
+            "initial_state_membership": true,
+            "type": "declared_model_basin"
+          },
+          "boundary_conditions": {
+            "coordinate_frame": "shared absolute inventory coordinate",
+            "cross_sectional_area": {
+              "dimension": {
+                "X": 2
+              },
+              "physical_units": "m^2",
+              "uncertainty": 0,
+              "value": 1
+            },
+            "physical_units": "m/s",
+            "reference": 5,
+            "spatial_domain": "lumped tank control boundary",
+            "type": "prescribed_inflow"
+          },
+          "constraints": [
+            {
+              "active": true,
+              "constraint_identifier": "input",
+              "equation": "qin=u",
+              "parameter_identifiers": [
+                "u"
+              ],
+              "role": "sustained_external_input"
+            },
+            {
+              "active": true,
+              "constraint_identifier": "outlet",
+              "equation": "qout=k*x",
+              "parameter_identifiers": [
+                "k"
+              ],
+              "role": "outflow"
+            }
+          ],
+          "equilibrium": {
+            "assessment_scope": "declared terminal model and state domain only",
+            "locations": [
+              {
+                "x": 5.0
+              }
+            ],
+            "status": "MODEL_EQUILIBRIUM_ESTABLISHED"
+          },
+          "exchange": {
+            "energy": null,
+            "material": {
+              "qin": 5,
+              "qout": 6
+            }
+          },
+          "exchange_units": {
+            "energy": {},
+            "material": {
+              "qin": "m/s",
+              "qout": "m/s"
+            }
+          },
+          "initial_state": {
+            "x": 6
+          },
+          "initial_time": 0,
+          "measurement_projection": {
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "observed_variables": [
+              "x"
+            ],
+            "offset": [
+              0
+            ],
+            "physical_units": [
+              "m"
+            ],
+            "unobserved_variables": []
+          },
+          "model": {
+            "equations": {
+              "x": "dx/dt=u-k*x"
+            },
+            "terms": [
+              {
+                "coefficient": 5,
+                "coefficient_units": "m/s",
+                "derivative": "x",
+                "powers": {}
+              },
+              {
+                "coefficient": -1,
+                "coefficient_units": "s^-1",
+                "derivative": "x",
+                "powers": {
+                  "x": 1
+                }
+              }
+            ],
+            "time_domain": {
+              "end": null,
+              "physical_units": "s",
+              "start": 0
+            },
+            "type": "polynomial_ode"
+          },
+          "numerical_validity": "VALID_WITHIN_SCOPE",
+          "observables": {},
+          "observation_window_duration": 2,
+          "openness": {
+            "energy": "not represented",
+            "exchange_representation": "depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux",
+            "exchange_terms": [
+              {
+                "constant": 5,
+                "direction": "in",
+                "identifier": "qin",
+                "physical_units": "m/s",
+                "quantity": "material",
+                "state_coefficients": {}
+              },
+              {
+                "constant": 0,
+                "direction": "out",
+                "identifier": "qout",
+                "physical_units": "m/s",
+                "quantity": "material",
+                "state_coefficients": {
+                  "x": 1
+                }
+              }
+            ],
+            "material": "open",
+            "thermodynamic_boundary": "NOT_ESTABLISHED"
+          },
+          "parameters": {
+            "k": {
+              "dimension": {
+                "T": -1
+              },
+              "domain": {
+                "lower": 0,
+                "lower_inclusive": false,
+                "upper": null
+              },
+              "physical_units": "s^-1",
+              "value": 1
+            },
+            "u": {
+              "dimension": {
+                "T": -1,
+                "X": 1
+              },
+              "domain": {
+                "lower": null,
+                "lower_inclusive": true,
+                "upper": null
+              },
+              "physical_units": "m/s",
+              "value": 5
+            }
+          },
+          "prediction_provenance": "declared model calculation; not acquired observations",
+          "stability": {
+            "basis": {
+              "laws": [
+                {
+                  "a": -1.0,
+                  "b": 5.0,
+                  "type": "affine"
+                }
+              ],
+              "method": "independent_scalar_closed_forms",
+              "non_exponential_decay": false
+            },
+            "domain": {
+              "basin": {
+                "domain": "x>=0 for nonnegative u",
+                "equilibrium_claim_scope": "declared polynomial model only",
+                "initial_state_membership": true,
+                "type": "declared_model_basin"
+              },
+              "state_domains": {
+                "x": {
+                  "lower": 0,
+                  "upper": null
+                }
+              }
+            },
+            "status": "ASYMPTOTICALLY_STABLE_WITHIN_MODEL"
+          },
+          "state_derivative_at_initial": {
+            "x": -1.0
+          },
+          "state_space_dimension": 1,
+          "state_variables": [
+            {
+              "dimension": {
+                "X": 1
+              },
+              "domain": {
+                "lower": 0,
+                "upper": null
+              },
+              "identifier": "x",
+              "physical_quantity": "liquid-column inventory depth",
+              "physical_units": "m"
+            }
+          ],
+          "substrate": "synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2",
+          "supplemental_predictions": [],
+          "system_identifier": "B5",
+          "terminal_declaration": {
+            "basin": {
+              "domain": "x>=0 for nonnegative u",
+              "equilibrium_claim_scope": "declared polynomial model only",
+              "initial_state_membership": true,
+              "type": "declared_model_basin"
+            },
+            "boundary_conditions": {
+              "coordinate_frame": "shared absolute inventory coordinate",
+              "cross_sectional_area": {
+                "dimension": {
+                  "X": 2
+                },
+                "physical_units": "m^2",
+                "uncertainty": 0,
+                "value": 1
+              },
+              "physical_units": "m/s",
+              "reference": 5,
+              "spatial_domain": "lumped tank control boundary",
+              "type": "prescribed_inflow"
+            },
+            "constraints": [
+              {
+                "active": true,
+                "constraint_identifier": "input",
+                "equation": "qin=u",
+                "parameter_identifiers": [
+                  "u"
+                ],
+                "role": "sustained_external_input"
+              },
+              {
+                "active": true,
+                "constraint_identifier": "outlet",
+                "equation": "qout=k*x",
+                "parameter_identifiers": [
+                  "k"
+                ],
+                "role": "outflow"
+              }
+            ],
+            "initial_state": {
+              "x": 6
+            },
+            "initial_time": 0,
+            "measurement_projection": {
+              "matrix": [
+                [
+                  1
+                ]
+              ],
+              "observed_variables": [
+                "x"
+              ],
+              "offset": [
+                0
+              ],
+              "physical_units": [
+                "m"
+              ],
+              "unobserved_variables": []
+            },
+            "model": {
+              "equations": {
+                "x": "dx/dt=u-k*x"
+              },
+              "terms": [
+                {
+                  "coefficient": 5,
+                  "coefficient_units": "m/s",
+                  "derivative": "x",
+                  "powers": {}
+                },
+                {
+                  "coefficient": -1,
+                  "coefficient_units": "s^-1",
+                  "derivative": "x",
+                  "powers": {
+                    "x": 1
+                  }
+                }
+              ],
+              "time_domain": {
+                "end": null,
+                "physical_units": "s",
+                "start": 0
+              },
+              "type": "polynomial_ode"
+            },
+            "openness": {
+              "energy": "not represented",
+              "exchange_representation": "depth-equivalent material exchange; multiply by fixed 1 m^2 area for volume flux",
+              "exchange_terms": [
+                {
+                  "constant": 5,
+                  "direction": "in",
+                  "identifier": "qin",
+                  "physical_units": "m/s",
+                  "quantity": "material",
+                  "state_coefficients": {}
+                },
+                {
+                  "constant": 0,
+                  "direction": "out",
+                  "identifier": "qout",
+                  "physical_units": "m/s",
+                  "quantity": "material",
+                  "state_coefficients": {
+                    "x": 1
+                  }
+                }
+              ],
+              "material": "open",
+              "thermodynamic_boundary": "NOT_ESTABLISHED"
+            },
+            "parameters": {
+              "k": {
+                "dimension": {
+                  "T": -1
+                },
+                "domain": {
+                  "lower": 0,
+                  "lower_inclusive": false,
+                  "upper": null
+                },
+                "physical_units": "s^-1",
+                "value": 1
+              },
+              "u": {
+                "dimension": {
+                  "T": -1,
+                  "X": 1
+                },
+                "domain": {
+                  "lower": null,
+                  "lower_inclusive": true,
+                  "upper": null
+                },
+                "physical_units": "m/s",
+                "value": 5
+              }
+            },
+            "state_space_dimension": 1,
+            "state_variables": [
+              {
+                "dimension": {
+                  "X": 1
+                },
+                "domain": {
+                  "lower": 0,
+                  "upper": null
+                },
+                "identifier": "x",
+                "physical_quantity": "liquid-column inventory depth",
+                "physical_units": "m"
+              }
+            ],
+            "substrate": "synthetic liquid-column inventory depth; fixed cross-sectional area 1 m^2",
+            "system_identifier": "B5"
+          },
+          "trajectories": {
+            "h_step": [
+              {
+                "state": {
+                  "x": 6
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 5.367879441171447
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 5.135335283236626
+                },
+                "time": 2
+              }
+            ],
+            "half_step": [
+              {
+                "state": {
+                  "x": 6
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 5.3678794411714525
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 5.1353352832366115
+                },
+                "time": 2
+              }
+            ]
+          }
+        }
+      },
+      "unexecuted_assertions": [],
+      "unresolved_variables": [
+        "candidate_inventory_completeness",
+        "global_dynamic_equivalence",
+        "resource_correspondence",
+        "thermodynamic_conditions",
+        "untested_or_unestablished_operations"
+      ]
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: PASS checks=5 failed=0\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG003-C01": [],
+    "MG003-C02": [],
+    "MG003-C03": [],
+    "MG003-C04": [
+      "candidate_inventory_completeness",
+      "global_dynamic_equivalence",
+      "resource_correspondence",
+      "thermodynamic_conditions",
+      "untested_or_unestablished_operations"
+    ],
+    "MG003-C05": [
+      "candidate_inventory_completeness",
+      "global_dynamic_equivalence",
+      "resource_correspondence",
+      "thermodynamic_conditions",
+      "untested_or_unestablished_operations"
+    ]
+  }
+}

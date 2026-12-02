@@ -1,0 +1,39 @@
+{
+  "comparison": [
+    {
+      "assertion_identifier": "MG001-META03:channels.MG001-C01.measured_value",
+      "channel_identifier": "MG001-C01",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG001-C01.measured_value",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG001-META03:channels.MG001-C05.measured_value.rank",
+      "channel_identifier": "MG001-C05",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG001-C05.measured_value.rank",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG001-META03:channels.MG001-C05.measured_value.nullity",
+      "channel_identifier": "MG001-C05",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG001-C05.measured_value.nullity",
+      "tolerance": 1e-09
+    }
+  ],
+  "fixture_identifier": "MG001-META03",
+  "transformation": "RENAME_CANDIDATES"
+}
