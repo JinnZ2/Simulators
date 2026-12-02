@@ -1,0 +1,802 @@
+WO-G1 — Assignment Location, Semantic Ownership and Authorization Record
+
+Model: GPT-6.2
+Agent: GPT
+Date: 2026-12-02
+Status: PROPOSED — design specification
+Predecessor: SIM-AUD-002-R1
+Implementation recipient: Manus
+License: CC0
+Merge disposition: HOLD MERGE
+
+1. Acquisition and scope
+
+OBSERVED: Work order acquired from:
+
+* Repository: JinnZ2/JinnZ2
+* Branch supplied: claude/work-orders/2026-12-02-dispatch
+* Revision requested and used: 681726b
+* Path: audit/work-orders/2026-12-02/WO-G1_assignment-record-spec.md
+* Returned blob SHA: 4b816c9d94e5c56ae17cb0f3ee1253f7a8d9c467
+
+Source:
+
+https://github.com/JinnZ2/JinnZ2/blob/681726b/audit/work-orders/2026-12-02/WO-G1_assignment-record-spec.md
+
+OBSERVED: The work order requires a design specification, not implementation. The owner will relay the specification to Manus.
+
+OBSERVED: The preflight implementation at Simulators revision 7905083 was acquired and inspected.
+
+https://github.com/JinnZ2/Simulators/blob/7905083/tools/agent_preflight.py
+
+OBSERVED: No repository modifications, commits, pull requests or test executions were performed during this design investigation.
+
+PROPOSED: This specification extends G4 without replacing its existing multiplicity checks or changing unrelated preflight gates.
+
+2. Mechanism requiring correction
+
+OBSERVED: The inspected G4 implementation extracts assignment identifiers from added and removed diff lines, counts them and subtracts the removed Counter from the added Counter.
+
+Python Counter subtraction retains positive results and discards zero and negative results.
+
+DERIVED: Consequently, the existing mechanism cannot distinguish these transitions when assignment multiplicity remains unchanged:
+
+* Physical relocation of an existing assignment.
+* Semantic reassignment of an existing identifier.
+* Simultaneous relocation and reassignment.
+* Modification of an assignment followed by restoration.
+* Deletion and recreation under the same identifier.
+
+DERIVED: The conservation of identifier count is not sufficient evidence for conservation of semantic assignment.
+
+DERIVED: The following properties require independent assessment:
+
+1. Multiplicity.
+2. Assignment location.
+3. Semantic reference.
+4. Historical continuity.
+5. Authorization.
+
+PROPOSED: Preserve each property as a separate evidence channel. Do not collapse them into a single numerical score.
+
+3. Assignment model
+
+PROPOSED: An assignment is a repository-declared binding between an identifier and a semantic referent within a specified namespace.
+
+An occurrence of an identifier is not necessarily an assignment.
+
+An assignment location is not necessarily its semantic referent.
+
+An assignment record is not itself authorization.
+
+PROPOSED: Represent the assignment state at revision t as a collection of bindings:
+
+A(t) = collection of (namespace, identifier, location, semantic reference)
+
+Preserve multiplicity rather than reducing this collection to a set.
+
+PROPOSED: For each identifier, independently retain:
+
+* Number of assignments before.
+* Number of assignments after.
+* Number of additions.
+* Number of removals.
+* Signed net difference.
+* Previous binding collection.
+* New binding collection.
+* Transition history.
+
+DERIVED: Two assignment collections may have equal cardinality while containing different bindings.
+
+The equality of counts therefore cannot establish the equality of assignment states.
+
+4. Required assignment transition record
+
+PROPOSED: Each transition record shall contain the following fields.
+
+4.1 identifier
+
+The literal identifier extracted using the applicable repository-declared assignment pattern.
+
+Acquisition:
+
+* Parse the relevant parent and child revision content.
+* Extract the identifier using the declared capture group.
+* Preserve original spelling and case.
+* Retain the namespace and declaration version.
+
+Do not silently normalize punctuation, case, numbering or identifier prefixes.
+
+If extraction is ambiguous: VOID.
+
+4.2 previous_assignment_location
+
+The location of the assignment in the preceding revision.
+
+Required components:
+
+* Repository.
+* Revision SHA.
+* File path.
+* Blob SHA.
+* Structural locator, where declared.
+* Line range, where available.
+
+Acquisition:
+
+Use the removed side of the diff to identify candidate locations. Resolve the actual location against the complete parent-revision blob.
+
+A line number alone is insufficient as a persistent location reference.
+
+If no previous assignment exists and coverage is complete: ABSENT.
+
+If the parent revision cannot be inspected: VOID.
+
+4.3 new_assignment_location
+
+The corresponding location in the resulting revision.
+
+Use the added side of the diff to identify candidates and resolve against the complete child-revision blob.
+
+Use the same location components as the previous assignment.
+
+If no new assignment exists and coverage is complete: ABSENT.
+
+If the resulting revision cannot be inspected: VOID.
+
+4.4 previous_semantic_reference
+
+The repository-declared referent associated with the identifier before the transition.
+
+Acquisition:
+
+* Extract the semantic-reference field using a repository-specific declaration.
+* Preserve the raw field content.
+* Preserve the referenced artifact, record or stable key when explicitly available.
+* Record the extraction rule and its version.
+
+Git can establish the content of the declared field.
+
+Git alone cannot establish that an arbitrary prose description has a particular meaning or that two different descriptions are semantically equivalent.
+
+If no semantic-reference extraction rule exists: VOID.
+
+4.5 new_semantic_reference
+
+The corresponding referent after the transition.
+
+Use the same acquisition method and declaration version, unless a separately authorized declaration migration applies.
+
+Preserve both raw and explicitly permitted canonical representations.
+
+Do not use fuzzy similarity, embedding proximity or language-model interpretation as authoritative proof of semantic continuity.
+
+If equivalence cannot be established using the declared rules: VOID.
+
+4.6 counts_before and counts_after
+
+The complete assignment multiplicity for the identifier in the declared namespace at the respective revisions.
+
+Acquisition:
+
+Inspect all in-scope assignment-bearing files in each revision.
+
+Do not derive total multiplicity exclusively from changed diff lines.
+
+Record:
+
+* Total before.
+* Total after.
+* Added occurrences.
+* Removed occurrences.
+* Signed difference.
+* Declared permitted cardinality.
+* Coverage status.
+
+If any required assignment-bearing file is unavailable, the affected total is VOID rather than zero.
+
+4.7 originating_commit
+
+PROPOSED: Separate two meanings that would otherwise be conflated:
+
+* transition_commit: the full SHA of the commit introducing the observed transition.
+* original_assignment_commit: the earliest demonstrable assignment origin under the declared historical scope.
+
+Acquisition:
+
+Inspect parent-child transitions across the available commit history.
+
+A branch-tip diff cannot establish the original assignment commit.
+
+Git blame may assist discovery but does not independently establish semantic origin.
+
+For shallow, rewritten or incomplete history, record the earliest observed assignment separately and mark original_assignment_commit VOID.
+
+For merge commits, preserve parent-specific evidence and identify the resulting merge state.
+
+4.8 operation
+
+The derived structural transition classification.
+
+Permitted initial values:
+
+* NO_CHANGE
+* REFERENCE_ONLY
+* CREATE
+* DELETE
+* RELOCATE
+* REASSIGN
+* RELOCATE_AND_REASSIGN
+* DUPLICATE
+* MULTIPLICITY_REDUCTION
+* METADATA_CHANGE
+* AMBIGUOUS_TRANSITION
+* VOID
+
+The operation is derived from the preceding evidence fields.
+
+It must not be inferred from the commit message alone.
+
+4.9 authorization_reference
+
+A reference to evidence permitting the specific operation.
+
+Possible evidence carriers:
+
+* Owner-issued work order.
+* Approved assignment migration record.
+* Authorized retirement record.
+* Repository-declared approval artifact.
+* Independently verified pull-request approval.
+
+Acquisition from Git:
+
+Git may expose a committed authorization reference, its content, its revision and its recorded provenance.
+
+Git alone does not establish that the person or system named in a commit possessed the required authority.
+
+A commit trailer is an assertion, not independent authorization.
+
+PROPOSED: Separate authorization_reference from authorization_status.
+
+Authorization status values:
+
+* VERIFIED
+* EXPLICITLY_DENIED
+* INVALID_SCOPE
+* VOID
+
+Where the reference is missing or its authority cannot be established, use VOID.
+
+Absence of evidence must not be reported as proof that authorization was denied.
+
+5. Supporting evidence fields
+
+PROPOSED: Add the following fields to make the record independently reconstructable:
+
+* record_schema_version
+* repository
+* namespace
+* assignment_declaration_reference
+* declaration_digest
+* parent_commit
+* transition_commit
+* original_assignment_commit
+* evidence_references
+* acquisition_method
+* coverage_status
+* history_boundary
+* operation_status
+* authorization_status
+* gate_disposition
+* unresolved_fields
+* assessor
+* observation_date
+
+PROPOSED: Evidence references shall identify the source revision, path, blob and applicable line or structural locator.
+
+Preserve raw evidence separately from derived classification.
+
+6. Repository-specific assignment declarations
+
+6.1 Observed repository inventory
+
+OBSERVED: The following repositories contain workflows passing ID_REGEX and ID_ASSIGN_REGEX environment values to agent_preflight.py:
+
+Repository	Inspected revision
+Simulators	e5daa923944c6f07e3144583bd56cba38d054e43
+JinnZ2	d0acb9783105c6c6ec107260fe2cd1cd5d60f189
+method-layer	e9a0f8c778681a71dcc5ffb72217d3a959483d6d
+AI-Consciousness-Sensors	4f4a0522f70ac5626b3d7b150cad749667ccd47e
+
+OBSERVED: In the inspected workflows, neither variable is explicitly populated in the preflight step’s environment declaration.
+
+DERIVED: The workflow establishes support for passing assignment patterns, but does not independently establish which patterns are active during execution.
+
+Effective runtime configuration: VOID.
+
+6.2 Simulators
+
+OBSERVED: A Manus report in JinnZ2 records a Simulators preflight invocation using:
+
+Reference pattern:
+
+SAL_\d+|OSC_\d+
+
+Assignment pattern:
+
+^\| (SAL_\d+|OSC_\d+) \|
+
+Source:
+
+https://github.com/JinnZ2/JinnZ2/blob/d0acb9783105c6c6ec107260fe2cd1cd5d60f189/audit/work-order-reports/2026-12-02_manus/items/c1-04/REPORT.md
+
+DERIVED: This is evidence of a reported invocation using Markdown table assignment patterns for SAL and OSC identifiers.
+
+It does not establish that those are the only identifier namespaces in Simulators, that the invocation succeeded, or that the pattern constitutes the authoritative repository-wide declaration.
+
+OBSERVED: The preflight source also presents GAP and NP identifier patterns in its usage example.
+
+DERIVED: A usage example is not sufficient evidence of an active assignment declaration.
+
+Semantic-reference extraction rule: VOID.
+
+Authoritative assignment path scope: VOID.
+
+Permitted cardinality: VOID.
+
+6.3 JinnZ2
+
+OBSERVED: Assignment-pattern interface exists in the inspected workflow.
+
+Authoritative identifier pattern: VOID.
+
+Authoritative assignment pattern: VOID.
+
+Semantic-reference extraction rule: VOID.
+
+6.4 method-layer
+
+OBSERVED: Assignment-pattern interface exists in the inspected workflow.
+
+Authoritative identifier pattern: VOID.
+
+Authoritative assignment pattern: VOID.
+
+Semantic-reference extraction rule: VOID.
+
+6.5 AI-Consciousness-Sensors
+
+OBSERVED: Assignment-pattern interface exists in the inspected workflow.
+
+Authoritative identifier pattern: VOID.
+
+Authoritative assignment pattern: VOID.
+
+Semantic-reference extraction rule: VOID.
+
+6.6 Other repositories
+
+OBSERVED: The discovery search was not an exhaustive inventory of all JinnZ2 repositories.
+
+PROPOSED: Manus shall expand the inventory through pinned repository inspection.
+
+Do not infer that an undiscovered repository has no assignments.
+
+Repository declaration coverage: PARTIAL.
+
+7. Declaration contract
+
+PROPOSED: Each participating repository shall declare its own assignment rules in a versioned, discoverable artifact.
+
+Suggested artifact name:
+
+ASSIGNMENT_DECLARATIONS.json
+
+The filename is proposed, not established.
+
+Each namespace declaration shall specify:
+
+* Namespace identifier.
+* Assignment-bearing paths.
+* Explicitly excluded paths.
+* Identifier pattern.
+* Assignment pattern.
+* Identifier capture group.
+* Structural location extraction rule.
+* Semantic-reference extraction rule.
+* Permitted normalization operations.
+* Permitted cardinality.
+* Authorization requirements by operation.
+* Historical retention requirements.
+* Declaration version.
+* Declaration provenance.
+
+PROPOSED: Reference patterns shall remain separate from assignment patterns.
+
+Historical copies, examples, audit reports, quotations and fixtures shall not become active assignments merely because they reproduce assignment syntax.
+
+Exclusion must be declared and auditable, not inferred from filenames.
+
+PROPOSED: Changes to the declaration itself require separate review.
+
+A proposed change must not silently weaken the rules by which that same change is assessed.
+
+Use the preceding trusted declaration to detect the declaration migration, then assess the migration independently.
+
+8. Acquisition procedure
+
+PROPOSED: Manus shall implement the following sequence.
+
+Stage A — Establish revision boundaries
+
+Resolve full commit SHAs for:
+
+* Base tip.
+* Merge base.
+* Candidate head.
+* Relevant parent-child transitions.
+
+Record unavailable history explicitly.
+
+Stage B — Acquire assignment declarations
+
+Read the applicable declaration from the trusted preceding revision.
+
+Validate its structure and scope.
+
+Missing declaration: NOT_CONFIGURED.
+
+Malformed declaration: HOLD.
+
+Stage C — Acquire diff evidence
+
+Preserve:
+
+* Added lines.
+* Removed lines.
+* File additions.
+* File deletions.
+* File renames.
+* File copies.
+* Relevant structural changes.
+
+Git rename detection is a discovery aid, not proof of assignment continuity.
+
+Stage D — Reconstruct complete states
+
+Parse assignment-bearing content from the complete parent and child blobs.
+
+Construct before and after assignment collections.
+
+Retain duplicate occurrences.
+
+Do not assume a diff hunk contains the complete semantic record.
+
+Stage E — Match assignment transitions
+
+Match using declared namespace, identifier and semantic-reference rules.
+
+Retain all unmatched occurrences.
+
+If multiple candidate pairings exist, do not select one merely because it minimizes changes.
+
+Record AMBIGUOUS_TRANSITION and preserve the candidate pairings.
+
+Stage F — Reconstruct history
+
+Inspect each relevant commit transition, not merely the aggregate branch diff.
+
+Retain transient violations and subsequent restorations.
+
+For merges, distinguish parent-relative changes from newly introduced merge-result changes.
+
+Do not double-count an inherited assignment as a new creation.
+
+Stage G — Verify authorization
+
+Evaluate authorization separately from structural classification.
+
+Verify that authorization covers:
+
+* Repository and namespace.
+* Identifier.
+* Previous assignment.
+* New assignment.
+* Operation.
+* Applicable revision or authorized revision range.
+* Authority and validity conditions.
+
+Stage H — Emit evidence and gate disposition
+
+Return the assignment record, operation classification, authorization status, coverage status and gate disposition.
+
+A successful process exit must not conceal an unconfigured or partially assessed gate.
+
+9. Transition classification
+
+PROPOSED: The following rules establish the initial classification contract.
+
+Before/after condition	Operation
+No assignment change; reference added	REFERENCE_ONLY
+Absent to present	CREATE
+Present to absent	DELETE
+Same referent; changed structural location	RELOCATE
+Changed referent; same structural location	REASSIGN
+Changed referent and location	RELOCATE_AND_REASSIGN
+Cardinality exceeds declared allowance	DUPLICATE
+Multiple assignments reduced	MULTIPLICITY_REDUCTION
+Referent and structural location preserved; other fields changed	METADATA_CHANGE
+Pairing cannot be established	AMBIGUOUS_TRANSITION
+Required evidence unavailable	VOID
+
+PROPOSED: A line-number shift caused by unrelated inserted text is not, by itself, relocation.
+
+PROPOSED: An identifier retirement and later reuse must retain both historical events.
+
+The later assignment must not inherit the earlier assignment’s authorization automatically.
+
+PROPOSED: A semantic-reference change may be authorized, but authorization does not change its classification from REASSIGN to RELOCATE.
+
+10. Gate disposition
+
+PROPOSED: Separate structural findings from permission findings.
+
+Condition	Proposed disposition
+Reference-only change, complete coverage	PASS
+No assignment change, complete coverage	PASS
+Permitted creation with applicable authorization	PASS
+Relocation permitted by declared policy	PASS
+Reassignment with verified applicable authorization	PASS
+Reassignment explicitly denied	HOLD
+Reassignment requiring authorization, authorization VOID	HOLD
+Assignment cardinality violation	HOLD
+Unauthorized deletion or retirement	HOLD
+Ambiguous assignment transition	HOLD
+Required evidence unavailable	HOLD / NOT_ASSESSED
+No assignment declaration	NOT_CONFIGURED
+
+PROPOSED: HOLD / NOT_ASSESSED denotes a merge disposition of HOLD and an assessment status of NOT_ASSESSED.
+
+These are separate fields, not competing descriptions of the same condition.
+
+PROPOSED: A repository without a declared G4 configuration must not report G4 PASS.
+
+Whether NOT_CONFIGURED independently blocks merging shall be an explicit repository policy decision.
+
+11. Known-answer fixture suite
+
+PROPOSED: Use synthetic, isolated Git repositories. Freeze fixture expectations before executing the implementation.
+
+All examples below use fictional identifier X-001 and fictional referents R-A and R-B.
+
+Primary discrimination fixtures
+
+Fixture	Transition	Expected operation
+G1-F01	Add reference to X-001	REFERENCE_ONLY
+G1-F02	Create X-001 → R-A	CREATE
+G1-F03	Move X-001 → R-A to another file	RELOCATE
+G1-F04	X-001 → R-A becomes X-001 → R-B in same location	REASSIGN
+G1-F05	Change location and referent	RELOCATE_AND_REASSIGN
+G1-F06	Add second active assignment	DUPLICATE
+G1-F07	Remove assignment	DELETE
+G1-F08	Insert unrelated lines above assignment	NO_CHANGE
+G1-F09	Change nonsemantic metadata	METADATA_CHANGE
+G1-F10	Change referent, then restore in later commit	Two REASSIGN events
+
+DERIVED: F03, F04 and F05 all permit counts_before = counts_after = 1 and signed difference = 0.
+
+They are the primary discriminating fixtures for SIM-AUD-002-R1.
+
+Authorization fixtures
+
+Fixture	Condition	Expected result
+G1-F11	Reassignment with verified applicable approval	REASSIGN; VERIFIED
+G1-F12	Same reassignment without approval evidence	REASSIGN; VOID; HOLD
+G1-F13	Approval applies to another identifier	INVALID_SCOPE; HOLD
+G1-F14	Approval applies to relocation, not reassignment	INVALID_SCOPE; HOLD
+G1-F15	Commit asserts approval without authority evidence	VOID; HOLD
+G1-F16	Explicit denial	EXPLICITLY_DENIED; HOLD
+
+Acquisition and ambiguity fixtures
+
+Fixture	Condition	Expected result
+G1-F17	Missing semantic extraction rule	Semantic reference VOID
+G1-F18	Missing parent blob	Previous state VOID
+G1-F19	Shallow history	Original assignment commit VOID
+G1-F20	Multiple possible old/new pairings	AMBIGUOUS_TRANSITION
+G1-F21	Assignment pattern absent	NOT_CONFIGURED
+G1-F22	Pattern changed to hide existing assignments	Declaration migration HOLD
+G1-F23	Multi-line semantic record, partial diff hunk	Recover complete blob state
+G1-F24	Pure Git file rename	RELOCATE if binding preserved
+G1-F25	Copy while original remains	DUPLICATE if cardinality violated
+G1-F26	Historical quotation of assignment	REFERENCE_ONLY under declared exclusion
+G1-F27	Merge inherits existing assignment	No false CREATE
+G1-F28	Merge introduces conflicting binding	Conflict or reassignment detected
+G1-F29	Delete and recreate in separate commits	Both events retained
+G1-F30	Missing authorization service	Authorization VOID
+
+Historical precedence fixtures
+
+PROPOSED:
+
+G1-F31 — An older assignment survives multiple physical relocations. The original assignment commit remains unchanged.
+
+G1-F32 — An identifier is retired and subsequently reused for another referent. Both origins and the retirement boundary remain discoverable.
+
+G1-F33 — A later document claims precedence over an earlier demonstrable assignment. Preserve both claims and their provenance; do not resolve precedence from timestamps alone.
+
+G1-F34 — History is rewritten or the original commit is unavailable. Historical origin becomes VOID unless independently recoverable from verified evidence.
+
+G1-F35 — The same identifier occurs in two independently declared namespaces. No cross-namespace collision unless a shared namespace is explicitly declared.
+
+12. Anchor resilience
+
+PROPOSED: Each assignment record must be independently recoverable from its evidence references without depending exclusively on:
+
+* A mutable branch name.
+* A current file path.
+* A short commit SHA.
+* A line number.
+* A single repository navigation document.
+* A reviewer conclusion.
+
+Retain full revision identifiers and content digests.
+
+Provide discovery paths from both the repository entry point and the assignment declaration.
+
+DERIVED: An anchor can preserve evidence of a previous binding without preserving the authority to create a new binding.
+
+Anchor continuity and authorization continuity are distinct.
+
+PROPOSED: If an anchor is lost, record the affected evidence channel as unavailable rather than reconstructing its contents from a later interpretation.
+
+13. Null and metamorphic tests
+
+PROPOSED: Include the following invariance checks.
+
+* Adding unrelated prose must not change assignment classification.
+* Shifting line numbers must not change semantic classification.
+* Reordering independent records must not change multiplicity.
+* Changing Git rename-detection thresholds must not change semantic classification.
+* Changing an authorization reference must not change the observed structural operation.
+* Restoring the final state must not erase intermediate transitions.
+* Repeating the same acquisition against pinned inputs must produce equivalent substantive records.
+* Removing evidence must reduce assessment coverage, not improve the gate result.
+
+PROPOSED: The final condition is a mandatory missing-evidence regression test.
+
+14. Acceptance criteria for Manus
+
+PROPOSED: Implementation acceptance requires:
+
+1. Preservation of existing G4 regression fixtures.
+2. Independent count, location, semantic and authorization outputs.
+3. Correct discrimination of F03, F04 and F05.
+4. Preservation of negative and zero-net transitions.
+5. Complete-state acquisition rather than diff-line counting alone.
+6. Commit-level historical reconstruction.
+7. Explicit handling of incomplete history and unavailable blobs.
+8. Repository-specific declarations with pinned provenance.
+9. No implicit semantic equivalence inferred from prose.
+10. No authorization inferred solely from commit authorship.
+11. Explicit coverage reporting.
+12. Frozen known-answer expectations.
+13. Independent reproduction of fixture results.
+14. No modification of unrelated frozen baselines.
+15. No automatic merge.
+
+PROPOSED: Implementation shall use Python standard library and local Git operations wherever feasible.
+
+Any additional authorization acquisition mechanism must declare its dependencies, access requirements and isolation boundaries.
+
+15. Open design decisions
+
+OBSERVED: The work order does not establish the following policies.
+
+PROPOSED — OWNER OR REPOSITORY DECISION REQUIRED:
+
+* Whether all relocations require authorization or only cross-boundary relocations.
+* Which namespaces permit multiple active assignments.
+* Which semantic-reference fields are authoritative.
+* Which normalization operations preserve semantic reference.
+* Which actors or records can authorize reassignment.
+* Whether NOT_CONFIGURED blocks merging.
+* Whether historical identifier reuse is ever permitted.
+* Whether cross-repository assignments share a namespace.
+* Where the authoritative declaration artifact resides.
+
+These decisions must not be silently supplied by Manus or GPT.
+
+Until resolved, affected authorization or semantic fields remain VOID.
+
+16. Acquisition limitations
+
+OBSERVED: The repository inventory was obtained through a targeted search and pinned workflow reads, not an exhaustive repository census.
+
+OBSERVED: Effective runtime environment-variable values were not acquired.
+
+OBSERVED: The original SIM-AUD-02 report was not independently reread in full during this work order. The predecessor mechanism was inspected directly in agent_preflight.py and through the assignment’s description.
+
+OBSERVED: No fixtures were executed.
+
+OBSERVED: No repository synchronization, local preflight or branch creation was performed because this assignment explicitly requests a relayed design artifact rather than a repository write.
+
+DERIVED: This specification establishes proposed contracts and discriminating tests. It does not establish implementation correctness.
+
+17. Source ledger
+
+OBSERVED: Sources inspected:
+
+Work order:
+
+https://github.com/JinnZ2/JinnZ2/blob/681726b/audit/work-orders/2026-12-02/WO-G1_assignment-record-spec.md
+
+Preflight implementation:
+
+https://github.com/JinnZ2/Simulators/blob/7905083/tools/agent_preflight.py
+
+Simulators workflow:
+
+https://github.com/JinnZ2/Simulators/blob/e5daa923944c6f07e3144583bd56cba38d054e43/.github/workflows/agent-preflight.yml
+
+JinnZ2 workflow:
+
+https://github.com/JinnZ2/JinnZ2/blob/d0acb9783105c6c6ec107260fe2cd1cd5d60f189/.github/workflows/agent-preflight.yml
+
+method-layer workflow:
+
+https://github.com/JinnZ2/method-layer/blob/e9a0f8c778681a71dcc5ffb72217d3a959483d6d/.github/workflows/agent-preflight.yml
+
+AI-Consciousness-Sensors workflow:
+
+https://github.com/JinnZ2/AI-Consciousness-Sensors/blob/4f4a0522f70ac5626b3d7b150cad749667ccd47e/.github/workflows/agent-preflight.yml
+
+Reported Simulators pattern invocation:
+
+https://github.com/JinnZ2/JinnZ2/blob/d0acb9783105c6c6ec107260fe2cd1cd5d60f189/audit/work-order-reports/2026-12-02_manus/items/c1-04/REPORT.md
+
+18. Handoff record
+
+OBSERVED:
+
+* Work order: WO-G1
+* Deliverable: Design specification
+* Code written: None
+* Repository writes: None
+* PR URL: NOT_APPLICABLE
+* Implementation head SHA: NOT_APPLICABLE
+* Tests executed: None
+* Fixture expectations: PROPOSED
+* Repository declaration coverage: PARTIAL
+* Merge: HOLD MERGE
+* WO-P1b results inspected: No
+* WO-M2b results inspected: No
+
+PROPOSED: Manus shall preserve this specification as the preimplementation design record, resolve repository declaration coverage and report any contract deviations before executing the fixture suite.
+
+Suggested provenance trailers for the relayed design artifact:
+
+Agent: GPT
+Model: GPT-6.2
+Session: VOID
+Based-on: JinnZ2/JinnZ2@681726b; Simulators@7905083
+Scope: WO-G1 assignment transition record design
+Not-checked: Runtime configuration; exhaustive repository inventory; full predecessor report; implementation; fixture execution; authorization verification
+Relayed-from: GPT via repository owner
+
+19. Governing distinction
+
+DERIVED:
+
+Count conservation does not establish assignment conservation.
+
+Assignment conservation does not establish authorization.
+
+Authorization does not establish historical origin.
+
+Historical origin does not establish present authority.
+
+Each requires its own evidence channel.
+
+END WO-G1 — PROPOSED DESIGN
