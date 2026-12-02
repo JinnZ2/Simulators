@@ -9,7 +9,8 @@
 Prints PASS or HOLD with one line per reason. Exit 0 PASS, 1 HOLD, 2 usage/git error.
 Read-only: it fetches, it never commits, rebases or pushes.
 """
-import argparse, os, re, subprocess, sys, tempfile
+import argparse, os, re, shutil, subprocess, sys, tempfile
+from collections import Counter
 
 TRAILERS = ["Agent", "Model", "Session", "Based-on", "Scope", "Not-checked"]
 
@@ -23,6 +24,7 @@ def git(repo, *a, ok=False):
 
 def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None):
     holds, notes = [], []
+    gates = {"G1": "PASS", "G3": "PASS", "G4": "NOT_CONFIGURED", "G5": "PASS"}
     if fetch:
         # all branch heads, not just base: shallow single-branch clones otherwise see no one else
         git(repo, "fetch", "-q", "--depth", "200", remote, f"+refs/heads/*:refs/remotes/{remote}/*", ok=True)
@@ -36,6 +38,7 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
     # after its own merge would otherwise count the merge commit as "behind" (false HOLD, 2026-12-02).
     if mb and mb == git(repo, "rev-parse", "HEAD") and mb != tip:
         notes.append(f"already contained in {head_ref} (merged, or no new commits): nothing to submit; G1 not applied")
+        notes.append("gates: all NOT_APPLICABLE (already in base)")
         return holds, notes
     # G1
     if mb != tip:
@@ -51,7 +54,8 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
         notes.append(f"naming: branch '{branch}' is not <agent>/<area>/<topic>; others can't see who holds it")
     # G3a open PRs on GitHub (needs gh + a token; skipped otherwise)
     slug = re.sub(r"\.git$", "", re.sub(r"^.*github\.com[:/]", "", git(repo, "remote", "get-url", remote, ok=True)))
-    if slug and subprocess.run(["gh", "--version"], capture_output=True).returncode == 0:
+    # SIM-AUD-001 (GPT, 2026-12-02): a missing gh raised FileNotFoundError; test for it first
+    if slug and shutil.which("gh") and subprocess.run(["gh", "--version"], capture_output=True).returncode == 0:
         r = subprocess.run(["gh", "api", f"repos/{slug}/pulls?state=open&per_page=100", "--jq",
                             '.[] | "\\(.number) \\(.head.ref) \\(.draft)"'], capture_output=True, text=True)
         if r.returncode == 0:
@@ -66,9 +70,9 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                     notes.append(f"G3 open PR #{num} ({ref}{', draft' if draft == 'true' else ''}) touches: {', '.join(ov[:6])}"
                                  " -> name it; overlapping PRs merge in PR-number order, the later one resyncs")
         else:
-            notes.append("G3 open PRs not read (gh api failed); check the PR list by hand")
+            notes.append("G3 open PRs not read (gh api failed); check the PR list by hand"); gates["G3"] = "PARTIAL(no PR list)"
     else:
-        notes.append("G3 open PRs not read (no gh); fetched branches checked only")
+        notes.append("G3 open PRs not read (no gh); fetched branches checked only"); gates["G3"] = "PARTIAL(no PR list)"
     # G3 (local and fetched remote branches)
     for ref in git(repo, "for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}", "refs/heads").splitlines():
         if ref in (branch, head_ref, f"{remote}/HEAD", base, remote) or ref.endswith("/" + branch):
@@ -92,7 +96,15 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
         minus = "\n".join(l[1:] for l in diff if l.startswith("-") and not l.startswith("---"))
         if id_assign_regex:
             rx = re.compile(id_assign_regex, re.M)
-            new_ids = ids(rx, plus) - ids(rx, minus)
+            gates["G4"] = "PASS"
+            # SIM-AUD-002 (GPT, 2026-12-02): count assignments, not just distinct ids, so an id
+            # assigned twice in one change is seen (sets dropped the multiplicity)
+            grab = lambda t: Counter(m.group(1) if rx.groups else m.group(0) for m in rx.finditer(t))
+            net = grab(plus) - grab(minus)
+            dup = sorted(i for i, k in net.items() if k > 1)
+            if dup:
+                holds.append("G4 id(s) assigned more than once in this change: " + ", ".join(f"{i} x{net[i]}" for i in dup[:10]))
+            new_ids = set(net)
             if new_ids:
                 # candidate files by literal id (git grep -E has no \\d); the assign pattern is applied in Python
                 args = ["grep", "-l", "-F"] + [x for i in sorted(new_ids) for x in ("-e", i)] + [head_ref]
@@ -104,6 +116,7 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                 if clash:
                     holds.append(f"G4 id(s) already ASSIGNED on {head_ref}: " + ", ".join(clash[:10]))
         elif id_regex:
+            gates["G4"] = "REFERENCE_ONLY(no assign pattern)"
             rx = re.compile(id_regex)
             new_ids = ids(rx, plus) - ids(rx, minus)
             if new_ids:
@@ -121,6 +134,13 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                 holds.append(f"G5 commit {sha[:7]} missing trailer(s): {', '.join(missing)}")
             if re.search(r"Co-authored-by:.*users\.noreply\.github\.com", body, re.I):
                 holds.append(f"G5 commit {sha[:7]} names a GitHub account as co-author; check it is a system that committed")
+    for g in gates:
+        if any(h.startswith(g) for h in holds):
+            gates[g] = "HOLD"
+    if any(h.startswith("G1") for h in holds):
+        gates["G1"] = "HOLD"
+    # SIM-AUD-003 (GPT, 2026-12-02): say per gate what ran, so an unconfigured gate can't hide in a PASS
+    notes.append("gates: " + ", ".join(f"{g}={v}" for g, v in gates.items()))
     return holds, notes
 
 
@@ -150,7 +170,27 @@ def selftest():
     run("checkout", "-q", "main"); run("merge", "-q", "--no-ff", "-X", "theirs", "-m", "merge work", "work")
     run("checkout", "-q", "work"); h, n = check(d, fetch=False)
     c4 = not h and any("already contained" in x for x in n)
-    ok = [c1, c2, c3, c4, c5, c6]
+    # SIM-AUD-002: a new id assigned twice in one change -> hold
+    run("checkout", "-q", "-b", "dup", "main")
+    open(os.path.join(d, "c.txt"), "w").write("ID-777\nID-777\n")
+    run("add", "."); run("commit", "-qm", "d\n\nAgent: t\nModel: t\nSession: none\nBased-on: x\nScope: c.txt\nNot-checked: none")
+    h, n = check(d, fetch=False, id_assign_regex=r"^(ID-\d+)$")
+    c7 = any("more than once" in x for x in h)
+    # SIM-AUD-003: no id config -> the gate line says G4=NOT_CONFIGURED
+    h, n = check(d, fetch=False)
+    c8 = any("G4=NOT_CONFIGURED" in x for x in n)
+    # SIM-AUD-001: gh missing with a GitHub remote -> note, no exception
+    run("remote", "add", "origin", "https://github.com/JinnZ2/none.git")
+    old_path = os.environ["PATH"]
+    gitdir = tempfile.mkdtemp(); os.symlink(shutil.which("git"), os.path.join(gitdir, "git"))
+    os.environ["PATH"] = gitdir
+    try:
+        h, n = check(d, fetch=False); c9 = any("no gh" in x for x in n)
+    except FileNotFoundError:
+        c9 = False
+    finally:
+        os.environ["PATH"] = old_path
+    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
