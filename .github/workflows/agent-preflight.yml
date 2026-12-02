@@ -1,0 +1,25 @@
+# Runs tools/agent_preflight.py on every pull request (AGENT_ROUTINE.md G1, G3, G4, G5).
+# A HOLD turns the check red; the reasons print in the log.
+name: agent-preflight
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - name: preflight
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I tools/agent_preflight.py . \
+            --base "${{ github.base_ref }}" \
+            --branch "${{ github.head_ref }}" \
+            --id-regex "${ID_REGEX:-}"
