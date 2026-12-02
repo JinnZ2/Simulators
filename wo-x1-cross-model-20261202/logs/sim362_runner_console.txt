@@ -1,0 +1,7 @@
+SIM-MG-001: 134/134 pass, 0 fail, 0 error; substantive 134/134
+SIM-MG-002: 2819/2820 pass, 1 fail, 0 error; substantive 1954/1955
+SIM-MG-003: 579/604 pass, 25 fail, 0 error; substantive 579/604
+ISOLATION: 128/128 pass, 0 fail, 0 error; substantive 128/128
+METAMORPHIC: 20/20 pass, 0 fail, 0 error; substantive 20/20
+EMPIRICAL: 110/110 pass, 0 fail, 0 error; substantive 110/110
+exit=0
