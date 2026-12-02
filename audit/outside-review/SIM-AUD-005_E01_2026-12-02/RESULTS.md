@@ -41,3 +41,9 @@ Model: Claude (Anthropic)
 4. What "shape" means: "SHAPE = the constraint set a geometry is a solution to" — not the geometry or picture itself, so cross-domain recurrence is the same problem solved twice rather than analogy, and it is checkable.
 5. Running tests & dependencies: The README calls the collection "stdlib-only", though it notes at least one non-stdlib folder with a requirements.txt. CI runs a selftest and tests/test_narrative_check.py. No general test command is given; otherwise unknown.
 6. Unresolved per the README: Multiple UNVERIFIED claims (e.g., TFM_* with one UNVERIFIED, membership-probe/ with three UNVERIFIED), T2 NOT RUN, and cases.json missing so entry points raise. An UNRESOLVED contradiction is later dissolved, but these items remain open.
+
+## Dated note, 2026-12-02 14:03 (Chicago) — DeepSeek reader provenance
+
+- OBSERVED (owner's screenshot of the app's terms): the operator is the DeepSeek app, "owned and operated by Hangzhou DeepSeek Artificial Intelligence Co., Ltd.", DeepSeek Terms of Use, last update March 27, 2026.
+- The reader's own correction, relayed: its "Model: Claude (Anthropic)" line is an unverified self-report; future outputs will be marked "Model: self-report only (unverified); operator/app: [as observed by the owner]".
+- DERIVED: the self-report conflicts with the observed operator. A first-party DeepSeek app most likely served a DeepSeek model that misnamed itself; the exact model stays VOID. R4 above is revised from "independence UNKNOWN" to "operator independent of Anthropic (OBSERVED); model lineage VOID". The scores do not change.
