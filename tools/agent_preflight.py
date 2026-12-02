@@ -257,35 +257,47 @@ def selftest():
         c9 = False
     finally:
         os.environ["PATH"] = old_path
+
+    # Injected fake gh (WO-P1d, 2026-12-02): no check below runs the real gh or touches the network,
+    # so the self-test gives the same result with or without gh installed. PATH = git + the fake only.
+    # The fake logs each call so a check can confirm the fake (not a real gh) was the one used.
+    def check_with_fake_gh(body, **kw):
+        fake = tempfile.mkdtemp(); gh = os.path.join(fake, "gh"); log = os.path.join(fake, "calls")
+        with open(gh, "w") as fh:
+            fh.write(body.replace("#!/bin/sh\n", f"#!/bin/sh\necho \"$*\" >> '{log}'\n", 1))
+        os.chmod(gh, 0o755)
+        os.environ["PATH"] = gitdir + os.pathsep + fake
+        try:
+            h, n = check(d, fetch=False, **kw)
+        finally:
+            os.environ["PATH"] = old_path
+        calls = open(log).read().split("\n") if os.path.exists(log) else []
+        return h, n, [c for c in calls if c]
+    # healthy gh, no open PRs: G3 has nothing to compare, so c10/c11 test G5 alone
+    GH_NO_PRS = '#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\necho "[]"\n'
     # G5 PRE_ROUTINE: a trailer-less commit dated before ROUTINE_SINCE is reported, not held
     run("checkout", "-q", "-b", "old", "main")
     open(os.path.join(d, "o.txt"), "w").write("old\n"); run("add", ".")
     env_old = dict(os.environ, GIT_COMMITTER_DATE="2026-11-01T00:00:00+00:00", GIT_AUTHOR_DATE="2026-11-01T00:00:00+00:00")
     subprocess.run(["git", "-C", d, "commit", "-qm", "pre-routine, no trailers"], env=env_old, check=True)
-    h, n = check(d, fetch=False, branch="x/y/z")
-    c10 = not any(x.startswith("G5") for x in h) and any("PRE_ROUTINE" in x for x in n)
+    h, n, calls = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
+    c10 = (not any(x.startswith("G5") for x in h) and any("PRE_ROUTINE" in x for x in n)
+           and any(c.startswith("api ") for c in calls))           # the fake answered, not a real gh
     # Operator required after OPERATOR_SINCE
     open(os.path.join(d, "p.txt"), "w").write("new\n"); run("add", ".")
     env_new = dict(os.environ, GIT_COMMITTER_DATE="2027-01-01T00:00:00+00:00", GIT_AUTHOR_DATE="2027-01-01T00:00:00+00:00")
     subprocess.run(["git", "-C", d, "commit", "-qm",
                     "new\n\nAgent: t\nModel: t\nSession: none\nBased-on: x\nScope: p.txt\nNot-checked: none"],
                    env=env_new, check=True)
-    h, n = check(d, fetch=False, branch="x/y/z")
-    c11 = any(x.startswith("G5") and "Operator" in x for x in h)
+    h, n, calls = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
+    c11 = any(x.startswith("G5") and "Operator" in x for x in h) and any(c.startswith("api ") for c in calls)
     # SIM-AUD-001-R1 (WO-P1a): gh present but failing, each way -> declared G3 PARTIAL with the reason.
     # No network: a fake gh on PATH; the GitHub remote above is never contacted.
     def g3_with_fake_gh(body, want):
-        fake = tempfile.mkdtemp(); gh = os.path.join(fake, "gh")
-        with open(gh, "w") as fh:
-            fh.write(body)
-        os.chmod(gh, 0o755)
-        os.environ["PATH"] = gitdir + os.pathsep + fake
         try:
-            h, n = check(d, fetch=False)
+            h, n, _ = check_with_fake_gh(body)
         except Exception:
             return False
-        finally:
-            os.environ["PATH"] = old_path
         gate = next((x for x in n if x.startswith("gates: ")), "")
         return "G3=PARTIAL(" in gate and want in gate and "G3=PASS" not in gate
     c12 = g3_with_fake_gh("\x7fELF not an executable\n", "gh failed to launch")      # exec error
