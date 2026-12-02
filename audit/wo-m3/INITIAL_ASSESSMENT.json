@@ -1,0 +1,128 @@
+{
+  "verdict": "FAIL",
+  "acceptance_complete": false,
+  "assertion_coverage_complete": true,
+  "freeze": "f4e4fb1e52cbaaed2905f95e0097e395b6439086",
+  "fixture_groups": {
+    "executed": 35,
+    "passed": 33,
+    "total": 35
+  },
+  "relation_groups": {
+    "executed": 8,
+    "passed": 7,
+    "total": 8
+  },
+  "assertions": {
+    "failed": 6,
+    "passed": 30503,
+    "total": 30509
+  },
+  "input_and_tool_read_only": true,
+  "acquisition_count": 100,
+  "unasserted_fields": [],
+  "fixture_frozen_constraints": 681,
+  "fixture_asserted_constraints": 681,
+  "relation_frozen_constraints": 84,
+  "relation_subcases": {
+    "G1-M01": 3,
+    "G1-M02": 2,
+    "G1-M03": 1,
+    "G1-M04": 12,
+    "G1-M05": 6,
+    "G1-M06": 2,
+    "G1-M07": 35,
+    "G1-M08": 4
+  },
+  "implementation_sha256": "43b9f10f6a8a04d1a816db0e8ecbd524a26e5bb4315580495d132d8079921af5",
+  "failure_rows": [
+    {
+      "group": "G1-F21",
+      "constraint": "expected.coverage.blobs",
+      "actual": {
+        "$harness_missing_observation": true
+      },
+      "expected": "COMPLETE"
+    },
+    {
+      "group": "G1-F35",
+      "constraint": "expected.history.events",
+      "actual": [
+        [
+          "C0",
+          "C1",
+          "SYNTH-NS-ALPHA",
+          "REFERENCE_ONLY"
+        ],
+        [
+          "C0",
+          "C1",
+          "SYNTH-NS-BETA",
+          "CREATE"
+        ]
+      ],
+      "expected": [
+        [
+          "C0",
+          "C1",
+          "SYNTH-NS-ALPHA",
+          "NO_CHANGE"
+        ],
+        [
+          "C0",
+          "C1",
+          "SYNTH-NS-BETA",
+          "CREATE"
+        ]
+      ]
+    },
+    {
+      "group": "G1-M08",
+      "constraint": "case-2-G1-F11.authorization_status",
+      "actual": "INVALID_SCOPE",
+      "expected": {
+        "$one_of": [
+          "VERIFIED",
+          "VOID"
+        ]
+      }
+    },
+    {
+      "group": "G1-M08",
+      "constraint": "case-2-G1-F11.authorization_constraint",
+      "actual": {
+        "assessment": "NOT_ASSESSED",
+        "authorization_coverage": "COMPLETE",
+        "authorization_status": "INVALID_SCOPE",
+        "counts_before": "VOID",
+        "coverage_before": "UNAVAILABLE",
+        "gate_disposition": "HOLD",
+        "history_coverage": "PARTIAL",
+        "operation": "VOID",
+        "original_assignment_commit": "VOID",
+        "previous_semantic_reference": "VOID"
+      },
+      "expected": true
+    },
+    {
+      "group": "G1-M08",
+      "constraint": "frozen.transformation_cases[1].expected.authorization_status",
+      "actual": {
+        "assertion_ids": [
+          "G1-M08-A00025"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "group": "G1-M08",
+      "constraint": "frozen.transformation_cases[1].expected.authorization_constraint",
+      "actual": {
+        "assertion_ids": [
+          "G1-M08-A00026"
+        ]
+      },
+      "expected": true
+    }
+  ]
+}
