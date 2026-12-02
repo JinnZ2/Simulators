@@ -1,0 +1,995 @@
+{
+ "schema": "perplexity-mg-repro-manifest/1",
+ "fixture_rows": [
+  {
+   "fixture_identifier": "MG001-F01",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F01-base",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F01-missing-boundary",
+     "expected_execution_status": "BLOCKED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F02",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F02-base",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F02-evidence-removed",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F03",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F03-base",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F04",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F04-base",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F05",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F05-base",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F05-resolution-boundary",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F05-fine-measurement",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F05-widened-uncertainty",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F06",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F06-base",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F06-independent-origin-control",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F07",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F07-base",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F07-EMPIRICAL",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F07-EMPIRICAL-base",
+     "expected_execution_status": "NOT_EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F08",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F08-base",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F09",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F09-base",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F10",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F10-base",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG001-F10-noisy-measurements",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-F11",
+   "spec_section": "3.5",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-F11-base",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F01",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F01-P1",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F01-P2",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F01-P3",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F01-P4",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F01-P1-EXTENDED",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F02",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F02-BASE",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F02-DUPLICATED",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F02-REORDERED",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F03",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F03-BASE",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F03-RENAMED",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F04",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F04-UNKNOWN",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F04-WITHDRAWN-INDEPENDENCE",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F05",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F05-BROWNIAN",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F05-MISSING_LENGTHS",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F05-MISSING_LENGTHS-CASE",
+     "expected_execution_status": "BLOCKED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F05-INCOMPATIBLE_MODEL",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F05-INCOMPATIBLE_MODEL-CASE",
+     "expected_execution_status": "BLOCKED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F06",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F06-MAAS",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F07",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F07-INHERITED",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F07-NEW-OBSERVATION",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F08",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F08-REPEATED",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F08-SERIAL",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F09",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F09-CORRECTED-SERIAL",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F09-DISTORTING-REPEATED",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F10",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F10-COMPLETE",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F10-HALF",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F10-HALF-SECONDS",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F10-OPERATIONAL-GAP",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F11",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F11-A",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F11-B",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F11-C",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F11-PH_MODEL",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED",
+     "expected_execution_status": "NOT_EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F12",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F12-A",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F12-B",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F12-MIXED-OUTCOMES",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F13",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F13-ORAL",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F13-WRITTEN",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F13-DIGITAL",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F13-INSTRUMENT_LOG",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-F14",
+   "spec_section": "4.6",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-F14-LOW",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F14-HIGH",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG002-F14-SEGMENTATION",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F01",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F01-AB",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F01-AC",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F01-BC",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F02",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F02-INVERTIBLE_WITH_OPERATION",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F02-INVERTIBLE_NO_OPERATION",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F02-MISSING_DYNAMICS",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F03",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F03-EXPLICIT_TRANSLATION",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F03-NO_TRANSLATION",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F04",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F04-MULTI_INITIAL_BASIN",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F05",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F05-CONSTANT_WITH_EXCHANGE",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F06",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F06-REMOVE_INPUT_CONTROL",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F07",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F07-REMOVE_REDUNDANT_RATE",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F08",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F08-SUBSTITUTION_RESPONSE",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F09",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F09-BOUNDARY_2_VS_5",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F10",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F10-COARSE",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F10-FINE",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F11",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F11-ENDPOINT_ONLY",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F11-WITH_TRANSIENT",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F12",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F12-PULSE_VS_SUSTAINED",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F13",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F14",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F14-SHAM_CONTROL",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F15",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F15-POSITIVE_TARGET",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F15-NEGATIVE_TARGET",
+     "expected_execution_status": "EXECUTED"
+    },
+    {
+     "case_identifier": "MG003-F15-ZERO_TARGET",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-F16",
+   "spec_section": "5.7",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-F16-HIDDEN_INTERNAL_PROJECTION",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG-X01",
+   "spec_section": "7",
+   "instrument_identifier": "ISOLATION_ONLY",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG-X01-base",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    },
+    {
+     "case_identifier": "MG-X01-context_changed",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG-X02",
+   "spec_section": "7",
+   "instrument_identifier": "ISOLATION_ONLY",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG-X02-base",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    },
+    {
+     "case_identifier": "MG-X02-context_changed",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG-X03",
+   "spec_section": "7",
+   "instrument_identifier": "ISOLATION_ONLY",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG-X03-base",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    },
+    {
+     "case_identifier": "MG-X03-context_changed",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG-X04",
+   "spec_section": "7",
+   "instrument_identifier": "ISOLATION_ONLY",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG-X04-base",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    },
+    {
+     "case_identifier": "MG-X04-context_changed",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG-X05",
+   "spec_section": "7",
+   "instrument_identifier": "ISOLATION_ONLY",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG-X05-base",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    },
+    {
+     "case_identifier": "MG-X05-context_changed",
+     "expected_execution_status": "EXECUTED_AS_SEPARATE_INSTRUMENT_CALLS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-META01",
+   "spec_section": "3.6",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-META01",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-META02",
+   "spec_section": "3.6",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-META02",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG001-META03",
+   "spec_section": "3.6",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG001-META03",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-META01",
+   "spec_section": "4.7",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-META01",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-META02",
+   "spec_section": "4.7",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-META02",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG002-META03",
+   "spec_section": "4.7",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG002-META03",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-META01",
+   "spec_section": "5.8",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-META01",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "MG003-META02",
+   "spec_section": "5.8",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "frozen/FIXTURE_MANIFEST.json (Manus d0ba7b6)",
+   "cases": [
+    {
+     "case_identifier": "MG003-META02",
+     "expected_execution_status": "EXECUTED_AS_TWO_SEPARATE_INPUTS"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E01",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E01",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E02-a",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E02-a",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E02-b",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E02-b",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E03",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E03",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E04",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E04",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E05",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E05",
+     "expected_execution_status": "BLOCKED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG002-E01",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-002",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "NOT_ACQUIRED_AS_DATA",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG002-E01",
+     "expected_execution_status": "BLOCKED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG003-E01",
+   "spec_section": "README K1b amendment (empirical arm) + K1d",
+   "instrument_identifier": "SIM-MG-003",
+   "origin": "empirical/fixtures.json (Perplexity)",
+   "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG003-E01",
+     "expected_execution_status": "EXECUTED"
+    }
+   ]
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E06",
+   "spec_section": "README K1b amendment",
+   "instrument_identifier": "SIM-MG-001",
+   "origin": "not built",
+   "cases": [
+    {
+     "case_identifier": "EMP-MG001-E06",
+     "expected_execution_status": "NOT_EXECUTED"
+    }
+   ],
+   "reason_code": "FOKEN_TABLE4_AND_GCB_VALUES_NOT_IN_K1D",
+   "note": "Values only in K1c prose or not transcribed; frozen MG001-F07-EMPIRICAL already records the GCB arm as NOT_EXECUTED."
+  }
+ ]
+}
