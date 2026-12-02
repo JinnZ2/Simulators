@@ -31,6 +31,11 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
     branch = branch or git(repo, "rev-parse", "--abbrev-ref", "HEAD")
     if branch in (base, "HEAD"):
         holds.append(f"on {branch}: work belongs on a branch")
+    # already in base: HEAD is an ancestor of base (merged, or no new commits). A PR event processed
+    # after its own merge would otherwise count the merge commit as "behind" (false HOLD, 2026-12-02).
+    if mb and mb == git(repo, "rev-parse", "HEAD") and mb != tip:
+        notes.append(f"already contained in {head_ref} (merged, or no new commits): nothing to submit; G1 not applied")
+        return holds, notes
     # G1
     if mb != tip:
         behind = git(repo, "rev-list", "--count", f"HEAD..{head_ref}")
@@ -115,7 +120,11 @@ def selftest():
     run("checkout", "-q", "main"); open(os.path.join(d, "a.txt"), "a").write("main moved\n"); run("commit", "-qam", "m")
     run("checkout", "-q", "work"); h, _ = check(d, fetch=False)
     c3 = any(x.startswith("G1") for x in h)
-    ok = [c1, c2, c3]
+    # merged: base takes the branch with a merge commit -> no false G1 hold
+    run("checkout", "-q", "main"); run("merge", "-q", "--no-ff", "-X", "theirs", "-m", "merge work", "work")
+    run("checkout", "-q", "work"); h, n = check(d, fetch=False)
+    c4 = not h and any("already contained" in x for x in n)
+    ok = [c1, c2, c3, c4]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
