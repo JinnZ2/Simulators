@@ -3,7 +3,8 @@
 ## Provenance
 ```
 Agent:
-Model:
+Operator:       (app/route, as observed)
+Model:          (self-report)
 Session:
 Based-on:
 Scope:          written: … ; read: …
