@@ -1,0 +1,607 @@
+SIM-AUD-01 — Independent Repository Audit and Assessment
+
+Repository: https://github.com/JinnZ2/Simulators
+Date: 2026-12-02
+Reviewer: ChatGPT — GPT-6.2
+License: CC0
+Audit status: INCOMPLETE — INITIAL INDEPENDENT INSPECTION
+Disposition: Investigation and reproduction required
+
+Frozen audit reference:
+36337153b4795eaf9600a94a30b9ab005609ab1f
+
+Previously registered project baseline:
+97b1c1e913056ecfe200a142b6a79ec06a33ed87
+
+The working audit reference does not supersede or modify the previously registered baseline.
+
+⸻
+
+1. Purpose and scope
+
+Conduct an independent technical, mathematical, methodological and experimental assessment of the Simulators repository.
+
+The audit is intended to locate defects, uninstrumented conditions, unresolved dependencies, measurement limitations and opportunities for further investigation.
+
+It is not an evaluation of the author, a defense or rejection of the repository’s conceptual framework, or a certification of physical claims based solely on software execution.
+
+The audit encompasses:
+
+* Implementation correctness.
+* Mathematical and dimensional correspondence.
+* Experimental controls and falsifiability.
+* Known-answer and null fixtures.
+* Test discovery and execution coverage.
+* Anchor resilience.
+* Historical precedence.
+* Provenance and dependency independence.
+* Investigation resilience.
+* Cross-substrate correspondence.
+* Experimental isolation.
+* Preservation of original artifacts, relationships and enabling conditions.
+
+No repository modifications or frozen-baseline changes are authorized by this inspection.
+
+⸻
+
+2. Acquisition and audit anchor
+
+Repository content was successfully retrieved through the GitHub connector.
+
+The latest retrieved commit was selected as the working audit reference.
+
+Recent changes include:
+
+* PR #338: Known-answer fixture documentation correction.
+* PR #349: Separation of identifier references from identifier reassignment in the preflight instrument.
+
+The repository contains the December 1 independent audit project declaration. Its protocol is explicitly marked PROPOSED.
+
+Publication of an audit protocol is not evidence of completed independent verification.
+
+Acquisition status
+
+* Repository source access: ACCESSIBLE.
+* Frozen reference: ESTABLISHED.
+* Complete isolated checkout: NOT ESTABLISHED.
+* Full repository inventory: NOT REPRODUCED.
+* Independent runtime execution: NOT PERFORMED.
+
+⸻
+
+3. Independently identified findings
+
+SIM-AUD-001 — Preflight executable dependency failure
+
+Evidence basis: Static source inspection.
+Runtime reproduction: NOT_TESTED.
+
+Source:
+tools/agent_preflight.py
+
+The preflight instrument invokes gh --version through subprocess.run() to determine whether GitHub CLI is available.
+
+If the executable is absent, Python raises FileNotFoundError before the intended fallback can operate.
+
+The instrument can therefore fail under the environmental condition its fallback is intended to accommodate.
+
+Affected function: Environmental dependency detection and G3 acquisition.
+
+Discriminating test:
+
+1. Establish an isolated environment with Python and Git.
+2. Ensure GitHub CLI is absent.
+3. Execute the preflight instrument against a suitable fixture repository.
+4. Record exit status, output and exception behavior.
+5. Compare the result against the documented fallback.
+
+Proposed correction:
+
+Detect executable availability explicitly or handle the missing-executable exception.
+
+Preserve the distinction between unavailable acquisition and an executed check that detects no violation.
+
+Acceptance condition: Missing GitHub CLI produces a declared acquisition limitation rather than an unhandled exception.
+
+⸻
+
+SIM-AUD-002 — Identifier multiplicity disappears during measurement
+
+Evidence basis: Static source inspection.
+Runtime reproduction: NOT_TESTED.
+
+Source:
+tools/agent_preflight.py
+
+The G4 identifier detector reduces assignment occurrences to sets.
+
+Its effective measurement is:
+
+N = S_added − S_removed
+
+This operation discards both multiplicity and assignment location.
+
+Two distinct assignment events carrying the same identifier become one represented identifier.
+
+Potential undetected conditions include:
+
+* A new identifier assigned twice within one branch.
+* An existing assignment removed once and added twice.
+* Multiple assignments distributed across different files.
+* Reassignment events obscured by simultaneous removal and addition.
+
+A newly introduced identifier assigned twice can evade the base-collision check because the identifier does not exist on the base branch.
+
+This is a limitation of instrument resolution rather than evidence against the underlying identifier convention.
+
+Proposed correction:
+
+Measure assignment occurrences before reducing them to unique identifiers.
+
+Preserve:
+
+* Identifier.
+* Assignment location.
+* File.
+* Assignment count.
+* Originating commit.
+* Previous assignment state.
+* Addition or removal operation.
+
+Required fixtures:
+
+Fixture	Condition
+G4-F01	Reference to an existing identifier
+G4-F02	Single legitimate new assignment
+G4-F03	Duplicate new assignment
+G4-F04	Existing assignment duplicated
+G4-F05	Existing assignment relocated
+G4-F06	One removal and two additions
+G4-F07	Duplicate assignment across files
+G4-F08	Reference and assignment in the same change
+
+Expected outcomes must be declared before execution.
+
+⸻
+
+SIM-AUD-003 — Conditional G4 execution and aggregate PASS ambiguity
+
+Evidence basis: Static source and workflow inspection.
+Runtime reproduction: NOT_TESTED.
+
+Sources:
+
+* tools/agent_preflight.py
+* .github/workflows/agent-preflight.yml
+
+The workflow passes ID_REGEX and ID_ASSIGN_REGEX to the preflight instrument.
+
+Neither variable is declared in the inspected workflow.
+
+When both are empty, G4 does not execute. Nevertheless, the aggregate result can be PASS.
+
+The current output vocabulary therefore permits an unexecuted check to coexist with an apparently successful aggregate outcome.
+
+This does not establish that every historical workflow run omitted G4. Historical execution environments remain unexamined.
+
+Proposed per-gate result vocabulary:
+
+State	Meaning
+PASS	Executed without detecting a scoped violation
+HOLD	Executed and detected a scoped violation
+NOT_CONFIGURED	Required configuration absent
+NOT_ASSESSED	Acquisition or execution unavailable
+NOT_APPLICABLE	Outside declared scope
+ERROR	Instrument execution failed
+
+Acceptance condition:
+
+An unexecuted gate must not contribute to an unqualified assertion of complete verification.
+
+The aggregate result must retain the execution coverage and individual state of each gate.
+
+⸻
+
+SIM-AUD-004 — Test inventory and discovery discrepancy
+
+Evidence basis: Documentation and registered inventory inspection.
+Runtime reproduction: NOT_TESTED.
+
+Sources:
+
+* README.md
+* audit/PROJECT_STATUS.json
+
+The README describes a single root test directory.
+
+The December 1 audit inventory records distributed test directories, including:
+
+* antifungal-mechanism-sim/tests/
+* combined-playground/tests/
+* continuity-audit/tests/
+* criteria-drift/tests/
+* crossdomain-eval/tests/
+* emergence-stability-simulator/tests/
+
+The documented root test command cannot be presumed to discover and execute every distributed test.
+
+The existence of test files is not evidence that those files have been executed.
+
+Required investigation:
+
+1. Enumerate every executable test at the frozen reference.
+2. Enumerate CI workflow execution paths.
+3. Record actual discovered tests.
+4. Record actual executed tests.
+5. Identify skipped, blocked and undiscovered tests.
+6. Distinguish active tests from archived historical tests.
+7. Compare the inventory against execution records.
+
+Proposed coverage measurement:
+
+C_execution = N_executed / N_eligible
+
+Report eligibility conditions and the denominator explicitly.
+
+This is execution coverage, not statement, branch, mathematical or experimental coverage.
+
+Each of those requires a separate measurement.
+
+⸻
+
+SIM-AUD-005 — Entry-route ambiguity
+
+Evidence basis: Documentation inspection and attempted acquisition.
+
+The README supplies multiple initial reading instructions:
+
+* READING_PROTOCOL.md
+* READ_ME_THIS_WAY.md
+* META-PROTOCOL.md
+* grounding-layers/
+
+These may serve complementary functions. Their selection conditions are not sufficiently differentiated in the inspected README.
+
+An attempted retrieval of AI_ENTRY.md returned HTTP 404 at the frozen reference.
+
+This establishes only that the attempted path did not resolve. It does not establish that the repository lacks an adequate entry mechanism.
+
+Required investigation:
+
+Test independent readers without previous ecosystem knowledge.
+
+Measure:
+
+* Initial route selected.
+* Time and operations required to locate the appropriate instrument.
+* Missing dependencies encountered.
+* Incorrect entry selections.
+* Recovery from blocked routes.
+* Whether original evidence remains discoverable.
+* Whether the reader distinguishes markers from established results.
+* Whether the reader reconstructs the correct experimental conditions.
+
+Proposed correction:
+
+If the routes are functionally distinct, declare their selection conditions rather than eliminating them or forcing them into a single route.
+
+⸻
+
+4. Methodological assessment
+
+The inspected methodological documents establish distinctions that must be preserved during independent review.
+
+Sources:
+
+* METHOD_SPEC.md
+* META-PROTOCOL.md
+* READING_PROTOCOL.md
+
+Distinction	Audit requirement
+Method versus individual claim	Evaluate procedural yield separately from claim falsification.
+Observation versus validation	Preserve both without automatic promotion or erasure.
+Representation versus physical referent	Software correctness does not establish physical correspondence.
+Blocked route versus absent phenomenon	Acquisition failure cannot establish absence.
+Persistence versus repetition	Dependent observations cannot be counted as independent confirmation.
+Marker versus established result	Preserve provisional investigation states.
+Documentation versus operational capacity	Do not infer demonstrated capacity from written description alone.
+
+The following gaps are proposed as additional instrumentation targets.
+
+They are not grounds for rejecting the method.
+
+SIM-MG-001 — Residual identifiability
+
+A residual can constrain possible missing terms without uniquely identifying them.
+
+For a balance equation:
+
+R = Inputs − Outputs − Accumulation
+
+Multiple unmeasured mechanisms may produce the same residual.
+
+The direction and magnitude of the residual constrain the investigation, but identification requires additional discriminating observations.
+
+Proposed instrumentation:
+
+* Enumerate candidate mechanisms.
+* Record compatible residual signatures.
+* Identify observationally equivalent mechanisms.
+* Generate interventions that separate them.
+* Preserve unresolved branches when separation is unavailable.
+
+Known-answer fixture:
+
+Construct several physically distinct mechanisms that produce identical residuals.
+
+Determine whether the instrument preserves all compatible branches or prematurely selects one.
+
+⸻
+
+SIM-MG-002 — Persistence, exposure and independence
+
+Long persistence under load is informative.
+
+However, elapsed duration, exposure to perturbation and independence of observations are distinct quantities.
+
+A process may persist because it has survived diverse disturbances, or because relevant disturbances have not occurred.
+
+Likewise, multiple records may originate from one shared upstream source.
+
+Proposed measurement channels:
+
+* Persistence duration.
+* Perturbation diversity.
+* Perturbation magnitude.
+* Exposure frequency.
+* Recovery behavior.
+* Independent observation count.
+* Shared upstream dependencies.
+* Unobserved conditions.
+
+Do not collapse these into a composite confidence score without establishing what the combination preserves and what it discards.
+
+Historical and orally transmitted evidence must remain admissible. Medium of transmission is not itself a measurement of validity.
+
+⸻
+
+SIM-MG-003 — Cross-substrate constraint correspondence
+
+Identical geometry does not necessarily establish identical generating constraints.
+
+Different constraint sets can produce geometrically similar solutions.
+
+The repository’s removal-test mechanism is relevant to distinguishing these cases.
+
+Its implementation and discriminatory power remain untested in this audit.
+
+Proposed fixtures:
+
+* Same geometry, same generating constraints.
+* Same geometry, different generating constraints.
+* Different geometry, partially shared constraints.
+* Constraint removal with disappearance.
+* Constraint removal without disappearance.
+* Constraint substitution with geometry preserved.
+* Geometry change caused by boundary-condition variation.
+* Apparent correspondence produced by measurement resolution.
+
+Required output:
+
+Separate geometric correspondence, constraint correspondence, operational correspondence and unresolved correspondence.
+
+⸻
+
+5. Repository scale and coverage
+
+The December 1 project register records:
+
+* Tracked files: 4,506.
+* Repository size: 37,016 KB.
+* Audit queue position: 84.
+* Audit phase: QUEUED.
+* Audit outcome: NOT_TESTED.
+* Protocol version: 0.1 — PROPOSED.
+
+These are historical registered measurements. They have not been independently recounted at the December 2 working audit reference.
+
+Current inspection record
+
+* Independently identified static or documentation findings: 5.
+* Proposed methodological instrumentation targets: 3.
+* Independent runtime tests performed: 0.
+* Repository modifications: 0.
+* Frozen-baseline modifications: 0.
+* Complete repository execution coverage: UNKNOWN.
+
+The register also records a successful historical workflow run associated with the December 1 baseline.
+
+That result is not an independently reproduced test outcome and does not establish correctness of the December 2 audit reference.
+
+⸻
+
+6. Proposed investigation sequence
+
+SIM-WO-01 — Complete inventory
+
+Establish a commit-pinned inventory of executable files, tests, dependencies, specifications, claim tables, historical artifacts and external references.
+
+Distinguish active, archived, experimental and unresolved components.
+
+SIM-WO-02 — Test discovery and execution coverage
+
+Compare available tests against actual discovery and execution.
+
+Record every unexecuted test and its reason.
+
+SIM-WO-03 — Audit the auditing instruments
+
+Inspect shared gates, validators, scanners, scorers and verification mechanisms.
+
+Prioritize instruments whose defects could propagate into multiple otherwise unrelated investigations.
+
+Reproduce SIM-AUD-001 through SIM-AUD-003.
+
+SIM-WO-04 — Known-answer and null fixtures
+
+Construct independent calibration fixtures, planted defects, matched controls and null cases.
+
+Test both false-positive and false-negative behavior.
+
+Do not retune frozen fixtures to preserve expected conclusions.
+
+SIM-WO-05 — Mathematical and dimensional correspondence
+
+Trace equations from specifications into implementation.
+
+Inspect units, boundary conditions, numerical tolerances, conservation relations, limiting behavior and discretization error.
+
+SIM-WO-06 — Physical referent correspondence
+
+Determine which software variables correspond to measured physical quantities.
+
+Separate demonstrated physical correspondence from constructed or assumed correspondence.
+
+SIM-WO-07 — Cross-substrate transfer
+
+Execute transfer and removal tests.
+
+Determine whether recurrence is geometric, constraint-based, operational or unresolved.
+
+SIM-WO-08 — Anchor resilience
+
+Test reconstruction of original evidence and experimental conditions through alternative acquisition routes.
+
+Include:
+
+* Full commit identifiers.
+* Shallow and complete checkout conditions.
+* Raw-file acquisition.
+* Repository-page acquisition.
+* Manifest verification.
+* Dependency pin reconstruction.
+* Missing and altered artifact fixtures.
+* Historical anchor recovery.
+
+Distinguish route failure from artifact absence.
+
+SIM-WO-09 — Historical precedence
+
+Preserve original contribution records, chronology, conceptual relationships and dependencies.
+
+Test whether later revisions obscure or overwrite earlier contributions.
+
+Distinguish the date a record was discovered from the date its contribution originated.
+
+Do not infer historical precedence solely from commit order.
+
+SIM-WO-10 — Reviewer independence
+
+Inspect shared upstream sources, prior reviewer exposure, common assumptions, shared model lineage and contamination pathways.
+
+Record independence as checked, unchecked or unresolved rather than presumed.
+
+Agreement alone does not establish independent convergence.
+
+SIM-WO-11 — Experimental isolation
+
+Inspect runtime dependencies, filesystem boundaries, network access, external services and potential unintended coupling.
+
+Preserve experimental containment.
+
+Identify components whose repurposing would exceed the declared experimental scope.
+
+Do not introduce external runtime dependencies or network calls without explicit authorization.
+
+SIM-WO-12 — Independent reproduction and reconciliation
+
+Reproduce findings against the frozen reference.
+
+Preserve conflicting results and their conditions.
+
+Generate discriminating observations rather than selecting a preferred reviewer.
+
+Record corrections separately from original findings.
+
+Verify corrections independently before marking them resolved.
+
+⸻
+
+7. Current assessment matrix
+
+Dimension	State
+Repository acquisition	ACCESSIBLE
+Frozen audit reference	ESTABLISHED
+Complete inventory	NOT_REPRODUCED
+Static inspection	PARTIAL
+Runtime verification	NOT_TESTED
+Test discovery coverage	NOT_ASSESSED
+Mathematical correctness	NOT_ASSESSED
+Dimensional correspondence	NOT_ASSESSED
+Physical correspondence	NOT_ASSESSED
+Known-answer calibration	NOT_TESTED
+Null-fixture calibration	NOT_TESTED
+Anchor resilience	NOT_TESTED
+Historical precedence	NOT_TESTED
+Reviewer independence	NOT_ASSESSED
+Experimental isolation	NOT_TESTED
+Function preservation	NOT_TESTED
+Artifact preservation	NOT_TESTED
+Relationship preservation	NOT_TESTED
+Enabling-condition preservation	NOT_TESTED
+Overall audit	INCOMPLETE
+
+No composite score is assigned.
+
+The dimensions represent different measurands and cannot presently be reduced to a single meaningful quantity.
+
+⸻
+
+8. Recommended next investigation
+
+Begin with SIM-WO-01 and SIM-WO-02, then prioritize SIM-WO-03.
+
+The auditing infrastructure is a shared measurement layer. Defects in that layer can propagate across numerous simulators without requiring a defect in the simulators themselves.
+
+Before relying on repository-wide verification results, establish that the verification instruments:
+
+* Detect planted violations.
+* Preserve multiplicity.
+* Distinguish missing evidence from negative evidence.
+* Declare unexecuted checks.
+* Retain original evidence.
+* Recover from acquisition limitations.
+* Report their own execution failures.
+* Preserve unresolved investigation branches.
+
+This priority is a proposed sequencing decision, not a demonstrated ranking of all repository risks.
+
+⸻
+
+9. Attestation and limitations
+
+The reviewer successfully accessed selected repository content through the GitHub connector.
+
+The reviewer selected the latest retrieved commit as the working audit reference and prioritized the recently modified preflight instrument without explicit module-selection guidance from the repository operator.
+
+The previously registered December 1 baseline was preserved.
+
+The reviewer did not establish a complete isolated checkout, independently enumerate the entire repository, execute its code or reproduce its historical test results.
+
+The five initial findings derive from static source inspection, documentation comparison and attempted acquisition. Their runtime consequences remain subject to independent reproduction.
+
+The three methodological gaps are proposed investigation targets, not established experimental findings.
+
+The repository’s historical inventory and workflow results were read as registered evidence and were not represented as independently reproduced measurements.
+
+No repository files were modified. No commits, branches or pull requests were created. No external experimental deployment was performed.
+
+This document does not establish repository-wide correctness, physical validity, complete test coverage, historical precedence or experimental isolation.
+
+It records an initial independent inspection and provides reproducible investigation bearings for subsequent reviewers.
+
+Final disposition: INCOMPLETE — CONTINUE INVESTIGATION.
+
+License: CC0.
+
+End of initial audit record.
