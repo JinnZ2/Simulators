@@ -22,4 +22,5 @@ jobs:
           python3 -I tools/agent_preflight.py . \
             --base "${{ github.base_ref }}" \
             --branch "${{ github.head_ref }}" \
-            --id-regex "${ID_REGEX:-}"
+            --id-regex "${ID_REGEX:-}" \
+            --id-assign-regex "${ID_ASSIGN_REGEX:-}"
