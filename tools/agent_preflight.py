@@ -2,7 +2,8 @@
 """agent_preflight.py - stdlib + git. Checks AGENT_ROUTINE.md gates G1, G3 (local refs), G4, G5.
 
   python3 tools/agent_preflight.py REPO [--base main] [--remote origin]
-                                   [--id-regex 'GAP-\\d+|NP-\\d+'] [--no-fetch] [--branch NAME]
+                                   [--id-regex 'GAP-\\d+|NP-\\d+'] [--id-assign-regex '^\\| (GAP-\\d+) \\|']
+                                   [--no-fetch] [--branch NAME]
   python3 tools/agent_preflight.py --selftest
 
 Prints PASS or HOLD with one line per reason. Exit 0 PASS, 1 HOLD, 2 usage/git error.
@@ -20,7 +21,7 @@ def git(repo, *a, ok=False):
     return r.stdout.strip()
 
 
-def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None):
+def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None):
     holds, notes = [], []
     if fetch:
         # all branch heads, not just base: shallow single-branch clones otherwise see no one else
@@ -79,19 +80,38 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
         ov = sorted(mine & other)
         if ov:
             notes.append(f"G3 branch {ref} also touches: {', '.join(ov[:6])} (name it in the PR or reconcile)")
-    # G4
-    if id_regex and mb:
-        rx = re.compile(id_regex)
-        added = set(rx.findall("\n".join(l[1:] for l in git(repo, "diff", f"{mb}..HEAD").splitlines()
-                                       if l.startswith("+") and not l.startswith("+++"))))
-        removed = set(rx.findall("\n".join(l[1:] for l in git(repo, "diff", f"{mb}..HEAD").splitlines()
-                                         if l.startswith("-") and not l.startswith("---"))))
-        new_ids = added - removed
-        if new_ids:
-            pat = "|".join(re.escape(i) for i in sorted(new_ids))
-            hits = git(repo, "grep", "-l", "-E", pat, head_ref, ok=True)
-            if hits:
-                holds.append(f"G4 id(s) already on {head_ref}: " + ", ".join(sorted(new_ids)[:10]) + f" in {hits.splitlines()[0]}…")
+    # G4. --id-regex alone cannot tell a reference to an existing id from a reassignment, so a
+    # match against base is a NOTE. --id-assign-regex declares where ids are ASSIGNED in this repo
+    # (group 1 = the id, else the whole match); a collision between assignments is a HOLD.
+    # (2026-12-02: every reference to an existing id used to HOLD.)
+    def ids(rx, text):
+        return {m.group(1) if rx.groups else m.group(0) for m in rx.finditer(text)}
+    if (id_regex or id_assign_regex) and mb:
+        diff = git(repo, "diff", f"{mb}..HEAD").splitlines()
+        plus = "\n".join(l[1:] for l in diff if l.startswith("+") and not l.startswith("+++"))
+        minus = "\n".join(l[1:] for l in diff if l.startswith("-") and not l.startswith("---"))
+        if id_assign_regex:
+            rx = re.compile(id_assign_regex, re.M)
+            new_ids = ids(rx, plus) - ids(rx, minus)
+            if new_ids:
+                # candidate files by literal id (git grep -E has no \\d); the assign pattern is applied in Python
+                args = ["grep", "-l", "-F"] + [x for i in sorted(new_ids) for x in ("-e", i)] + [head_ref]
+                files = git(repo, *args, ok=True).splitlines()
+                on_base = set()
+                for f in files:
+                    on_base |= ids(rx, git(repo, "show", f, ok=True))
+                clash = sorted(new_ids & on_base)
+                if clash:
+                    holds.append(f"G4 id(s) already ASSIGNED on {head_ref}: " + ", ".join(clash[:10]))
+        elif id_regex:
+            rx = re.compile(id_regex)
+            new_ids = ids(rx, plus) - ids(rx, minus)
+            if new_ids:
+                pat = "|".join(re.escape(i) for i in sorted(new_ids))
+                hits = git(repo, "grep", "-l", "-E", pat, head_ref, ok=True)
+                if hits:
+                    notes.append(f"G4 id(s) on added lines already exist on {head_ref}: " + ", ".join(sorted(new_ids)[:10])
+                                 + " -> reference or collision? check by hand, or declare --id-assign-regex")
     # G5
     if mb:
         for sha in git(repo, "rev-list", f"{mb}..HEAD").splitlines():
@@ -112,8 +132,14 @@ def selftest():
     run("checkout", "-qb", "work")
     open(os.path.join(d, "a.txt"), "a").write("ID-001 again\n")
     run("commit", "-qam", "x\n\nAgent: t\nModel: t\nSession: none\nBased-on: x\nScope: a.txt\nNot-checked: none")
-    h, _ = check(d, fetch=False, id_regex=r"ID-\d+")
-    c1 = any(x.startswith("G4") for x in h)
+    h, n = check(d, fetch=False, id_regex=r"ID-\d+")
+    c1 = not any(x.startswith("G4") for x in h) and any(x.startswith("G4") for x in n)  # reference -> note
+    h, _ = check(d, fetch=False, id_assign_regex=r"^(ID-\d+)$")
+    c6 = not any(x.startswith("G4") for x in h)        # "ID-001 again" is a reference, not an assignment
+    open(os.path.join(d, "a.txt"), "a").write("ID-001\n")
+    run("commit", "-qam", "y\n\nAgent: t\nModel: t\nSession: none\nBased-on: x\nScope: a.txt\nNot-checked: none")
+    h, _ = check(d, fetch=False, id_assign_regex=r"^(ID-\d+)$")
+    c5 = any(x.startswith("G4") for x in h)            # "ID-001" assigned again at line start -> hold
     open(os.path.join(d, "b.txt"), "w").write("ok\n"); run("add", "."); run("commit", "-qm", "no trailers")
     h, _ = check(d, fetch=False)
     c2 = any(x.startswith("G5") for x in h)
@@ -124,7 +150,7 @@ def selftest():
     run("checkout", "-q", "main"); run("merge", "-q", "--no-ff", "-X", "theirs", "-m", "merge work", "work")
     run("checkout", "-q", "work"); h, n = check(d, fetch=False)
     c4 = not h and any("already contained" in x for x in n)
-    ok = [c1, c2, c3, c4]
+    ok = [c1, c2, c3, c4, c5, c6]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
@@ -134,11 +160,12 @@ if __name__ == "__main__":
         sys.exit(selftest())
     p = argparse.ArgumentParser()
     p.add_argument("repo"); p.add_argument("--base", default="main"); p.add_argument("--remote", default="origin")
-    p.add_argument("--id-regex"); p.add_argument("--no-fetch", action="store_true")
+    p.add_argument("--id-regex"); p.add_argument("--id-assign-regex"); p.add_argument("--no-fetch", action="store_true")
     p.add_argument("--branch", help="branch name when HEAD is detached (CI)")
     a = p.parse_args()
     try:
-        holds, notes = check(a.repo, a.base, a.remote, a.id_regex, not a.no_fetch, a.branch)
+        holds, notes = check(a.repo, a.base, a.remote, a.id_regex or None, not a.no_fetch, a.branch,
+                             a.id_assign_regex or None)
     except RuntimeError as e:
         print("ERROR", e); sys.exit(2)
     print("HOLD" if holds else "PASS")
