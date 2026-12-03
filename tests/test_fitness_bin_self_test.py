@@ -34,6 +34,18 @@ class FitnessBinSelfTest(unittest.TestCase):
         for test in ("T1", "T2", "T3", "T4", "T5", "T6"):
             self.assertIn(test, sample)
 
+    def test_help_renders_on_this_interpreter(self):
+        # Added 2026-12-03 (WO-8-FAILURES). The --wo9 help text carried a bare
+        # "%". argparse %-formats help strings: Python 3.14 refuses the string
+        # in add_argument(), so every invocation exited 1; earlier interpreters
+        # failed only when --help was asked for. This runs --help itself, so it
+        # is red before the repair on either kind of interpreter.
+        p = subprocess.run([sys.executable, str(TOOL), "--help"],
+                           capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("40/50/60%", p.stdout)
+        self.assertNotIn("%%", p.stdout)
+
     def test_same_initial_population_in_both_worlds(self):
         # No selections: scores may rank differently; genotype multiset must not.
         a = fb.evolve(fb.LEAKY, generations=0, top=40)
