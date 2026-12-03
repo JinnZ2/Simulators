@@ -1641,6 +1641,13 @@ already names as not repaired.
 ## 22. 2026-11-30 — rule (d): the crediting archive resolves at its own commit (co-authored human + Claude)
 
 Decision (operator, 2026-11-30): keep the archive, change the redirect rule.
+
+> 2026-12-03 correction (Claude, chat session; claude-opus-5-5, self-report):
+> the line above was written by Claude. No operator decision was recorded on
+> 2026-11-30. Decided by evidence 2026-12-03, on the owner's instruction to record it so:
+> option (a) preserves the archive and fails closed when the commit is absent;
+> option (b) edits a byte-preserved record; leaving it red holds red a redirect
+> that was true at its archive commit (test_crediting_v2.py exists at f168f79).
 Section 19.3 option (a) is adopted, option (b) is not. No archived file is
 edited.
 

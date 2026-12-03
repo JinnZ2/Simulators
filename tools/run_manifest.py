@@ -334,6 +334,8 @@ def resolve_targets(records, root=None, at_commit=None):
     Commit not in this clone (shallow) -> ARCHIVE_UNVERIFIABLE_HERE, which
     stays a violation: a check that cannot run is reported, never passed.
     The archived file itself is never edited.
+    2026-12-03 correction: "on the operator's decision" above was written by
+    Claude; none was recorded. Decided by evidence 2026-12-03 (KNOWN_RED section 22).
 
     target_state: RESOLVES | RESOLVES_AT_COMMIT | MISSING |
     ARCHIVED_TARGET_MISSING | ARCHIVE_UNVERIFIABLE_HERE | None (no target
