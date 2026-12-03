@@ -1,0 +1,15 @@
+PASS  archived diff carries exactly 3 added CLAUDE.md lines
+PASS  CLAUDE.md vs main: only equal/insert opcodes (no deletion, no edit)
+PASS  inserted lines == the original +3 lines, verbatim
+PASS  model-relay sits immediately after main's last top-index entry (tools/)
+PASS  main's section break (blank line + ## Reconciliation) still follows, unchanged
+PASS  optical-switching entry immediately after habitat-lag-dependency
+PASS  scope-audit-lab entry immediately after optical-switching
+PASS  main's reg-uncertainty-registry entry follows unchanged
+PASS  no files deleted vs main
+PASS  model-relay entry present exactly once
+PASS  optical-switching entry present exactly once
+PASS  scope-audit-lab entry present exactly once
+
+lines: 12   failing: 0
+exit=0

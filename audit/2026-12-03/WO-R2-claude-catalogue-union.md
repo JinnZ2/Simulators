@@ -64,7 +64,24 @@ audit/2026-12-03/checks/check_claude_union.py, 12/12 PASS).
   (.github/workflows/agent-preflight.yml). Pushing to the PR branch makes CI
   REPORT; the check result is recorded on PR #353. Not NOT_REPORTED.
 
-## 3. What this does not establish
+## 3. Post-resync rerun (after merging origin/main, commit 3c2520b6)
+
+All gates rerun on the resynced head (raw logs, *-after-resync.log):
+
+- check_claude_union.py: 12/12 PASS, exit 0 (union intact; main's 37 new
+  commits do not touch CLAUDE.md).
+- check_preservation.py: with union FAIL (same superseded assertion);
+  control with main's CLAUDE.md restored: PASS 137/137.
+- Known-answer gate: 23 tests, OK, exit 0.
+- agent_preflight.py (Manus's SAL/OSC id regexes): PASS — G1=PASS, G3=PASS
+  (overlaps with open PRs #260, #249, #248 and their branches named as
+  notes), G4=PASS, G5=PASS.
+- Full unittest discovery: 204 tests, the same 8 pre-existing failures
+  (identical failure set to the pre-union control), exit 1 for those.
+- CI: push to the PR branch triggers .github/workflows/agent-preflight.yml
+  (pull_request: synchronize); the check result is recorded on PR #353.
+
+## 4. What this does not establish
 
 - No independent semantic review of #249's content; the union is a
   catalogue/text operation, not a scientific verdict.
