@@ -1,0 +1,569 @@
+{
+ "frozen_ref": "e5daa923944c6f07e3144583bd56cba38d054e43",
+ "mismatches": [
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "gdprf-framework/tests/test_engine_v3.py::test_v3_example_validates"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_bias_human_centrism.py::test_human_centrism"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_epsilon_with_bias.py::test_epsilon_bias_aware"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_l1_thermodynamics.py::test_demo_pinned"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_l1_thermodynamics.py::test_thermal_rise"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_l_epsilon_epistemic.py::test_bias_integration"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_l_epsilon_epistemic_v2.py::test_latency"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "grounding-layers/tests/test_le_integration.py::test_le_integration"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "instrument-epistemology/tests/test_instrum.py::test_records_validate_against_schema"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "proxy-investigation-lab/tests/test_proxy_lab.py::test_investigation_records_validate"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;AGENTS;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": true,
+   "observed": "FAILED",
+   "test_id": "tests/test_compile_gate.py::EveryModuleCompiles::test_every_py_file_compiles"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;AGENTS;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": true,
+   "observed": "FAILED",
+   "test_id": "tests/test_compile_gate.py::EveryModuleCompiles::test_no_module_binds_a_toplevel_name_twice"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;AGENTS;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": true,
+   "observed": "FAILED",
+   "test_id": "tests/test_fitness_bin_self_test.py::FitnessBinSelfTest::test_sample_is_complete_default_output"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;AGENTS;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": true,
+   "observed": "FAILED",
+   "test_id": "tests/test_run_manifest.py::TestRedirectContract::test_no_redirect_names_a_target_that_is_missing"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;AGENTS;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": true,
+   "observed": "FAILED",
+   "test_id": "tests/test_run_manifest.py::TestRedirectContract::test_the_one_known_violation_is_pinned"
+  },
+  {
+   "expected": "PASS",
+   "mechanisms": "AST;AGENTS;PYTEST;RUN_MANIFEST:TEST_FILE",
+   "name_in_KNOWN_RED": false,
+   "observed": "FAILED",
+   "test_id": "tests/test_study_watch.py::MergesNothing::test_opens_a_pull_request"
+  },
+  {
+   "expected": "EXIT_0",
+   "mechanisms": "AST_FILE_NAME;RUN_MANIFEST:TEST_FILE (pytest collects 0 items)",
+   "name_in_KNOWN_RED": false,
+   "observed": "EXIT_1",
+   "test_id": "deep-research-correction/test_check.py::<script>"
+  },
+  {
+   "expected": "EXIT_0",
+   "mechanisms": "AST_FILE_NAME;RUN_MANIFEST:TEST_FILE (pytest collects 0 items)",
+   "name_in_KNOWN_RED": false,
+   "observed": "EXIT_1",
+   "test_id": "forest-model-ledger/tests/test_heldout.py::<script>"
+  }
+ ],
+ "outside_static_rule": 1,
+ "populations": {
+  "ACTIVE:ITEM": {
+   "N_eligible": 2269,
+   "by_mechanism": {
+    "AGENTS": {
+     "C_discovery": {
+      "den": 2269,
+      "num": 204,
+      "value": 0.0899
+     },
+     "C_execution": {
+      "den": 204,
+      "num": 204,
+      "value": 1.0
+     },
+     "C_outcome": {
+      "den": 204,
+      "num": 198,
+      "value": 0.9706
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "CI": {
+     "C_discovery": {
+      "den": 2269,
+      "num": 877,
+      "value": 0.3865
+     },
+     "C_execution": {
+      "den": 877,
+      "num": 875,
+      "value": 0.9977
+     },
+     "C_outcome": {
+      "den": 875,
+      "num": 875,
+      "value": 1.0
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "CI_OR_AGENTS": {
+     "C_discovery": {
+      "den": 2269,
+      "num": 1077,
+      "value": 0.4747
+     },
+     "C_execution": {
+      "den": 1077,
+      "num": 1075,
+      "value": 0.9981
+     },
+     "C_outcome": {
+      "den": 1075,
+      "num": 1069,
+      "value": 0.9944
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "POPULATION": {
+     "C_discovery": {
+      "den": 2269,
+      "num": 2269,
+      "value": "NOT_APPLICABLE (population itself)"
+     },
+     "C_execution": {
+      "den": 2269,
+      "num": 2126,
+      "value": 0.937
+     },
+     "C_outcome": {
+      "den": 2126,
+      "num": 2110,
+      "value": 0.9925
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "PYTEST": {
+     "C_discovery": {
+      "den": 2269,
+      "num": 2136,
+      "value": 0.9414
+     },
+     "C_execution": {
+      "den": 2136,
+      "num": 2126,
+      "value": 0.9953
+     },
+     "C_outcome": {
+      "den": 2126,
+      "num": 2110,
+      "value": 0.9925
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "RUN_MANIFEST:TEST_FILE": {
+     "C_discovery": {
+      "den": 2269,
+      "num": 2269,
+      "value": 1.0
+     },
+     "C_execution": {
+      "den": 2269,
+      "num": 2126,
+      "value": 0.937
+     },
+     "C_outcome": {
+      "den": 2126,
+      "num": 2110,
+      "value": 0.9925
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    }
+   }
+  },
+  "ACTIVE:SCRIPT": {
+   "N_eligible": 75,
+   "by_mechanism": {
+    "POPULATION": {
+     "C_discovery": {
+      "den": 75,
+      "num": 75,
+      "value": "NOT_APPLICABLE (population itself)"
+     },
+     "C_execution": {
+      "den": 75,
+      "num": 67,
+      "value": 0.8933
+     },
+     "C_outcome": {
+      "den": 67,
+      "num": 65,
+      "value": 0.9701
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "PYTEST_ITEMS": {
+     "C_discovery": {
+      "den": 75,
+      "num": 0,
+      "value": 0.0
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "RUN_MANIFEST:TEST_FILE": {
+     "C_discovery": {
+      "den": 75,
+      "num": 64,
+      "value": 0.8533
+     },
+     "C_execution": {
+      "den": 64,
+      "num": 59,
+      "value": 0.9219
+     },
+     "C_outcome": {
+      "den": 59,
+      "num": 57,
+      "value": 0.9661
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    }
+   }
+  },
+  "ARCHIVED:ITEM": {
+   "N_eligible": 0,
+   "by_mechanism": {
+    "AGENTS": {
+     "C_discovery": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "CI": {
+     "C_discovery": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "CI_OR_AGENTS": {
+     "C_discovery": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "POPULATION": {
+     "C_discovery": {
+      "den": 0,
+      "num": 0,
+      "value": "NOT_APPLICABLE (population itself)"
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "PYTEST": {
+     "C_discovery": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "RUN_MANIFEST:TEST_FILE": {
+     "C_discovery": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    }
+   }
+  },
+  "ARCHIVED:SCRIPT": {
+   "N_eligible": 4,
+   "by_mechanism": {
+    "POPULATION": {
+     "C_discovery": {
+      "den": 4,
+      "num": 4,
+      "value": "NOT_APPLICABLE (population itself)"
+     },
+     "C_execution": {
+      "den": 4,
+      "num": 2,
+      "value": 0.5
+     },
+     "C_outcome": {
+      "den": 2,
+      "num": 2,
+      "value": 1.0
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "PYTEST_ITEMS": {
+     "C_discovery": {
+      "den": 4,
+      "num": 0,
+      "value": 0.0
+     },
+     "C_execution": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    },
+    "RUN_MANIFEST:TEST_FILE": {
+     "C_discovery": {
+      "den": 4,
+      "num": 4,
+      "value": 1.0
+     },
+     "C_execution": {
+      "den": 4,
+      "num": 2,
+      "value": 0.5
+     },
+     "C_outcome": {
+      "den": 2,
+      "num": 2,
+      "value": 1.0
+     },
+     "C_outcome_explicit_expectation_only": {
+      "den": 0,
+      "num": 0,
+      "value": "VOID"
+     }
+    }
+   }
+  }
+ },
+ "runner_agreement_CI_AGENTS_vs_pytest_per_node": {
+  "differ": [],
+  "no_unittest_outcome": 0,
+  "same": 1077
+ },
+ "status_counts": {
+  "ELIGIBLE:ACTIVE:ITEM | EXECUTED | FAILED": 16,
+  "ELIGIBLE:ACTIVE:ITEM | EXECUTED | PASSED": 2110,
+  "ELIGIBLE:ACTIVE:ITEM | NOT_EXECUTED | ERROR": 69,
+  "ELIGIBLE:ACTIVE:ITEM | NOT_EXECUTED | NO_RESULT": 55,
+  "ELIGIBLE:ACTIVE:ITEM | NOT_EXECUTED | SKIPPED": 19,
+  "ELIGIBLE:ACTIVE:SCRIPT | EXECUTED | EXIT_0": 65,
+  "ELIGIBLE:ACTIVE:SCRIPT | EXECUTED | EXIT_1": 2,
+  "ELIGIBLE:ACTIVE:SCRIPT | NOT_EXECUTED | EXIT_2": 4,
+  "ELIGIBLE:ACTIVE:SCRIPT | NO_VERDICT | EXIT_1_WITH_TRACEBACK": 4,
+  "ELIGIBLE:ARCHIVED:SCRIPT | EXECUTED | EXIT_0": 2,
+  "ELIGIBLE:ARCHIVED:SCRIPT | NO_VERDICT | EXIT_1_WITH_TRACEBACK": 2,
+  "OUTSIDE_STATIC_RULE | NOT_EXECUTED | VOID": 1
+ }
+}

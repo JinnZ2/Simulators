@@ -9,10 +9,18 @@
 Prints PASS or HOLD with one line per reason. Exit 0 PASS, 1 HOLD, 2 usage/git error.
 Read-only: it fetches, it never commits, rebases or pushes.
 """
-import argparse, os, re, shutil, subprocess, sys, tempfile
+import argparse, json, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 
+from datetime import datetime
+
 TRAILERS = ["Agent", "Model", "Session", "Based-on", "Scope", "Not-checked"]
+# Commits committed before the routine existed cannot carry its trailers; G5 reports them as
+# PRE_ROUTINE instead of HOLD. Source: JinnZ2/JinnZ2#52 (AGENT_ROUTINE.md + this tool) merged at this time.
+ROUTINE_SINCE = "2026-12-02T13:37:05+00:00"
+# Operator = the app/route the agent ran in, as the owner observes it (a model name is a self-report;
+# the operator is the observable). Required on commits from this time on; owner approval 2026-12-02.
+OPERATOR_SINCE = "2026-12-02T21:00:00+00:00"
 
 
 def git(repo, *a, ok=False):
@@ -22,7 +30,37 @@ def git(repo, *a, ok=False):
     return r.stdout.strip()
 
 
-def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None):
+# SIM-AUD-001-R1 (WO-P1a, 2026-12-02): every way gh can fail is a declared G3 PARTIAL with its
+# reason, never an exception and never a bare PASS: fails to launch, exits nonzero, returns
+# invalid JSON or an unexpected shape, or vanishes between which() and the run.
+def gh_unavailable():
+    """None if gh launches, else the reason it cannot be used."""
+    if not shutil.which("gh"):
+        return "no gh"
+    try:
+        r = subprocess.run(["gh", "--version"], capture_output=True, text=True)
+    except OSError as e:
+        return f"gh failed to launch: {type(e).__name__}: {e.strerror or e}"
+    return f"gh --version exited {r.returncode}" if r.returncode else None
+
+
+def gh_json(*args):
+    """(data, None) from a gh call that prints JSON, or (None, reason). Never raises for gh failures."""
+    try:
+        r = subprocess.run(["gh", *args], capture_output=True, text=True)
+    except OSError as e:
+        return None, f"gh failed to launch: {type(e).__name__}: {e.strerror or e}"
+    if r.returncode:
+        last = (r.stderr.strip().splitlines() or [""])[-1][:120]
+        return None, f"gh {args[0]} exited {r.returncode}: {last}"
+    try:
+        return json.loads(r.stdout), None
+    except ValueError as e:
+        return None, f"gh {args[0]} returned invalid JSON: {e}"
+
+
+def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None,
+          routine_since=ROUTINE_SINCE, operator_since=OPERATOR_SINCE):
     holds, notes = [], []
     gates = {"G1": "PASS", "G3": "PASS", "G4": "NOT_CONFIGURED", "G5": "PASS"}
     if fetch:
@@ -55,24 +93,41 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
     # G3a open PRs on GitHub (needs gh + a token; skipped otherwise)
     slug = re.sub(r"\.git$", "", re.sub(r"^.*github\.com[:/]", "", git(repo, "remote", "get-url", remote, ok=True)))
     # SIM-AUD-001 (GPT, 2026-12-02): a missing gh raised FileNotFoundError; test for it first
-    if slug and shutil.which("gh") and subprocess.run(["gh", "--version"], capture_output=True).returncode == 0:
-        r = subprocess.run(["gh", "api", f"repos/{slug}/pulls?state=open&per_page=100", "--jq",
-                            '.[] | "\\(.number) \\(.head.ref) \\(.draft)"'], capture_output=True, text=True)
-        if r.returncode == 0:
-            for line in r.stdout.splitlines():
-                num, ref, draft = line.split(" ", 2)
-                if ref == branch:
-                    continue
-                f = subprocess.run(["gh", "api", f"repos/{slug}/pulls/{num}/files?per_page=100", "--jq", ".[].filename"],
-                                   capture_output=True, text=True)
-                ov = sorted(mine & set(f.stdout.split()))
-                if ov:
-                    notes.append(f"G3 open PR #{num} ({ref}{', draft' if draft == 'true' else ''}) touches: {', '.join(ov[:6])}"
-                                 " -> name it; overlapping PRs merge in PR-number order, the later one resyncs")
-        else:
-            notes.append("G3 open PRs not read (gh api failed); check the PR list by hand"); gates["G3"] = "PARTIAL(no PR list)"
+    unread = gh_unavailable() if slug else "no GitHub remote"
+    rows = []
+    if unread is None:
+        pulls, unread = gh_json("api", f"repos/{slug}/pulls?state=open&per_page=100")
+        if unread is None:
+            try:
+                rows = [(str(x["number"]), str(x["head"]["ref"]), x.get("draft") is True) for x in pulls]
+            except (TypeError, KeyError, AttributeError) as e:
+                unread = f"gh api returned an unexpected shape: {type(e).__name__}"
+    if unread is None:
+        files_unread = []
+        for num, ref, draft in rows:
+            if ref == branch:
+                continue
+            files, why = gh_json("api", f"repos/{slug}/pulls/{num}/files?per_page=100")
+            if why is None:
+                try:
+                    names = {str(x["filename"]) for x in files}
+                except (TypeError, KeyError, AttributeError) as e:
+                    why = f"unexpected shape: {type(e).__name__}"
+            if why:
+                files_unread.append(f"#{num} ({why})")
+                continue
+            ov = sorted(mine & names)
+            if ov:
+                notes.append(f"G3 open PR #{num} ({ref}{', draft' if draft else ''}) touches: {', '.join(ov[:6])}"
+                             " -> name it; overlapping PRs merge in PR-number order, the later one resyncs")
+        if files_unread:
+            notes.append("G3 files not read for open PR(s): " + "; ".join(files_unread[:6]) + " -> check those by hand")
+            gates["G3"] = f"PARTIAL(PR files unread: {len(files_unread)} of {len(rows)})"
+    elif unread == "no gh":
+        notes.append("G3 open PRs not read (no gh); fetched branches checked only"); gates["G3"] = "PARTIAL(no PR list: no gh)"
     else:
-        notes.append("G3 open PRs not read (no gh); fetched branches checked only"); gates["G3"] = "PARTIAL(no PR list)"
+        notes.append(f"G3 open PRs not read ({unread}); fetched branches checked only; check the PR list by hand")
+        gates["G3"] = f"PARTIAL(no PR list: {unread})"
     # G3 (local and fetched remote branches)
     for ref in git(repo, "for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}", "refs/heads").splitlines():
         if ref in (branch, head_ref, f"{remote}/HEAD", base, remote) or ref.endswith("/" + branch):
@@ -127,13 +182,25 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                                  + " -> reference or collision? check by hand, or declare --id-assign-regex")
     # G5
     if mb:
+        pre = []
+        rs, os_ = datetime.fromisoformat(routine_since), datetime.fromisoformat(operator_since)
         for sha in git(repo, "rev-list", f"{mb}..HEAD").splitlines():
             body = git(repo, "log", "-1", "--format=%B", sha)
-            missing = [t for t in TRAILERS if not re.search(rf"^{t}:\s*\S", body, re.M)]
+            when = datetime.fromisoformat(git(repo, "log", "-1", "--format=%cI", sha).strip())
+            if when < rs:
+                pre.append(sha[:7])
+                continue
+            required = TRAILERS + (["Operator"] if when >= os_ else [])
+            missing = [t for t in required if not re.search(rf"^{t}:\s*\S", body, re.M)]
             if missing:
                 holds.append(f"G5 commit {sha[:7]} missing trailer(s): {', '.join(missing)}")
             if re.search(r"Co-authored-by:.*users\.noreply\.github\.com", body, re.I):
                 holds.append(f"G5 commit {sha[:7]} names a GitHub account as co-author; check it is a system that committed")
+        if pre:
+            notes.append(f"G5 PRE_ROUTINE: {len(pre)} commit(s) committed before {routine_since} not checked for trailers: "
+                         + ", ".join(pre[:10]))
+            if not any(h.startswith("G5") for h in holds):
+                gates["G5"] = f"PASS(PRE_ROUTINE {len(pre)})"
     for g in gates:
         if any(h.startswith(g) for h in holds):
             gates[g] = "HOLD"
@@ -190,7 +257,61 @@ def selftest():
         c9 = False
     finally:
         os.environ["PATH"] = old_path
-    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9]
+
+    # Injected fake gh (WO-P1d, 2026-12-02): no check below runs the real gh or touches the network,
+    # so the self-test gives the same result with or without gh installed. PATH = git + the fake only.
+    # The fake logs each call so a check can confirm the fake (not a real gh) was the one used.
+    def check_with_fake_gh(body, **kw):
+        fake = tempfile.mkdtemp(); gh = os.path.join(fake, "gh"); log = os.path.join(fake, "calls")
+        with open(gh, "w") as fh:
+            fh.write(body.replace("#!/bin/sh\n", f"#!/bin/sh\necho \"$*\" >> '{log}'\n", 1))
+        os.chmod(gh, 0o755)
+        os.environ["PATH"] = gitdir + os.pathsep + fake
+        try:
+            h, n = check(d, fetch=False, **kw)
+        finally:
+            os.environ["PATH"] = old_path
+        calls = open(log).read().split("\n") if os.path.exists(log) else []
+        return h, n, [c for c in calls if c]
+    # healthy gh, no open PRs: G3 has nothing to compare, so c10/c11 test G5 alone
+    GH_NO_PRS = '#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\necho "[]"\n'
+    # G5 PRE_ROUTINE: a trailer-less commit dated before ROUTINE_SINCE is reported, not held
+    run("checkout", "-q", "-b", "old", "main")
+    open(os.path.join(d, "o.txt"), "w").write("old\n"); run("add", ".")
+    env_old = dict(os.environ, GIT_COMMITTER_DATE="2026-11-01T00:00:00+00:00", GIT_AUTHOR_DATE="2026-11-01T00:00:00+00:00")
+    subprocess.run(["git", "-C", d, "commit", "-qm", "pre-routine, no trailers"], env=env_old, check=True)
+    h, n, calls = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
+    c10 = (not any(x.startswith("G5") for x in h) and any("PRE_ROUTINE" in x for x in n)
+           and any(c.startswith("api ") for c in calls))           # the fake answered, not a real gh
+    # Operator required after OPERATOR_SINCE
+    open(os.path.join(d, "p.txt"), "w").write("new\n"); run("add", ".")
+    env_new = dict(os.environ, GIT_COMMITTER_DATE="2027-01-01T00:00:00+00:00", GIT_AUTHOR_DATE="2027-01-01T00:00:00+00:00")
+    subprocess.run(["git", "-C", d, "commit", "-qm",
+                    "new\n\nAgent: t\nModel: t\nSession: none\nBased-on: x\nScope: p.txt\nNot-checked: none"],
+                   env=env_new, check=True)
+    h, n, calls = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
+    c11 = any(x.startswith("G5") and "Operator" in x for x in h) and any(c.startswith("api ") for c in calls)
+    # SIM-AUD-001-R1 (WO-P1a): gh present but failing, each way -> declared G3 PARTIAL with the reason.
+    # No network: a fake gh on PATH; the GitHub remote above is never contacted.
+    def g3_with_fake_gh(body, want):
+        try:
+            h, n, _ = check_with_fake_gh(body)
+        except Exception:
+            return False
+        gate = next((x for x in n if x.startswith("gates: ")), "")
+        return "G3=PARTIAL(" in gate and want in gate and "G3=PASS" not in gate
+    c12 = g3_with_fake_gh("\x7fELF not an executable\n", "gh failed to launch")      # exec error
+    c13 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\n'
+                          'echo "HTTP 502" >&2; exit 1\n', "gh api exited 1")       # api nonzero
+    c14 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\n'
+                          "echo '[{\"number\": 1, \"head\": {\"ref\"'\n", "invalid JSON")  # truncated JSON
+    c15 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) /bin/rm -f "$0"; echo gh; exit 0;; esac\n'
+                          "echo '[]'\n", "gh failed to launch")                    # vanishes after which()
+    c16 = g3_with_fake_gh('#!/bin/sh\ncase "$1" in --version) echo gh; exit 0;; esac\n'
+                          'case "$2" in */files*) echo "HTTP 500" >&2; exit 1;; esac\n'
+                          "echo '[{\"number\": 5, \"head\": {\"ref\": \"other\"}, \"draft\": true}]'\n",
+                          "PR files unread")                                        # pulls ok, files call fails
+    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
