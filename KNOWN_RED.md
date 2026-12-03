@@ -1600,7 +1600,9 @@ python3 (3.13) -m unittest tests.test_fitness_bin_self_test  Ran 19 tests   OK
 
 The output differs from the pinned sample in the last digits of floating-point values: `39.942139856234974` on 3.11 against `39.94213985623495` in the sample, which matches 3.13. So the pin depends on the interpreter version. Whether the sample or the comparison should change is the folder's call, after an AUDIT. pytest is not installed for 3.11 here; the run used unittest.
 
-### 19.9 Pass of 2026-11-30 (housekeeping sweep, branch claude/preexisting-test-breaks)
+### 19.10 Pass of 2026-11-30 (housekeeping sweep, branch claude/preexisting-test-breaks)
+
+Renumbered 2026-12-03 from a second "19.9": main already holds 19.9 Re-pin @46a849f.
 
 Cause recorded per failure, not only pass/fail. Co-authored.
 

@@ -1,0 +1,9 @@
+5da4fc40cb743cf8fcc37a1ca1216362c0de26a2
+100644 bef4471eb4e13b8cc941af67c5a6c59afb5735d7 1	CLAUDE.md
+100644 9a674ae6d558345a8fd5abea9a9247324018859d 2	CLAUDE.md
+100644 b04e05988ff34b65a7c6d96943e9140eaf14e714 3	CLAUDE.md
+
+Auto-merging CLAUDE.md
+CONFLICT (content): Merge conflict in CLAUDE.md
+Auto-merging tests/test_known_answer_gate.py
+Auto-merging tools/known_answer.py

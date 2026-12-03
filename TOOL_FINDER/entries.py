@@ -736,3 +736,22 @@ for _e in E:
         _e["a1_status"] = "A1_READING (model reading of the module, 2026-11-17; not verbatim)"
 SYMPTOMS.append(("a tool is cited and I can't tell which repository holds it or whether that version was merged", ["tool-cards"]))
 
+
+# ---- PROPOSED tools, 2026-12-01 (co-authored, voice; method-layer PR #50 round).
+# Seven gaps, unbuilt, so filed as GAPS: no file to quote yet. Four are the
+# RI operations left open in method-layer experimental/instrument-dispatch
+# (README coverage table, 4d62424); three are new tools named 2026-12-01.
+GAPS.append(("fill-source", "RI-01 open op: derive shared origin FROM provenance/citation records (not from a coder's boolean)",
+             "PROPOSED. effective-redundancy collapses sources only after someone declares the shared node; candidate Simulators/loop-weight (independence classes from shared hop ids) found by review, not routed -- routing held outside the PR #50 corrective round"))
+GAPS.append(("scope", "RI-03 open op: a quantity split across a reclassified boundary (e.g. a code reassignment between series)",
+             "PROPOSED. declared-frame and register_map catch differing boundaries and measurands; candidate labor-instrument/decompose separates ambiguous splits, NOT_TESTED against this op; routing held outside PR #50"))
+GAPS.append(("frame", "RI-04 open op: DETECT two distinct concepts merged under one term when nobody declared the merge",
+             "PROPOSED. category-weld scores welds an author already declared; it cannot find an undeclared one (PR #50 review gap 4)"))
+GAPS.append(("scope", "RI-07 open op: refuse a PROPOSED / exploratory item used as a premise, for any row type",
+             "PROPOSED. register_map and sourced refuse unsourced joins and values; candidate route-independence/tax_step.py refuses promoting a PROPOSED row for one row type only; routing held outside PR #50"))
+GAPS.append(("channel", "backtrace: follow any claim, value or file back along its chain to the last verified point, generalised past files",
+             "PROPOSED. first instance is method-layer experimental/instrument-dispatch/trace_baseline.py, which back-traces FILES only (git -> fetch -> hash-matched archive, tethered to a manifest; UNRESOLVED exits 3)"))
+GAPS.append(("channel", "pathfinder: route forward from where you stand when no anchor exists behind you -- build a provisional anchor by triangulation and mark everything after it provisional",
+             "PROPOSED. card-missing-wand (#18) stops at 'no anchor: UNRESOLVED, don't extend'; nothing builds the replacement anchor or carries its provisional status forward"))
+GAPS.append(("scope", "root / base common denominator: follow a claim down its dependency stack (culture -> biology -> ecology -> physics) to the lowest layer where its branches meet",
+             "PROPOSED. register_map holds layers and refuses bad joins between them; no tool walks a claim downward to find the shared base layer of several branches"))
