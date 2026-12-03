@@ -1,0 +1,167 @@
+======================================================================
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_compile_gate.py", line 153, in test_no_module_binds_a_toplevel_name_twice
+    self.assertEqual(dupes, [], text)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('earth_economics/asteroid_mining_audit.p[320 chars]81])] != []
+
+First list contains 5 additional elements.
+First extra element 0:
+('earth_economics/asteroid_mining_audit.py', 'main', [157, 476])
+
++ []
+- [('earth_economics/asteroid_mining_audit.py', 'main', [157, 476]),
+-  ('earth_economics/asteroid_mining_audit.py', 'run_asteroid_fermi', [124, 437]),
+-  ('grounding-layers/cultural_lens.py', 'CulturalLens', [14, 149]),
+-  ('grounding-layers/run_grounding_pipeline.py', 'run_pipeline', [57, 261]),
+-  ('play-sims/atmospheric-heating/meteor_heating_bins.py', 'density', [30, 281])] : compile gate under python 3.14.8
+compiled 1501 files, 0 red, 12 skipped, 5 duplicate top-level names
+  DUP  earth_economics/asteroid_mining_audit.py  main defined at lines 157, 476
+  DUP  earth_economics/asteroid_mining_audit.py  run_asteroid_fermi defined at lines 124, 437
+  DUP  grounding-layers/cultural_lens.py  CulturalLens defined at lines 14, 149
+  DUP  grounding-layers/run_grounding_pipeline.py  run_pipeline defined at lines 57, 261
+  DUP  play-sims/atmospheric-heating/meteor_heating_bins.py  density defined at lines 30, 281
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py  (reading-packet excerpt (numbered text), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py  (reading-packet excerpt (numbered text), not Python)
+
+======================================================================
+FAIL: test_archive_export_is_full_json (test_fitness_bin_self_test.FitnessBinSelfTest.test_archive_export_is_full_json)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_fitness_bin_self_test.py", line 59, in test_archive_export_is_full_json
+    self.assertEqual(p.returncode, 0, p.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/argparse.py", line 1748, in _check_help
+    formatter._expand_help(action)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/argparse.py", line 676, in _expand_help
+    return help_string % params
+           ~~~~~~~~~~~~^~~~~~~~
+ValueError: unsupported format character 'p' (0x70) at index 41
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<REPO>/tools/fitness_bin_self_test.py", line 795, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<REPO>/tools/fitness_bin_self_test.py", line 754, in main
+    parser.add_argument("--wo9", action="store_true", help="fixed selector-swap suite with 40/50/60% pairwise-distance readings")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/argparse.py", line 1562, in add_argument
+    self._check_help(action)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/argparse.py", line 1750, in _check_help
+    raise ValueError('badly formed help string') from exc
+ValueError: badly formed help string
+
+
+======================================================================
+FAIL: test_invalid_budget_is_skip_not_a_failed_measurement (test_fitness_bin_self_test.FitnessBinSelfTest.test_invalid_budget_is_skip_not_a_failed_measurement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_fitness_bin_self_test.py", line 76, in test_invalid_budget_is_skip_not_a_failed_measurement
+    self.assertEqual(p.returncode, 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 3
+
+======================================================================
+FAIL: test_sample_is_complete_default_output (test_fitness_bin_self_test.FitnessBinSelfTest.test_sample_is_complete_default_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_fitness_bin_self_test.py", line 30, in test_sample_is_complete_default_output
+    self.assertEqual(p.returncode, 0, p.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/argparse.py", line 1748, in _check_help
+    formatter._expand_help(action)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/argparse.py", line 676, in _expand_help
+    return help_string % params
+           ~~~~~~~~~~~~^~~~~~~~
+ValueError: unsupported format character 'p' (0x70) at index 41
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<REPO>/tools/fitness_bin_self_test.py", line 795, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<REPO>/tools/fitness_bin_self_test.py", line 754, in main
+    parser.add_argument("--wo9", action="store_true", help="fixed selector-swap suite with 40/50/60% pairwise-distance readings")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/argparse.py", line 1562, in add_argument
+    self._check_help(action)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/argparse.py", line 1750, in _check_help
+    raise ValueError('badly formed help string') from exc
+ValueError: badly formed help string
+
+
+======================================================================
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_run_manifest.py", line 84, in test_no_redirect_names_a_target_that_is_missing
+    self.assertEqual(missing, [], "redirect names a file that is not there")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['archive/instrument-index/build_index.py'[68 chars].py'] != []
+
+First list contains 3 additional elements.
+First extra element 0:
+'archive/instrument-index/build_index.py'
+
++ []
+- ['archive/instrument-index/build_index.py',
+-  'archive/instrument-index/coverage.py',
+-  'instrument-index/coverage.py'] : redirect names a file that is not there
+
+======================================================================
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_run_manifest.py", line 89, in test_the_one_known_violation_is_pinned
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        paths, ["anchor-position/normalize.py"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "the contract-violation set moved. If this is a repair, say so in "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "KNOWN_RED.md and update this pin; if it is a new violation, that "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "is the finding.")
+        ^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['anc[21 chars]e.py', 'archive/instrument-index/build_index.p[70 chars].py'] != ['anc[21 chars]e.py']
+
+First list contains 3 additional elements.
+First extra element 1:
+'archive/instrument-index/build_index.py'
+
+- ['anchor-position/normalize.py',
+?                                ^
+
++ ['anchor-position/normalize.py']
+?                                ^
+
+-  'archive/instrument-index/build_index.py',
+-  'archive/instrument-index/coverage.py',
+-  'instrument-index/coverage.py'] : the contract-violation set moved. If this is a repair, say so in KNOWN_RED.md and update this pin; if it is a new violation, that is the finding.
+
+----------------------------------------------------------------------
+Ran 206 tests in 93.830s
+
+FAILED (failures=6)
+exit=1
