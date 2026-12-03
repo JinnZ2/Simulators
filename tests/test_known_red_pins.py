@@ -32,11 +32,25 @@ class KnownRedPins(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
 
     def test_stated_counts_match_the_run(self):
+        # Note 2026-12-03 (WO-S3): this read `returncode == 0` and
+        # assertIn("VERDICT: PASS"). Without --suite the suite.failing pins
+        # are NOT_CHECKED, so the verdict is now PASS_WITH_UNCHECKED, exit 3
+        # (EXIT_CONTRACT.md section 1). The old assertIn would also have
+        # matched "VERDICT: PASS_WITH_UNCHECKED" as a substring, so the verdict
+        # word is compared exactly. What this test guards is unchanged: no
+        # MISMATCH among the pins it can check.
         p = subprocess.run([sys.executable, TOOL], cwd=ROOT,
                            capture_output=True, text=True)
         out = p.stdout + p.stderr
-        self.assertEqual(p.returncode, 0, out)
-        self.assertIn("VERDICT: PASS", out)
+        lines = [l for l in out.splitlines() if l.startswith("VERDICT:")]
+        self.assertEqual(len(lines), 1, out)
+        word = lines[0].split()[1]
+        self.assertIn(" mismatch=0 ", lines[0] + " ", out)
+        if " not_checked=0" in lines[0]:
+            self.assertEqual((word, p.returncode), ("PASS", 0), out)
+        else:
+            self.assertEqual((word, p.returncode),
+                             ("PASS_WITH_UNCHECKED", 3), out)
 
     def test_the_block_is_not_empty(self):
         # An empty PIN block compares nothing and would pass. Require the
