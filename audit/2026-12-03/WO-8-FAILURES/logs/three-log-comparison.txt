@@ -1,0 +1,59 @@
+Failure blocks of the three WO-R2 logs, repo and temp paths normalised, sha256 (first 16 hex) and FAIL names.
+
+## audit/2026-12-03/logs/unittest-discover-tests.log
+block sha256[:16]: 6b7c31e7ba9f983e   lines: 216
+compiled 1554 files, 12 red, 0 skipped, 8 duplicate top-level names
+Ran 204 tests in 57.859s
+FAILED (failures=8)
+FAIL: test_every_py_file_compiles (test_compile_gate.EveryModuleCompiles.test_every_py_file_compiles)
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)
+FAIL: test_archive_export_is_full_json (test_fitness_bin_self_test.FitnessBinSelfTest.test_archive_export_is_full_json)
+FAIL: test_invalid_budget_is_skip_not_a_failed_measurement (test_fitness_bin_self_test.FitnessBinSelfTest.test_invalid_budget_is_skip_not_a_failed_measurement)
+FAIL: test_sample_is_complete_default_output (test_fitness_bin_self_test.FitnessBinSelfTest.test_sample_is_complete_default_output)
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)
+FAIL: test_opens_a_pull_request (test_study_watch.MergesNothing.test_opens_a_pull_request)
+
+## audit/2026-12-03/logs/unittest-discover-control-without-union.log
+block sha256[:16]: 6b7c31e7ba9f983e   lines: 216
+compiled 1554 files, 12 red, 0 skipped, 8 duplicate top-level names
+Ran 204 tests in 58.377s
+FAILED (failures=8)
+FAIL: test_every_py_file_compiles (test_compile_gate.EveryModuleCompiles.test_every_py_file_compiles)
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)
+FAIL: test_archive_export_is_full_json (test_fitness_bin_self_test.FitnessBinSelfTest.test_archive_export_is_full_json)
+FAIL: test_invalid_budget_is_skip_not_a_failed_measurement (test_fitness_bin_self_test.FitnessBinSelfTest.test_invalid_budget_is_skip_not_a_failed_measurement)
+FAIL: test_sample_is_complete_default_output (test_fitness_bin_self_test.FitnessBinSelfTest.test_sample_is_complete_default_output)
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)
+FAIL: test_opens_a_pull_request (test_study_watch.MergesNothing.test_opens_a_pull_request)
+
+## audit/2026-12-03/logs/unittest-discover-after-resync.log
+block sha256[:16]: 7c2f46c6a87c6261   lines: 216
+compiled 1561 files, 12 red, 0 skipped, 8 duplicate top-level names
+Ran 204 tests in 57.083s
+FAILED (failures=8)
+FAIL: test_every_py_file_compiles (test_compile_gate.EveryModuleCompiles.test_every_py_file_compiles)
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)
+FAIL: test_archive_export_is_full_json (test_fitness_bin_self_test.FitnessBinSelfTest.test_archive_export_is_full_json)
+FAIL: test_invalid_budget_is_skip_not_a_failed_measurement (test_fitness_bin_self_test.FitnessBinSelfTest.test_invalid_budget_is_skip_not_a_failed_measurement)
+FAIL: test_sample_is_complete_default_output (test_fitness_bin_self_test.FitnessBinSelfTest.test_sample_is_complete_default_output)
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)
+FAIL: test_opens_a_pull_request (test_study_watch.MergesNothing.test_opens_a_pull_request)
+
+## diff tests.log vs control-without-union.log (blocks)
+(no difference)
+
+## diff tests.log vs after-resync.log (blocks)
+15c15
+< compiled 1554 files, 12 red, 0 skipped, 8 duplicate top-level names
+---
+> compiled 1561 files, 12 red, 0 skipped, 8 duplicate top-level names
+59c59
+< compiled 1554 files, 12 red, 0 skipped, 8 duplicate top-level names
+---
+> compiled 1561 files, 12 red, 0 skipped, 8 duplicate top-level names
+
+## diff after-resync.log vs this session's run on main f4efb0b (blocks)
+(no difference)
