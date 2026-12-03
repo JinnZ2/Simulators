@@ -1,0 +1,23 @@
+test_render_marks_refusal_not_zero (tests.test_merge_silent_loss.TestMergeSilentLoss.test_render_marks_refusal_not_zero) ... ok
+test_selftest_green (tests.test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green) ... /tmp/sim2/tools/merge_silent_loss.py:275: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6cz3mpjp/repo/a.txt' mode='r' encoding='utf-8'>
+  cur = open(os.path.join(repo, "a.txt")).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ERROR
+
+======================================================================
+ERROR: test_selftest_green (tests.test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/sim2/tests/test_merge_silent_loss.py", line 29, in test_selftest_green
+    self.assertEqual(mod.selftest(verbose=False), 0)
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/tmp/sim2/tools/merge_silent_loss.py", line 354, in selftest
+    ck(bk["files"]["two.py"]["head_is_p1"] is False and bk["files"]["two.py"]["head_is_p2"] is False,
+       ~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'two.py'
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.037s
+
+FAILED (errors=1)
+exit 1
