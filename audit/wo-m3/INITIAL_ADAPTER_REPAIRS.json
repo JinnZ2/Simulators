@@ -1,0 +1,41 @@
+{
+  "changed_frozen_expectations": false,
+  "preserved_original_runs": true,
+  "implementation_sha256_held_fixed": "43b9f10f6a8a04d1a816db0e8ecbd524a26e5bb4315580495d132d8079921af5",
+  "repairs": [
+    {
+      "id": "HARNESS-R01",
+      "first_affected_run": "results/run-0002",
+      "classification": "HARNESS_PREDICATE_DEFECT_NOT_IMPLEMENTATION_FAILURE",
+      "channel": "G1-F17 complete_binding_changes",
+      "defect": "The strengthened check treated two unavailable semantic raw values as equal referents and expected empty complete-binding changes.",
+      "correction": "Require explicit VOID complete-binding changes whenever declared semantic extraction is unavailable. Raw identifier diff matches remain independently known.",
+      "frozen_basis": "F17 occurrence_delta is unspecified because semantic binding deltas are unavailable without extraction; explicit VOID is not empty/zero.",
+      "regression_control": "test_semantic_unknown_does_not_become_empty_binding_delta",
+      "confirmed_repaired_runs": ["results/run-0003", "results/run-0004"]
+    },
+    {
+      "id": "HARNESS-R02",
+      "first_affected_run": "results/run-0002",
+      "classification": "HARNESS_COVERAGE_LINKAGE_DEFECT_NOT_IMPLEMENTATION_FAILURE",
+      "channel": "G1-M06 expected_full_history coverage linkage",
+      "defect": "The coverage linker searched for one exact parent assertion ID, while lists were checked recursively by length and indexed assertions.",
+      "correction": "Link the existing length/indexed assertions; flag truly absent coverage linkages UNASSERTED and block acceptance.",
+      "frozen_basis": "Both complete event lists and all earlier event evidence were already checked; no frozen history constraint changed.",
+      "regression_control": "test_recursive_full_history_constraints_link_to_actual_assertions",
+      "confirmed_repaired_runs": ["results/run-0003", "results/run-0004"]
+    }
+  ],
+  "other_quality_changes": [
+    "Added actual raw-diff recounts and native partial-hunk/rename/copy-discovery checks.",
+    "Added complete-binding-change, raw-claim completeness, historical episode/origin/pairing/merge-binding reconstruction and evidence-reference checks.",
+    "Added per-frozen-constraint assertion-ID linkage and exact operational relation subcounts.",
+    "Final materialization uses detached HEAD and no synthetic branch refs; previous input snapshots are unchanged.",
+    "Separated assertion_coverage_complete from acceptance_complete in final JSON; earlier overall verdicts remain FAIL."
+  ],
+  "remaining_distinct_implementation_gaps": [
+    "F21 required blob coverage is not emitted.",
+    "F35 alpha event is REFERENCE_ONLY instead of frozen NO_CHANGE.",
+    "M08 case 2 reports INVALID_SCOPE from unknown observed state rather than VERIFIED artifact or VOID applicability."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "assessment_status": "NOT_CONFIGURED",
+  "base_commit": "e73b259e373f981d5133648ee857eb71737f153a",
+  "boundaries": [],
+  "configuration_status": "NOT_CONFIGURED",
+  "coverage_status": {
+    "assignment_assessment": "NOT_CONFIGURED",
+    "history": "NOT_CONFIGURED"
+  },
+  "declaration_migrations": [],
+  "gate_disposition": "VOID",
+  "head_commit": "32f1106f93400be4cae01cf1998b362b8a6de3ab",
+  "history": [],
+  "merge_base": "e73b259e373f981d5133648ee857eb71737f153a",
+  "merge_blocking_policy": "VOID",
+  "record_schema_version": "1",
+  "records": [],
+  "repository": "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators",
+  "section_15_policy_defaults": "VOID",
+  "unresolved_fields": [
+    "explicit assignment declaration path not configured"
+  ]
+}

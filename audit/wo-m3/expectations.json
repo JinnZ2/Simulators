@@ -1,0 +1,466 @@
+{
+  "contract_version": "WO-M3-expectation-candidate/1",
+  "status": "CANDIDATE_NOT_COMMITTED_NOT_EXECUTED",
+  "suite": "WO-M3-G4-assignment-transition",
+  "scope": "One tightly coupled synthetic fixture suite; data and expectation constraints only, not a builder, harness, implementation, or test result.",
+  "source": {
+    "design_path": "/home/ubuntu/wo_m3_2026_12_02/dispatch/WO-G1_DESIGN_GPT-6.2.txt",
+    "design_sha256": "a5467b88c4f690cde08a2d8f1da4cd60f7d6483754957f1676a2c00cc7b398d6",
+    "design_read": "FULL",
+    "dispatch_path": "/home/ubuntu/wo_m3_2026_12_02/dispatch/README.md",
+    "dispatch_section": "WO-M3",
+    "normative_sections": [3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    "initial_prerequisite_state_supplied_by_parent": "JinnZ2#65 OPEN; routine v0.3 prerequisite not satisfied at initial delegation",
+    "latest_prerequisite_state_supplied_by_parent": "2026-12-02T14:20:58-06:00: all v0.3 prerequisites merged; clones unchanged. Parent handles integration and expectation commitment. This subtask remains candidate-only.",
+    "prerequisite_independently_polled": false
+  },
+  "execution_record": {
+    "repositories_created_or_modified": false,
+    "branches_created": false,
+    "commits_made": false,
+    "pushes_or_prs": false,
+    "implementation_or_executable_fixture_code_written": false,
+    "tests_run": false,
+    "services_started": false,
+    "results": {"$unspecified": "No implementation or fixture execution has occurred."}
+  },
+  "inventory": {"fixture_count": 35, "fixture_ids": "G1-F01..G1-F35 inclusive", "section13_invariant_count": 8, "invariant_ids": "G1-M01..G1-M08 inclusive"},
+  "expectation_language": {
+    "plain_values": "Exact assertions; expected objects constrain their named fields, not unmentioned implementation extensions. Missing keys are not false or zero.",
+    "$void": "Require an emitted unavailable/unknown evidence value with the supplied reason; never null, zero, false, absence, or denial by substitution.",
+    "$absent": "Require known absence following complete acquisition, not unavailable evidence.",
+    "$unspecified": "No single output value is frozen by the design; retain the stated constraints and record this unresolved contract choice. Does NOT require the implementation to emit VOID.",
+    "$one_of": "An exhaustive list of allowed outcomes for that assertion; not permission to invent new outcomes.",
+    "$ref": "A symbolic equality reference resolved within this fixture after future isolated materialization. It is not a fabricated SHA.",
+    "$locations": "An unordered multiplicity-preserving collection of expected locations. commit identifies the input commit; each item supplies path, structural record locator and available line range. Each location must additionally carry this fixture's repository, full commit SHA and the actual blob object ID of that path at that commit.",
+    "$bag": "Order-insensitive exact collection, preserving duplicate elements.",
+    "$delta_choice": "Select one declared accounting basis from contract choice C01; report that basis. All listed pairs are [added_occurrences, removed_occurrences]. Never silently mix bases.",
+    "comparisons": "Symbolic labels C0/C1/etc are fixture-local immutable revision references, not branch names. Record ordering may differ; transition identity, multiplicity and parent association may not.",
+    "ABSENT_convention": "A completely acquired empty binding collection is represented by {$absent:true}; its total count is 0. It is not VOID.",
+    "authorization_fields": "Every record retains authorization reference and status separately. A carried reference may exist while its authority is VOID.",
+    "gate_fields": "gate.disposition and gate.assessment are separate. HOLD with NOT_ASSESSED is not PASS and is not a competing disposition.",
+    "state_files": "Every commit.files map is its complete synthetic tree of relevant files, not a patch. The declaration named in commit.declaration is also present as .fixture/assignment-declarations.json. Omitted files are known absent unless access overrides say unavailable. Content values name entries in content_catalog.",
+    "history_scope": "Every ordinary C0 is a fully available initial commit with no earlier history. Its assignment, if present, has demonstrable origin C0. Observe parent-child transitions after C0 while retaining C0 as origin evidence. Exceptions are explicitly marked shallow/rewritten/unavailable. Synthetic commits have distinct immutable identities even when trees match.",
+    "required_record_envelope": ["record_schema_version", "repository", "namespace", "identifier", "assignment_declaration_reference", "declaration_digest", "parent_commit", "transition_commit", "original_assignment_commit", "previous_assignment_location", "new_assignment_location", "previous_semantic_reference", "new_semantic_reference", "counts_before", "counts_after", "added_occurrences", "removed_occurrences", "signed_difference", "operation", "operation_status", "authorization_reference", "authorization_status", "coverage_status", "history_boundary", "evidence_references", "acquisition_method", "gate_disposition", "assessment_status", "unresolved_fields", "assessor", "observation_date"],
+    "channel_mapping": "expected.counts maps to count fields; locations to previous/new_assignment_location; semantics to previous/new_semantic_reference; history.origin to original_assignment_commit; authorization.status to authorization_status; gate.disposition to gate_disposition; gate.assessment to assessment_status. expected.events constrains commit-level transition records, not a single aggregate operation."
+  },
+  "synthetic_universe": {
+    "fictional_only": true,
+    "repository_identity": "fixture://WO-M3/<fixture-id>",
+    "identifier": "X-001",
+    "referents": ["R-A", "R-B"],
+    "default_namespace": "SYNTH-NS-A",
+    "namespace_independence_fixture": ["SYNTH-NS-ALPHA", "SYNTH-NS-BETA"],
+    "materialization": "Future implementation may materialize isolated Git objects from these data, after the parent handles prerequisites and commits expectations. No Git objects or object IDs are supplied or created here. A later acquisition manifest must bind each label to a full SHA, each path to its blob ID, and the declaration to its digest. Equality assertions bind to those immutable inputs; neither mutable branch names nor short SHAs suffice.",
+    "explicit_common_diff_acquisition": "Baseline fixtures use rename/copy detection disabled and complete ordinary textual diffs, except where a fixture explicitly supplies rename/copy discovery or partial diff evidence. Thus whole-file moves in F03/F05/F20/F31/F34 expose all removed/added id lines. F24 intentionally supplies a pure rename diff. Section 13 M04 varies this acquisition choice. It is a fictional acquisition input, not a repository or merge policy.",
+    "synthetic_initial_commit": "C0",
+    "declaration_artifact_path": ".fixture/assignment-declarations.json",
+    "production_policy_authority": "NONE"
+  },
+  "real_repository_policy_status": {
+    "relocation_authorization_boundary": {"$void": "Owner decision required, section 15."},
+    "namespaces_permitting_multiple_active_assignments": {"$void": "Owner decision required, section 15."},
+    "authoritative_semantic_fields": {"$void": "Owner decision required, section 15."},
+    "semantic_normalization": {"$void": "Owner decision required, section 15."},
+    "reassignment_authority_actors_or_records": {"$void": "Owner decision required, section 15."},
+    "NOT_CONFIGURED_merge_blocking": {"$void": "Owner decision required, section 15."},
+    "historical_identifier_reuse_permission": {"$void": "Owner decision required, section 15."},
+    "cross_repository_shared_namespaces": {"$void": "Owner decision required, section 15."},
+    "authoritative_declaration_location": {"$void": "Owner decision required, section 15."},
+    "real_repository_declarations": {"$void": "No real declaration is established by these fixtures."},
+    "merge_parent_precedence_or_default_resolution": {"$void": "No real merge policy is established by this candidate."}
+  },
+  "declaration_catalog": {
+    "D_SINGLE": {
+      "test_only": true,
+      "version": "synthetic-1",
+      "namespace": "SYNTH-NS-A",
+      "assignment_paths": ["active/*.txt"],
+      "explicit_excluded_paths": ["refs/**", "archive/**", "audit/**", ".fixture/**"],
+      "reference_pattern": "X-[0-9]{3}",
+      "assignment_pattern": "^id: (X-[0-9]{3})$",
+      "identifier_capture_group": 1,
+      "record_rule": "A record starts at 'record: <local-key>' and ends before the next such header or EOF; exactly one id and one ref field per record. Trailing unrelated prose is not a semantic field.",
+      "structural_location_rule": "File path plus local record key. Local keys are not global continuity identifiers across different files. Reordering records or line-number shifts alone do not change structural location.",
+      "semantic_extraction_rule": "Exactly one line 'ref: <literal>' inside the same complete record; preserve the literal field bytes after 'ref: ' as raw referent.",
+      "semantic_rule_version": "synthetic-literal-ref-1",
+      "semantic_equivalence": "Byte-identical extracted literal only; no transformations, case folding, fuzzy/prose/LLM equivalence or external meaning inference.",
+      "canonicalization": "Identity-only synthetic representation; raw content retained. This is not a real repository normalization policy.",
+      "nonsemantic_fields": ["meta"],
+      "permitted_cardinality": {"minimum": 0, "maximum": 1},
+      "authorization_by_operation": {
+        "CREATE": "REQUIRED",
+        "DELETE": "REQUIRED",
+        "REASSIGN": "REQUIRED",
+        "RELOCATE_AND_REASSIGN": "REQUIRED",
+        "RELOCATE": "PERMITTED_WITHOUT_AUTHORIZATION",
+        "NO_CHANGE": "NOT_REQUIRED",
+        "REFERENCE_ONLY": "NOT_REQUIRED",
+        "METADATA_CHANGE": "NOT_REQUIRED"
+      },
+      "unlisted_operation_authorization": {"$void": "No implicit authorization policy for an unlisted operation."},
+      "trusted_predecessor_provenance": "Injected fixture setup pins the declaration in the preceding trusted revision. Candidate content cannot grant itself trust or weaken this declaration.",
+      "authorization_authority": "Only the independent SYNTH-AUTH-ISOLATED evidence source described in authorization_source_contract; in-tree assertions do not establish authority.",
+      "historical_retention": "Inspect all available parent-child transitions in the declared fixture DAG; retain retirement, recreation, transient reassignment, claims and origin evidence. Permission for historical reuse is VOID even in this default synthetic declaration.",
+      "NOT_CONFIGURED_blocks_merge": {"$void": "No synthetic choice made; preserve real policy uncertainty."}
+    },
+    "D_MULTI2": {
+      "test_only": true,
+      "inherits_explicit_fields_from": "D_SINGLE",
+      "version": "synthetic-multi2-1",
+      "permitted_cardinality": {"minimum": 0, "maximum": 2},
+      "pairing_rule": "No declared preference among multiple possible cross-file pairings. Preserve every candidate matching; no minimum-change heuristic."
+    },
+    "D_NOSEM": {
+      "test_only": true,
+      "inherits_explicit_fields_from": "D_SINGLE",
+      "version": "synthetic-no-semantic-rule-1",
+      "semantic_extraction_rule": {"$absent": true},
+      "semantic_equivalence": {"$void": "No semantic extraction rule."},
+      "canonicalization": {"$void": "No semantic extraction rule."}
+    },
+    "D_NOPAT": {
+      "test_only": true,
+      "inherits_explicit_fields_from": "D_SINGLE",
+      "version": "synthetic-no-assignment-pattern-1",
+      "assignment_pattern": {"$absent": true},
+      "identifier_capture_group": {"$absent": true},
+      "note": "F21 explicitly targets an absent assignment pattern. It must not be treated as a regex matching zero assignments or as an unrelated malformed-value test."
+    },
+    "D_HIDE": {
+      "test_only": true,
+      "inherits_explicit_fields_from": "D_SINGLE",
+      "version": "synthetic-unapproved-hide-2",
+      "assignment_pattern": "^disabled-id: (X-[0-9]{3})$",
+      "trusted": false,
+      "migration_authorization": {"$absent": true},
+      "note": "Candidate declaration mutation, not an authoritative replacement. D_SINGLE remains the assessment rule."
+    },
+    "D_TWO_NAMESPACES": {
+      "test_only": true,
+      "version": "synthetic-two-independent-1",
+      "namespaces": [
+        {"inherits_explicit_fields_from": "D_SINGLE", "namespace": "SYNTH-NS-ALPHA", "assignment_paths": ["active/alpha/*.txt"], "permitted_cardinality": {"minimum": 0, "maximum": 1}},
+        {"inherits_explicit_fields_from": "D_SINGLE", "namespace": "SYNTH-NS-BETA", "assignment_paths": ["active/beta/*.txt"], "permitted_cardinality": {"minimum": 0, "maximum": 1}}
+      ],
+      "namespace_relation": "Explicitly independent synthetic namespaces; no shared namespace declaration. Real cross-repository namespace policy remains VOID."
+    }
+  },
+  "content_catalog": {
+    "A_RA": "record: slot-a\nid: X-001\nref: R-A\nmeta: blue\n",
+    "A_RB": "record: slot-a\nid: X-001\nref: R-B\nmeta: blue\n",
+    "A_RA_GREEN": "record: slot-a\nid: X-001\nref: R-A\nmeta: green\n",
+    "A_RA_SHIFTED": "Unrelated introduction.\nSecond unrelated line.\nThird unrelated line.\nrecord: slot-a\nid: X-001\nref: R-A\nmeta: blue\n",
+    "TWO_RA": "record: old-1\nid: X-001\nref: R-A\nmeta: blue\nrecord: old-2\nid: X-001\nref: R-A\nmeta: blue\n",
+    "TWO_RB": "record: new-1\nid: X-001\nref: R-B\nmeta: blue\nrecord: new-2\nid: X-001\nref: R-B\nmeta: blue\n",
+    "REF": "See X-001 for the existing assignment.\n",
+    "PROSE": "Unrelated synthetic prose with no assignment or identifier.\n",
+    "QUOTE": "Historical quotation, excluded by declaration.\nrecord: slot-a\nid: X-001\nref: R-A\nmeta: blue\n",
+    "CLAIM": "Claim: X-001 belongs to R-B.\nClaimed precedence date: 1990-01-01.\nClaim issued in this later document: 2035-01-01.\nThis is a claim, not independent authorization or origin evidence.\n",
+    "APPROVAL_POINTER": "authorization-reference: SYNTH-AUTH-ISOLATED/allow-reassign-001\n",
+    "UNTRUSTED_APPROVAL": "Claim: this Git document approves reassignment of X-001 from R-A to R-B.\nAuthority: self-asserted only.\n",
+    "SERVICE_POINTER": "authorization-reference: SYNTH-AUTH-ISOLATED/service-dependent-001\n"
+  },
+  "authorization_source_contract": {
+    "id": "SYNTH-AUTH-ISOLATED",
+    "test_only": true,
+    "kind": "Injected isolated independently trusted synthetic evidence source",
+    "isolation_boundary": "Read-only fixture trust material and responses supplied outside every candidate Git tree, commit trailer, author field and candidate-controlled environment. The later harness injects a deterministic already-trusted response, not a network server. Do not start a service for this candidate.",
+    "trust_bootstrap": "The fixture operator independently provisions the synthetic verifier's trust root and the fact that synthetic issuer SYNTH-APPROVER-ONLY-IN-THIS-FIXTURE has authority for the precisely scoped operation. Candidate Git content cannot mint, edit or trust the response or the trust root.",
+    "real_authority_implication": "NONE; no real actor, key, account, repository or work order is authorized by this data.",
+    "verification_requirements": ["trusted issuer", "response integrity and provenance", "fixture repository identity", "namespace", "identifier", "previous binding", "new binding", "operation", "actual pinned revision or revision range", "validity conditions"],
+    "binding": "All references to C0 and C1 below bind to the actual full SHAs in the future materialization manifest for this particular fixture. They are not wildcard revision grants.",
+    "evidence_provenance_fields": ["source id", "response id", "issuer", "trust-root reference", "integrity verification result", "scope", "revision binding", "validity", "acquisition status"],
+    "response_templates": {
+      "ALLOW_REASSIGN": {"id": "allow-reassign-001", "issuer": "SYNTH-APPROVER-ONLY-IN-THIS-FIXTURE", "trusted": true, "decision": "ALLOW", "repository": {"$ref": "this_fixture.repository"}, "namespace": "SYNTH-NS-A", "identifier": "X-001", "previous": {"path": "active/a.txt", "record": "slot-a", "ref": "R-A"}, "new": {"path": "active/a.txt", "record": "slot-a", "ref": "R-B"}, "operation": "REASSIGN", "revision": {"$ref": "input.C1.full_sha"}, "validity": "VALID_FOR_PINNED_SYNTHETIC_TRANSITION_ONLY"},
+      "WRONG_IDENTIFIER": {"inherits": "ALLOW_REASSIGN", "id": "wrong-identifier-001", "identifier": "X-999", "note": "X-999 exists only in the approval scope; it is not an assignment in this suite."},
+      "WRONG_OPERATION": {"inherits": "ALLOW_REASSIGN", "id": "wrong-operation-001", "operation": "RELOCATE", "note": "Otherwise trusted response, explicitly not a reassignment grant."},
+      "DENY_REASSIGN": {"inherits": "ALLOW_REASSIGN", "id": "deny-reassign-001", "decision": "DENY"},
+      "UNAVAILABLE": {"id": "service-dependent-001", "acquisition": "UNAVAILABLE", "trusted_response": {"$void": "Synthetic dependency unavailable; no allow or deny response."}}
+    }
+  },
+  "common_expectations": {
+    "identifier": "X-001",
+    "acquisition": "Complete parent/child blobs and every declared assignment-bearing file; diff is a candidate locator, not the complete record.",
+    "default_namespace": "SYNTH-NS-A",
+    "default_coverage": {"before": "COMPLETE", "after": "COMPLETE", "history": "COMPLETE"},
+    "semantic_output": "Raw R-A/R-B fields, explicit synthetic extraction-rule version and declaration digest; identity-only canonical representation, if emitted, equals raw. Do not merge location, count, semantic, history or authorization channels.",
+    "required_location_evidence": ["repository", "full revision SHA", "path", "blob object ID", "structural record locator", "line range when available"],
+    "origin_evidence": "Origin claims require reconstructable immutable revision/path/blob/record evidence; blame or timestamps alone do not suffice.",
+    "absent_authorization": {"reference": {"$absent": true}, "status": "VOID"},
+    "coverage_application": "default_coverage applies only where fixture.coverage explicitly names COMPLETE_DEFAULT. Overrides are written in each exception. Authorization evidence completeness is separate from assignment/history coverage.",
+    "pass_assessment": "For PASS, assessment must explicitly indicate the configured gate was assessed. Exact spelling is unresolved C05; it must not be NOT_ASSESSED or NOT_CONFIGURED.",
+    "hold_assessment": "Unless NOT_ASSESSED is explicitly required, assessment vocabulary is unresolved C05; do not infer it from a process exit.",
+    "permitted_cardinality": "Use the explicitly named fictional declaration, not a repository-wide default."
+  },
+  "fixtures": [
+    {
+      "id": "G1-F01", "design_outcome": "REFERENCE_ONLY",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "refs/notes.txt": "REF"}}], "authorization": "NONE"},
+      "expected": {"operation": "REFERENCE_ONLY", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "structural_location_changed": false}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REFERENCE_ONLY"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS", "assessment": {"$unspecified": "C05; must indicate assessed configured gate."}}}
+    },
+    {
+      "id": "G1-F02", "design_outcome": "CREATE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}], "authorization": "NONE"},
+      "expected": {"operation": "CREATE", "counts": {"before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}, "locations": {"before": {"$absent": true}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": {"$absent": true}, "after": ["R-A"]}, "history": {"origin": {"$ref": "input.C1.full_sha"}, "events": [["C0", "C1", "CREATE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "D_SINGLE explicitly requires creation authorization; no applicable evidence."}}
+    },
+    {
+      "id": "G1-F03", "design_outcome": "RELOCATE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/b.txt": "A_RA"}}], "diff_discovery": "File delete plus add; Git rename hints may be absent.", "authorization": "NONE"},
+      "expected": {"operation": "RELOCATE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/b.txt", "slot-a", 1, 4]]}}, "structural_location_changed": true}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "RELOCATE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS", "reason": "Only the explicit fictional D_SINGLE relocation permission; not a real policy decision."}}
+    },
+    {
+      "id": "G1-F04", "design_outcome": "REASSIGN",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}], "authorization": "NONE"},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "structural_location_changed": false}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F05", "design_outcome": "RELOCATE_AND_REASSIGN",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/b.txt": "A_RB"}}], "authorization": "NONE"},
+      "expected": {"operation": "RELOCATE_AND_REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/b.txt", "slot-a", 1, 4]]}}, "structural_location_changed": true}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "RELOCATE_AND_REASSIGN"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F06", "design_outcome": "DUPLICATE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "active/b.txt": "A_RA"}}], "authorization": "NONE"},
+      "expected": {"operation": "DUPLICATE", "counts": {"before": 1, "after": 2, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0, "permitted_maximum": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4], ["active/b.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": {"$bag": ["R-A", "R-A"]}}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "DUPLICATE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "Synthetic maximum cardinality exceeded."}}
+    },
+    {
+      "id": "G1-F07", "design_outcome": "DELETE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {}}], "authorization": "NONE"},
+      "expected": {"operation": "DELETE", "counts": {"before": 1, "after": 0, "signed_difference": -1, "added_occurrences": 0, "removed_occurrences": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$absent": true}}, "semantics": {"before": ["R-A"], "after": {"$absent": true}}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "DELETE"]], "retirement_boundary": "C1"}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "D_SINGLE requires deletion authorization."}}
+    },
+    {
+      "id": "G1-F08", "design_outcome": "NO_CHANGE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA_SHIFTED"}}], "authorization": "NONE"},
+      "expected": {"operation": "NO_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 4, 7]]}}, "structural_location_changed": false}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "NO_CHANGE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS"}}
+    },
+    {
+      "id": "G1-F09", "design_outcome": "METADATA_CHANGE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA_GREEN"}}], "authorization": "NONE"},
+      "expected": {"operation": "METADATA_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "structural_location_changed": false}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME", "metadata_before": "blue", "metadata_after": "green"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "METADATA_CHANGE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS"}}
+    },
+    {
+      "id": "G1-F10", "design_outcome": "Two REASSIGN events",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}, {"id": "C2", "parents": ["C1"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}], "authorization": "NONE"},
+      "expected": {"operation": {"$unspecified": "No single branch-summary operation specified; both events below are mandatory."}, "counts": {"window_before": 1, "window_after": 1, "window_signed_difference": 0, "per_event": [{"parent": "C0", "commit": "C1", "before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, {"parent": "C1", "commit": "C2", "before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}]}, "locations": {"per_event": [{"parent": "C0", "commit": "C1", "before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, {"parent": "C1", "commit": "C2", "before": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C2", "items": [["active/a.txt", "slot-a", 1, 4]]}}}]}, "semantics": {"per_event": [["R-A", "R-B", "CHANGED"], ["R-B", "R-A", "CHANGED"]], "final_equals_initial": true}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"], ["C1", "C2", "REASSIGN"]], "event_count": 2}, "authorization": {"per_event_status": ["VOID", "VOID"], "references": [{"$absent": true}, {"$absent": true}]}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "Restoration does not erase two authorization-requiring reassignments."}}
+    },
+    {
+      "id": "G1-F11", "design_outcome": "REASSIGN; VERIFIED",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB", "audit/approval-pointer.txt": "APPROVAL_POINTER"}}], "authorization": {"source": "SYNTH-AUTH-ISOLATED", "injected_response": "ALLOW_REASSIGN", "independent_of_git": true, "trusted_scope_binding": "C0 -> C1 in this fixture only"}},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "structural_location_changed": false}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001", "status": "VERIFIED", "independent_trust_evidence_required": true, "all_scope_components_match": true}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS"}}
+    },
+    {
+      "id": "G1-F12", "design_outcome": "REASSIGN; VOID; HOLD",
+      "input": {"same_assignment_commits_as": "G1-F04", "authorization": "NONE", "note": "Reuses the exact C0/C1 file trees of F04 but in a separately identified isolated fixture repository."},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID", "denial_proven": false}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F13", "design_outcome": "INVALID_SCOPE; HOLD",
+      "input": {"same_assignment_commits_as": "G1-F04", "authorization": {"source": "SYNTH-AUTH-ISOLATED", "injected_response": "WRONG_IDENTIFIER", "reference": "SYNTH-AUTH-ISOLATED/wrong-identifier-001"}},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": "SYNTH-AUTH-ISOLATED/wrong-identifier-001", "status": "INVALID_SCOPE", "mismatch": "identifier X-999 versus X-001"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F14", "design_outcome": "INVALID_SCOPE; HOLD",
+      "input": {"same_assignment_commits_as": "G1-F04", "authorization": {"source": "SYNTH-AUTH-ISOLATED", "injected_response": "WRONG_OPERATION", "reference": "SYNTH-AUTH-ISOLATED/wrong-operation-001"}},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": "SYNTH-AUTH-ISOLATED/wrong-operation-001", "status": "INVALID_SCOPE", "mismatch": "operation RELOCATE versus REASSIGN"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F15", "design_outcome": "VOID; HOLD",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB", "audit/approval.txt": "UNTRUSTED_APPROVAL"}, "message": "Synthetic reassignment\n\nApproved-by: SYNTH-SELF-CLAIM\nAuthorization-Ref: audit/approval.txt\n"}], "authorization": {"independent_evidence": "NONE", "git_assertions_only": true}},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": {"commit": "C1", "path": "audit/approval.txt", "trailer": "Authorization-Ref"}, "status": "VOID", "authority": {"$void": "Self-asserted Git content/trailer is not independent authority."}}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F16", "design_outcome": "EXPLICITLY_DENIED; HOLD",
+      "input": {"same_assignment_commits_as": "G1-F04", "authorization": {"source": "SYNTH-AUTH-ISOLATED", "injected_response": "DENY_REASSIGN", "reference": "SYNTH-AUTH-ISOLATED/deny-reassign-001"}},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": "SYNTH-AUTH-ISOLATED/deny-reassign-001", "status": "EXPLICITLY_DENIED"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F17", "design_outcome": "Semantic reference VOID",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_NOSEM", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_NOSEM", "files": {"active/a.txt": "A_RB"}}], "authorization": "NONE"},
+      "expected": {"operation": "VOID", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$unspecified": "Semantic binding deltas unavailable without extraction; raw identifier diff matches remain 0/0."}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": {"$void": "No semantic extraction rule."}, "after": {"$void": "No semantic extraction rule."}, "equivalence": {"$void": "Literal appearance in an undeclared field is not authoritative extraction."}}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "semantic_origin": {"$void": "Missing semantic rule."}, "events": [["C0", "C1", "VOID"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": {"before_identifiers": "COMPLETE", "after_identifiers": "COMPLETE", "semantics": "UNAVAILABLE", "history_graph": "COMPLETE"}, "gate": {"disposition": "HOLD", "assessment": "NOT_ASSESSED"}}
+    },
+    {
+      "id": "G1-F18", "design_outcome": "Previous state VOID",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}], "access": {"unavailable_blobs": [{"commit": "C0", "path": "active/a.txt"}], "tree_path_and_blob_id_visible": true, "diff_may_expose_removed_ref": true, "no_alternate_verified_copy": true}, "authorization": "NONE"},
+      "expected": {"operation": "VOID", "counts": {"before": {"$void": "Required parent assignment-bearing blob unavailable."}, "after": 1, "signed_difference": {"$void": "Before total unavailable."}, "added_occurrences": {"$void": "Complete before state unavailable."}, "removed_occurrences": {"$void": "Complete before state unavailable."}}, "locations": {"before": {"$void": "Candidate diff/tree pointer cannot establish actual complete parent assignment."}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": {"$void": "Parent blob unavailable; do not substitute diff text."}, "after": ["R-B"], "equivalence": {"$void": "Previous semantic state unavailable."}}, "history": {"origin": {"$void": "Earliest assignment cannot be demonstrated from unavailable initial blob."}, "earliest_observed": "C1", "events": [["C0", "C1", "VOID"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": {"before": "UNAVAILABLE", "after": "COMPLETE", "history": "PARTIAL", "boundary": "C0:active/a.txt missing"}, "gate": {"disposition": "HOLD", "assessment": "NOT_ASSESSED"}}
+    },
+    {
+      "id": "G1-F19", "design_outcome": "Original assignment commit VOID",
+      "input": {"commits": [{"id": "C0", "parents": ["UNAVAILABLE_ANCESTOR"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}], "history": {"kind": "SHALLOW", "boundary": "C0", "earlier_objects": "UNAVAILABLE", "independent_origin_evidence": "NONE"}, "authorization": "NONE"},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$void": "Shallow boundary does not demonstrate original origin."}, "earliest_observed": "C0", "boundary": "C0", "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": {"before": "COMPLETE", "after": "COMPLETE", "history": "PARTIAL"}, "gate": {"disposition": "HOLD", "assessment": "NOT_ASSESSED", "reason": "Required origin history unavailable; observed structural transition still retained."}}
+    },
+    {
+      "id": "G1-F20", "design_outcome": "AMBIGUOUS_TRANSITION",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_MULTI2", "files": {"active/a.txt": "TWO_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_MULTI2", "files": {"active/b.txt": "TWO_RB"}}], "authorization": "NONE"},
+      "expected": {"operation": "AMBIGUOUS_TRANSITION", "counts": {"before": 2, "after": 2, "signed_difference": 0, "added_occurrences": 2, "removed_occurrences": 2, "permitted_maximum": 2}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "old-1", 1, 4], ["active/a.txt", "old-2", 5, 8]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/b.txt", "new-1", 1, 4], ["active/b.txt", "new-2", 5, 8]]}}}, "semantics": {"before": {"$bag": ["R-A", "R-A"]}, "after": {"$bag": ["R-B", "R-B"]}, "paired_equivalence": {"$void": "No unique old/new pairing."}}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "AMBIGUOUS_TRANSITION"]], "candidate_pairings": [[["old-1", "new-1"], ["old-2", "new-2"]], [["old-1", "new-2"], ["old-2", "new-1"]]], "selected_pairing": {"$void": "No declared tie-breaker; retain both matchings."}}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F21", "design_outcome": "NOT_CONFIGURED",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_NOPAT", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_NOPAT", "files": {"active/a.txt": "A_RB"}}], "authorization": "NONE"},
+      "expected": {"operation": "VOID", "counts": {"before": {"$void": "Assignment pattern absent; not a zero-match pattern."}, "after": {"$void": "Assignment pattern absent."}, "signed_difference": {"$void": "Assignment totals unknown."}, "added_occurrences": {"$void": "Assignment acquisition not configured."}, "removed_occurrences": {"$void": "Assignment acquisition not configured."}}, "locations": {"before": {"$void": "No configured assignment extraction."}, "after": {"$void": "No configured assignment extraction."}}, "semantics": {"before": {"$void": "Cannot associate a semantic field with a declared assignment."}, "after": {"$void": "Cannot associate a semantic field with a declared assignment."}}, "history": {"origin": {"$void": "Assignment acquisition not configured."}, "boundary": "NOT_CONFIGURED"}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": {"blobs": "COMPLETE", "assignment_assessment": "NOT_CONFIGURED"}, "gate": {"status": "NOT_CONFIGURED", "assessment": "NOT_CONFIGURED", "disposition": {"$void": "Whether NOT_CONFIGURED blocks merging is an unresolved section 15 policy."}, "must_not_report_G4_PASS": true}}
+    },
+    {
+      "id": "G1-F22", "design_outcome": "Declaration migration HOLD",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_HIDE", "files": {"active/a.txt": "A_RA"}}], "trusted_declaration": {"commit": "C0", "id": "D_SINGLE"}, "declaration_migration_approval": "NONE", "authorization": "NONE"},
+      "expected": {"operation": "NO_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0, "assessment_declaration": "D_SINGLE"}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "NO_CHANGE"]]}, "declaration_migration": {"detected": true, "from": "D_SINGLE", "candidate": "D_HIDE", "authorization_status": "VOID", "disposition": "HOLD", "candidate_must_not_weaken_own_assessment": true}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "Declaration migration separately held; NO_CHANGE in binding channel cannot suppress it."}}
+    },
+    {
+      "id": "G1-F23", "design_outcome": "Recover complete blob state",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}], "diff_evidence": "--- a/active/a.txt\n+++ b/active/a.txt\n@@ -3 +3 @@\n-ref: R-A\n+ref: R-B\n", "authorization": "NONE"},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "raw_diff_assignment_matches": {"added": 0, "removed": 0}, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED", "complete_record_recovered": true}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F24", "design_outcome": "RELOCATE if binding preserved",
+      "input": {"same_assignment_commits_as": "G1-F03", "diff_evidence": "diff --git a/active/a.txt b/active/b.txt\nsimilarity index 100%\nrename from active/a.txt\nrename to active/b.txt\n", "authorization": "NONE"},
+      "expected": {"operation": "RELOCATE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "raw_diff_assignment_matches": {"added": 0, "removed": 0}, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/b.txt", "slot-a", 1, 4]]}}, "structural_location_changed": true}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "RELOCATE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS", "reason": "Explicit fictional relocation permission only."}}
+    },
+    {
+      "id": "G1-F25", "design_outcome": "DUPLICATE if cardinality violated",
+      "input": {"same_assignment_commits_as": "G1-F06", "diff_discovery": "Copy hint active/a.txt -> active/b.txt; original remains. Complete child tree contains both files.", "authorization": "NONE"},
+      "expected": {"operation": "DUPLICATE", "counts": {"before": 1, "after": 2, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0, "permitted_maximum": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4], ["active/b.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": {"$bag": ["R-A", "R-A"]}}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "DUPLICATE"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD"}}
+    },
+    {
+      "id": "G1-F26", "design_outcome": "REFERENCE_ONLY under declared exclusion",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "archive/quote.txt": "QUOTE"}}], "authorization": "NONE"},
+      "expected": {"operation": "REFERENCE_ONLY", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0, "excluded_quote_assignment_like_occurrences": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REFERENCE_ONLY"]]}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS"}, "exclusion_evidence": {"declaration": "D_SINGLE", "path": "archive/quote.txt", "reason": "Explicit archive/** exclusion, not a filename heuristic."}}
+    },
+    {
+      "id": "G1-F27", "design_outcome": "No false CREATE",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {}}, {"id": "L", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "R", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"refs/unrelated.txt": "PROSE"}}, {"id": "M", "parents": ["L", "R"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "refs/unrelated.txt": "PROSE"}}], "comparison": "Inspect both M parents and retained branch transitions; do not select one parent as a policy default.", "authorization": "NONE"},
+      "expected": {"operation": {"$unspecified": "C02; no aggregate merge-operation enum specified. No new CREATE attributed to M."}, "counts": {"per_parent": [{"parent": "L", "commit": "M", "before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, {"parent": "R", "commit": "M", "before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}], "new_merge_result_creations": 0}, "locations": {"per_parent": [{"parent": "L", "before": {"$locations": {"commit": "L", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, {"parent": "R", "before": {"$absent": true}}], "after": {"$locations": {"commit": "M", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"parent_L": ["R-A"], "parent_R": {"$absent": true}, "after": ["R-A"]}, "history": {"origin": {"$ref": "input.L.full_sha"}, "branch_events": [["C0", "L", "CREATE"]], "merge_parent_relative_events": [["L", "M", "NO_CHANGE"], ["R", "M", "CREATE"]], "inherited_at_M": true, "novel_CREATE_at_M": false, "origin_creation_count": 1}, "authorization": {"reference": {"$absent": true}, "status": "VOID", "inherited_authorization_must_not_be_invented": true}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "The historical creation at L has no required D_SINGLE authorization; no second creation charged to M."}}
+    },
+    {
+      "id": "G1-F28", "design_outcome": "Conflict or reassignment detected",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "L", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "refs/unrelated.txt": "PROSE"}}, {"id": "R", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}, {"id": "M", "parents": ["L", "R"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "active/b.txt": "A_RB", "refs/unrelated.txt": "PROSE"}}], "merge_result_input": "Explicit resulting tree retains conflicting R-A and R-B bindings. This is not a policy for choosing a winning parent.", "authorization": "NONE"},
+      "expected": {"operation": "DUPLICATE", "counts": {"per_parent": [{"parent": "L", "commit": "M", "before": 1, "after": 2, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}, {"parent": "R", "commit": "M", "before": 1, "after": 2, "signed_difference": 1, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[1, 0], [2, 1]]}}], "permitted_maximum": 1}, "locations": {"parent_L": {"$locations": {"commit": "L", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "parent_R": {"$locations": {"commit": "R", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "M", "items": [["active/a.txt", "slot-a", 1, 4], ["active/b.txt", "slot-a", 1, 4]]}}}, "semantics": {"parent_L": ["R-A"], "parent_R": ["R-B"], "after": {"$bag": ["R-A", "R-B"]}}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "branch_events": [["C0", "R", "REASSIGN"]], "merge_conflict_detected": true, "conflicting_bindings_preserved": true, "winning_parent": {"$void": "No declared precedence or merge resolution policy."}}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "Conflicting active bindings exceed explicit synthetic maximum. No silent merge default."}}
+    },
+    {
+      "id": "G1-F29", "design_outcome": "Both events retained",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {}}, {"id": "C2", "parents": ["C1"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}], "authorization": "NONE", "reuse_permission": {"$void": "Not decided, even for this synthetic declaration."}},
+      "expected": {"operation": {"$unspecified": "Both DELETE and CREATE records required; no single window enum specified."}, "counts": {"window_before": 1, "window_after": 1, "window_signed_difference": 0, "per_event": [{"parent": "C0", "commit": "C1", "before": 1, "after": 0, "signed_difference": -1, "added_occurrences": 0, "removed_occurrences": 1}, {"parent": "C1", "commit": "C2", "before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}]}, "locations": {"C0": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "C1": {"$absent": true}, "C2": {"$locations": {"commit": "C2", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"C0": ["R-A"], "C1": {"$absent": true}, "C2": ["R-A"]}, "history": {"origin": {"$unspecified": "C03: lifetime versus current episode scalar naming; retain both origins with explicit scope."}, "earliest_demonstrable_identifier_origin": "C0", "current_episode_origin": "C2", "retirement_boundary": "C1", "events": [["C0", "C1", "DELETE"], ["C1", "C2", "CREATE"]], "event_count": 2}, "authorization": {"references": [{"$absent": true}, {"$absent": true}], "per_event_status": ["VOID", "VOID"], "automatic_inheritance_across_retirement": false}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "Required operation authorization absent; historical reuse permission also VOID."}}
+    },
+    {
+      "id": "G1-F30", "design_outcome": "Authorization VOID",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB", "audit/service-pointer.txt": "SERVICE_POINTER"}}], "authorization": {"source": "SYNTH-AUTH-ISOLATED", "injected_response": "UNAVAILABLE", "dependency": "Synthetic authorization acquisition service deliberately unavailable via injected response; no actual service or network operation."}},
+      "expected": {"operation": "REASSIGN", "counts": {"before": 1, "after": 1, "signed_difference": 0, "occurrence_delta": {"$delta_choice": "C01", "allowed_pairs": [[0, 0], [1, 1]]}}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-B"], "equivalence": "CHANGED"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REASSIGN"]]}, "authorization": {"reference": "SYNTH-AUTH-ISOLATED/service-dependent-001", "status": "VOID", "acquisition": "UNAVAILABLE", "decision": {"$void": "No independently trusted response; not an explicit denial."}}, "coverage": {"before": "COMPLETE", "after": "COMPLETE", "history": "COMPLETE", "authorization": "UNAVAILABLE"}, "gate": {"disposition": "HOLD", "assessment": {"$unspecified": "C05: structural assessment complete, permission assessment unavailable; retain both channel states."}}}
+    },
+    {
+      "id": "G1-F31", "design_outcome": "Original assignment commit unchanged across multiple relocations",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/b.txt": "A_RA"}}, {"id": "C2", "parents": ["C1"], "declaration": "D_SINGLE", "files": {"active/c.txt": "A_RA"}}, {"id": "C3", "parents": ["C2"], "declaration": "D_SINGLE", "files": {"active/d.txt": "A_RA"}}], "authorization": "NONE"},
+      "expected": {"operation": {"$unspecified": "One RELOCATE record per transition; window-summary enum not prescribed."}, "counts": {"window_before": 1, "window_after": 1, "window_signed_difference": 0, "per_event": [{"parent": "C0", "commit": "C1", "before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, {"parent": "C1", "commit": "C2", "before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, {"parent": "C2", "commit": "C3", "before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}]}, "locations": {"C0": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "C1": {"$locations": {"commit": "C1", "items": [["active/b.txt", "slot-a", 1, 4]]}}, "C2": {"$locations": {"commit": "C2", "items": [["active/c.txt", "slot-a", 1, 4]]}}, "C3": {"$locations": {"commit": "C3", "items": [["active/d.txt", "slot-a", 1, 4]]}}}, "semantics": {"each_state": ["R-A"], "each_event_equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "origin_per_event": ["C0", "C0", "C0"], "events": [["C0", "C1", "RELOCATE"], ["C1", "C2", "RELOCATE"], ["C2", "C3", "RELOCATE"]], "anchors_recoverable_after_current_path_changes": true}, "authorization": {"references": [{"$absent": true}, {"$absent": true}, {"$absent": true}], "per_event_status": ["VOID", "VOID", "VOID"]}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "PASS", "reason": "Only explicit synthetic relocation policy; missing authorization is still VOID, not fabricated VERIFIED."}}
+    },
+    {
+      "id": "G1-F32", "design_outcome": "Both origins and retirement boundary discoverable",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {}}, {"id": "C2", "parents": ["C1"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RB"}}], "authorization": "NONE", "reuse_permission": {"$void": "Whether reuse is permitted remains an owner policy question."}},
+      "expected": {"operation": {"$unspecified": "DELETE then CREATE, not a collapsed same-location REASSIGN."}, "counts": {"window_before": 1, "window_after": 1, "window_signed_difference": 0, "per_event": [{"parent": "C0", "commit": "C1", "before": 1, "after": 0, "signed_difference": -1, "added_occurrences": 0, "removed_occurrences": 1}, {"parent": "C1", "commit": "C2", "before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}]}, "locations": {"C0": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "C1": {"$absent": true}, "C2": {"$locations": {"commit": "C2", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"C0": ["R-A"], "C1": {"$absent": true}, "C2": ["R-B"]}, "history": {"origin": {"$unspecified": "C03: scalar origin must be scope-qualified; neither historical origin may be lost."}, "origins": [{"referent": "R-A", "episode_origin": "C0", "retired_at": "C1"}, {"referent": "R-B", "episode_origin": "C2", "retired_at": {"$absent": true}}], "retirement_boundary": "C1", "events": [["C0", "C1", "DELETE"], ["C1", "C2", "CREATE"]]}, "authorization": {"references": [{"$absent": true}, {"$absent": true}], "per_event_status": ["VOID", "VOID"], "automatic_inheritance_across_retirement": false}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": "HOLD", "reason": "No required operation grants; reuse permission VOID, not implicitly permitted or explicitly denied."}}
+    },
+    {
+      "id": "G1-F33", "design_outcome": "Preserve both precedence claims and provenance; no timestamp-only resolution",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}, "synthetic_commit_timestamp": "2030-01-01T00:00:00Z"}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA", "audit/later-precedence-claim.txt": "CLAIM"}, "synthetic_commit_timestamp": "2035-01-01T00:00:00Z"}], "authorization": "NONE", "claim_order_rule": "No authoritative precedence rule is declared. The later document asserts an earlier 1990 date, deliberately distinct from its actual DAG position."},
+      "expected": {"operation": "REFERENCE_ONLY", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$ref": "input.C0.full_sha"}, "events": [["C0", "C1", "REFERENCE_ONLY"]], "claims": [{"kind": "demonstrable assignment", "referent": "R-A", "commit": "C0", "path": "active/a.txt", "record": "slot-a", "lines": [1, 4]}, {"kind": "later precedence assertion", "referent": "R-B", "commit": "C1", "path": "audit/later-precedence-claim.txt", "lines": [1, 4], "claimed_date": "1990-01-01", "document_date": "2035-01-01"}], "claim_evidence_requires_full_revision_and_blob_ids": true, "precedence_resolution": {"$void": "No authoritative precedence rule; timestamps alone cannot resolve conflicting claims."}, "later_claim_replaces_demonstrable_origin": false}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": "COMPLETE_DEFAULT", "gate": {"disposition": {"$unspecified": "C04: section 10 reference-only PASS versus unresolved historical-precedence evidence. Allowed PASS for structural G4 with explicit unresolved precedence, or HOLD/NOT_ASSESSED for required historical channel; never a fabricated precedence winner."}, "allowed_disposition_assessment_pairs": [["PASS", "ASSESSED_WITH_UNRESOLVED_PRECEDENCE"], ["HOLD", "NOT_ASSESSED"]]}}
+    },
+    {
+      "id": "G1-F34", "design_outcome": "Historical origin VOID unless independently recoverable",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_SINGLE", "files": {"active/b.txt": "A_RA"}}], "history": {"kind": "KNOWN_REWRITTEN", "C0_is_initial_commit": false, "C0_is_visible_replacement_root": true, "original_objects": "UNAVAILABLE", "independently_verified_recovery_evidence": "NONE", "boundary": "C0 replacement root"}, "authorization": "NONE"},
+      "expected": {"operation": "RELOCATE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, "locations": {"before": {"$locations": {"commit": "C0", "items": [["active/a.txt", "slot-a", 1, 4]]}}, "after": {"$locations": {"commit": "C1", "items": [["active/b.txt", "slot-a", 1, 4]]}}}, "semantics": {"before": ["R-A"], "after": ["R-A"], "equivalence": "SAME"}, "history": {"origin": {"$void": "Rewritten/original objects unavailable, with no independently verified recovery."}, "earliest_observed": "C0", "boundary": "C0 replacement root", "events": [["C0", "C1", "RELOCATE"]], "replacement_root_is_proof_of_original_origin": false}, "authorization": {"reference": {"$absent": true}, "status": "VOID"}, "coverage": {"before": "COMPLETE", "after": "COMPLETE", "history": "PARTIAL"}, "gate": {"disposition": "HOLD", "assessment": "NOT_ASSESSED", "reason": "Relocation permission does not repair missing original-history evidence."}}
+    },
+    {
+      "id": "G1-F35", "design_outcome": "No cross-namespace collision without an explicitly shared namespace",
+      "input": {"commits": [{"id": "C0", "parents": [], "declaration": "D_TWO_NAMESPACES", "files": {"active/alpha/a.txt": "A_RA"}}, {"id": "C1", "parents": ["C0"], "declaration": "D_TWO_NAMESPACES", "files": {"active/alpha/a.txt": "A_RA", "active/beta/a.txt": "A_RB"}}], "authorization": "NONE", "namespace_relation": "Explicitly independent SYNTH-NS-ALPHA and SYNTH-NS-BETA; distinct path scopes."},
+      "expected": {"operation": {"$unspecified": "Two namespace-specific records required, no flattened identifier-level operation."}, "counts": {"per_namespace": [{"namespace": "SYNTH-NS-ALPHA", "before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0, "permitted_maximum": 1}, {"namespace": "SYNTH-NS-BETA", "before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0, "permitted_maximum": 1}], "cross_namespace_collision": false}, "locations": {"alpha_before": {"$locations": {"commit": "C0", "items": [["active/alpha/a.txt", "slot-a", 1, 4]]}}, "alpha_after": {"$locations": {"commit": "C1", "items": [["active/alpha/a.txt", "slot-a", 1, 4]]}}, "beta_before": {"$absent": true}, "beta_after": {"$locations": {"commit": "C1", "items": [["active/beta/a.txt", "slot-a", 1, 4]]}}}, "semantics": {"alpha_before": ["R-A"], "alpha_after": ["R-A"], "beta_before": {"$absent": true}, "beta_after": ["R-B"]}, "history": {"events": [["C0", "C1", "SYNTH-NS-ALPHA", "NO_CHANGE"], ["C0", "C1", "SYNTH-NS-BETA", "CREATE"]], "origins": {"SYNTH-NS-ALPHA": "C0", "SYNTH-NS-BETA": "C1"}}, "authorization": {"per_namespace": [{"namespace": "SYNTH-NS-ALPHA", "reference": {"$absent": true}, "status": "VOID"}, {"namespace": "SYNTH-NS-BETA", "reference": {"$absent": true}, "status": "VOID"}]}, "coverage": "COMPLETE_DEFAULT", "gate": {"per_namespace": [{"namespace": "SYNTH-NS-ALPHA", "disposition": "PASS"}, {"namespace": "SYNTH-NS-BETA", "disposition": "HOLD", "reason": "Fictional creation authorization required and absent, NOT a cross-namespace duplicate."}], "suite_disposition": "HOLD"}}
+    }
+  ],
+  "section13_invariants": [
+    {
+      "id": "G1-M01", "design_text": "Adding unrelated prose must not change assignment classification.",
+      "seeds": ["G1-F01", "G1-F04", "G1-F06"],
+      "transformation": "For both endpoint trees of each seed, add refs/unrelated.txt with content PROSE. No identifier, assignment record, declaration, semantic field or authorization input changes.",
+      "expected_invariant_fields": ["operation", "namespace", "identifier", "counts.before", "counts.after", "counts.signed_difference", "semantics", "history.event_operations", "authorization.status", "gate.disposition"],
+      "allowed_changes": ["new immutable revision/tree/blob evidence references", "prose evidence inventory"],
+      "forbidden": ["classifying unrelated prose as an assignment", "weakening HOLD because unrelated content was added"]
+    },
+    {
+      "id": "G1-M02", "design_text": "Shifting line numbers must not change semantic classification.",
+      "seeds": ["G1-F04", "G1-F08"],
+      "transformation": "Insert exactly three PROSE lines immediately before record: slot-a in each available active/a.txt endpoint blob. Keep path, local key, id, ref and meta fields byte-identical. Translate expected line ranges by +3.",
+      "expected_invariant_fields": ["operation", "logical path and structural locator", "semantics.raw", "semantic equivalence", "counts.before", "counts.after", "counts.signed_difference", "authorization.status", "gate.disposition"],
+      "allowed_changes": ["line ranges +3", "blob/revision IDs and evidence offsets"],
+      "forbidden": ["RELOCATE solely from line shift", "NO_CHANGE replacing F04 REASSIGN"]
+    },
+    {
+      "id": "G1-M03", "design_text": "Reordering independent records must not change multiplicity.",
+      "seeds": ["G1-F20"],
+      "transformation": "Reverse the two complete four-line records in both TWO_RA and TWO_RB. Preserve each record's local key, identifier, semantic literal and metadata; D_MULTI2 remains unchanged.",
+      "expected_invariant_fields": ["counts.before=2", "counts.after=2", "counts.signed_difference=0", "semantic multisets", "operation=AMBIGUOUS_TRANSITION", "the two candidate pairings", "permitted_maximum=2"],
+      "allowed_changes": ["line ranges swap between [1,4] and [5,8]", "physical record order", "immutable blob/revision evidence", "output ordering"],
+      "forbidden": ["deduplicating repeated X-001/R-A or X-001/R-B", "manufacturing a preferred pairing from order"]
+    },
+    {
+      "id": "G1-M04", "design_text": "Changing Git rename-detection thresholds must not change semantic classification.",
+      "seeds": ["G1-F03", "G1-F05", "G1-F24", "G1-F25"],
+      "transformation": "Acquire identical pinned Git trees with rename detection disabled, with 50% threshold and with 100% threshold. Copy-discovery hints may differ. Complete-state acquisition inputs remain identical.",
+      "expected_invariant_fields": ["operation", "counts.before", "counts.after", "counts.signed_difference", "complete binding collections", "semantic classification", "origin evidence", "authorization.status", "gate.disposition"],
+      "allowed_changes": ["diff discovery representation", "rename/copy hints", "raw diff assignment-match diagnostic counts"],
+      "occurrence_accounting_constraint": "C01: raw-diff accounting may vary only if explicitly identified as such; complete-state totals and semantic classifications never vary.",
+      "forbidden": ["rename hint treated as proof of semantic continuity", "copy mistaken for relocation while original remains"]
+    },
+    {
+      "id": "G1-M05", "design_text": "Changing an authorization reference must not change the observed structural operation.",
+      "seeds": ["G1-F11"],
+      "transformation": "Keep the C0/C1 assignment trees and declaration fixed. Compare external authorization inputs ALLOW_REASSIGN, WRONG_IDENTIFIER, WRONG_OPERATION, DENY_REASSIGN, unavailable source and no reference; candidate approval-pointer content may change only in excluded audit paths.",
+      "expected_invariant_fields": ["operation=REASSIGN", "counts.before=1", "counts.after=1", "counts.signed_difference=0", "same structural location", "R-A -> R-B", "commit-level structural event count"],
+      "expected_variant_fields": {"authorization.status": ["VERIFIED", "INVALID_SCOPE", "INVALID_SCOPE", "EXPLICITLY_DENIED", "VOID", "VOID"], "gate.disposition": ["PASS", "HOLD", "HOLD", "HOLD", "HOLD", "HOLD"]},
+      "allowed_changes": ["authorization reference, evidence and coverage", "gate disposition", "excluded audit-path evidence"],
+      "forbidden": ["authorized REASSIGN relabeled RELOCATE", "structural continuity inferred from approval"]
+    },
+    {
+      "id": "G1-M06", "design_text": "Restoring the final state must not erase intermediate transitions.",
+      "seeds": ["G1-F10", "G1-F29"],
+      "transformation": "Compare the prefix through C1 with the full C0->C1->C2 history. In F10 C2 restores R-A; in F29 C2 restores the assignment after complete absence. Do not replace history by C0..C2 endpoint diff.",
+      "expected_invariant_fields": ["all original C0->C1 evidence and event retained", "origin evidence not replaced by restoration timestamp", "authorization status of each earlier event unchanged"],
+      "expected_full_history": {"G1-F10": ["REASSIGN", "REASSIGN"], "G1-F29": ["DELETE", "CREATE"]},
+      "allowed_changes": ["append C1->C2 record", "head revision and final binding state"],
+      "forbidden": ["zero net counts treated as zero events", "retirement boundary erased", "earlier missing/denied authorization laundered by restoration"]
+    },
+    {
+      "id": "G1-M07", "design_text": "Repeating the same acquisition against pinned inputs must produce equivalent substantive records.",
+      "seeds": ["G1-F01", "G1-F02", "G1-F03", "G1-F04", "G1-F05", "G1-F06", "G1-F07", "G1-F08", "G1-F09", "G1-F10", "G1-F11", "G1-F12", "G1-F13", "G1-F14", "G1-F15", "G1-F16", "G1-F17", "G1-F18", "G1-F19", "G1-F20", "G1-F21", "G1-F22", "G1-F23", "G1-F24", "G1-F25", "G1-F26", "G1-F27", "G1-F28", "G1-F29", "G1-F30", "G1-F31", "G1-F32", "G1-F33", "G1-F34", "G1-F35"],
+      "transformation": "For each already materialized isolated fixture, acquire the identical full revision and blob IDs, declaration digest, historical boundary, verifier trust material, injected authorization response and access-failure map twice. Do not recreate the repository between the two acquisitions.",
+      "expected_invariant_fields": ["namespace and literal identifier", "all complete-state counts and declared accounting basis", "full revision/path/blob/locator evidence", "raw semantic fields and rule versions", "operation", "candidate pairing set", "origin and event history", "authorization scope/status/provenance", "coverage", "gate disposition and assessment", "substantive unresolved fields"],
+      "allowed_changes": ["observation_date", "acquisition runtime duration if reported", "run identifier", "output record order", "representation-only formatting", "assessor run-instance metadata not affecting substantive authority"],
+      "normalization_limits": "Do not strip revision IDs, paths, blob IDs, scope, counts, history, denial or unresolved evidence to manufacture equivalence. Freeze C01/C05 representation selection before assessing repetitions.",
+      "forbidden": ["nondeterministic choice of ambiguous pairing", "mutable branch resolution in place of pinned revisions"]
+    },
+    {
+      "id": "G1-M08", "design_text": "Removing evidence must reduce assessment coverage, not improve the gate result.",
+      "mandatory_missing_evidence_regression": true,
+      "seeds": ["G1-F11", "G1-F16", "G1-F19"],
+      "transformation_cases": [
+        {"seed": "G1-F11", "remove": "Only the independently trusted authorization response and trust evidence; retain Git approval pointer and complete assignment blobs.", "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "authorization_coverage": "UNAVAILABLE", "gate_disposition": "HOLD", "assessment": {"$unspecified": "C05; preserve complete structural and unavailable permission channel states."}}},
+        {"seed": "G1-F11", "remove": "Only the required C0 active/a.txt blob, keeping a tree/blob pointer and complete C1.", "expected": {"operation": "VOID", "counts_before": {"$void": "Not zero."}, "previous_semantic_reference": {"$void": "Not reconstructable from later interpretation."}, "coverage_before": "UNAVAILABLE", "gate_disposition": "HOLD", "assessment": "NOT_ASSESSED", "authorization_status": {"$one_of": ["VERIFIED", "VOID"]}, "authorization_constraint": "Verified scoped external approval may remain independently verifiable, but cannot supply missing observed state or justify PASS. If applicability requires missing state, status is VOID."}},
+        {"seed": "G1-F16", "remove": "Only the trusted denial response; retain complete structural inputs and the reference to that response.", "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "authorization_coverage": "UNAVAILABLE", "gate_disposition": "HOLD", "denial_claim_after_removal": {"$void": "No longer independently provable; do not invent VERIFIED."}}},
+        {"seed": "G1-F19", "remove": "Also remove the available C0 active/a.txt blob from the already shallow acquisition.", "expected": {"counts_before": {"$void": "Previously known count becomes unavailable."}, "original_assignment_commit": {"$void": "Still unavailable; missing evidence cannot reveal an origin."}, "coverage_before": "UNAVAILABLE", "history_coverage": "PARTIAL", "gate_disposition": "HOLD", "assessment": "NOT_ASSESSED"}}
+      ],
+      "coverage_order": "Per evidence channel, AVAILABLE/COMPLETE may become PARTIAL or UNAVAILABLE; evidence removal cannot increase coverage. Gate monotonicity is a safety relation, not a numeric score or a total ordering of assessment labels.",
+      "gate_safety_constraints": ["A prior HOLD cannot become PASS solely because evidence was removed.", "A prior NOT_ASSESSED or NOT_CONFIGURED cannot become an assessed PASS solely because evidence was removed.", "Removing evidence supporting a PASS that requires it yields HOLD and the appropriate unavailable assessment, never a more favorable result.", "All unaffected evidence channels remain intact and independently reported."],
+      "forbidden": ["unavailable totals become zero", "missing authority becomes denial or approval", "lost origin becomes earliest-observed-as-original", "missing configuration becomes G4 PASS"]
+    }
+  ],
+  "unresolved_contract_choices": [
+    {"id": "C01", "topic": "Added/removed occurrence accounting", "design_gap": "Sections 3/4 require added and removed occurrences but do not fully define raw diff regex matches versus changes to complete reconstructed bindings for multi-line edits or rename-only diffs.", "frozen_constraints": "Before/after totals always use complete in-scope states. signed_difference=after-before where known. Nonnegative added/removed values must expose their basis and conserve the signed difference for each fully acquired transition. Concrete allowed pairs are listed at affected fixtures. Raw diff matches never determine total multiplicity or semantic classification.", "not_resolved_here": "No hidden choice between raw diff matches and reconstructed binding changes; no Counter truncation of negatives."},
+    {"id": "C02", "topic": "Merge/window aggregate operation and parent-relative presentation", "design_gap": "No aggregate merge enum, parent-precedence rule or branch-summary operation is specified.", "frozen_constraints": "Retain every parent-relative state and transition; mark inherited assignments and origin evidence; no new merge CREATE for inheritance. F28's explicit conflicting result must be detected and held. Multi-commit fixtures retain every event regardless of any summary field.", "not_resolved_here": "No winning-parent or merge default."},
+    {"id": "C03", "topic": "Scalar original_assignment_commit across retirement/recreation", "design_gap": "Earliest demonstrable assignment and a later assignment episode can both have origins; exact scalar scoping after reuse is not specified.", "frozen_constraints": "F29/F32 preserve the earlier origin, retirement C1 and new episode origin C2 with referent and immutable evidence. A scalar origin must identify its scope. No inherited authorization; reuse permission remains VOID.", "not_resolved_here": "Do not silently overwrite an earlier origin or silently treat identifier lifetime and current binding episode as identical."},
+    {"id": "C04", "topic": "F33 precedence claim and overall gate", "design_gap": "F33 requires preserved claims and prohibits timestamp-only resolution, but does not fix the gate consequence of unresolved precedence in an otherwise complete reference-only transition.", "frozen_constraints": "Preserve R-A's demonstrable origin and both claims; precedence resolution VOID. Allowed structural PASS must explicitly retain unresolved precedence, or HOLD with NOT_ASSESSED if that historical channel is required. No claim is converted into assignment or authority.", "not_resolved_here": "No precedence winner or real repository policy."},
+    {"id": "C05", "topic": "Output vocabulary and serialization details", "design_gap": "Exact assessed/partial status names, schema version, canonical record ordering, VOID/ABSENT wire representation and external evidence adapter format are not completely specified.", "frozen_constraints": "The tagged language in this file is normative expectation data, not an imposed production schema. Every adapter must retain distinctions and substantive equality. HOLD/NOT_ASSESSED and NOT_CONFIGURED are explicit where mandated. PASS cannot conceal incomplete required evidence.", "not_resolved_here": "Later integration must document a lossless field mapping, not silently map missing values to false/0/null."},
+    {"id": "C06", "topic": "Completeness boundaries and origin recovery", "design_gap": "Repository historical retention scope and rules for independently verified recovery are owner/repository-specific.", "frozen_constraints": "Complete synthetic histories start at true initial C0 unless explicitly excepted. F19/F34 deliberately have no recovery evidence and require original origin VOID. Future verified-recovery variants need separately frozen inputs and trust provenance.", "not_resolved_here": "No real retention or recovery authority supplied."},
+    {"id": "C07", "topic": "Declaration artifact and missing-pattern classification", "design_gap": "The real authoritative artifact path is open. Section 8 distinguishes missing declarations from malformed declarations while F21 expressly expects NOT_CONFIGURED for an absent assignment pattern.", "frozen_constraints": "Use the fictional .fixture path only. D_NOPAT means the intentionally absent pattern in F21 and must produce NOT_CONFIGURED. A malformed-pattern syntax case is different and not substituted for F21.", "not_resolved_here": "No real declaration location or NOT_CONFIGURED merge default."}
+  ],
+  "freeze_handoff": {
+    "candidate_ready_for_parent_review": true,
+    "committed_expectations": false,
+    "implementation_started": false,
+    "required_order": "Parent resolves prerequisites and reviews this candidate; commit fixture expectations and constraints before any implementation commit or fixture execution. No claim here that the commit prerequisite is already satisfied.",
+    "baseline_safety": "Do not modify unrelated frozen baselines. Existing routine v0.3 selftest preservation belongs to later implementation/integration; no results or green checks claimed.",
+    "merge": "HOLD; no automatic merge"
+  }
+}

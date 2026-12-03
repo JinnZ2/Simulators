@@ -1,0 +1,9 @@
+{
+  "errors": 0,
+  "failures": 0,
+  "implementation_invoked": false,
+  "kind": "HARNESS_ONLY_NEGATIVE_CONTROLS",
+  "not_implementation_acceptance": true,
+  "success": true,
+  "tests_run": 12
+}

@@ -1,0 +1,51 @@
+{
+  "repository": "Simulators",
+  "source_sha256": "00328438ac4794278e63e26030103c265133b87e47a81e0d5afee0e465773800",
+  "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+  "checks": [
+    {
+      "command": [
+        "/home/ubuntu/.local/share/uv/python/cpython-3.8-linux-aarch64-gnu/bin/python3.8",
+        "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/tools/agent_preflight.py",
+        "--selftest"
+      ],
+      "python": "Python 3.8.20",
+      "exit_code": 0,
+      "compile_command": [
+        "/home/ubuntu/.local/share/uv/python/cpython-3.8-linux-aarch64-gnu/bin/python3.8",
+        "-c",
+        "import pathlib,sys; p=pathlib.Path(sys.argv[1]); compile(p.read_bytes(),str(p),\"exec\")",
+        "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/tools/agent_preflight.py"
+      ],
+      "compile_exit_code": 0
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/tools/agent_preflight.py",
+        "--selftest"
+      ],
+      "python": "Python 3.12.3",
+      "exit_code": 0,
+      "compile_command": [
+        "/usr/bin/python3",
+        "-c",
+        "import pathlib,sys; p=pathlib.Path(sys.argv[1]); compile(p.read_bytes(),str(p),\"exec\")",
+        "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/tools/agent_preflight.py"
+      ],
+      "compile_exit_code": 0
+    }
+  ],
+  "merged_main_selftest_and_G3_helpers_AST_identical": true,
+  "fixture_command": [
+    "/home/ubuntu/.local/share/uv/python/cpython-3.8-linux-aarch64-gnu/bin/python3.8",
+    "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/tools/assignment_fixture_harness/test_assignment_records.py",
+    "--tool",
+    "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/tools/agent_preflight.py",
+    "--expectations",
+    "/home/ubuntu/wo_m3_2026_12_02/repos/Simulators/audit/wo-m3/expectations.json",
+    "--output",
+    "/home/ubuntu/wo_m3_2026_12_02/final-results/Simulators"
+  ],
+  "fixture_exit_code": 0
+}

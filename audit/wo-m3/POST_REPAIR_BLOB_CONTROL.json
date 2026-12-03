@@ -1,0 +1,13 @@
+{
+  "kind": "POST_REPAIR_EXPLORATORY_CONTROL_NOT_FROZEN_FIXTURE",
+  "checks": {
+    "original_genuinely_read_blob_complete": true,
+    "removed_blob_independent_coverage_unavailable": true,
+    "configuration_stays_unconfigured": true,
+    "no_assignment_counts_invented": true,
+    "record_blob_coverage_unavailable": true,
+    "missing_blob_boundary_preserved": true
+  },
+  "passed": 6,
+  "total": 6
+}

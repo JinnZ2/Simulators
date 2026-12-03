@@ -1,0 +1,42 @@
+{
+  "JinnZ2": {
+    "base": "dd85ced4ffe53bd5da705c60e17741b427328757",
+    "freeze_commit": "f4e4fb1e52cbaaed2905f95e0097e395b6439086",
+    "draft_url": "https://github.com/JinnZ2/JinnZ2/pull/66",
+    "branch": "manus/preflight/wo-m3-assignment-records",
+    "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+    "initial_implementation_commit": "9a275c6a88a71d45f3efdd4020dd377ab4958764",
+    "resync_base": "043012e0c2596d0319ad16177af30d8d4bbb7764",
+    "resync_commit": "dade530c1184975597f2355d0b5f28bcc670f247"
+  },
+  "Simulators": {
+    "base": "9ffcc26d8a796915d2afce2ccb1270bc86a58eec",
+    "freeze_commit": "2dd7d97678303e6fcb1c60aa934f3e6a4ef35e77",
+    "draft_url": "https://github.com/JinnZ2/Simulators/pull/358",
+    "branch": "manus/preflight/wo-m3-assignment-records",
+    "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+    "initial_implementation_commit": "e1d4a22c550ca07b0f05c072b314a2e4bf41d5d9",
+    "resync_base": "e73b259e373f981d5133648ee857eb71737f153a",
+    "resync_commit": "e1364deefba03bb52d39b57fbf4b9889202d7fd5"
+  },
+  "AI-Consciousness-Sensors": {
+    "base": "13fbc9d328e4a7180939c02e205873e35ffda017",
+    "freeze_commit": "20915e076f303db612fc9f51115328cf703107bd",
+    "draft_url": "https://github.com/JinnZ2/AI-Consciousness-Sensors/pull/96",
+    "branch": "manus/preflight/wo-m3-assignment-records",
+    "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+    "initial_implementation_commit": "ee2ef5764fa3c70dee5f38fb2426a7fa1d2a7cbe",
+    "resync_base": "fe658d1e39350155ac35590a9e6184fbd298aa95",
+    "resync_commit": "f3fa42ca51df39d95df5f566c758d44d5e124f40"
+  },
+  "method-layer": {
+    "base": "f3dcbfe0f1612d77c6c762b3000c48518c15b1f2",
+    "freeze_commit": "3de1ec62c40b91d7b9515787fe4050720b6434be",
+    "draft_url": "https://github.com/JinnZ2/method-layer/pull/65",
+    "branch": "manus/preflight/wo-m3-assignment-records",
+    "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+    "initial_implementation_commit": "eb5168e45131e04d58d74e76e5624729516ed185",
+    "resync_base": "23d4fa5ec90ab459f4de2d98d0b3bed507ba0058",
+    "resync_commit": "ee9e39d20a6e091d6f09b435ff74e6b9d2d90e87"
+  }
+}

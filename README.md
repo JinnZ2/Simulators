@@ -96,6 +96,13 @@ Each simulator-specific folder may also ship an aperture document
 that pins its variables to physical functions and the conservation laws
 underneath. Read those before running the corresponding script.
 
+### WO-M3 preflight evidence (draft)
+
+The [tool interface](tools/AGENT_PREFLIGHT_ASSIGNMENTS.md) and
+[frozen fixtures and work-order results](audit/wo-m3/README.md) record the
+opt-in assignment-evidence mechanism. Real section 15 policies stay VOID;
+owner/G9 approval and GPT blind review remain pending. No merge.
+
 ## Layout
 
 Seventy-five folders. The complete index — one line each — is in

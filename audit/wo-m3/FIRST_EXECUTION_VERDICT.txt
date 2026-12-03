@@ -1,0 +1,12 @@
+VERDICT FAIL — fixtures 33/35; relations 7/8; assertions 28116/28120 passed; 4 failed; 0 UNASSERTED.
+G1-M01: PASS; 33/33 assertions; 3 subcase identifiers; 0 UNASSERTED
+G1-M02: PASS; 22/22 assertions; 2 subcase identifiers; 0 UNASSERTED
+G1-M03: PASS; 31/31 assertions; 1 subcase identifiers; 0 UNASSERTED
+G1-M04: PASS; 120/120 assertions; 12 subcase identifiers; 0 UNASSERTED
+G1-M05: PASS; 90/90 assertions; 6 subcase identifiers; 0 UNASSERTED
+G1-M06: PASS; 236/236 assertions; 2 subcase identifiers; 0 UNASSERTED
+G1-M07: PASS; 22534/22534 assertions; 36 subcase identifiers; 0 UNASSERTED
+G1-M08: FAIL; 57/59 assertions; 5 subcase identifiers; 0 UNASSERTED
+Acceptance is INCOMPLETE if any constraint is UNASSERTED; an acquisition/process exit never implies G4 PASS.
+Results: /home/ubuntu/wo_m3_2026_12_02/harness_candidate/results/run-0001/assertion-results.json
+No real-repository policies or authority established. HOLD for parent/independent review.
