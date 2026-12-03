@@ -1,0 +1,17 @@
+PASS
+ - G3 open PR #342 (claude/preexisting-test-breaks, draft) touches: tools/known_answer.py -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 open PR #260 (claude/meander-ledger-on-f633fb9, draft) touches: CLAUDE.md -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 open PR #249 (claude/skill-drain-simulator) touches: CLAUDE.md, model-relay/README.md, model-relay/RELAY_LOG.md, model-relay/relay.py, model-relay/samples/relay.sample.txt, optical-switching-constraint-chain/CLAIM_TABLE.md -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 open PR #248 (claude/reversible-loop-triage-rubric-2vu4tt) touches: CLAUDE.md, tools/known_answer.py -> name it; overlapping PRs merge in PR-number order, the later one resyncs
+ - G3 branch origin/archive/aos-constraint-chain-corpus also touches: CLAUDE.md (name it in the PR or reconcile)
+ - G3 branch origin/archive/meander-ledger also touches: CLAUDE.md (name it in the PR or reconcile)
+ - G3 branch origin/claude/aos-constraint-chain-corpus also touches: CLAUDE.md (name it in the PR or reconcile)
+ - G3 branch origin/claude/meander-ledger also touches: CLAUDE.md (name it in the PR or reconcile)
+ - G3 branch origin/claude/meander-ledger-on-f633fb9 also touches: CLAUDE.md (name it in the PR or reconcile)
+ - G3 branch origin/claude/preexisting-test-breaks also touches: tools/known_answer.py (name it in the PR or reconcile)
+ - G3 branch origin/claude/reversible-loop-triage-rubric-2vu4tt also touches: CLAUDE.md, tools/known_answer.py (name it in the PR or reconcile)
+ - G3 branch origin/claude/skill-drain-simulator also touches: CLAUDE.md, model-relay/README.md, model-relay/RELAY_LOG.md, model-relay/relay.py, model-relay/samples/relay.sample.txt, optical-switching-constraint-chain/CLAIM_TABLE.md (name it in the PR or reconcile)
+ - G3 branch origin/model-output-audit also touches: CLAUDE.md (name it in the PR or reconcile)
+ - gates: G1=PASS, G3=PASS, G4=PASS, G5=PASS
+ - G2 CI, G6 repo rules, G7 destructive ops, G8 user decisions: checked by the agent, not here
+exit=0
