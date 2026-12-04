@@ -17,3 +17,12 @@ WO-I6 follow-up, 2026-12-03, Python 3.14.8. Column mutations (Indus WO-I6) on th
 Note: Indus did not give its exact mutation text. Removing a whole column also removes a cell,
 which the old guard's "| T title | -- | -- | crossref |" check already caught (exit 1 above).
 The value mutations are the closest form found that passes the old guard.
+
+Note, 2026-12-03 19:26 CST: Indus sent its exact mutation (study_watch.py:617 at 7e4695b, first occurrence, header untouched):
+  - r.get("doi") or "--", r.get("source_id") or "--", r["source"]
+  + "--", r.get("source_id") or "--", r["source"]
+Indus's own label correction: the mutation kept the column and lost the doi value; it was not a column drop.
+Rerun here (Python 3.14.8):
+  7e4695b (old guard)    exit=0  SELFTEST PASS (0 checks failed)
+  287d51a (fixed guard)  exit=1  run file must carry doi and source_id per row
+The "Indus did not give its exact mutation text" line above was true when written.
