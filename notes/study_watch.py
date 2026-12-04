@@ -612,6 +612,27 @@ def selftest():
                      "the use/mention limit is recorded and is not fixed")
     except MetricEmitted:
         pass
+    feed = ("<feed><title>arXiv Query: search_query=all:x</title>"
+            "<entry><title>A paper title that is long enough</title></entry>"
+            "<entry><title>Another\n  paper title here</title></entry></feed>")
+    got = extract_titles(feed, "arxiv")
+    if got != ["A paper title that is long enough", "Another paper title here"]:
+        fails.append("arXiv: feed heading must be excluded, entry titles kept: %r"
+                     % (got,))
+    if any(t.startswith("arXiv Query:") for t in got):
+        fails.append("arXiv: a feed heading row was read as a candidate")
+    import urllib.error
+    fixed = datetime.datetime(2026, 12, 3, 9, 0, 0,
+                              tzinfo=datetime.timezone.utc)
+    he = urllib.error.HTTPError("u", 429, "Too Many Requests", None, None)
+    d = describe_failure(he, now=fixed)
+    if "status 429" not in d or "2026-12-03T09:00:00Z" not in d:
+        fails.append("failure record must carry HTTP status and UTC time: %r"
+                     % d)
+    d2 = describe_failure(TimeoutError("timed out"), now=fixed)
+    if not d2.startswith("error: TimeoutError") or "09:00:00Z" not in d2:
+        fails.append("failure record without status must keep type + time: %r"
+                     % d2)
     txt = render_run([], unwatchable, [], "0000-00-00")
     if "NOT WATCHABLE" not in txt or "NIL RESULT" not in txt:
         fails.append("run file missing a required section")
@@ -663,6 +684,43 @@ def cmd_entries():
     return 0
 
 
+def describe_failure(ex, now=None):
+    """
+    The failure as recorded on a NIL RESULT line: error type, the HTTP
+    status when there is one, the reason when there is one, and the UTC
+    time it was caught. Added 2026-12-03: before this only the type was
+    kept, so a 429 and a 503 read the same and could not be told apart
+    afterwards (issues #345 / #364).
+    """
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    parts = [type(ex).__name__]
+    code = getattr(ex, "code", None)
+    if code is not None:
+        parts.append("status %s" % code)
+    reason = getattr(ex, "reason", None)
+    if reason is not None and str(reason) != str(code):
+        parts.append("reason %s" % str(reason)[:80].replace("`", "'"))
+    return "error: %s at %s" % (", ".join(parts),
+                                now.strftime("%Y-%m-%dT%H:%M:%SZ"))
+
+
+def extract_titles(raw, source):
+    """
+    Candidate titles from one response. For arXiv (Atom) only titles
+    inside <entry> elements are read. Added 2026-12-03: the feed's own
+    <title>, "arXiv Query: search_query=...", was read as a candidate,
+    one per query (20 rows in issue #364).
+    """
+    if source == "arxiv":
+        titles = []
+        for block in re.findall(r"<entry\b.*?</entry>", raw, re.S):
+            titles += re.findall(r"<title>([^<]{10,300})</title>", block)
+        return [re.sub(r"\s+", " ", t).strip() for t in titles]
+    titles = re.findall(r'"title"\s*:\s*\[?\s*"([^"]{10,300})"', raw)
+    titles += re.findall(r"<title>([^<]{10,300})</title>", raw)
+    return titles
+
+
 def cmd_run(argv):
     """The real run. Stage 1 has never executed from this machine."""
     entries = load_entries()
@@ -681,11 +739,10 @@ def cmd_run(argv):
                 raw = retrieve(q, source)
             except Exception as ex:                    # noqa: BLE001
                 nil.append({"entry_id": e["entry_id"], "query": q,
-                            "source": "%s (error: %s)" % (source,
-                                                          type(ex).__name__)})
+                            "source": "%s (%s)" % (source,
+                                                   describe_failure(ex))})
                 continue
-            titles = re.findall(r'"title"\s*:\s*\[?\s*"([^"]{10,300})"', raw)
-            titles += re.findall(r"<title>([^<]{10,300})</title>", raw)
+            titles = extract_titles(raw, source)
             if not titles:
                 nil.append({"entry_id": e["entry_id"], "query": q,
                             "source": source})
