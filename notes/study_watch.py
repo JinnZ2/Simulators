@@ -871,13 +871,17 @@ def selftest():
         if [r["title"] for r in recs] != extract_titles(raw, src):
             fails.append("%s: extract_records titles differ from "
                          "extract_titles" % src)
+    # 2026-12-03 note (Indus WO-I6): doi and source_id must differ in this
+    # fixture, or dropping either column alone still passes. An openalex
+    # row is used because its source_id (W id) is not the DOI.
     row = {"entry_id": "E", "query_string": "q", "candidate": "T title",
-           "doi": "10.1000/abc.1", "source_id": "10.1000/abc.1",
-           "source": "crossref", "matches_would_measure": "UNADJUDICATED",
+           "doi": "10.1000/abc.1", "source_id": "W123",
+           "source": "openalex", "matches_would_measure": "UNADJUDICATED",
            "decided_by": None, "notes": "n"}
     rtxt = render_run([row, dict(row, doi=None, source_id=None)], [], [], "x")
-    if "| doi | source_id |" not in rtxt or "| 10.1000/abc.1 |" not in rtxt \
-            or "| T title | -- | -- | crossref |" not in rtxt:
+    if "| doi | source_id | source |" not in rtxt \
+            or "| T title | 10.1000/abc.1 | W123 | openalex |" not in rtxt \
+            or "| T title | -- | -- | openalex |" not in rtxt:
         fails.append("run file must carry doi and source_id per row")
     txt = render_run([], unwatchable, [], "0000-00-00")
     if "NOT WATCHABLE" not in txt or "NIL RESULT" not in txt:

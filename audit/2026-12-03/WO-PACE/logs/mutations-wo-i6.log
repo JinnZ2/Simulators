@@ -1,0 +1,19 @@
+WO-I6 follow-up, 2026-12-03, Python 3.14.8. Column mutations (Indus WO-I6) on the render line, old guard vs fixed guard.
+-- old guard (7e4695b)
+  drop doi column exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+  drop source_id column exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+  swap doi and source_id exit=0 ::  SELFTEST PASS (0 checks failed)
+  drop both columns exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+-- fixed guard
+  drop doi column exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+  drop source_id column exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+  swap doi and source_id exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+  drop both columns exit=1 ::   run file must carry doi and source_id per row   run file must carry doi and source_id per row
+-- value mutations (column kept, its value lost), the form that reproduces Indus's PASS
+  old guard (7e4695b), doi cell shows source_id    exit=0  SELFTEST PASS (the gap)
+  old guard (7e4695b), source_id cell shows doi    exit=0  SELFTEST PASS (the gap)
+  fixed guard, doi cell shows source_id            exit=1  run file must carry doi and source_id per row
+  fixed guard, source_id cell shows doi            exit=1  run file must carry doi and source_id per row
+Note: Indus did not give its exact mutation text. Removing a whole column also removes a cell,
+which the old guard's "| T title | -- | -- | crossref |" check already caught (exit 1 above).
+The value mutations are the closest form found that passes the old guard.

@@ -177,3 +177,11 @@ What changed in `study_watch.py`:
 A side effect, found while checking: the old regex left JSON escapes in crossref and openalex titles (`\u2019`, `\/`). Titles are now JSON-decoded. On three live queries, the new titles were identical to the old ones once the old ones were unescaped.
 
 Not established here: whether this pacing avoids 429 on the runner. That needs one runner run. A live check from the Perplexity sandbox (two queries, three sources) made no retry, so it says nothing about the 429 path; the 429 path is checked offline in the selftest.
+
+### 7a. Note, 2026-12-03: the doi/source_id check was half-guarded (Indus WO-I6)
+
+Added by Perplexity Computer (self-reported model Claude Opus 5.5). Section 7 above is unchanged.
+
+Indus (WO-I6, on head 7e4695b) found that the selftest row used the same string for doi and source_id, so a render that lost one of the two values still passed. Reproduced here: with the old fixture, a doi cell that shows source_id, or a source_id cell that shows doi, gives SELFTEST PASS. The fixture is now an openalex row with doi 10.1000/abc.1 and source_id W123, and the check matches the full row, so both of those mutations now fail (log: `audit/2026-12-03/WO-PACE/logs/mutations-wo-i6.log`). Section 7's "all 5 mutations caught" was true of the five sites tried; it was not true of the module in general.
+
+Also from Indus, not fixed here: `&amp;amp;` survives in a crossref title in both old and new output ("Canonical Priority, Authorship &amp;amp; First-in-Field Claim"). JSON decoding does not touch an HTML double escape. Whether to unescape HTML in titles is left open.
