@@ -53,7 +53,8 @@ VERDICTS AND EXIT CODES (added 2026-12-03, WO-S3)
     PASS                  every row MATCH                          exit 0
     FAIL                  at least one MISMATCH                    exit 1
     PASS_WITH_UNCHECKED   no MISMATCH, at least one NOT_CHECKED    exit 3
-    FAIL wins over NOT_CHECKED. The verdict line ends with the counts.
+    FAIL wins over NOT_CHECKED. Exit 0 and 1 print a VERDICT line; exit 3
+    prints a STATE line (not a verdict). The line ends with the counts.
 
     Why 3. EXIT_CONTRACT.md section 1:
         "0     checks ran; all passed               YES — pass"
@@ -63,9 +64,13 @@ VERDICTS AND EXIT CODES (added 2026-12-03, WO-S3)
     A NOT_CHECKED row is a check that did not run, so "all passed" (0) is
     false and nothing FAILED (1). The contract defines no fourth code, and any
     new one would be filed as 3, so 3 is the only defined fit.
-    Open point, not settled here: the contract marks 3 "NO" (not a verdict),
-    but this tool prints a verdict line with it. Recorded for the owner;
-    EXIT_CONTRACT.md is not edited.
+    Decided by the owner (WO-S3b, 2026-12-03): exit 3 is not a verdict,
+    so no VERDICT line is printed with it. The run prints a STATE line
+    instead, quoting the contract row it follows:
+        "3     could not run                         NO  — missing input, bad env, crash"
+    A tree sweep that files a nonzero exit with no verdict as
+    NONZERO_EXIT_NO_VERDICT (EXIT_CONTRACT.md section 2) reads this run
+    correctly: it did not report. EXIT_CONTRACT.md is not edited.
 
     Note 2026-12-03 (WO-S3): before this, a run with NOT_CHECKED rows printed
     "VERDICT: PASS" and exited 0. That covered both suite pins without
@@ -393,9 +398,14 @@ def render(rows, reach):
                    "update the block AND its @commit, or the tree moved and "
                    "that is the finding" + tail)
     elif v == "PASS_WITH_UNCHECKED":
-        out.append("VERDICT: PASS_WITH_UNCHECKED -- no mismatch among the rows "
-                   "checked; %d row(s) NOT_CHECKED, so this is not a PASS"
-                   % n["NOT_CHECKED"] + tail)
+        # WO-S3b 2026-12-03: exit 3 is "not a verdict" (EXIT_CONTRACT.md
+        # section 1), so no VERDICT line is printed with it. The contract
+        # line followed is quoted in the output, verbatim.
+        out.append("STATE 3 (not a verdict): PASS_WITH_UNCHECKED, %d row(s) "
+                   "NOT_CHECKED" % n["NOT_CHECKED"] + tail)
+        out.append("contract line followed (EXIT_CONTRACT.md section 1):")
+        out.append('"3     could not run                         NO  '
+                   "— missing input, bad env, crash\"")
     else:
         out.append("VERDICT: PASS" + tail)
     return "\n".join(out), code
@@ -502,22 +512,33 @@ def selftest():
        "NOT_CHECKED alone is not a fail and not a pass: exit 3")
     ok("NOT_CHECKED is not a pass" in render(rows, {})[0],
        "NOT_CHECKED says it is not a pass")
-    # WO-S3: one case per verdict, verdict line and exit code together
+    # WO-S3: one case per verdict, verdict line and exit code together.
+    # WO-S3b: exit 3 is not a verdict, so it prints a STATE line, not a
+    # VERDICT line, quoting the contract row it follows.
     def vline(text):
         return [l for l in text.splitlines() if l.startswith("VERDICT:")]
+    def sline(text):
+        return [l for l in text.splitlines() if l.startswith("STATE 3 ")]
     rows = compare(pins, ka, rmst, ["test_x"])
     txt, code = render(rows, {})
     ok(code == 0 and vline(txt) and vline(txt)[0].split()[1] == "PASS",
        "verdict PASS: all MATCH -> 'VERDICT: PASS', exit 0")
     rows = compare(pins, ka, rmst, None)
     txt, code = render(rows, {})
-    ok(code == 3 and vline(txt)[0].split()[1] == "PASS_WITH_UNCHECKED",
-       "verdict PASS_WITH_UNCHECKED: suite NOT_CHECKED -> exit 3")
+    ok(code == 3 and not vline(txt)
+       and sline(txt) and sline(txt)[0].startswith(
+           "STATE 3 (not a verdict): PASS_WITH_UNCHECKED, ")
+       and "row(s) NOT_CHECKED" in sline(txt)[0],
+       "exit 3 prints STATE, not VERDICT: suite NOT_CHECKED -> STATE 3")
     rows = compare(pins, ka, dict(rmst, redirect_missing=[], violation=[],
                                   unverifiable=["p/q.py"]), ["test_x"])
     txt, code = render(rows, {})
-    ok(code == 3 and vline(txt)[0].split()[1] == "PASS_WITH_UNCHECKED",
-       "verdict PASS_WITH_UNCHECKED: shallow-clone rule (d) NOT_CHECKED -> exit 3")
+    ok(code == 3 and not vline(txt)
+       and sline(txt) and sline(txt)[0].startswith(
+           "STATE 3 (not a verdict): PASS_WITH_UNCHECKED, "),
+       "exit 3 prints STATE, not VERDICT: rule (d) NOT_CHECKED -> STATE 3")
+    ok('"3     could not run' in txt and "missing input, bad env, crash" in txt,
+       "the exit-3 STATE output quotes the contract row it follows")
     rows = compare(pins, dict(ka, cases=28), rmst, None)
     txt, code = render(rows, {})
     ok(code == 1 and vline(txt)[0].split()[1] == "FAIL",
@@ -531,8 +552,8 @@ def selftest():
     ok("full clone" in txt and "--suite" not in txt,
        "rule (d) NOT_CHECKED names a full clone, not --suite")
     ok(all(len(vline(render(r, {})[0])) == 1 for r in (
-        compare(pins, ka, rmst, ["test_x"]), compare(pins, ka, rmst, None))),
-       "exactly one VERDICT line")
+        compare(pins, ka, rmst, ["test_x"]), compare(pins, dict(ka, cases=28), rmst, None))),
+       "exactly one VERDICT line on exits 0 and 1; none on exit 3")
 
     # a source that did not run is not a zero
     rows = compare(pins, None, rmst, ["test_x"])

@@ -34,23 +34,31 @@ class KnownRedPins(unittest.TestCase):
     def test_stated_counts_match_the_run(self):
         # Note 2026-12-03 (WO-S3): this read `returncode == 0` and
         # assertIn("VERDICT: PASS"). Without --suite the suite.failing pins
-        # are NOT_CHECKED, so the verdict is now PASS_WITH_UNCHECKED, exit 3
-        # (EXIT_CONTRACT.md section 1). The old assertIn would also have
-        # matched "VERDICT: PASS_WITH_UNCHECKED" as a substring, so the verdict
-        # word is compared exactly. What this test guards is unchanged: no
-        # MISMATCH among the pins it can check.
+        # are NOT_CHECKED, so the run is PASS_WITH_UNCHECKED, exit 3
+        # (EXIT_CONTRACT.md section 1). What this test guards is unchanged:
+        # no MISMATCH among the pins it can check.
+        # Note 2026-12-03 (WO-S3b): exit 3 is "not a verdict", so with it
+        # the tool prints no VERDICT line — a STATE line instead, quoting
+        # the contract row. VERDICT lines appear only with exits 0 and 1.
         p = subprocess.run([sys.executable, TOOL], cwd=ROOT,
                            capture_output=True, text=True)
         out = p.stdout + p.stderr
-        lines = [l for l in out.splitlines() if l.startswith("VERDICT:")]
-        self.assertEqual(len(lines), 1, out)
-        word = lines[0].split()[1]
-        self.assertIn(" mismatch=0 ", lines[0] + " ", out)
-        if " not_checked=0" in lines[0]:
-            self.assertEqual((word, p.returncode), ("PASS", 0), out)
+        vlines = [l for l in out.splitlines() if l.startswith("VERDICT:")]
+        slines = [l for l in out.splitlines() if l.startswith("STATE 3 ")]
+        self.assertIn(" mismatch=0 ", out + " ", out)
+        if " not_checked=0" in out:
+            self.assertEqual(p.returncode, 0, out)
+            self.assertEqual(len(vlines), 1, out)
+            self.assertEqual(vlines[0].split()[1], "PASS", out)
+            self.assertEqual(slines, [], out)
         else:
-            self.assertEqual((word, p.returncode),
-                             ("PASS_WITH_UNCHECKED", 3), out)
+            self.assertEqual(p.returncode, 3, out)
+            self.assertEqual(vlines, [], out)
+            self.assertEqual(len(slines), 1, out)
+            self.assertTrue(slines[0].startswith(
+                "STATE 3 (not a verdict): PASS_WITH_UNCHECKED, "), out)
+            self.assertIn("row(s) NOT_CHECKED", slines[0], out)
+            self.assertIn("contract line followed", out, out)
 
     def test_the_block_is_not_empty(self):
         # An empty PIN block compares nothing and would pass. Require the
