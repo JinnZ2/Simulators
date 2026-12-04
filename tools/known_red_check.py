@@ -191,8 +191,10 @@ def run_manifest_state():
     viol = sorted(r["path"] for r in rm.violations(records))
     archived = sorted(r["path"] for r in records
                       if r.get("target_state") == "ARCHIVED_TARGET_MISSING")
+    unverifiable = sorted(r["path"] for r in records
+                          if r.get("target_state") == "ARCHIVE_UNVERIFIABLE_HERE")
     return {"redirect_missing": missing, "violation": viol,
-            "archived_target_missing": archived}
+            "archived_target_missing": archived, "unverifiable": unverifiable}
 
 
 def run_compile_dupes():
@@ -280,6 +282,7 @@ def compare(pins, ka, rm_state, suite, cg=None):
                 "MATCH" if actual == p["value"] else "MISMATCH", p["commit"])
 
     # sets
+    unverifiable = [] if rm_state is None else rm_state.get("unverifiable", [])
     def set_rows(kind, produced, value_of):
         if produced is None:
             for p in by_kind.get(kind, []):
@@ -288,8 +291,15 @@ def compare(pins, ka, rm_state, suite, cg=None):
                     p["commit"])
             return
         pinned = {p["subject"]: p for p in by_kind.get(kind, [])}
+        skip = set(unverifiable) if kind.startswith("rm.") else set()
         for subj in sorted(set(pinned) | set(produced)):
             p = pinned.get(subj)
+            if subj in skip:
+                # run_manifest rule (d): the archive's commit is not in this
+                # clone, so the row cannot be checked here. Reported, not passed.
+                row(kind, subj, None if p is None else p["value"], None,
+                    "NOT_CHECKED", None if p is None else p["commit"])
+                continue
             if p is None:
                 row(kind, subj, None, value_of(subj), "MISMATCH", None)
                 continue
@@ -420,6 +430,12 @@ def selftest():
                    ["test_x"])
     ok(any(r["kind"] == "rm.redirect_missing" and r["state"] == "MISMATCH"
            for r in rows), "a redirect clearing is a mismatch until re-pinned")
+    # rule (d): an archive whose commit is not in the clone -> NOT_CHECKED
+    rows = compare(pins, ka, dict(rmst, redirect_missing=[], violation=[],
+                                  unverifiable=["p/q.py"]), ["test_x"])
+    rq = [r for r in rows if r["kind"].startswith("rm.") and r["subject"] == "p/q.py"]
+    ok(rq and all(r["state"] == "NOT_CHECKED" for r in rq),
+       "a row run_manifest cannot verify in this clone is NOT_CHECKED, not MISMATCH")
     # suite: not run -> NOT_CHECKED, not MATCH
     rows = compare(pins, ka, rmst, None)
     sr = [r for r in rows if r["kind"] == "suite.failing"]
