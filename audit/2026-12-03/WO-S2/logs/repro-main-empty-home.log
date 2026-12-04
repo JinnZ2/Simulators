@@ -1,0 +1,15 @@
+test_render_marks_refusal_not_zero (tests.test_merge_silent_loss.TestMergeSilentLoss.test_render_marks_refusal_not_zero) ... ok
+test_selftest_green (tests.test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green) ... /tmp/sim2/tools/merge_silent_loss.py:275: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8m0jgb8d/repo/a.txt' mode='r' encoding='utf-8'>
+  cur = open(os.path.join(repo, "a.txt")).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/sim2/tools/merge_silent_loss.py:362: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8m0jgb8d/repo/a.txt' mode='r' encoding='utf-8'>
+  cur = open(os.path.join(repo, "a.txt")).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 22.218s
+
+OK
+merge_silent_loss selftest: 12 checks, 0 failed
+exit 0

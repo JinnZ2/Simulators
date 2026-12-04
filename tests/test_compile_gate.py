@@ -48,17 +48,58 @@ REQUIRES_3_12 = {
 # reported as SKIP with the reason.
 # Added 2026-11-30: blind-reader-void12's Grok packets (0f009224, 3b963e78)
 # made the gate red on 12 such files.
+# Dated note 2026-12-03 (WO-S1, B-revised): the commits above are where the
+# packets were checked; per tests/excerpt_registry.json the 12 files were
+# added in 4722e04e (v1) and 0f009224 (v2). Content alone no longer exempts.
+# A file is SKIPPED only if (1) its path is in tests/excerpt_registry.json,
+# (2) its sha256 equals the registered one, (3) the excerpt form holds, with
+# a source name after the header, and (4) it does not compile, so the SKIP
+# reason "not Python" is true. Registered path with a different sha256:
+# EXCERPT_CHANGED, its own failure. Excerpt-shaped but not registered, or
+# registered but failing (3) or (4): compiled like any other file.
 EXCERPT_HEADER = "# Excerpt of "
 _NUMBERED = __import__("re").compile(r"^\s*(\d+\|( |$)|\.\.\.$)")
+_HEADER_NAMED = __import__("re").compile(r"^# Excerpt of [^\s,]+\.py\b")
+REGISTRY = os.path.join(ROOT, "tests", "excerpt_registry.json")
+
+
+def load_registry(path=REGISTRY):
+    """{path: sha256} from the excerpt registry; {} if the file is absent."""
+    import json
+    if not os.path.exists(path):
+        return {}
+    with open(path, "r", encoding="utf-8") as fh:
+        return {e["path"]: e["sha256"] for e in json.load(fh)["excerpts"]}
+
+
+def sha256_of(rel, root=ROOT):
+    import hashlib
+    with open(os.path.join(root, rel), "rb") as fh:
+        return hashlib.sha256(fh.read()).hexdigest()
 
 
 def is_excerpt(rel, root=ROOT):
+    """The excerpt form: a named "# Excerpt of <name>.py" header, then every
+    non-blank line numbered "N| " or a bare "..." gap marker."""
     with open(os.path.join(root, rel), "r", encoding="utf-8", errors="replace") as fh:
         lines = fh.read().splitlines()
-    if not lines or not lines[0].startswith(EXCERPT_HEADER):
+    if not lines or not _HEADER_NAMED.match(lines[0]):
         return False
     body = [l for l in lines[1:] if l.strip()]
     return bool(body) and all(_NUMBERED.match(l) for l in body)
+
+
+def classify(rel, root=ROOT, registry=None):
+    """SKIP, EXCERPT_CHANGED or COMPILE for one file (rules above)."""
+    if registry is None:
+        registry = load_registry(os.path.join(root, "tests", "excerpt_registry.json"))
+    if rel not in registry:
+        return "COMPILE"
+    if sha256_of(rel, root) != registry[rel]:
+        return "EXCERPT_CHANGED"
+    if is_excerpt(rel, root) and compile_one(rel, root) is not None:
+        return "SKIP"
+    return "COMPILE"
 
 
 def python_files(root=ROOT):
@@ -105,16 +146,24 @@ def interpreter():
     return "python %d.%d.%d" % sys.version_info[:3]
 
 
-def sweep(root=ROOT):
-    red, skipped, dupes, n = [], [], [], 0
+def sweep_full(root=ROOT, registry=None):
+    """(n, red, skipped, dupes, changed); changed is [(rel, registered, found)]."""
+    if registry is None:
+        registry = load_registry(os.path.join(root, "tests", "excerpt_registry.json"))
+    red, skipped, dupes, changed, n = [], [], [], [], 0
     on_312 = sys.version_info >= (3, 12)
     for rel in python_files(root):
         if rel in REQUIRES_3_12 and not on_312:
             skipped.append((rel, "requires Python 3.12 (PEP 701); interpreter is %s"
                             % interpreter()))
             continue
-        if is_excerpt(rel, root):
-            skipped.append((rel, "reading-packet excerpt (numbered text), not Python"))
+        kind = classify(rel, root, registry)
+        if kind == "SKIP":
+            skipped.append((rel, "registered reading-packet excerpt (numbered text, "
+                                 "sha256 matches), not Python"))
+            continue
+        if kind == "EXCERPT_CHANGED":
+            changed.append((rel, registry[rel], sha256_of(rel, root)))
             continue
         n += 1
         r = compile_one(rel, root)
@@ -123,15 +172,24 @@ def sweep(root=ROOT):
             continue
         for name, lines in duplicate_toplevel(rel, root):
             dupes.append((rel, name, lines))
-    return n, red, skipped, dupes
+    return n, red, skipped, dupes, changed
 
 
-def report(n, red, skipped, dupes):
+def sweep(root=ROOT, registry=None):
+    """(n, red, skipped, dupes): the four values tools/known_red_check.py reads."""
+    return sweep_full(root, registry)[:4]
+
+
+def report(n, red, skipped, dupes, changed=()):
     lines = ["compile gate under %s" % interpreter(),
              "compiled %d files, %d red, %d skipped, %d duplicate top-level names"
-             % (n, len(red), len(skipped), len(dupes))]
+             % (n, len(red), len(skipped), len(dupes))
+             + (", %d EXCERPT_CHANGED" % len(changed) if changed else "")]
     for rel, lineno, msg in red:
         lines.append("  RED  %s:%s  %s" % (rel, lineno, msg))
+    for rel, want, got in changed:
+        lines.append("  EXCERPT_CHANGED %s  registered sha256 %s, found %s"
+                     % (rel, want, got))
     for rel, name, at in dupes:
         lines.append("  DUP  %s  %s defined at lines %s" % (rel, name, ", ".join(map(str, at))))
     for rel, why in skipped:
@@ -142,10 +200,29 @@ def report(n, red, skipped, dupes):
 class EveryModuleCompiles(unittest.TestCase):
 
     def test_every_py_file_compiles(self):
-        n, red, skipped, dupes = sweep()
-        text = report(n, red, skipped, dupes)
+        n, red, skipped, dupes, changed = sweep_full()
+        text = report(n, red, skipped, dupes, changed)
         sys.stderr.write(text + "\n")
         self.assertEqual(red, [], text)
+
+    def test_no_registered_excerpt_changed(self):
+        """A registered excerpt whose bytes no longer match its sha256 fails
+        here, with its own reason, and is not compiled or skipped."""
+        n, red, skipped, dupes, changed = sweep_full()
+        self.assertEqual(changed, [], report(n, red, skipped, dupes, changed))
+
+    def test_exactly_the_registered_excerpts_are_skipped(self):
+        """The real tree: the 12 registered Grok packet excerpts SKIP, and
+        nothing else does (the PEP 701 skip only applies below 3.12)."""
+        reg = load_registry()
+        self.assertEqual(len(reg), 12)
+        self.assertTrue(all("/grok_2026-11-19/" in p or "/grok_2026-11-19_v2/" in p
+                            for p in reg))
+        n, red, skipped, dupes, changed = sweep_full()
+        excerpt_skips = sorted(r for r, _why in skipped if r not in REQUIRES_3_12)
+        self.assertEqual(excerpt_skips, sorted(reg))
+        for rel in reg:
+            self.assertEqual(classify(rel), "SKIP", rel)
 
     def test_no_module_binds_a_toplevel_name_twice(self):
         n, red, skipped, dupes = sweep()
@@ -167,7 +244,13 @@ class EveryModuleCompiles(unittest.TestCase):
             self.assertTrue(is_excerpt("a.py", d))
             self.assertFalse(is_excerpt("b.py", d))
             self.assertFalse(is_excerpt("c.py", d))
-            n, red, skipped, dupes = sweep(d)
+            # 2026-12-03 (WO-S1): content alone no longer exempts. Unregistered,
+            # a.py is compiled (red); registered with its sha256, it skips.
+            n, red, skipped, dupes = sweep(d, registry={})
+            self.assertEqual(sorted(r[0] for r in red), ["a.py", "b.py", "c.py"])
+            self.assertEqual(skipped, [])
+            reg = {r: sha256_of(r, d) for r in ("a.py", "b.py", "c.py")}
+            n, red, skipped, dupes = sweep(d, registry=reg)
             self.assertEqual(sorted(r[0] for r in red), ["b.py", "c.py"])
             self.assertEqual([s[0] for s in skipped], ["a.py"])
 
@@ -230,6 +313,81 @@ class EveryModuleCompiles(unittest.TestCase):
             self.assertEqual(len(skipped), 1)
             self.assertIn("3.12", skipped[0][1])
             self.assertIn(interpreter(), skipped[0][1])
+
+
+class ExcerptRegistryProbes(unittest.TestCase):
+    """WO-S1 (B-revised) probes, each in its own temporary tree.
+
+    The order names P01-P03, P04, P08, P10; P05-P07 and P09 are not named in
+    it and are not invented here. P01-P03 are REVIEW-342's three RED probes,
+    each REGISTERED with its own matching sha256, so a registry entry alone
+    cannot exempt anything.
+    """
+
+    PROBES = {
+        # name: (content, registered?, expected)
+        "P01": ("# Excerpt of x.py\n    1| x = 1\ndef f(:\n", True, "RED"),      # one unnumbered line
+        "P02": ("# Excerpt of x.py\ndef f(:\n    pass\n", True, "RED"),          # header + real broken code
+        "P03": ("def f(:\n    pass\n", True, "RED"),                              # plain broken file
+        "P04": ("# Excerpt of x.py\n\n    1| def f(:\n    2|     pass\n", False, "RED"),  # unregistered excerpt
+        "P08": ("# Excerpt of \n    1| def f(:\n    2|     pass\n", True, "RED"),  # no source name
+        "P10": ("# Excerpt of x.py\n1| 2\n", True, "COMPILED_OK"),               # valid Python: 1 | 2
+        "P10u": ("# Excerpt of x.py\n1| 2\n", False, "COMPILED_OK"),             # same, unregistered
+    }
+
+    def _run(self, content, registered, tamper=False):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "probe.py"), "w") as fh:
+                fh.write(content)
+            reg = {"probe.py": sha256_of("probe.py", d)} if registered else {}
+            if tamper:
+                with open(os.path.join(d, "probe.py"), "a") as fh:
+                    fh.write("    9| y = 2\n")
+            kind = classify("probe.py", d, reg)
+            result = sweep_full(d, reg)
+        return kind, result
+
+    def test_probes(self):
+        for name, (content, registered, expected) in sorted(self.PROBES.items()):
+            with self.subTest(probe=name):
+                kind, (n, red, skipped, dupes, changed) = self._run(content, registered)
+                self.assertEqual(skipped, [], "%s must not be skipped" % name)
+                self.assertEqual(changed, [])
+                self.assertEqual(kind, "COMPILE")
+                self.assertEqual(n, 1)
+                if expected == "RED":
+                    self.assertEqual([r[0] for r in red], ["probe.py"])
+                else:
+                    self.assertEqual(red, [])
+
+    def test_registered_matching_excerpt_skips(self):
+        """Control: the same form as P04, registered with its sha256, SKIPs."""
+        kind, (n, red, skipped, dupes, changed) = self._run(
+            self.PROBES["P04"][0], registered=True)
+        self.assertEqual(kind, "SKIP")
+        self.assertEqual((n, red, changed), (0, [], []))
+        self.assertEqual([s[0] for s in skipped], ["probe.py"])
+
+    def test_registered_path_with_changed_bytes_is_excerpt_changed(self):
+        """Registered path, sha256 differs (still excerpt-shaped): EXCERPT_CHANGED,
+        reported with both hashes, neither skipped nor compiled."""
+        kind, (n, red, skipped, dupes, changed) = self._run(
+            self.PROBES["P04"][0], registered=True, tamper=True)
+        self.assertEqual(kind, "EXCERPT_CHANGED")
+        self.assertEqual((n, red, skipped), (0, [], []))
+        self.assertEqual([c[0] for c in changed], ["probe.py"])
+        self.assertNotEqual(changed[0][1], changed[0][2])
+        text = report(n, red, skipped, dupes, changed)
+        self.assertIn("EXCERPT_CHANGED probe.py  registered sha256 ", text)
+
+    def test_registry_file_matches_the_tree(self):
+        """Every registered path exists and its sha256 matches now."""
+        reg = load_registry()
+        for rel, want in reg.items():
+            with self.subTest(path=rel):
+                self.assertTrue(os.path.exists(os.path.join(ROOT, rel)))
+                self.assertEqual(sha256_of(rel), want)
 
 
 if __name__ == "__main__":

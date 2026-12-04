@@ -1,0 +1,67 @@
+{
+  "about": "Reading-packet excerpts exempt from the compile gate (tests/test_compile_gate.py). A file is SKIPPED only if its path is listed here AND its sha256 matches AND the excerpt form holds AND it does not compile. Listed path, different sha256: EXCERPT_CHANGED, a failure with its own reason. Excerpt-shaped but not listed: compiled normally. Hashes are sha256 of the file bytes at e5b4fca (PR #342 head), read with git show.",
+  "status": "PROPOSED",
+  "added": "2026-12-03, WO-S1",
+  "excerpts": [
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py",
+      "sha256": "e773cb3c03485a1586139a11b43e38d97835b1a7951f649b38386a972a5536bf",
+      "added_in": "4722e04e"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py",
+      "sha256": "e0f8d8d27e9bc0f9c04a9d995fc4b962cf47ceaf47ecb0619e25d73b344bcdec",
+      "added_in": "4722e04e"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py",
+      "sha256": "ec046baec9157e8179ef98125302c719fa5195cebe1639b6c97dab3b4db04d81",
+      "added_in": "4722e04e"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py",
+      "sha256": "6ec4314b8f39b2af8db8f93b935b31690acac8d579e71459ee13efb5a24b9b35",
+      "added_in": "4722e04e"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py",
+      "sha256": "458ca5f704bec45797bc675f714c0e440e80a0abc5c744b1332526eb63d54f96",
+      "added_in": "4722e04e"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py",
+      "sha256": "a9f5cc64ca1068436ebe5a7539f5c8c1e71cb5b0d2b12589bec830738b27f452",
+      "added_in": "4722e04e"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py",
+      "sha256": "e773cb3c03485a1586139a11b43e38d97835b1a7951f649b38386a972a5536bf",
+      "added_in": "0f009224"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py",
+      "sha256": "e0f8d8d27e9bc0f9c04a9d995fc4b962cf47ceaf47ecb0619e25d73b344bcdec",
+      "added_in": "0f009224"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py",
+      "sha256": "ec046baec9157e8179ef98125302c719fa5195cebe1639b6c97dab3b4db04d81",
+      "added_in": "0f009224"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py",
+      "sha256": "6ec4314b8f39b2af8db8f93b935b31690acac8d579e71459ee13efb5a24b9b35",
+      "added_in": "0f009224"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py",
+      "sha256": "458ca5f704bec45797bc675f714c0e440e80a0abc5c744b1332526eb63d54f96",
+      "added_in": "0f009224"
+    },
+    {
+      "path": "blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py",
+      "sha256": "a9f5cc64ca1068436ebe5a7539f5c8c1e71cb5b0d2b12589bec830738b27f452",
+      "added_in": "0f009224"
+    }
+  ]
+}
