@@ -1,0 +1,4 @@
+planted: .git/hooks/pre-commit exits 1; calling _commit(repo, 'planted')
+raised FixtureGitError:
+fixture git step failed (exit 1): git -c user.name=t -c user.email=t@t commit -q --allow-empty -m planted
+planted pre-commit failure

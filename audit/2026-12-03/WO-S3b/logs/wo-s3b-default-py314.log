@@ -1,0 +1,29 @@
+# 8e0ebdb64f1d88584e516583398e47d690b0ae39 shallow=false Python 3.14.8
+$ python3 tools/known_red_check.py
+kind                 subject                                                       stated     actual     state       @commit
+ka.skipped.cases     -                                                             0          0          MATCH       46a849f (REACHABLE)
+ka.skipped.metrics   -                                                             0          0          MATCH       46a849f (REACHABLE)
+rm.redirect_missing  archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (REACHABLE)
+rm.redirect_missing  archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (REACHABLE)
+rm.redirect_missing  instrument-index/coverage.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.violation         anchor-position/normalize.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.violation         archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (REACHABLE)
+rm.violation         archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (REACHABLE)
+rm.violation         instrument-index/coverage.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.archived_target_missing archive/instrument-index/build_index.py                       -          -          MATCH       d19c52c (REACHABLE)
+rm.archived_target_missing archive/instrument-index/coverage.py                          -          -          MATCH       d19c52c (REACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::main                -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::run_asteroid_fermi  -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         grounding-layers/cultural_lens.py::CulturalLens               -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         grounding-layers/run_grounding_pipeline.py::run_pipeline      -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         play-sims/atmospheric-heating/meteor_heating_bins.py::density -          -          MATCH       59a5e5d (REACHABLE)
+suite.failing        test_no_redirect_names_a_target_that_is_missing               UNINTENDED None       NOT_CHECKED 9262516 (REACHABLE)
+suite.failing        test_the_one_known_violation_is_pinned                        UNINTENDED None       NOT_CHECKED 9262516 (REACHABLE)
+suite.failing        test_no_module_binds_a_toplevel_name_twice                    UNINTENDED None       NOT_CHECKED 59a5e5d (REACHABLE)
+
+pins: 19   MATCH 16   MISMATCH 0   NOT_CHECKED 3
+NOT_CHECKED is not a pass: run with --suite to check the suite.failing pins.
+STATE 3 (not a verdict): PASS_WITH_UNCHECKED, 3 row(s) NOT_CHECKED   checks=19 match=16 mismatch=0 not_checked=3
+contract line followed (EXIT_CONTRACT.md section 1):
+"3     could not run                         NO  — missing input, bad env, crash"
+exit 3
