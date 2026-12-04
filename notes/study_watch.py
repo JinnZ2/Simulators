@@ -86,6 +86,7 @@ Stdlib only. Parses under Python 3.9. ASCII only. CC0.
 from __future__ import annotations
 
 import datetime
+import html
 import json
 import os
 import re
@@ -845,21 +846,22 @@ def selftest():
     del RETRY_LOG[:]
 
     cr = ('{"message":{"items":[{"DOI":"10.1000/abc.1","title":'
-          '["A crossref title long enough"]},{"title":["No doi but long '
+          '["A crossref title &amp;amp; &#39;claim&#39;"]},'
+          '{"title":["No doi but long '
           'enough"]}]}}')
     oa = ('{"results":[{"id":"https://openalex.org/W123","doi":'
-          '"https://doi.org/10.2000/X.Y","title":"An openalex title here"}]}')
+          '"https://doi.org/10.2000/X.Y","title":"An openalex &quot;title&quot; here"}]}')
     ax = ("<feed><title>arXiv Query: x</title><entry><id>http://arxiv.org/abs/"
-          "2401.00001v2</id><title>An arXiv title long enough</title>"
+          "2401.00001v2</id><title>An arXiv &lt;title&gt; &amp; claim</title>"
           "<arxiv:doi xmlns:arxiv=\"http://arxiv.org/schemas/atom\">"
           "10.3000/z</arxiv:doi></entry><entry><id>http://arxiv.org/abs/"
           "2401.00002v1</id><title>Second arXiv title, no doi</title>"
           "</entry></feed>")
-    want = {"crossref": [("A crossref title long enough", "10.1000/abc.1",
+    want = {"crossref": [("A crossref title & 'claim'", "10.1000/abc.1",
                           "10.1000/abc.1"),
                          ("No doi but long enough", None, None)],
-            "openalex": [("An openalex title here", "10.2000/X.Y", "W123")],
-            "arxiv": [("An arXiv title long enough", "10.3000/z",
+            "openalex": [('An openalex "title" here', "10.2000/X.Y", "W123")],
+            "arxiv": [("An arXiv <title> & claim", "10.3000/z",
                        "arXiv:2401.00001v2"),
                       ("Second arXiv title, no doi", None,
                        "arXiv:2401.00002v1")]}
@@ -964,6 +966,11 @@ def describe_failure(ex, now=None):
                                 now.strftime("%Y-%m-%dT%H:%M:%SZ"))
 
 
+def _unescape_title(title):
+    """Decode HTML entities, including titles escaped twice upstream."""
+    return html.unescape(html.unescape(title))
+
+
 def extract_titles(raw, source):
     """
     Candidate titles from one response. For arXiv (Atom) only titles
@@ -975,14 +982,14 @@ def extract_titles(raw, source):
         titles = []
         for block in re.findall(r"<entry\b.*?</entry>", raw, re.S):
             titles += re.findall(r"<title>([^<]{10,300})</title>", block)
-        return [re.sub(r"\s+", " ", t).strip() for t in titles]
+        return [_clean(t) for t in titles]
     titles = re.findall(r'"title"\s*:\s*\[?\s*"([^"]{10,300})"', raw)
     titles += re.findall(r"<title>([^<]{10,300})</title>", raw)
-    return titles
+    return [_unescape_title(t) for t in titles]
 
 
 def _clean(t):
-    return re.sub(r"\s+", " ", t).strip()
+    return re.sub(r"\s+", " ", _unescape_title(t)).strip()
 
 
 def _doi(v):
@@ -1033,14 +1040,15 @@ def extract_records(raw, source):
             t = t[0] if isinstance(t, list) and t else t
             if isinstance(t, str) and 10 <= len(t) <= 300 and '"' not in t:
                 d = _doi(it.get("DOI"))
-                out.append({"title": t, "doi": d, "source_id": d})
+                out.append({"title": _unescape_title(t), "doi": d,
+                            "source_id": d})
         return out
     items = data.get("results") or []
     for it in items:
         t = it.get("title")
         if isinstance(t, str) and 10 <= len(t) <= 300 and '"' not in t:
             wid = it.get("id")
-            out.append({"title": t, "doi": _doi(it.get("doi")),
+            out.append({"title": _unescape_title(t), "doi": _doi(it.get("doi")),
                         "source_id": (wid.rsplit("/", 1)[-1] if wid
                                       else None)})
     return out
