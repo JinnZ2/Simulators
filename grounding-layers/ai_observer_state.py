@@ -8,7 +8,10 @@
 # before submitting a claim. This extends Lø to the machine.
 # =============================================================================
 
-import psutil
+try:
+    import psutil  # optional; absent -> memory/cpu readings are None (not measured), not 0
+except ImportError:  # pragma: no cover - depends on environment
+    psutil = None
 import platform
 import time
 import json
@@ -23,8 +26,9 @@ class AIObserverState:
         # Hardware / Substrate
         self.cpu_temp = self._get_cpu_temp()
         self.gpu_temp = self._get_gpu_temp()
-        self.memory_usage = psutil.virtual_memory().percent / 100.0
-        self.cpu_usage = psutil.cpu_percent() / 100.0
+        # None when psutil is absent: the reading was not taken, which is not a reading of 0.
+        self.memory_usage = psutil.virtual_memory().percent / 100.0 if psutil else None
+        self.cpu_usage = psutil.cpu_percent() / 100.0 if psutil else None
         
         # Inference state (simulated, as real access depends on architecture)
         self.context_window_usage = 0.3  # 0-1, how full is the context?

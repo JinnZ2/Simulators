@@ -49,6 +49,34 @@ STATES, per pin
     the check. A shallow clone cannot see old commits. That is a property of
     the clone, not of the figure.
 
+VERDICTS AND EXIT CODES (added 2026-12-03, WO-S3)
+    PASS                  every row MATCH                          exit 0
+    FAIL                  at least one MISMATCH                    exit 1
+    PASS_WITH_UNCHECKED   no MISMATCH, at least one NOT_CHECKED    exit 3
+    FAIL wins over NOT_CHECKED. Exit 0 and 1 print a VERDICT line; exit 3
+    prints a STATE line (not a verdict). The line ends with the counts.
+
+    Why 3. EXIT_CONTRACT.md section 1:
+        "0     checks ran; all passed               YES — pass"
+        "1     checks ran; at least one FAILED      YES — fail. This is a RESULT."
+        "3     could not run                         NO  — missing input, bad env, crash"
+        "Any other nonzero code is undefined and must be filed as state 3."
+    A NOT_CHECKED row is a check that did not run, so "all passed" (0) is
+    false and nothing FAILED (1). The contract defines no fourth code, and any
+    new one would be filed as 3, so 3 is the only defined fit.
+    Decided by the owner (WO-S3b, 2026-12-03): exit 3 is not a verdict,
+    so no VERDICT line is printed with it. The run prints a STATE line
+    instead, quoting the contract row it follows:
+        "3     could not run                         NO  — missing input, bad env, crash"
+    A tree sweep that files a nonzero exit with no verdict as
+    NONZERO_EXIT_NO_VERDICT (EXIT_CONTRACT.md section 2) reads this run
+    correctly: it did not report. EXIT_CONTRACT.md is not edited.
+
+    Note 2026-12-03 (WO-S3): before this, a run with NOT_CHECKED rows printed
+    "VERDICT: PASS" and exited 0. That covered both suite pins without
+    --suite and rule (d) rows on a shallow clone. The original rule was
+    `1 if MISMATCH else 0`.
+
 WHAT IT DOES NOT DO
     It does not check that a figure was TRUE at its pinned commit. It checks
     that the figure holds now. The pin says when it was last verified, not
@@ -191,8 +219,10 @@ def run_manifest_state():
     viol = sorted(r["path"] for r in rm.violations(records))
     archived = sorted(r["path"] for r in records
                       if r.get("target_state") == "ARCHIVED_TARGET_MISSING")
+    unverifiable = sorted(r["path"] for r in records
+                          if r.get("target_state") == "ARCHIVE_UNVERIFIABLE_HERE")
     return {"redirect_missing": missing, "violation": viol,
-            "archived_target_missing": archived}
+            "archived_target_missing": archived, "unverifiable": unverifiable}
 
 
 def run_compile_dupes():
@@ -280,6 +310,7 @@ def compare(pins, ka, rm_state, suite, cg=None):
                 "MATCH" if actual == p["value"] else "MISMATCH", p["commit"])
 
     # sets
+    unverifiable = [] if rm_state is None else rm_state.get("unverifiable", [])
     def set_rows(kind, produced, value_of):
         if produced is None:
             for p in by_kind.get(kind, []):
@@ -288,8 +319,15 @@ def compare(pins, ka, rm_state, suite, cg=None):
                     p["commit"])
             return
         pinned = {p["subject"]: p for p in by_kind.get(kind, [])}
+        skip = set(unverifiable) if kind.startswith("rm.") else set()
         for subj in sorted(set(pinned) | set(produced)):
             p = pinned.get(subj)
+            if subj in skip:
+                # run_manifest rule (d): the archive's commit is not in this
+                # clone, so the row cannot be checked here. Reported, not passed.
+                row(kind, subj, None if p is None else p["value"], None,
+                    "NOT_CHECKED", None if p is None else p["commit"])
+                continue
             if p is None:
                 row(kind, subj, None, value_of(subj), "MISMATCH", None)
                 continue
@@ -340,14 +378,50 @@ def render(rows, reach):
     out.append("")
     out.append("pins: %d   MATCH %d   MISMATCH %d   NOT_CHECKED %d"
                % (len(rows), n["MATCH"], n["MISMATCH"], n["NOT_CHECKED"]))
-    if n["NOT_CHECKED"]:
+    # Note 2026-12-03 (WO-S3): the hint named only --suite. Rule (d) rows
+    # (rm.*, archive commit absent from a shallow clone) stay NOT_CHECKED
+    # under --suite; their remedy is a full clone. One hint per cause.
+    nc = [r for r in rows if r["state"] == "NOT_CHECKED"]
+    if any(r["kind"] == "suite.failing" for r in nc):
         out.append("NOT_CHECKED is not a pass: run with --suite to check the "
                    "suite.failing pins.")
-    out.append("VERDICT: %s" % ("FAIL -- KNOWN_RED.md does not match the run; "
-                                "update the block AND its @commit, or the "
-                                "tree moved and that is the finding"
-                                if n["MISMATCH"] else "PASS"))
-    return "\n".join(out), (1 if n["MISMATCH"] else 0)
+    if any(r["kind"] != "suite.failing" for r in nc):
+        out.append("NOT_CHECKED is not a pass: %d rm.* row(s) cannot be "
+                   "verified in this clone (rule (d)); rerun in a full clone "
+                   "(git fetch --unshallow)."
+                   % sum(1 for r in nc if r["kind"] != "suite.failing"))
+    v, code = verdict(n)
+    tail = "   checks=%d match=%d mismatch=%d not_checked=%d" % (
+        len(rows), n["MATCH"], n["MISMATCH"], n["NOT_CHECKED"])
+    if v == "FAIL":
+        out.append("VERDICT: FAIL -- KNOWN_RED.md does not match the run; "
+                   "update the block AND its @commit, or the tree moved and "
+                   "that is the finding" + tail)
+    elif v == "PASS_WITH_UNCHECKED":
+        # WO-S3b 2026-12-03: exit 3 is "not a verdict" (EXIT_CONTRACT.md
+        # section 1), so no VERDICT line is printed with it. The contract
+        # line followed is quoted in the output, verbatim.
+        out.append("STATE 3 (not a verdict): PASS_WITH_UNCHECKED, %d row(s) "
+                   "NOT_CHECKED" % n["NOT_CHECKED"] + tail)
+        out.append("contract line followed (EXIT_CONTRACT.md section 1):")
+        out.append('"3     could not run                         NO  '
+                   "— missing input, bad env, crash\"")
+    else:
+        out.append("VERDICT: PASS" + tail)
+    return "\n".join(out), code
+
+
+# WO-S3 2026-12-03: exit codes per EXIT_CONTRACT.md section 1; see docstring.
+EXIT_PASS, EXIT_FAIL, EXIT_UNCHECKED = 0, 1, 3
+
+
+def verdict(n):
+    """(verdict, exit code) from the state counts. FAIL wins over NOT_CHECKED."""
+    if n.get("MISMATCH"):
+        return "FAIL", EXIT_FAIL
+    if n.get("NOT_CHECKED"):
+        return "PASS_WITH_UNCHECKED", EXIT_UNCHECKED
+    return "PASS", EXIT_PASS
 
 
 def check(text, with_suite=False):
@@ -420,14 +494,67 @@ def selftest():
                    ["test_x"])
     ok(any(r["kind"] == "rm.redirect_missing" and r["state"] == "MISMATCH"
            for r in rows), "a redirect clearing is a mismatch until re-pinned")
+    # rule (d): an archive whose commit is not in the clone -> NOT_CHECKED
+    rows = compare(pins, ka, dict(rmst, redirect_missing=[], violation=[],
+                                  unverifiable=["p/q.py"]), ["test_x"])
+    rq = [r for r in rows if r["kind"].startswith("rm.") and r["subject"] == "p/q.py"]
+    ok(rq and all(r["state"] == "NOT_CHECKED" for r in rq),
+       "a row run_manifest cannot verify in this clone is NOT_CHECKED, not MISMATCH")
     # suite: not run -> NOT_CHECKED, not MATCH
     rows = compare(pins, ka, rmst, None)
     sr = [r for r in rows if r["kind"] == "suite.failing"]
     ok(sr and all(r["state"] == "NOT_CHECKED" for r in sr),
        "suite pins without --suite are NOT_CHECKED, not MATCH")
-    ok(render(rows, {})[1] == 0, "NOT_CHECKED alone does not fail")
+    # Note 2026-12-03 (WO-S3): this check read `render(rows, {})[1] == 0`,
+    # "NOT_CHECKED alone does not fail". It still does not FAIL (not 1), but
+    # it is no longer exit 0: it is PASS_WITH_UNCHECKED, exit 3.
+    ok(render(rows, {})[1] == EXIT_UNCHECKED,
+       "NOT_CHECKED alone is not a fail and not a pass: exit 3")
     ok("NOT_CHECKED is not a pass" in render(rows, {})[0],
        "NOT_CHECKED says it is not a pass")
+    # WO-S3: one case per verdict, verdict line and exit code together.
+    # WO-S3b: exit 3 is not a verdict, so it prints a STATE line, not a
+    # VERDICT line, quoting the contract row it follows.
+    def vline(text):
+        return [l for l in text.splitlines() if l.startswith("VERDICT:")]
+    def sline(text):
+        return [l for l in text.splitlines() if l.startswith("STATE 3 ")]
+    rows = compare(pins, ka, rmst, ["test_x"])
+    txt, code = render(rows, {})
+    ok(code == 0 and vline(txt) and vline(txt)[0].split()[1] == "PASS",
+       "verdict PASS: all MATCH -> 'VERDICT: PASS', exit 0")
+    rows = compare(pins, ka, rmst, None)
+    txt, code = render(rows, {})
+    ok(code == 3 and not vline(txt)
+       and sline(txt) and sline(txt)[0].startswith(
+           "STATE 3 (not a verdict): PASS_WITH_UNCHECKED, ")
+       and "row(s) NOT_CHECKED" in sline(txt)[0],
+       "exit 3 prints STATE, not VERDICT: suite NOT_CHECKED -> STATE 3")
+    rows = compare(pins, ka, dict(rmst, redirect_missing=[], violation=[],
+                                  unverifiable=["p/q.py"]), ["test_x"])
+    txt, code = render(rows, {})
+    ok(code == 3 and not vline(txt)
+       and sline(txt) and sline(txt)[0].startswith(
+           "STATE 3 (not a verdict): PASS_WITH_UNCHECKED, "),
+       "exit 3 prints STATE, not VERDICT: rule (d) NOT_CHECKED -> STATE 3")
+    ok('"3     could not run' in txt and "missing input, bad env, crash" in txt,
+       "the exit-3 STATE output quotes the contract row it follows")
+    rows = compare(pins, dict(ka, cases=28), rmst, None)
+    txt, code = render(rows, {})
+    ok(code == 1 and vline(txt)[0].split()[1] == "FAIL",
+       "verdict FAIL: a MISMATCH beside NOT_CHECKED rows is FAIL, exit 1")
+    rows = compare(pins, dict(ka, cases=28), rmst, ["test_x"])
+    txt, code = render(rows, {})
+    ok(code == 1 and vline(txt)[0].split()[1] == "FAIL",
+       "verdict FAIL: a MISMATCH alone -> exit 1")
+    txt = render(compare(pins, ka, dict(rmst, redirect_missing=[], violation=[],
+                                       unverifiable=["p/q.py"]), ["test_x"]), {})[0]
+    ok("full clone" in txt and "--suite" not in txt,
+       "rule (d) NOT_CHECKED names a full clone, not --suite")
+    ok(all(len(vline(render(r, {})[0])) == 1 for r in (
+        compare(pins, ka, rmst, ["test_x"]), compare(pins, dict(ka, cases=28), rmst, None))),
+       "exactly one VERDICT line on exits 0 and 1; none on exit 3")
+
     # a source that did not run is not a zero
     rows = compare(pins, None, rmst, ["test_x"])
     ok(all(r["state"] == "MISMATCH" for r in rows if r["kind"].startswith("ka")),

@@ -1,0 +1,49 @@
+# shallow-base  HEAD e5b4fca4065139d865edf858908480ace930ffa7  shallow=true  commits=1
+$ python3 tools/known_red_check.py
+<unknown>:66: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+<unknown>:261: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+<unknown>:9: SyntaxWarning: "\_" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\_"? A raw string is also an option.
+<unknown>:66: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+/tmp/s3/shallow-base/automation-gap/register_audit.py:66: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/s3/shallow-base/automation-gap/register_audit.py:66: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/s3/shallow-base/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/s3/shallow-base/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/s3/shallow-base/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: "\_" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\_"? A raw string is also an option.
+  \_____________/     \___________/
+/tmp/s3/shallow-base/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: "\_" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\_"? A raw string is also an option.
+  \_____________/     \___________/
+/tmp/s3/shallow-base/revision-survival/test_revision.py:66: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+/tmp/s3/shallow-base/revision-survival/test_revision.py:66: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+kind                 subject                                                       stated     actual     state       @commit
+ka.skipped.cases     -                                                             0          0          MATCH       46a849f (UNREACHABLE)
+ka.skipped.metrics   -                                                             0          0          MATCH       46a849f (UNREACHABLE)
+rm.redirect_missing  archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (UNREACHABLE)
+rm.redirect_missing  archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (UNREACHABLE)
+rm.redirect_missing  crediting-rate/archive/f168f79/crediting_rate_v2.py           None       None       NOT_CHECKED UNPINNED
+rm.redirect_missing  instrument-index/coverage.py                                  -          -          MATCH       9262516 (UNREACHABLE)
+rm.violation         anchor-position/normalize.py                                  -          -          MATCH       9262516 (UNREACHABLE)
+rm.violation         archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (UNREACHABLE)
+rm.violation         archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (UNREACHABLE)
+rm.violation         crediting-rate/archive/f168f79/crediting_rate_v2.py           None       None       NOT_CHECKED UNPINNED
+rm.violation         instrument-index/coverage.py                                  -          -          MATCH       9262516 (UNREACHABLE)
+rm.archived_target_missing archive/instrument-index/build_index.py                       -          -          MATCH       d19c52c (UNREACHABLE)
+rm.archived_target_missing archive/instrument-index/coverage.py                          -          -          MATCH       d19c52c (UNREACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::main                -          -          MATCH       59a5e5d (UNREACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::run_asteroid_fermi  -          -          MATCH       59a5e5d (UNREACHABLE)
+cg.duplicate         grounding-layers/cultural_lens.py::CulturalLens               -          -          MATCH       59a5e5d (UNREACHABLE)
+cg.duplicate         grounding-layers/run_grounding_pipeline.py::run_pipeline      -          -          MATCH       59a5e5d (UNREACHABLE)
+cg.duplicate         play-sims/atmospheric-heating/meteor_heating_bins.py::density -          -          MATCH       59a5e5d (UNREACHABLE)
+suite.failing        test_no_redirect_names_a_target_that_is_missing               UNINTENDED None       NOT_CHECKED 9262516 (UNREACHABLE)
+suite.failing        test_the_one_known_violation_is_pinned                        UNINTENDED None       NOT_CHECKED 9262516 (UNREACHABLE)
+suite.failing        test_no_module_binds_a_toplevel_name_twice                    UNINTENDED None       NOT_CHECKED 59a5e5d (UNREACHABLE)
+
+pins: 21   MATCH 16   MISMATCH 0   NOT_CHECKED 5
+NOT_CHECKED is not a pass: run with --suite to check the suite.failing pins.
+VERDICT: PASS
+exit 0

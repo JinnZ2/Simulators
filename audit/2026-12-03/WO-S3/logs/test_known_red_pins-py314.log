@@ -1,0 +1,11 @@
+# 1143e5955417c1992eae0c88d9a9455e93799aa7 shallow=true Python 3.14.8
+$ python3 -m unittest tests.test_known_red_pins -v
+test_checker_selftest_passes (tests.test_known_red_pins.KnownRedPins.test_checker_selftest_passes) ... ok
+test_stated_counts_match_the_run (tests.test_known_red_pins.KnownRedPins.test_stated_counts_match_the_run) ... ok
+test_the_block_is_not_empty (tests.test_known_red_pins.KnownRedPins.test_the_block_is_not_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 44.961s
+
+OK
+exit 0

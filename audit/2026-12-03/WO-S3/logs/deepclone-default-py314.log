@@ -1,0 +1,47 @@
+# 1143e5955417c1992eae0c88d9a9455e93799aa7 shallow=true Python 3.14.8
+$ python3 tools/known_red_check.py
+<unknown>:66: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+<unknown>:261: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+<unknown>:9: SyntaxWarning: "\_" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\_"? A raw string is also an option.
+<unknown>:66: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+/tmp/sim/automation-gap/register_audit.py:66: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/sim/automation-gap/register_audit.py:66: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/sim/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/sim/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/sim/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: "\_" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\_"? A raw string is also an option.
+  \_____________/     \___________/
+/tmp/sim/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: "\_" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\_"? A raw string is also an option.
+  \_____________/     \___________/
+/tmp/sim/revision-survival/test_revision.py:66: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+/tmp/sim/revision-survival/test_revision.py:66: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+kind                 subject                                                       stated     actual     state       @commit
+ka.skipped.cases     -                                                             0          0          MATCH       46a849f (REACHABLE)
+ka.skipped.metrics   -                                                             0          0          MATCH       46a849f (REACHABLE)
+rm.redirect_missing  archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (REACHABLE)
+rm.redirect_missing  archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (REACHABLE)
+rm.redirect_missing  instrument-index/coverage.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.violation         anchor-position/normalize.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.violation         archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (REACHABLE)
+rm.violation         archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (REACHABLE)
+rm.violation         instrument-index/coverage.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.archived_target_missing archive/instrument-index/build_index.py                       -          -          MATCH       d19c52c (REACHABLE)
+rm.archived_target_missing archive/instrument-index/coverage.py                          -          -          MATCH       d19c52c (REACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::main                -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::run_asteroid_fermi  -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         grounding-layers/cultural_lens.py::CulturalLens               -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         grounding-layers/run_grounding_pipeline.py::run_pipeline      -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         play-sims/atmospheric-heating/meteor_heating_bins.py::density -          -          MATCH       59a5e5d (REACHABLE)
+suite.failing        test_no_redirect_names_a_target_that_is_missing               UNINTENDED None       NOT_CHECKED 9262516 (REACHABLE)
+suite.failing        test_the_one_known_violation_is_pinned                        UNINTENDED None       NOT_CHECKED 9262516 (REACHABLE)
+suite.failing        test_no_module_binds_a_toplevel_name_twice                    UNINTENDED None       NOT_CHECKED 59a5e5d (REACHABLE)
+
+pins: 19   MATCH 16   MISMATCH 0   NOT_CHECKED 3
+NOT_CHECKED is not a pass: run with --suite to check the suite.failing pins.
+VERDICT: PASS_WITH_UNCHECKED -- no mismatch among the rows checked; 3 row(s) NOT_CHECKED, so this is not a PASS   checks=19 match=16 mismatch=0 not_checked=3
+exit 3

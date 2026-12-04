@@ -1,0 +1,46 @@
+# 1143e5955417c1992eae0c88d9a9455e93799aa7 shallow=true Python 3.12.15
+$ /home/user/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/bin/python3.12 tools/known_red_check.py --suite
+<unknown>:66: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:261: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\_'
+<unknown>:66: SyntaxWarning: invalid escape sequence '\{'
+/tmp/sim/automation-gap/register_audit.py:66: SyntaxWarning: invalid escape sequence '\s'
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/sim/automation-gap/register_audit.py:66: SyntaxWarning: invalid escape sequence '\s'
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/sim/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: invalid escape sequence '\s'
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/sim/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: invalid escape sequence '\s'
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/sim/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: invalid escape sequence '\_'
+  \_____________/     \___________/
+/tmp/sim/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: invalid escape sequence '\_'
+  \_____________/     \___________/
+/tmp/sim/revision-survival/test_revision.py:66: SyntaxWarning: invalid escape sequence '\{'
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+/tmp/sim/revision-survival/test_revision.py:66: SyntaxWarning: invalid escape sequence '\{'
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+kind                 subject                                                       stated     actual     state       @commit
+ka.skipped.cases     -                                                             0          0          MATCH       46a849f (REACHABLE)
+ka.skipped.metrics   -                                                             0          0          MATCH       46a849f (REACHABLE)
+rm.redirect_missing  archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (REACHABLE)
+rm.redirect_missing  archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (REACHABLE)
+rm.redirect_missing  instrument-index/coverage.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.violation         anchor-position/normalize.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.violation         archive/instrument-index/build_index.py                       -          -          MATCH       59a5e5d (REACHABLE)
+rm.violation         archive/instrument-index/coverage.py                          -          -          MATCH       59a5e5d (REACHABLE)
+rm.violation         instrument-index/coverage.py                                  -          -          MATCH       9262516 (REACHABLE)
+rm.archived_target_missing archive/instrument-index/build_index.py                       -          -          MATCH       d19c52c (REACHABLE)
+rm.archived_target_missing archive/instrument-index/coverage.py                          -          -          MATCH       d19c52c (REACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::main                -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         earth_economics/asteroid_mining_audit.py::run_asteroid_fermi  -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         grounding-layers/cultural_lens.py::CulturalLens               -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         grounding-layers/run_grounding_pipeline.py::run_pipeline      -          -          MATCH       59a5e5d (REACHABLE)
+cg.duplicate         play-sims/atmospheric-heating/meteor_heating_bins.py::density -          -          MATCH       59a5e5d (REACHABLE)
+suite.failing        test_no_module_binds_a_toplevel_name_twice                    UNINTENDED FAILING    MATCH       59a5e5d (REACHABLE)
+suite.failing        test_no_redirect_names_a_target_that_is_missing               UNINTENDED FAILING    MATCH       9262516 (REACHABLE)
+suite.failing        test_the_one_known_violation_is_pinned                        UNINTENDED FAILING    MATCH       9262516 (REACHABLE)
+
+pins: 19   MATCH 19   MISMATCH 0   NOT_CHECKED 0
+VERDICT: PASS   checks=19 match=19 mismatch=0 not_checked=0
+exit 0
