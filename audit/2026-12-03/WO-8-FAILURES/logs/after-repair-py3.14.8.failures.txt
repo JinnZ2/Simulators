@@ -1,0 +1,145 @@
+======================================================================
+FAIL: test_every_py_file_compiles (test_compile_gate.EveryModuleCompiles.test_every_py_file_compiles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_compile_gate.py", line 126, in test_every_py_file_compiles
+    self.assertEqual(red, [], text)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('blind-reader-void12/studies/packets/gro[1409 chars]nt')] != []
+
+First list contains 12 additional elements.
+First extra element 0:
+('blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py', 3, 'unexpected indent')
+
+Diff is 1593 characters long. Set self.maxDiff to None to see it. : compile gate under python 3.14.8
+compiled 1561 files, 12 red, 0 skipped, 8 duplicate top-level names
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py:3  unexpected indent
+  DUP  earth_economics/asteroid_mining_audit.py  main defined at lines 157, 476
+  DUP  earth_economics/asteroid_mining_audit.py  run_asteroid_fermi defined at lines 124, 437
+  DUP  grounding-layers/cultural_lens.py  CulturalLens defined at lines 14, 149
+  DUP  grounding-layers/run_grounding_pipeline.py  run_pipeline defined at lines 57, 261
+  DUP  play-sims/atmospheric-heating/meteor_heating_bins.py  density defined at lines 30, 281
+  DUP  tools/known_answer.py  _cpd_stability_product defined at lines 1002, 2126
+  DUP  tools/known_answer.py  _drc_count_relation defined at lines 1016, 2095
+  DUP  tools/known_answer.py  _rcl_composed_bias defined at lines 988, 2112
+
+======================================================================
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_compile_gate.py", line 131, in test_no_module_binds_a_toplevel_name_twice
+    self.assertEqual(dupes, [], text)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('earth_economics/asteroid_mining_audit.p[513 chars]12])] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+('earth_economics/asteroid_mining_audit.py', 'main', [157, 476])
+
++ []
+- [('earth_economics/asteroid_mining_audit.py', 'main', [157, 476]),
+-  ('earth_economics/asteroid_mining_audit.py', 'run_asteroid_fermi', [124, 437]),
+-  ('grounding-layers/cultural_lens.py', 'CulturalLens', [14, 149]),
+-  ('grounding-layers/run_grounding_pipeline.py', 'run_pipeline', [57, 261]),
+-  ('play-sims/atmospheric-heating/meteor_heating_bins.py', 'density', [30, 281]),
+-  ('tools/known_answer.py', '_cpd_stability_product', [1002, 2126]),
+-  ('tools/known_answer.py', '_drc_count_relation', [1016, 2095]),
+-  ('tools/known_answer.py', '_rcl_composed_bias', [988, 2112])] : compile gate under python 3.14.8
+compiled 1561 files, 12 red, 0 skipped, 8 duplicate top-level names
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py:3  unexpected indent
+  RED  blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py:3  unexpected indent
+  DUP  earth_economics/asteroid_mining_audit.py  main defined at lines 157, 476
+  DUP  earth_economics/asteroid_mining_audit.py  run_asteroid_fermi defined at lines 124, 437
+  DUP  grounding-layers/cultural_lens.py  CulturalLens defined at lines 14, 149
+  DUP  grounding-layers/run_grounding_pipeline.py  run_pipeline defined at lines 57, 261
+  DUP  play-sims/atmospheric-heating/meteor_heating_bins.py  density defined at lines 30, 281
+  DUP  tools/known_answer.py  _cpd_stability_product defined at lines 1002, 2126
+  DUP  tools/known_answer.py  _drc_count_relation defined at lines 1016, 2095
+  DUP  tools/known_answer.py  _rcl_composed_bias defined at lines 988, 2112
+
+======================================================================
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_run_manifest.py", line 84, in test_no_redirect_names_a_target_that_is_missing
+    self.assertEqual(missing, [], "redirect names a file that is not there")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['archive/instrument-index/build_index.py'[123 chars].py'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'archive/instrument-index/build_index.py'
+
++ []
+- ['archive/instrument-index/build_index.py',
+-  'archive/instrument-index/coverage.py',
+-  'crediting-rate/archive/f168f79/crediting_rate_v2.py',
+-  'instrument-index/coverage.py'] : redirect names a file that is not there
+
+======================================================================
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_run_manifest.py", line 89, in test_the_one_known_violation_is_pinned
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        paths, ["anchor-position/normalize.py"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "the contract-violation set moved. If this is a repair, say so in "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "KNOWN_RED.md and update this pin; if it is a new violation, that "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "is the finding.")
+        ^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['anc[21 chars]e.py', 'archive/instrument-index/build_index.p[125 chars].py'] != ['anc[21 chars]e.py']
+
+First list contains 4 additional elements.
+First extra element 1:
+'archive/instrument-index/build_index.py'
+
+- ['anchor-position/normalize.py',
+?                                ^
+
++ ['anchor-position/normalize.py']
+?                                ^
+
+-  'archive/instrument-index/build_index.py',
+-  'archive/instrument-index/coverage.py',
+-  'crediting-rate/archive/f168f79/crediting_rate_v2.py',
+-  'instrument-index/coverage.py'] : the contract-violation set moved. If this is a repair, say so in KNOWN_RED.md and update this pin; if it is a new violation, that is the finding.
+
+======================================================================
+FAIL: test_opens_a_pull_request (test_study_watch.MergesNothing.test_opens_a_pull_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/tests/test_study_watch.py", line 65, in test_opens_a_pull_request
+    self.assertIn("gh pr create", _uncommented(WORKFLOW))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'gh pr create' not found in 'name: study-watch\n\non:\n  schedule:\n    - cron: "17 4 1 * *"\n  workflow_dispatch:\n\npermissions:\n  contents: write\n  issues: write\n\njobs:\n  watch:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v7\n\n      - uses: actions/setup-python@v7\n        with:\n          python-version: "3.11"\n\n      - name: selftest\n        run: python3 notes/study_watch.py --selftest\n\n      - name: null test\n        run: |\n          out=$(python3 notes/study_watch.py --null)\n          echo "$out"\n          if echo "$out" | grep -q \'^STOP:\'; then\n            echo "::error::null test STOP condition fired; not retrieving"\n            exit 1\n          fi\n\n      - name: entries and queries\n        run: python3 notes/study_watch.py --entries\n\n      - name: retrieve and filter\n        run: python3 notes/study_watch.py --run --live\n\n      - name: push a branch and open an issue linking it\n        env:\n          GH_TOKEN: ${{ github.token }}\n        run: |\n          set -euo pipefail\n          if [ -z "$(git status --porcelain notes/watch)" ]; then\n            echo "no run file produced; nothing to open"\n            exit 0\n          fi\n          stamp="$(date -u +%Y-%m-%d)"\n          branch="study-watch/${stamp}"\n          base="${{ github.event.repository.default_branch }}"\n          compare="${{ github.server_url }}/${{ github.repository }}/compare/${base}...${branch}"\n          tree="${{ github.server_url }}/${{ github.repository }}/tree/${branch}"\n          git config user.name  "study-watch"\n          git config user.email "study-watch@users.noreply.github.com"\n          git checkout -b "$branch"\n          git add notes/watch\n          git commit -m "study-watch ${stamp}: notification run" \\\n                     -m "Notification only. Nothing computed over what the\n          queries returned. matches_would_measure is UNADJUDICATED for every\n          candidate; a reviewer decides before anything is merged.\n\n          Silence from this action is not evidence of absence. Anything the coarse\n          query never returned is invisible here and the size of that set is not\n          measurable from inside it."\n          git push -u origin "$branch"\n          gh issue create \\\n            --title "study-watch ${stamp}" \\\n            --body "Notification run. Merges nothing on its own.\n\n          Branch: [\\`${branch}\\`](${tree})\n          Compare / open a pull request: ${compare}\n\n          A human reviews the branch and, if it should land, opens the pull request\n          from the compare link and merges it. Nothing lands otherwise.\n\n          **Read before merging.** \\`matches_would_measure\\` is \\`UNADJUDICATED\\` on\n          every row by design: an entry\'s WOULD MEASURE is a design and a candidate is\n          a claim, so nothing here compares them mechanically. The \\`decided_by\\`\n          column reports how each proposed reading was reached; a \\`LEXICAL\\` value\n          means a word list decided it.\n\n          **Not evidence of absence.** Anything the coarse query never returned is\n          invisible to this pipeline, and the size of that set is not measurable from\n          inside it.\n\n          No auto-merge is configured and none should be added."\n'
+
+----------------------------------------------------------------------
+Ran 205 tests in 62.026s
+
+FAILED (failures=5)
+exit=1
