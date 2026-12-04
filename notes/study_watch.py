@@ -28,6 +28,12 @@ TWO STAGES, and the split is the design.
            gate, so `retrieve()` has been written and has never run. A first
            run on the runner is a first run of untested code and says so on
            stderr.
+           Note 2026-12-03 (WO-PACE): stage 1 has since run on the runner
+           (2026-12-04, issue #374), and three requests came back HTTP 429.
+           Requests are now paced per source and 429/503 are retried,
+           honouring Retry-After; see PACING below. The stderr warning is
+           removed because it is no longer true. Rows now carry doi and
+           source_id.
 
   STAGE 2  FILTER. Predicate structure, local, never folded into the query.
            Per candidate: front the main claim, drop the subject, read the
@@ -292,35 +298,150 @@ def build_query(entry, max_terms=6):
     return " ".join(keep)
 
 
-def retrieve(query, source, rows=20):
-    """
-    NEVER EXECUTED. Crossref, OpenAlex and arXiv are keyless and free and
-    all three are refused by this machine's egress gate. Written for the
-    runner; a first run there is a first run of untested code.
-    """
+def source_url(query, source, rows=20):
     import urllib.parse
-    import urllib.request
-    sys.stderr.write(
-        "NOTE: retrieve() has never been executed. It was written after the "
-        "local egress gate refused all three sources. Treat a first run as "
-        "untested code.\n")
     q = urllib.parse.quote(query)
     if source == "crossref":
-        url = ("https://api.crossref.org/works?rows=%d&select=title,DOI,"
-               "abstract&query=%s" % (rows, q))
-    elif source == "openalex":
-        url = ("https://api.openalex.org/works?per-page=%d"
-               "&select=id,title,abstract_inverted_index&search=%s"
-               % (rows, q))
-    elif source == "arxiv":
-        url = ("https://export.arxiv.org/api/query?search_query=all:%s"
-               "&max_results=%d" % (q, rows))
-    else:
-        raise ValueError("unknown source %r" % source)
-    req = urllib.request.Request(url, headers={"User-Agent":
-                                               "JinnZ2-Simulators/study-watch"})
-    with urllib.request.urlopen(req, timeout=45) as fh:
-        return fh.read().decode("utf-8", "replace")
+        # WO-PACE 2026-12-03: unchanged; DOI was already selected, now read.
+        return ("https://api.crossref.org/works?rows=%d&select=title,DOI,"
+                "abstract&query=%s" % (rows, q))
+    if source == "openalex":
+        # WO-PACE 2026-12-03: `doi` added to select (was id,title,abstract).
+        return ("https://api.openalex.org/works?per-page=%d"
+                "&select=id,doi,title,abstract_inverted_index&search=%s"
+                % (rows, q))
+    if source == "arxiv":
+        return ("https://export.arxiv.org/api/query?search_query=all:%s"
+                "&max_results=%d" % (q, rows))
+    raise ValueError("unknown source %r" % source)
+
+
+# --------------------------------------------------------------------------
+# PACING (WO-PACE, 2026-12-03). The 2026-12-04 run (issue #374) recorded
+# three HTTP 429 at queries 022-023 (crossref once, arxiv twice), all in the
+# same second: requests went out back to back with no gap and no retry.
+#
+#   MIN_GAP   seconds between two requests to the same source.
+#             arxiv 3.0: arXiv API Terms of Use, "make no more than one
+#             request every three seconds, and limit requests to a single
+#             connection at a time" (info.arxiv.org/help/api/tou.html).
+#             crossref / openalex 1.0: no published figure found for the
+#             keyless path; 1.0 is a chosen value, NO_SOURCE.
+#   RETRY_ON  429 and 503 are retried; every other status fails at once.
+#   WAIT      Retry-After when the response carries one (delta-seconds or
+#             HTTP-date), else BACKOFF_BASE * 2**attempt. Capped at
+#             MAX_WAIT; a Retry-After above the cap is not obeyed by
+#             waiting longer -- the request fails and the failure record
+#             says so, rather than stalling the job.
+#   ATTEMPTS  at most MAX_ATTEMPTS requests per (query, source).
+# Every wait taken is recorded in RETRY_LOG, and a final failure carries
+# the attempt count and the last Retry-After seen.
+# --------------------------------------------------------------------------
+MIN_GAP = {"arxiv": 3.0, "crossref": 1.0, "openalex": 1.0}
+RETRY_ON = (429, 503)
+MAX_ATTEMPTS = 4
+BACKOFF_BASE = 2.0
+MAX_WAIT = 60.0
+
+_LAST_CALL = {}
+RETRY_LOG = []
+
+
+class RetriesExhausted(Exception):
+    """The last HTTPError after MAX_ATTEMPTS, with what was tried."""
+
+    def __init__(self, last, attempts, retry_after):
+        Exception.__init__(self, str(last))
+        self.last = last
+        self.code = getattr(last, "code", None)
+        self.reason = getattr(last, "reason", None)
+        self.attempts = attempts
+        self.retry_after = retry_after
+
+
+def parse_retry_after(value, now=None):
+    """Seconds to wait, from a Retry-After header value. None if absent or
+    unreadable. RFC 9110 10.2.3: delta-seconds or an HTTP-date."""
+    if value is None:
+        return None
+    v = str(value).strip()
+    if re.fullmatch(r"\d+", v):
+        return float(v)
+    import email.utils
+    try:
+        when = email.utils.parsedate_to_datetime(v)
+    except (TypeError, ValueError):
+        return None
+    if when is None:
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=datetime.timezone.utc)
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return max(0.0, (when - now).total_seconds())
+
+
+def _header(ex, name):
+    hdrs = getattr(ex, "headers", None) or getattr(ex, "hdrs", None)
+    if hdrs is None:
+        return None
+    try:
+        return hdrs.get(name)
+    except AttributeError:
+        return None
+
+
+def fetch_paced(url, source, opener=None, sleep=None, clock=None,
+                now=None):
+    """GET url with per-source pacing and Retry-After-honouring backoff.
+    opener / sleep / clock / now are injectable so the selftest runs the
+    whole path offline."""
+    import urllib.error
+    import urllib.request
+    import time as _time
+    sleep = sleep or _time.sleep
+    clock = clock or _time.monotonic
+    if opener is None:
+        def opener(u):
+            req = urllib.request.Request(u, headers={
+                "User-Agent": "JinnZ2-Simulators/study-watch"})
+            with urllib.request.urlopen(req, timeout=45) as fh:
+                return fh.read().decode("utf-8", "replace")
+    gap = MIN_GAP.get(source, 1.0)
+    last_ra = None
+    for attempt in range(MAX_ATTEMPTS):
+        prev = _LAST_CALL.get(source)
+        if prev is not None:
+            wait = gap - (clock() - prev)
+            if wait > 0:
+                sleep(wait)
+        _LAST_CALL[source] = clock()
+        try:
+            return opener(url)
+        except urllib.error.HTTPError as ex:
+            if ex.code not in RETRY_ON:
+                raise
+            ra = parse_retry_after(_header(ex, "Retry-After"), now=now)
+            last_ra = ra
+            if attempt + 1 >= MAX_ATTEMPTS:
+                raise RetriesExhausted(ex, attempt + 1, last_ra)
+            wait = ra if ra is not None else BACKOFF_BASE * (2 ** attempt)
+            if wait > MAX_WAIT:
+                raise RetriesExhausted(ex, attempt + 1, last_ra)
+            RETRY_LOG.append({"source": source, "status": ex.code,
+                              "attempt": attempt + 1, "wait": wait,
+                              "retry_after": ra})
+            sleep(wait)
+    raise AssertionError("unreachable")
+
+
+def retrieve(query, source, rows=20, opener=None, sleep=None, clock=None):
+    """
+    Written before stage 1 could run from the development machine; it has
+    since run on the runner (2026-12-04, issue #374). WO-PACE 2026-12-03:
+    requests now go through fetch_paced().
+    """
+    return fetch_paced(source_url(query, source, rows), source,
+                       opener=opener, sleep=sleep, clock=clock)
 
 
 # --------------------------------------------------------------------------
@@ -451,9 +572,11 @@ def null_test(verbose=True):
 # Run file.
 # --------------------------------------------------------------------------
 
-HEADER = ("| entry_id | query_string | candidate | source | "
+# WO-PACE 2026-12-03: doi and source_id added, so a row can be traced to
+# the record it came from and drift between runs can be told from ranking.
+HEADER = ("| entry_id | query_string | candidate | doi | source_id | source | "
           "matches_would_measure | decided_by | notes |")
-RULE = "|---|---|---|---|---|---|---|"
+RULE = "|---|---|---|---|---|---|---|---|---|"
 
 
 def render_run(rows, unwatchable, nil_results, stamp):
@@ -488,13 +611,14 @@ def render_run(rows, unwatchable, nil_results, stamp):
     body.append(HEADER)
     body.append(RULE)
     for r in rows:
-        body.append("| %s | `%s` | %s | %s | %s | %s | %s |" % (
+        body.append("| %s | `%s` | %s | %s | %s | %s | %s | %s | %s |" % (
             r["entry_id"], r["query_string"],
-            r["candidate"].replace("|", "\\|"), r["source"],
+            r["candidate"].replace("|", "\\|"),
+            r.get("doi") or "--", r.get("source_id") or "--", r["source"],
             r["matches_would_measure"], r["decided_by"] or "--",
             r["notes"].replace("|", "\\|")))
     if not rows:
-        body.append("| -- | -- | -- | -- | -- | -- | no rows this run |")
+        body.append("| -- | -- | -- | -- | -- | -- | -- | -- | no rows this run |")
 
     # EXEMPTION BOUNDARY, fixed by the guard refusing a legitimate query.
     # A NIL RESULT line carries the query string, which is built from the
@@ -633,6 +757,128 @@ def selftest():
     if not d2.startswith("error: TimeoutError") or "09:00:00Z" not in d2:
         fails.append("failure record without status must keep type + time: %r"
                      % d2)
+    # ---- WO-PACE 2026-12-03: pacing, Retry-After, DOIs. All offline. ----
+    if parse_retry_after("7") != 7.0:
+        fails.append("Retry-After delta-seconds not read")
+    if parse_retry_after("Thu, 03 Dec 2026 09:00:30 GMT", now=fixed) != 30.0:
+        fails.append("Retry-After HTTP-date not read: %r"
+                     % parse_retry_after("Thu, 03 Dec 2026 09:00:30 GMT",
+                                         now=fixed))
+    if parse_retry_after("soon") is not None or parse_retry_after(None) is not None:
+        fails.append("unreadable / absent Retry-After must be None, not 0")
+
+    class _Clock(object):
+        def __init__(self):
+            self.t = 1000.0
+            self.slept = []
+
+        def __call__(self):
+            return self.t
+
+        def sleep(self, d):
+            self.slept.append(round(d, 3))
+            self.t += d
+
+    def _opener(script, calls):
+        def op(u):
+            calls.append(u)
+            step = script.pop(0)
+            if isinstance(step, tuple):
+                code, ra = step
+                import email.message
+                h = email.message.Message()
+                if ra is not None:
+                    h["Retry-After"] = ra
+                raise urllib.error.HTTPError(u, code, "x", h, None)
+            return step
+        return op
+
+    def _run(script, source="crossref"):
+        _LAST_CALL.clear()
+        del RETRY_LOG[:]
+        c, calls = _Clock(), []
+        try:
+            got = fetch_paced("u", source, opener=_opener(list(script), calls),
+                              sleep=c.sleep, clock=c, now=fixed)
+        except Exception as ex:                      # noqa: BLE001
+            got = ex
+        return got, c.slept, calls
+
+    got, slept, calls = _run([(429, "7"), "BODY"])
+    if got != "BODY" or 7.0 not in slept or len(calls) != 2:
+        fails.append("429 + Retry-After 7 must wait 7 s then succeed: %r %r"
+                     % (got, slept))
+    if not RETRY_LOG or RETRY_LOG[0]["retry_after"] != 7.0:
+        fails.append("a retry must be logged with its Retry-After")
+    got, slept, calls = _run([(429, None)] * MAX_ATTEMPTS)
+    if not isinstance(got, RetriesExhausted) or got.attempts != MAX_ATTEMPTS:
+        fails.append("429 every time must end RetriesExhausted after "
+                     "MAX_ATTEMPTS: %r" % (got,))
+    if [x for x in slept if x >= BACKOFF_BASE] != [2.0, 4.0, 8.0]:
+        fails.append("no Retry-After -> exponential backoff 2,4,8: %r" % slept)
+    d3 = describe_failure(got, now=fixed)
+    if not d3.startswith("error: HTTPError, status 429") \
+            or "after %d attempts" % MAX_ATTEMPTS not in d3 \
+            or "last Retry-After none" not in d3:
+        fails.append("exhausted failure must keep type, status, attempts, "
+                     "Retry-After: %r" % d3)
+    got, slept, calls = _run([(503, "1"), "OK"])
+    if got != "OK":
+        fails.append("503 is retried")
+    got, slept, calls = _run([(404, None), "never"])
+    if not isinstance(got, urllib.error.HTTPError) or len(calls) != 1:
+        fails.append("404 must fail at once, one call: %r" % (got,))
+    got, slept, calls = _run([(429, "120"), "never"])
+    if not isinstance(got, RetriesExhausted) or any(x >= MAX_WAIT for x in slept) \
+            or len(calls) != 1:
+        fails.append("Retry-After above MAX_WAIT must fail, not stall: %r %r"
+                     % (got, slept))
+    _LAST_CALL.clear()
+    c = _Clock()
+    fetch_paced("u", "arxiv", opener=lambda u: "a", sleep=c.sleep, clock=c)
+    c.t += 0.5
+    fetch_paced("u", "arxiv", opener=lambda u: "b", sleep=c.sleep, clock=c)
+    if c.slept != [2.5]:
+        fails.append("arxiv pacing: second call 0.5 s later must wait 2.5 s: %r"
+                     % c.slept)
+    _LAST_CALL.clear()
+    del RETRY_LOG[:]
+
+    cr = ('{"message":{"items":[{"DOI":"10.1000/abc.1","title":'
+          '["A crossref title long enough"]},{"title":["No doi but long '
+          'enough"]}]}}')
+    oa = ('{"results":[{"id":"https://openalex.org/W123","doi":'
+          '"https://doi.org/10.2000/X.Y","title":"An openalex title here"}]}')
+    ax = ("<feed><title>arXiv Query: x</title><entry><id>http://arxiv.org/abs/"
+          "2401.00001v2</id><title>An arXiv title long enough</title>"
+          "<arxiv:doi xmlns:arxiv=\"http://arxiv.org/schemas/atom\">"
+          "10.3000/z</arxiv:doi></entry><entry><id>http://arxiv.org/abs/"
+          "2401.00002v1</id><title>Second arXiv title, no doi</title>"
+          "</entry></feed>")
+    want = {"crossref": [("A crossref title long enough", "10.1000/abc.1",
+                          "10.1000/abc.1"),
+                         ("No doi but long enough", None, None)],
+            "openalex": [("An openalex title here", "10.2000/X.Y", "W123")],
+            "arxiv": [("An arXiv title long enough", "10.3000/z",
+                       "arXiv:2401.00001v2"),
+                      ("Second arXiv title, no doi", None,
+                       "arXiv:2401.00002v1")]}
+    for src, raw in (("crossref", cr), ("openalex", oa), ("arxiv", ax)):
+        recs = extract_records(raw, src)
+        got = [(r["title"], r["doi"], r["source_id"]) for r in recs]
+        if got != want[src]:
+            fails.append("%s records: %r" % (src, got))
+        if [r["title"] for r in recs] != extract_titles(raw, src):
+            fails.append("%s: extract_records titles differ from "
+                         "extract_titles" % src)
+    row = {"entry_id": "E", "query_string": "q", "candidate": "T title",
+           "doi": "10.1000/abc.1", "source_id": "10.1000/abc.1",
+           "source": "crossref", "matches_would_measure": "UNADJUDICATED",
+           "decided_by": None, "notes": "n"}
+    rtxt = render_run([row, dict(row, doi=None, source_id=None)], [], [], "x")
+    if "| doi | source_id |" not in rtxt or "| 10.1000/abc.1 |" not in rtxt \
+            or "| T title | -- | -- | crossref |" not in rtxt:
+        fails.append("run file must carry doi and source_id per row")
     txt = render_run([], unwatchable, [], "0000-00-00")
     if "NOT WATCHABLE" not in txt or "NIL RESULT" not in txt:
         fails.append("run file missing a required section")
@@ -693,13 +939,23 @@ def describe_failure(ex, now=None):
     afterwards (issues #345 / #364).
     """
     now = now or datetime.datetime.now(datetime.timezone.utc)
-    parts = [type(ex).__name__]
+    name = type(ex).__name__
+    if name == "RetriesExhausted":
+        name = type(ex.last).__name__
+    parts = [name]
     code = getattr(ex, "code", None)
     if code is not None:
         parts.append("status %s" % code)
     reason = getattr(ex, "reason", None)
     if reason is not None and str(reason) != str(code):
         parts.append("reason %s" % str(reason)[:80].replace("`", "'"))
+    attempts = getattr(ex, "attempts", None)
+    if attempts is not None:
+        # WO-PACE 2026-12-03: the failure says how hard it was tried.
+        parts.append("after %s attempts" % attempts)
+        ra = getattr(ex, "retry_after", None)
+        parts.append("last Retry-After %s" % ("none" if ra is None
+                                               else "%gs" % ra))
     return "error: %s at %s" % (", ".join(parts),
                                 now.strftime("%Y-%m-%dT%H:%M:%SZ"))
 
@@ -719,6 +975,71 @@ def extract_titles(raw, source):
     titles = re.findall(r'"title"\s*:\s*\[?\s*"([^"]{10,300})"', raw)
     titles += re.findall(r"<title>([^<]{10,300})</title>", raw)
     return titles
+
+
+def _clean(t):
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _doi(v):
+    """Bare DOI (10.x/...) from a DOI or doi.org URL; None otherwise."""
+    if not v:
+        return None
+    m = re.search(r"(10\.\d{4,9}/\S+)", str(v))
+    return m.group(1) if m else None
+
+
+def extract_records(raw, source):
+    """
+    WO-PACE 2026-12-03. One dict per candidate: title, doi, source_id.
+    The titles are the same ones extract_titles() returns (checked in the
+    selftest on fixtures); DOIs are read from the same record as the title.
+      crossref  doi = DOI field; source_id = the DOI
+      openalex  doi = doi field (URL form stripped); source_id = W id
+      arxiv     doi = <arxiv:doi> when the entry has one; source_id = the
+                arXiv abs id from <id>
+    A record without a DOI gets None, rendered "--": not looked up
+    elsewhere, not invented.
+    """
+    import json
+    out = []
+    if source == "arxiv":
+        for block in re.findall(r"<entry\b.*?</entry>", raw, re.S):
+            ts = re.findall(r"<title>([^<]{10,300})</title>", block)
+            if not ts:
+                continue
+            idm = re.search(r"<id>\s*(?:https?://arxiv\.org/abs/)?([^<\s]+)"
+                            r"\s*</id>", block)
+            dm = re.search(r"<arxiv:doi[^>]*>([^<]+)</arxiv:doi>", block)
+            for t in ts:
+                out.append({"title": _clean(t),
+                            "doi": _doi(dm.group(1)) if dm else None,
+                            "source_id": ("arXiv:" + idm.group(1)) if idm
+                            else None})
+        return out
+    try:
+        data = json.loads(raw)
+    except ValueError:
+        return [{"title": t, "doi": None, "source_id": None}
+                for t in extract_titles(raw, source)]
+    if source == "crossref":
+        items = (data.get("message") or {}).get("items") or []
+        for it in items:
+            t = it.get("title")
+            t = t[0] if isinstance(t, list) and t else t
+            if isinstance(t, str) and 10 <= len(t) <= 300 and '"' not in t:
+                d = _doi(it.get("DOI"))
+                out.append({"title": t, "doi": d, "source_id": d})
+        return out
+    items = data.get("results") or []
+    for it in items:
+        t = it.get("title")
+        if isinstance(t, str) and 10 <= len(t) <= 300 and '"' not in t:
+            wid = it.get("id")
+            out.append({"title": t, "doi": _doi(it.get("doi")),
+                        "source_id": (wid.rsplit("/", 1)[-1] if wid
+                                      else None)})
+    return out
 
 
 def cmd_run(argv):
@@ -742,15 +1063,17 @@ def cmd_run(argv):
                             "source": "%s (%s)" % (source,
                                                    describe_failure(ex))})
                 continue
-            titles = extract_titles(raw, source)
-            if not titles:
+            recs = extract_records(raw, source)
+            if not recs:
                 nil.append({"entry_id": e["entry_id"], "query": q,
                             "source": source})
                 continue
-            for t_ in titles:
+            for rec in recs:
+                t_ = rec["title"]
                 s2 = stage2(t_)
                 rows.append({"entry_id": e["entry_id"], "query_string": q,
-                             "candidate": t_, "source": source,
+                             "candidate": t_, "doi": rec["doi"],
+                             "source_id": rec["source_id"], "source": source,
                              "matches_would_measure":
                                  s2["matches_would_measure"],
                              "decided_by": s2["decided_by"],

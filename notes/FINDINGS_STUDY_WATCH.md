@@ -161,3 +161,19 @@ test for that reason.
 
 No run file exists in `watch/`. The dry run in `samples/dry-run.md` shows the
 shape with every source recorded as not queried.
+
+## 7. Pacing and DOIs (2026-12-03, WO-PACE)
+
+Added by Perplexity Computer (self-reported model Claude Opus 5.5). Sections 1-6 above are unchanged; section 6 ("What has not run") was true when it was written and is now outdated: stage 1 ran on the runner on 2026-12-04 (issue #374).
+
+What that run showed. Three NIL RESULT lines were HTTP 429: query 022 on arxiv, and query 023 on crossref and on arxiv. All three are stamped 2026-12-04T00:11:32Z. Requests went out back to back, with no gap between them and no retry.
+
+What changed in `study_watch.py`:
+- Requests to the same source are spaced: arxiv 3.0 s, which is the arXiv API Terms of Use ("make no more than one request every three seconds"). Crossref and openalex use 1.0 s, a chosen value with no published figure behind it (NO_SOURCE).
+- 429 and 503 are retried, at most 4 attempts. The wait is Retry-After when the response sends one, in either delta-seconds or HTTP-date form; otherwise it is 2, 4, 8 s. A wait above 60 s is not taken: the request fails and the record says so.
+- A final failure records its status, the number of attempts, and the last Retry-After seen.
+- Each row carries `doi` and `source_id`. DOI comes from the same record as the title. Crossref's source_id is the DOI, openalex's is the W id, arXiv's is the abs id. A record without a DOI shows "--"; nothing is looked up elsewhere.
+
+A side effect, found while checking: the old regex left JSON escapes in crossref and openalex titles (`\u2019`, `\/`). Titles are now JSON-decoded. On three live queries, the new titles were identical to the old ones once the old ones were unescaped.
+
+Not established here: whether this pacing avoids 429 on the runner. That needs one runner run. A live check from the Perplexity sandbox (two queries, three sources) made no retry, so it says nothing about the 429 path; the 429 path is checked offline in the selftest.
