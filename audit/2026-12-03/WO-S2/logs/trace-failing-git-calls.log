@@ -1,0 +1,11 @@
+# main f4efb0bc, before the fix, git identity removed (HOME=/tmp/empty): failing git calls inside build_fixture
+rc=128  git merge --no-commit confA
+   fatal: unable to auto-detect email address (got 'user@space-sandbox.(none)')
+rc=1  git -c user.name=t -c user.email=t@t commit -q -m merge confA, ours
+   
+rc=128  git merge --no-commit addA
+   fatal: unable to auto-detect email address (got 'user@space-sandbox.(none)')
+rc=1  git -c user.name=t -c user.email=t@t commit -q -m merge addA, ours
+   
+rc=128  git merge --no-commit keepA
+   fatal: unable to auto-detect email address (got 'user@space-sandbox.(none)')
