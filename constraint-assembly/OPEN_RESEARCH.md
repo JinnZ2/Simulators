@@ -521,3 +521,7 @@ CA_012 and CA_013 above say grade-stop has four grounded rejections. The owner p
 ## Correction note, 2026-12-08 07:48 (supersedes the three-rejection note above)
 
 Owner, voice: the row was the **37th Street exit** on this descent (runs into residential, stop sign on a downhill grade; a semi out of brakes cannot stop there without risk to people). Only the label drifted: "37th Street exit" -> "exit 37" -> I-94 Rothsay. Restored to `grade-stop.json`; CA_012 and CA_013's "four grounded rejections" stand as originally written.
+
+## Correction note, 2026-12-08 07:50 (supersedes the 07:48 note above)
+
+Owner, voice: the 37th Street and 27th Street exits were named while putting a shape-stored memory into words, not weighed as options during the descent. Both now sit in `route_context` (unscored). Grounded rejections from this event: **3** (Highway 2, 21st Street, full brake application). CA_013 holds on three. PROPOSED intake rule: keep NAMED_IN_RETRIEVAL apart from WEIGHED_IN_EVENT.

@@ -37,10 +37,13 @@
     }
   ],
   "rejected": [
-    {"option": "37th Street exit", "ruled_out_by": "runs straight into residential; stop sign at the bottom on a downhill grade. With no brakes a semi cannot stop there in time, and there is no guarantee of not running into people", "provenance": "owner, voice 2026-12-08 07:48 CST: \"There's a 37th Street exit there, but I could not take that ... you're going to run straight in to residential. There's a stop sign there, and it's a downhill grade. You can't take that exit if you're out of brakes. You can't stop a semi there in time ... and guarantee you're not going to run into people.\" Restored 2026-12-08; the earlier row read \"exit 37\" (label lost in transcription, see corrections[1])"},
     {"option": "Highway 2 exit", "ruled_out_by": "geometry and speed carried into it"},
     {"option": "21st Street exit", "ruled_out_by": "vehicles backed up on the ramp — the exit terminates in stationary mass"},
     {"option": "full brake application on the roadway", "ruled_out_by": "insufficient air to complete the stop, and a following semi with no gap. Spends the consumable and leaves nothing"}
+  ],
+  "route_context": [
+    {"name": "37th Street exit", "described": "runs straight into residential; stop sign on a downhill grade; a semi out of brakes cannot stop there in time without risk to people", "status": "NAMED_IN_RETRIEVAL, not weighed in the event"},
+    {"name": "27th Street exit", "described": "VOID (named only)", "status": "NAMED_IN_RETRIEVAL, not weighed in the event"}
   ],
   "budget_terms": ["stored air pressure", "distance remaining before terminal geometry", "physical force available for unassisted steering"],
   "diagnostic": {
@@ -75,6 +78,15 @@
       "source": "owner, voice 2026-12-08 07:48 CST (quoted in the row's provenance field)",
       "effect": "4 rejections grounded in this event again: 37th Street exit, Highway 2 exit, 21st Street exit, full brake application. The 2026-12-08 README and OPEN_RESEARCH notes saying three are superseded by the notes beside them.",
       "label_chain": "37th Street exit -> exit 37 (number kept, street dropped) -> I-94 exit 37 at Rothsay (wrong event). A transcript-repair (TN2) instance."
+    },
+    {
+      "date": "2026-12-08",
+      "row": "37th Street exit, moved from rejected[] to route_context; 27th Street exit added there",
+      "state": "SUPERSEDES corrections[1] (the restore)",
+      "what": "Both exits were named while the owner put a shape-stored memory into words, not weighed as options during the descent. A rejection row records an option weighed in the event; a name surfaced in retrieval goes to route_context and is not scored.",
+      "source": "owner, voice 2026-12-08 07:49-07:50 CST: \"that wasn't like part of what was needed\"; \"I use words to try to pull out the memories to put into words ... I store things in memory in geometry and shapes ... sometimes I do stream of consciousness ... or I start speaking and then I correct myself ... halfway through\"",
+      "effect": "3 rejections grounded in this event: Highway 2 exit, 21st Street exit, full brake application.",
+      "intake_rule": "PROPOSED for field-case intake (TN3): keep NAMED_IN_RETRIEVAL apart from WEIGHED_IN_EVENT; a spoken account surfaces nearby names on the way to the event, and a reader that scores every named option as a rejection inflates the case."
     }
   ]
 }

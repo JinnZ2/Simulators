@@ -70,6 +70,8 @@ rejections, and the tool correctly refuses to read it as assembly.
 
 > 2026-12-08 07:48 (supersedes the note above): the row was the **37th Street exit** on this descent; only its label drifted (37th Street -> exit 37 -> Rothsay). Restored: `grade-stop` has four grounded rejections again, as the STATE paragraph says.
 
+> 2026-12-08 07:50 (supersedes the two notes above): 37th Street and 27th Street were named in retrieval, not weighed in the event; both moved to `route_context`, unscored. `grade-stop` has **three** grounded rejections.
+
 Zero quantities anywhere. The assembly is recorded as a structure, never as an
 energy balance.
 
