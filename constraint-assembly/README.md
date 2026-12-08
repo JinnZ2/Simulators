@@ -66,6 +66,8 @@ Two cases. `grade-stop` is a single operating record with four components and
 four grounded rejections. `flood-ground` is a structural placeholder with no
 rejections, and the tool correctly refuses to read it as assembly.
 
+> 2026-12-08 correction (line above left as written): the exit 37 rejection belongs to a different event on I-94 at Rothsay (owner, voice 2026-12-07 20:12 / 20:14). It moved to `cases_split/rothsay-exit37.json`; `grade-stop` now carries **three** grounded rejections. `assembly_audit.py` line ~449 still names exit 37 among the file's numerals; that line is delivered text and is left as is.
+
 Zero quantities anywhere. The assembly is recorded as a structure, never as an
 energy balance.
 

@@ -37,7 +37,6 @@
     }
   ],
   "rejected": [
-    {"option": "exit 37", "ruled_out_by": "stop sign mid-road, narrow geometry, and a further downhill beyond it — the exit does not remove the grade term"},
     {"option": "Highway 2 exit", "ruled_out_by": "geometry and speed carried into it"},
     {"option": "21st Street exit", "ruled_out_by": "vehicles backed up on the ramp — the exit terminates in stationary mass"},
     {"option": "full brake application on the roadway", "ruled_out_by": "insufficient air to complete the stop, and a following semi with no gap. Spends the consumable and leaves nothing"}
@@ -54,5 +53,18 @@
     "Whether the composition was assembled during the descent or recognised from prior route knowledge is not separable from the record. Recognition-primed selection and genuine construction would look the same here. This is the central weakness of the case and of any single-instance record of this kind.",
     "The rejected options are the evidence that this is assembly rather than selection. They are recorded from recall, which is the same self-report defect flagged throughout closure-cost.",
     "Look-ahead distance is treated as raising the probability of finding a composable exit. That relation is asserted, not measured."
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "row": "rejected[0] (exit 37), moved out of rejected[]",
+      "state": "MOVED_OUT",
+      "moved_row_verbatim": {"option": "exit 37", "ruled_out_by": "stop sign mid-road, narrow geometry, and a further downhill beyond it — the exit does not remove the grade term"},
+      "what": "The exit 37 option is on I-94 at Rothsay, Minnesota: a different event from this descent. It is not one of this case's rejections.",
+      "source": "owner, voice 2026-12-07 20:12 (exit 37 is on I-94, a different event) and 20:14 (confirmed exit 37 = Rothsay; reads 37 or 38 by direction and labelling); JinnZ2 dispatch/QUEUE.md lines 376-377",
+      "moved_to": "constraint-assembly/cases_split/rothsay-exit37.json (outside cases/: components not recorded, so not scored)",
+      "owner_answer": "2026-12-08 07:45 CST, voice: \"No, exit 37 got confused somehow into Thompson Hill.\" The row was a conflation; it is not a rejection from this descent or from the Rothsay trip.",
+      "effect": "3 rejections grounded in this event (Highway 2 exit, 21st Street exit, full brake application), not 4. OPEN_RESEARCH CA_012 and CA_013 say four; see the dated note there."
+    }
   ]
 }
