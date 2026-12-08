@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""agent_preflight.py - stdlib + git. Checks AGENT_ROUTINE.md gates G1, G3 (local refs), G4, G5.
+"""agent_preflight.py - stdlib + git. Checks AGENT_ROUTINE.md gates G1, G3 (local refs), G4, G5;
+reports G10 (identity) without holding.
 
   python3 tools/agent_preflight.py REPO [--base main] [--remote origin]
                                    [--id-regex 'GAP-\\d+|NP-\\d+'] [--id-assign-regex '^\\| (GAP-\\d+) \\|']
@@ -7,6 +8,8 @@
   python3 tools/agent_preflight.py --selftest
 
 Prints PASS or HOLD with one line per reason. Exit 0 PASS, 1 HOLD, 2 usage/git error.
+G10 is REPORT ONLY: it never adds a hold, so the exit code four CI callers read is unchanged
+(audit/preflight-consumers/README.md).
 Read-only: it fetches, it never commits, rebases or pushes.
 """
 import argparse, json, os, re, shutil, subprocess, sys, tempfile
@@ -18,6 +21,32 @@ TRAILERS = ["Agent", "Model", "Session", "Based-on", "Scope", "Not-checked"]
 # Commits committed before the routine existed cannot carry its trailers; G5 reports them as
 # PRE_ROUTINE instead of HOLD. Source: JinnZ2/JinnZ2#52 (AGENT_ROUTINE.md + this tool) merged at this time.
 ROUTINE_SINCE = "2026-12-02T13:37:05+00:00"
+# G10 (AGENT_ROUTINE v0.4): the merging agent names its underlying model in `Model:`.
+# G5 only asks for a non-blank value, so `Model: unknown` or a placeholder passes G5 and names nothing.
+# WO-NEXT, 2026-12-08. Reference: the DeepSeek return (dispatch/returns/WO-NEXT/WO-NEXT_DeepSeek_G10.txt,
+# a different family, untested by its author). Kept from it: the four states and report-only. Not kept: its
+# model-family substring list ("o1", "phi", "yi" match inside ordinary words), and a family list at all:
+# G10 asks whether a model is named, not whether its family is known; family is G11's question.
+G10_UNKNOWN = {"unknown", "not stated", "not known", "unstated", "unknown model"}
+G10_PLACEHOLDER = {"-", "--", "?", "n/a", "na", "none", "null", "nil", "todo", "tbd", "tba", "missing",
+                   "blocked", "not_applicable", "not applicable", "unspecified", "self-reported",
+                   "self reported", "same as above", "see above", "default", "test", "model", "unset", "empty"}
+
+
+def g10_state(body):
+    """NAMED | UNKNOWN | PLACEHOLDER | MISSING for one commit message. Pure; no git."""
+    m = re.search(r"^Model:[ \t]*(.*)$", body, re.M)
+    value = m.group(1).strip() if m else ""
+    low = re.sub(r"\s+", " ", value.lower()).strip(" .")
+    if not low:
+        return "MISSING"
+    if low in G10_UNKNOWN or low.startswith("unknown"):
+        return "UNKNOWN"
+    if low in G10_PLACEHOLDER or len(low) < 2 or not re.search(r"[a-z]", low):
+        return "PLACEHOLDER"
+    return "NAMED"
+
+
 # Operator = the app/route the agent ran in, as the owner observes it (a model name is a self-report;
 # the operator is the observable). Required on commits from this time on; owner approval 2026-12-02.
 OPERATOR_SINCE = "2026-12-02T21:00:00+00:00"
@@ -62,7 +91,7 @@ def gh_json(*args):
 def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None,
           routine_since=ROUTINE_SINCE, operator_since=OPERATOR_SINCE):
     holds, notes = [], []
-    gates = {"G1": "PASS", "G3": "PASS", "G4": "NOT_CONFIGURED", "G5": "PASS"}
+    gates = {"G1": "PASS", "G3": "PASS", "G4": "NOT_CONFIGURED", "G5": "PASS", "G10": "NOT_APPLICABLE"}
     if fetch:
         # all branch heads, not just base: shallow single-branch clones otherwise see no one else
         git(repo, "fetch", "-q", "--depth", "200", remote, f"+refs/heads/*:refs/remotes/{remote}/*", ok=True)
@@ -182,7 +211,7 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                                  + " -> reference or collision? check by hand, or declare --id-assign-regex")
     # G5
     if mb:
-        pre = []
+        pre, g10 = [], []
         rs, os_ = datetime.fromisoformat(routine_since), datetime.fromisoformat(operator_since)
         for sha in git(repo, "rev-list", f"{mb}..HEAD").splitlines():
             body = git(repo, "log", "-1", "--format=%B", sha)
@@ -190,6 +219,7 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
             if when < rs:
                 pre.append(sha[:7])
                 continue
+            g10.append((sha[:7], g10_state(body)))
             required = TRAILERS + (["Operator"] if when >= os_ else [])
             missing = [t for t in required if not re.search(rf"^{t}:\s*\S", body, re.M)]
             if missing:
@@ -201,6 +231,16 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
                          + ", ".join(pre[:10]))
             if not any(h.startswith("G5") for h in holds):
                 gates["G5"] = f"PASS(PRE_ROUTINE {len(pre)})"
+        # G10, report only: never appended to holds
+        if g10:
+            unnamed = [(c, st) for c, st in g10 if st != "NAMED"]
+            if unnamed:
+                gates["G10"] = f"REPORT({len(unnamed)} of {len(g10)} not named)"
+                notes.append("G10 REPORT_ONLY: commit(s) naming no model: " + ", ".join(f"{c}={st}" for c, st in unnamed[:10])
+                             + " -> may post, branch and open a PR; may not merge; the PR waits for G11 review"
+                             " (a named, different-family reviewer). Exit code unchanged.")
+            else:
+                gates["G10"] = f"PASS({len(g10)} named)"
     for g in gates:
         if any(h.startswith(g) for h in holds):
             gates[g] = "HOLD"
@@ -311,7 +351,27 @@ def selftest():
                           'case "$2" in */files*) echo "HTTP 500" >&2; exit 1;; esac\n'
                           "echo '[{\"number\": 5, \"head\": {\"ref\": \"other\"}, \"draft\": true}]'\n",
                           "PR files unread")                                        # pulls ok, files call fails
-    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16]
+    # G10 (WO-NEXT): report only. A placeholder or "unknown" model is reported, never held; a named one passes.
+    c17 = (g10_state("x\n\nModel: claude-opus-5-5") == "NAMED" and g10_state("x\n\nModel: unknown") == "UNKNOWN"
+           and g10_state("x\n\nModel: -") == "PLACEHOLDER" and g10_state("x\n\nModel: t") == "PLACEHOLDER"
+           and g10_state("x\n\nModel:") == "MISSING" and g10_state("x\n\nAgent: t") == "MISSING"
+           and g10_state("x\n\nModel: grok-4") == "NAMED" and g10_state("x\n\nModel: phi") == "NAMED")
+    full = "\nAgent: t\nOperator: t\nSession: none\nBased-on: x\nScope: q.txt\nNot-checked: none"
+    run("checkout", "-q", "-b", "g10", "main")
+    for i, model in enumerate(("unknown", "-")):
+        open(os.path.join(d, f"q{i}.txt"), "w").write("q\n"); run("add", ".")
+        subprocess.run(["git", "-C", d, "commit", "-qm", f"q{i}\n{full}\nModel: {model}"], env=env_new, check=True)
+    h, n, _ = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
+    gate = next((x for x in n if x.startswith("gates: ")), "")
+    c18 = (not any(x.startswith("G10") for x in h) and "G10=REPORT(2 of 2 not named)" in gate
+           and not any(x.startswith("G5") for x in h))                # G5 passes, G10 reports, nothing held
+    run("checkout", "-q", "-b", "g10b", "main")
+    open(os.path.join(d, "r.txt"), "w").write("r\n"); run("add", ".")
+    subprocess.run(["git", "-C", d, "commit", "-qm", f"r\n{full}\nModel: grok-4"], env=env_new, check=True)
+    h, n, _ = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
+    gate = next((x for x in n if x.startswith("gates: ")), "")
+    c19 = not h and "G10=PASS(1 named)" in gate
+    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17, c18, c19]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
