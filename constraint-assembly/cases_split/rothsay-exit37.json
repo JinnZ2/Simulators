@@ -1,0 +1,25 @@
+{
+  "case": "rothsay-exit37",
+  "state": "PROPOSED (split out of grade-stop.json, 2026-12-08; kept outside cases/ until components are recorded)",
+  "description": "Decision at I-94 exit 37, Rothsay, Minnesota. The rejection row below was recorded inside grade-stop.json; the owner placed it on I-94, a different event.",
+  "rejected": [
+    {
+      "option": "exit 37",
+      "ruled_out_by": "stop sign mid-road, narrow geometry, and a further downhill beyond it — the exit does not remove the grade term",
+      "provenance": "text copied unchanged from grade-stop.json rejected[0] as of Simulators main, 2026-12-08"
+    }
+  ],
+  "link": {
+    "to": "Mathematic-economics biological-load-accounting, labor_thermodynamics/biological_load/field_vs_desk/field_vs_desk.py, FIELD CASES, ROTHSAY (2025-11-25, owner-confirmed 2026-12-07 16:32)",
+    "state": "PROPOSED",
+    "why_not_confirmed": "The owner confirmed exit 37 = Rothsay. Whether this rejection row comes from the 2025-11-25 closure event or from another pass at exit 37 is not in the record. In the 2025-11-25 account she left I-94 AT exit 37 to reach the truck stop at 38, which sits awkwardly with a row that rejects exit 37: possibly a different trip, or a different direction of travel (37/38 swap by direction). UNKNOWN until she says."
+  },
+  "also": "JinnZ2 projects/core/two_maps/registry.json id I94-ROTHSAY-37-38",
+  "components": "VOID (not recorded)",
+  "budget_terms": "VOID",
+  "date": "UNKNOWN",
+  "open": [
+    "Which trip this rejection belongs to (see link.why_not_confirmed).",
+    "Direction of travel at the time: decides whether the sign read 37 or 38."
+  ]
+}

@@ -513,3 +513,7 @@ If the answer is that rejections are absent, the case is selection, not assembly
 The decision is already potentially construction. Our selection‑as‑default, constraint‑as‑limit, and recognition‑as‑construction assumptions are the only things pretending otherwise. And that pretense has produced a literature that measures choice and recognition while missing the operation that matters most under fixed budgets.
 
 This framework does not pretend otherwise.
+
+## Correction note, 2026-12-08 (CA_012, CA_013)
+
+CA_012 and CA_013 above say grade-stop has four grounded rejections. The owner placed the exit 37 row on I-94 at Rothsay, a different event (voice 2026-12-07 20:12, 20:14). That row now sits in `cases_split/rothsay-exit37.json` (outside `cases/`, unscored until its components are recorded) (PROPOSED), and `grade-stop.json` moves it out of `rejected` into a `corrections` field, text verbatim. Grounded rejections from this descent: 3. CA_013's claim (assembly, not selection) still rests on three rejections, each grounded in a named constraint. The rows above are left unedited.
