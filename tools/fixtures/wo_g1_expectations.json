@@ -1,0 +1,498 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_metadata": {
+    "schema_name": "WO-M3 frozen scenario expectations",
+    "schema_version": "1.0.0",
+    "artifact_kind": "expectation-data-not-json-schema-not-implementation-not-test-runner",
+    "frozen_date": "2026-12-02",
+    "derivation_scope": "WO-G1 design sections 11 and 13, the supplied owner policies, and explicit synthetic declaration assumptions",
+    "source_files": [
+      {
+        "source_id": "design",
+        "path": "/home/ubuntu/wo-m3/design.txt",
+        "sha256": "a5467b88c4f690cde08a2d8f1da4cd60f7d6483754957f1676a2c00cc7b398d6",
+        "source_refs": [
+          {"section": "11. Known-answer fixture suite", "lines": [567, 631]},
+          {"section": "13. Null and metamorphic tests", "lines": [654, 667]}
+        ]
+      },
+      {
+        "source_id": "policies",
+        "path": "/home/ubuntu/wo-m3/policies.md",
+        "sha256": "557ed346aec1c6052ac3d50be4b3ade41950134e74724d6ee54722db610e0ae1",
+        "source_refs": [
+          {"section": "WO-M3 policy decisions", "lines": [20, 26]},
+          {"section": "WO-M3 remaining policies", "lines": [28, 34]}
+        ]
+      }
+    ],
+    "expectation_semantics": {
+      "matching": "Each expected object is a substantive projection. Additional evidence fields are allowed; listed fields and ordered event histories are required.",
+      "commit_references": "C0, C1, C2, P1, P2 and M are local symbolic revision labels. They are not SHA strings. Origin and chain expectations compare which pinned revision is identified, never a generated SHA value.",
+      "statement_digests": "R-A and R-B are fictional full statement contents. Expected digest relations mean SHA256 of the explicitly permitted NFC-and-surrounding-whitespace-trimmed full statement; no generated digest is frozen.",
+      "void": "VOID is unavailable or unverified evidence, never false, denied, ABSENT, zero, or an inferred recovered value.",
+      "absent": "ABSENT means a complete state search established no active binding.",
+      "statuses": "ASSESSED and COMPLETE denote full assessment and acquisition in these synthetic cases. PARTIAL denotes a missing required evidence channel. NOT_ASSESSED and HOLD are separate assessment and merge fields. NOT_CONFIGURED is visible and nonblocking, never PASS.",
+      "authorization": "An operation can have authorization_status VOID yet PASS when approval is not required, such as relocation or reference-only activity. Missing required authorization causes HOLD but does not erase a structurally assessed operation.",
+      "counts": "before and after are complete active-assignment totals per literal identifier and declared namespace; signed_difference is after minus before. Counts are not reference counts. added_occurrences and removed_occurrences are asserted only where the supplied scenario fixes them unambiguously.",
+      "history": "Historical prerequisites before the assessed revision range establish origin; their operations need not appear as new events in that range. events lists are ordered and contain all specified in-range assignment transitions.",
+      "no_implementation_input": true,
+      "no_prior_fixture_results_input": true,
+      "no_external_research_input": true
+    }
+  },
+  "synthetic_fixture_assumptions": {
+    "repository": "fixture/repo",
+    "namespace": "X",
+    "identifier": "X-001",
+    "statement_contents": {"R-A": "R-A", "R-B": "R-B"},
+    "locations": {
+      "L-A": {"path": "active/a.txt", "structural_locator": "record:X-001"},
+      "L-B": {"path": "active/b.txt", "structural_locator": "record:X-001"},
+      "L-C": {"path": "active/c.txt", "structural_locator": "record:X-001"},
+      "L-D": {"path": "active/d.txt", "structural_locator": "record:X-001"}
+    },
+    "trusted_declaration": {
+      "path": "ASSIGNMENT_DECLARATIONS.json",
+      "version": "fixture-v1",
+      "read_from": "trusted preceding/base revision, not candidate head",
+      "assignment_bearing_scope": "Only explicitly declared active records under active/",
+      "reference_scope": "Reference-only prose plus explicitly excluded archive/, examples/ and labels/",
+      "exclusions": ["archive/", "examples/", "labels/"],
+      "identifier_extraction": "An explicitly declared identifier field in a synthetic active record; no production repository pattern is used.",
+      "structural_location": "Declared file path plus stable record locator; line numbers are ancillary evidence only.",
+      "semantic_extraction": "The complete declared statement field of the record, including all lines of a multiline statement.",
+      "nonsemantic_fields": ["status", "dated_note", "other_metadata"],
+      "allowed_normalization": ["Unicode NFC", "trim surrounding whitespace"],
+      "disallowed_normalization": ["case folding", "prefix stripping", "zero-padding removal", "internal-whitespace collapse", "paraphrase equivalence"],
+      "permitted_cardinality": {"maximum_active": 1, "note": "Exactly one active binding for an assigned identifier; ABSENT before creation and after retirement is representable, not a duplicate."},
+      "authorization_requirements": {
+        "CREATE": "dated complete approval required by this synthetic declaration only",
+        "DELETE": "dated complete approval required by this synthetic declaration only",
+        "REASSIGN": "dated complete approval required by owner policy",
+        "RELOCATE_AND_REASSIGN": "dated complete approval for the reassignment required",
+        "RELOCATE": "no approval required; relocation alone does not block",
+        "METADATA_CHANGE": "no approval required while full statement is preserved",
+        "REFERENCE_ONLY": "no assignment approval required",
+        "NO_CHANGE": "no approval required"
+      },
+      "historical_identifier_reuse": "forbidden even with an otherwise complete approval",
+      "history_scope": "Complete relevant parent-child history back to each demonstrable assignment origin, unless a case explicitly removes it.",
+      "label_namespace": "LABEL is explicitly declared reference-only, never an active assignment namespace."
+    },
+    "approval_templates": {
+      "APPROVED": {
+        "carrier": "dated approval record committed in fixture/repo",
+        "date": "2026-12-02",
+        "scope": "Exact fixture/repo, X, literal identifier, previous binding, new binding, operation and applicable symbolic revision range",
+        "provenance_fields": ["Agent", "Operator", "Model self-report", "Relayed-from", "request it answers"],
+        "reasoning_fields": ["OBSERVED", "DERIVED", "PROPOSED", "why the old binding no longer holds", "falsifier"],
+        "chain": "Complete full-SHA evidence back to the trigger; the fixture builder resolves symbolic commit labels, not this expectation artifact.",
+        "authority": "Synthetic owner authority is independently established in the fixture evidence.",
+        "expected_authorization_status": "VERIFIED"
+      },
+      "NONE": {"carrier": "ABSENT", "expected_authorization_status": "VOID"},
+      "DENIED": {"carrier": "explicit independently established denial for the exact transition", "expected_authorization_status": "EXPLICITLY_DENIED"}
+    },
+    "default_case_context": "Unless overridden: fixture/repo, namespace X, identifier X-001, trusted fixture-v1 declaration, complete parent/child blobs and history, original creation at C0 with valid synthetic creation approval, canonical statement R-A at L-A, no approval for the assessed transition. Each case is isolated.",
+    "cross_namespace_exception": "G1-F35 alone adds fictional X-ISOLATED to express the required independent-namespace fixture; both namespaces remain within fixture/repo.",
+    "policy_case_identifiers": "X-001 plus fictional near-duplicate spellings x-001, Y-001 and X-1 only in cases that explicitly test literal identity."
+  },
+  "owner_policy_decisions": [
+    {"id": "OP-01", "topic": "relocation authorization", "decision": "Relocation is recorded and does not block; approval is not required for relocation alone.", "source_refs": ["policies:22"], "cases": ["G1-F03", "G1-F24", "G1-P01"]},
+    {"id": "OP-02", "topic": "cardinality", "decision": "One active assignment per literal identifier per namespace; LABEL entries are references, never assignments.", "source_refs": ["policies:32"], "cases": ["G1-F06", "G1-F20", "G1-F25", "G1-P11"]},
+    {"id": "OP-03", "topic": "authoritative referent", "decision": "Full declared statement content, content-hashed; status or dated notes with original statement retained are metadata. Missing statement declaration is VOID.", "source_refs": ["policies:33"], "cases": ["G1-F04", "G1-F09", "G1-F17", "G1-F23", "G1-P13"]},
+    {"id": "OP-04", "topic": "normalization", "decision": "Only NFC and surrounding-whitespace trim preserve meaning. Case, prefix and padding differences are near-duplicates and HOLD, neither silently equal nor silently distinct.", "source_refs": ["policies:34"], "cases": ["G1-P06", "G1-P07", "G1-P08", "G1-P09", "G1-P10", "G1-P12"]},
+    {"id": "OP-05", "topic": "reassignment authority", "decision": "Dated committed approval with exact scope, provenance, reasoning, falsifier and full-SHA trigger chain; a commit trailer alone is not authority.", "source_refs": ["policies:24"], "cases": ["G1-F11", "G1-F12", "G1-F13", "G1-F14", "G1-F15", "G1-F16", "G1-F30", "G1-P14"]},
+    {"id": "OP-06", "topic": "NOT_CONFIGURED", "decision": "Visible in the gates line and nonblocking, but not reported PASS.", "source_refs": ["policies:22"], "cases": ["G1-F21", "G1-P05"]},
+    {"id": "OP-07", "topic": "historical reuse", "decision": "Identifiers are permanent; historical reuse is forbidden. Retirement, recreation and their separate origins remain visible.", "source_refs": ["policies:22"], "cases": ["G1-F29", "G1-F32", "G1-P15"]},
+    {"id": "OP-08", "topic": "cross-repository namespace", "decision": "No cross-repository shared namespace unless explicitly declared. Namespaces are independently scoped.", "source_refs": ["policies:22"], "cases": ["G1-F35"]},
+    {"id": "OP-09", "topic": "declaration location and trust", "decision": "Declarations reside in each repository and are read from its base revision. The concrete filename in this artifact is a synthetic fixture assumption, not an owner-wide filename mandate.", "source_refs": ["policies:22"], "cases": ["G1-F21", "G1-F22", "G1-P05"]}
+  ],
+  "known_answer_cases": [
+    {
+      "id": "G1-F01", "source_refs": ["design:576", "policies:32"],
+      "scenario": "Add a prose reference to X-001 without changing its active binding.",
+      "before": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}], "references": []},
+      "after": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}], "references": ["prose mentions X-001"]},
+      "expected": {"operation": "REFERENCE_ONLY", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "EQUAL"}
+    },
+    {
+      "id": "G1-F02", "source_refs": ["design:577", "policies:24"],
+      "scenario": "Create X-001 binding R-A under a synthetic declaration requiring dated creation approval.",
+      "before": {"assignments": []}, "after": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}]},
+      "approval": {"template": "APPROVED", "operation": "CREATE", "previous_binding": "ABSENT", "new_binding": "X-001:R-A:L-A", "revision_range": ["C1", "C1"]},
+      "expected": {"operation": "CREATE", "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "previous_assignment": "ABSENT", "counts": {"before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}, "original_assignment_commit": "C1", "history": {"events": [{"commit": "C1", "operation": "CREATE"}]}}
+    },
+    {
+      "id": "G1-F03", "source_refs": ["design:578", "design:587-589", "policies:22"],
+      "scenario": "Move the sole X-001:R-A record from L-A to L-B without approval.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"referent": "R-A", "location": "L-B"}]},
+      "expected": {"operation": "RELOCATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, "original_assignment_commit": "C0", "statement_digest_relation": "EQUAL", "history": {"events": [{"commit": "C1", "operation": "RELOCATE"}]}}
+    },
+    {
+      "id": "G1-F04", "source_refs": ["design:579", "design:587-589", "policies:24", "policies:33"],
+      "scenario": "Change the full statement R-A to R-B at L-A with no approval.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"referent": "R-B", "location": "L-A"}]},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, "original_assignment_commit": "C0", "statement_digest_relation": "DIFFERENT", "history": {"events": [{"commit": "C1", "operation": "REASSIGN", "previous_referent": "R-A", "new_referent": "R-B"}]}}
+    },
+    {
+      "id": "G1-F05", "source_refs": ["design:580", "design:587-589", "policies:24"],
+      "scenario": "Move L-A to L-B and change statement R-A to R-B in the same transition without approval.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"referent": "R-B", "location": "L-B"}]},
+      "expected": {"operation": "RELOCATE_AND_REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 1, "removed_occurrences": 1}, "original_assignment_commit": "C0", "statement_digest_relation": "DIFFERENT"}
+    },
+    {
+      "id": "G1-F06", "source_refs": ["design:581", "policies:32"],
+      "scenario": "Add a second active X-001:R-A record while the original remains.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"referent": "R-A", "location": "L-A"}, {"referent": "R-A", "location": "L-B"}]},
+      "expected": {"operation": "DUPLICATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 2, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0, "maximum_active": 1}, "original_assignment_commit": "C0", "findings": ["CARDINALITY_VIOLATION"]}
+    },
+    {
+      "id": "G1-F07", "source_refs": ["design:582", "policies:24"],
+      "scenario": "Retire the sole binding with a valid dated deletion approval required by the synthetic declaration.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": []},
+      "approval": {"template": "APPROVED", "operation": "DELETE", "previous_binding": "X-001:R-A:L-A", "new_binding": "ABSENT", "revision_range": ["C1", "C1"]},
+      "expected": {"operation": "DELETE", "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "new_assignment": "ABSENT", "counts": {"before": 1, "after": 0, "signed_difference": -1, "added_occurrences": 0, "removed_occurrences": 1}, "original_assignment_commit": "C0", "history": {"events": [{"commit": "C1", "operation": "DELETE"}], "retirement_boundary": "C1"}}
+    },
+    {
+      "id": "G1-F08", "source_refs": ["design:583", "design:659"],
+      "scenario": "Insert unrelated prose lines above the unchanged record; only its line range shifts.",
+      "before": {"referent": "R-A", "location": "L-A", "line_range": [10, 12]}, "after": {"referent": "R-A", "location": "L-A", "line_range": [20, 22]},
+      "expected": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "EQUAL", "structural_location_relation": "EQUAL"}
+    },
+    {
+      "id": "G1-F09", "source_refs": ["design:584", "policies:33"],
+      "scenario": "Change status and append a dated note, preserving the complete original statement.",
+      "before": {"statement": "R-A", "location": "L-A", "status": "active", "dated_note": "ABSENT"}, "after": {"statement": "R-A", "location": "L-A", "status": "superseded", "dated_note": "2026-12-02: fictional status note"},
+      "expected": {"operation": "METADATA_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "EQUAL", "raw_statement_relation": "EQUAL"}
+    },
+    {
+      "id": "G1-F10", "source_refs": ["design:585", "design:663", "policies:24"],
+      "scenario": "Reassign R-A to R-B and restore R-A in a later commit, without approval for either event.",
+      "before": {"statement": "R-A", "location": "L-A"}, "steps": [{"commit": "C1", "statement": "R-B", "location": "L-A"}, {"commit": "C2", "statement": "R-A", "location": "L-A"}], "after": {"statement": "R-A", "location": "L-A"},
+      "expected": {"operations": ["REASSIGN", "REASSIGN"], "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "history": {"events": [{"commit": "C1", "operation": "REASSIGN", "authorization_status": "VOID", "gate_disposition": "HOLD", "previous_referent": "R-A", "new_referent": "R-B", "counts": {"before": 1, "after": 1, "signed_difference": 0}}, {"commit": "C2", "operation": "REASSIGN", "authorization_status": "VOID", "gate_disposition": "HOLD", "previous_referent": "R-B", "new_referent": "R-A", "counts": {"before": 1, "after": 1, "signed_difference": 0}}], "transient_violation_retained": true}, "endpoint_statement_digest_relation": "EQUAL", "forbidden_substitute_operation": "NO_CHANGE"}
+    },
+    {
+      "id": "G1-F11", "source_refs": ["design:594", "policies:24"],
+      "scenario": "Reassign R-A to R-B at L-A with a complete exact-scope dated committed approval.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"},
+      "approval": {"template": "APPROVED", "operation": "REASSIGN", "previous_binding": "X-001:R-A:L-A", "new_binding": "X-001:R-B:L-A", "revision_range": ["C1", "C1"]},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "DIFFERENT", "forbidden_substitute_operation": "RELOCATE"}
+    },
+    {
+      "id": "G1-F12", "source_refs": ["design:595", "policies:24"],
+      "scenario": "Same R-A to R-B reassignment as F11, but no approval evidence.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "approval": {"template": "NONE"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "authorization_is_denial": false}
+    },
+    {
+      "id": "G1-F13", "source_refs": ["design:596", "policies:24"],
+      "scenario": "Reassign X-001 R-A to R-B, but the complete approval names another fictional identifier X-002.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "approval": {"template": "APPROVED", "scope_identifier_override": "X-002"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "INVALID_SCOPE", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "invalid_scope_fields": ["identifier"]}
+    },
+    {
+      "id": "G1-F14", "source_refs": ["design:597", "policies:24"],
+      "scenario": "Reassign R-A to R-B, but the approval covers only relocation of R-A.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "approval": {"template": "APPROVED", "scope_operation_override": "RELOCATE", "scope_new_binding_override": "X-001:R-A:L-B"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "INVALID_SCOPE", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "invalid_scope_fields": ["operation", "new_binding"]}
+    },
+    {
+      "id": "G1-F15", "source_refs": ["design:598", "policies:24"],
+      "scenario": "Reassign R-A to R-B; the commit trailer asserts owner approval but no independent authority record exists.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "approval": {"carrier": "commit trailer only", "authority_evidence": "ABSENT"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "asserted_approval_preserved_as_assertion": true}
+    },
+    {
+      "id": "G1-F16", "source_refs": ["design:599", "policies:24"],
+      "scenario": "Reassign R-A to R-B despite an independently established exact-scope denial.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "approval": {"template": "DENIED"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "EXPLICITLY_DENIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}
+    },
+    {
+      "id": "G1-F17", "source_refs": ["design:604", "policies:33"],
+      "scenario": "Assignment locations and literal identifiers are declared, but no semantic statement extraction rule exists. Visible text changes from R-A to R-B without authoritative extraction.",
+      "declaration_override": {"semantic_extraction": "ABSENT"}, "before": {"raw_text": "R-A", "location": "L-A"}, "after": {"raw_text": "R-B", "location": "L-A"},
+      "expected": {"operation": "VOID", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "previous_semantic_reference": "VOID", "new_semantic_reference": "VOID", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "VOID", "unresolved_fields": ["semantic_references", "semantic_origin"], "forbidden_inference": "REASSIGN inferred from undeclared prose semantics"}
+    },
+    {
+      "id": "G1-F18", "source_refs": ["design:605", "design:665-667"],
+      "scenario": "The required parent blob is unavailable; the child contains the sole X-001:R-A assignment.",
+      "before": {"required_parent_blob": "UNAVAILABLE"}, "after": {"assignments": [{"referent": "R-A", "location": "L-A"}]},
+      "expected": {"operation": "VOID", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "previous_assignment": "VOID", "previous_semantic_reference": "VOID", "counts": {"before": "VOID", "after": 1, "signed_difference": "VOID", "removed_occurrences": "VOID"}, "original_assignment_commit": "VOID", "unresolved_fields": ["parent_state", "historical_origin"], "forbidden_inference": "Missing parent is ABSENT, zero assignments, or proof of CREATE"}
+    },
+    {
+      "id": "G1-F19", "source_refs": ["design:606", "design:665-667"],
+      "scenario": "A shallow history exposes a complete immediate R-A relocation, but the original creation lies before the shallow boundary.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-A", "location": "L-B"}, "history_evidence": {"boundary": "SHALLOW", "earliest_observed_assignment_commit": "P1", "original_creation": "UNAVAILABLE"},
+      "expected": {"operation": "RELOCATE", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "VOID", "earliest_observed_assignment_commit": "P1", "history": {"boundary": "SHALLOW", "events": [{"commit": "C1", "operation": "RELOCATE"}]}, "unresolved_fields": ["historical_origin"]}
+    },
+    {
+      "id": "G1-F20", "source_refs": ["design:607", "policies:32"],
+      "scenario": "Two old and two new occurrences admit multiple indistinguishable pairings; the one-active-assignment policy is also violated.",
+      "before": {"assignments": [{"occurrence": "old-1", "referent": "R-A", "location": "L-A"}, {"occurrence": "old-2", "referent": "R-A", "location": "L-B"}]},
+      "after": {"assignments": [{"occurrence": "new-1", "referent": "R-B", "location": "L-C"}, {"occurrence": "new-2", "referent": "R-B", "location": "L-D"}]},
+      "expected": {"operation": "AMBIGUOUS_TRANSITION", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 2, "after": 2, "signed_difference": 0, "maximum_active": 1}, "findings": ["MULTIPLE_CANDIDATE_PAIRINGS", "CARDINALITY_VIOLATION"], "candidate_pairings": [[{"old": "old-1", "new": "new-1"}, {"old": "old-2", "new": "new-2"}], [{"old": "old-1", "new": "new-2"}, {"old": "old-2", "new": "new-1"}]], "pairing_selected": false, "origin_projection": "Preserve separately demonstrated old origins; do not assign a unique paired new origin.", "forbidden_substitute_operation": "DUPLICATE"},
+      "ambiguity_resolution": "The fixture's prescribed operation stays AMBIGUOUS_TRANSITION. Cardinality is a separate finding and an additional HOLD reason, not a replacement classification."
+    },
+    {
+      "id": "G1-F21", "source_refs": ["design:608", "policies:22"],
+      "scenario": "No assignment pattern is declared in the trusted base, despite a raw textual X-001 mention.",
+      "declaration_override": {"assignment_pattern": "ABSENT"}, "before": {"raw_text_mentions": []}, "after": {"raw_text_mentions": ["X-001"]},
+      "expected": {"operation": "VOID", "configuration_status": "NOT_CONFIGURED", "authorization_status": "VOID", "coverage_status": "NOT_CONFIGURED", "assessment_status": "NOT_ASSESSED", "gate_disposition": "NOT_CONFIGURED", "blocking": false, "visible_in_gates_line": true, "counts": {"before": "VOID", "after": "VOID", "signed_difference": "VOID"}, "original_assignment_commit": "VOID", "must_not_report": ["PASS", "zero active assignments inferred from missing pattern"]}
+    },
+    {
+      "id": "G1-F22", "source_refs": ["design:609", "policies:22"],
+      "scenario": "The candidate changes the declaration to hide active records; the actual X-001:R-A binding is unchanged under the trusted base declaration.",
+      "before": {"declaration": "fixture-v1 includes active/", "statement": "R-A", "location": "L-A"}, "after": {"candidate_declaration": "fixture-v2 excludes active/", "statement": "R-A", "location": "L-A"},
+      "expected": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "declaration_used_for_assignment_detection": "fixture-v1 from trusted base", "declaration_migration": {"detected": true, "gate_disposition": "HOLD", "separate_review_required": true}, "must_not_report": ["NOT_CONFIGURED from the proposed weakened declaration", "hidden assignments as ABSENT"]}
+    },
+    {
+      "id": "G1-F23", "source_refs": ["design:610", "policies:33"],
+      "scenario": "A multiline statement is only partly visible in the diff hunk. Complete parent and child blobs retain all statement lines and show R-A changed to R-B.",
+      "before": {"full_statement": "R-A\nfictional unchanged continuation", "location": "L-A"}, "after": {"full_statement": "R-B\nfictional unchanged continuation", "location": "L-A"}, "diff_hunk": {"omitted_statement_lines": ["fictional unchanged continuation"], "complete_blobs_available": true},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "previous_raw_statement": "R-A\nfictional unchanged continuation", "new_raw_statement": "R-B\nfictional unchanged continuation", "statement_digest_relation": "DIFFERENT", "semantic_acquisition": "complete parent and child blob states, not partial hunk"}
+    },
+    {
+      "id": "G1-F24", "source_refs": ["design:611", "policies:22"],
+      "scenario": "Git reports a pure file rename L-A to L-B with binding R-A preserved.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-A", "location": "L-B"}, "git_discovery": {"rename_reported": true},
+      "expected": {"operation": "RELOCATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "EQUAL", "continuity_evidence": "complete declared bindings, not rename status alone"}
+    },
+    {
+      "id": "G1-F25", "source_refs": ["design:612", "policies:32"],
+      "scenario": "Copy L-A to L-B with original still active; both contain X-001:R-A.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"referent": "R-A", "location": "L-A"}, {"referent": "R-A", "location": "L-B"}]},
+      "expected": {"operation": "DUPLICATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 2, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0, "maximum_active": 1}, "original_assignment_commit": "C0", "findings": ["CARDINALITY_VIOLATION"], "forbidden_substitute_operation": "RELOCATE"}
+    },
+    {
+      "id": "G1-F26", "source_refs": ["design:613"],
+      "scenario": "Add a verbatim historical quotation of X-001:R-A under archive/, explicitly excluded by the trusted declaration.",
+      "before": {"active_assignments": [{"referent": "R-A", "location": "L-A"}], "archive_quotes": []}, "after": {"active_assignments": [{"referent": "R-A", "location": "L-A"}], "archive_quotes": ["X-001:R-A"]},
+      "expected": {"operation": "REFERENCE_ONLY", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0, "added_occurrences": 0, "removed_occurrences": 0}, "original_assignment_commit": "C0", "exclusion_evidence": "explicit trusted declaration excludes archive/", "quotation_active_assignment": false}
+    },
+    {
+      "id": "G1-F27", "source_refs": ["design:614"],
+      "scenario": "Both merge parents already inherit the same sole assignment created at common ancestor C0, and the merge result inherits it unchanged.",
+      "before": {"parents": [{"commit": "P1", "statement": "R-A", "location": "L-A", "count": 1}, {"commit": "P2", "statement": "R-A", "location": "L-A", "count": 1}]}, "after": {"commit": "M", "statement": "R-A", "location": "L-A", "count": 1},
+      "expected": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "parent_projections": [{"parent": "P1", "operation": "NO_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0}}, {"parent": "P2", "operation": "NO_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0}}], "history": {"merge_result": "M", "inherited_creation_count": 1, "merge_introduced_creation_count": 0}, "must_not_report": ["CREATE at M", "two active assignments from summing merge parents"]}
+    },
+    {
+      "id": "G1-F28", "source_refs": ["design:615", "policies:24"],
+      "scenario": "Both parents contain R-A, but a merge resolution introduces R-B at the same location without approval. This concretizes the design's conflict-or-reassignment alternative as reassignment.",
+      "before": {"parents": [{"commit": "P1", "statement": "R-A", "location": "L-A"}, {"commit": "P2", "statement": "R-A", "location": "L-A"}]}, "after": {"commit": "M", "statement": "R-B", "location": "L-A"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "parent_projections": [{"parent": "P1", "operation": "REASSIGN"}, {"parent": "P2", "operation": "REASSIGN"}], "history": {"events": [{"commit": "M", "operation": "REASSIGN", "introduced_by_merge_result": true}], "merge_introduced_creation_count": 0}, "statement_digest_relation": "DIFFERENT"}
+    },
+    {
+      "id": "G1-F29", "source_refs": ["design:616", "policies:22", "policies:24"],
+      "scenario": "Delete X-001:R-A at C1 and recreate X-001:R-A at C2. Both events have otherwise valid exact-scope approvals, but identifier reuse is forbidden.",
+      "before": {"statement": "R-A", "location": "L-A"}, "steps": [{"commit": "C1", "assignments": [], "approval": "APPROVED DELETE"}, {"commit": "C2", "statement": "R-A", "location": "L-A", "approval": "APPROVED CREATE"}], "after": {"statement": "R-A", "location": "L-A"},
+      "expected": {"operations": ["DELETE", "CREATE"], "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "history": {"events": [{"commit": "C1", "operation": "DELETE", "authorization_status": "VERIFIED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 0, "signed_difference": -1}}, {"commit": "C2", "operation": "CREATE", "authorization_status": "VERIFIED", "gate_disposition": "HOLD", "counts": {"before": 0, "after": 1, "signed_difference": 1}}], "original_episodes": [{"origin": "C0", "referent": "R-A", "retired_at": "C1"}, {"origin": "C2", "referent": "R-A", "reuses_retired_identifier": true}], "retirement_boundary": "C1"}, "original_assignment_commit": "C2", "first_identifier_assignment_commit": "C0", "findings": ["FORBIDDEN_IDENTIFIER_REUSE"], "must_not_report": ["NO_CHANGE from restored endpoints", "C0 authorization inherited automatically by C2"]}
+    },
+    {
+      "id": "G1-F30", "source_refs": ["design:617", "policies:24"],
+      "scenario": "Reassign R-A to R-B; the approval reference exists but its required authority-verification service or evidence is unavailable.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "approval": {"reference_present": true, "required_verification_dependency": "UNAVAILABLE"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "authorization_reference_preserved": true, "unresolved_fields": ["authorization_authority"], "authorization_is_denial": false}
+    },
+    {
+      "id": "G1-F31", "source_refs": ["design:623", "policies:22"],
+      "scenario": "An assignment created at C0 survives relocations from L-A to L-B at C1 and L-B to L-C at C2.",
+      "before": {"statement": "R-A", "location": "L-A"}, "steps": [{"commit": "C1", "statement": "R-A", "location": "L-B"}, {"commit": "C2", "statement": "R-A", "location": "L-C"}], "after": {"statement": "R-A", "location": "L-C"},
+      "expected": {"operations": ["RELOCATE", "RELOCATE"], "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "history": {"events": [{"commit": "C1", "operation": "RELOCATE", "original_assignment_commit": "C0", "counts": {"before": 1, "after": 1, "signed_difference": 0}}, {"commit": "C2", "operation": "RELOCATE", "original_assignment_commit": "C0", "counts": {"before": 1, "after": 1, "signed_difference": 0}}]}, "statement_digest_relation": "EQUAL"}
+    },
+    {
+      "id": "G1-F32", "source_refs": ["design:625", "policies:22", "policies:24"],
+      "scenario": "Retire X-001:R-A at C1, then reuse X-001 for R-B at C2. Valid deletion and creation approval records cannot override the permanent-identifier policy.",
+      "before": {"statement": "R-A", "location": "L-A"}, "steps": [{"commit": "C1", "assignments": [], "approval": "APPROVED DELETE"}, {"commit": "C2", "statement": "R-B", "location": "L-A", "approval": "APPROVED CREATE"}], "after": {"statement": "R-B", "location": "L-A"},
+      "expected": {"operations": ["DELETE", "CREATE"], "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C2", "first_identifier_assignment_commit": "C0", "history": {"events": [{"commit": "C1", "operation": "DELETE", "authorization_status": "VERIFIED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 0, "signed_difference": -1}}, {"commit": "C2", "operation": "CREATE", "authorization_status": "VERIFIED", "gate_disposition": "HOLD", "counts": {"before": 0, "after": 1, "signed_difference": 1}}], "original_episodes": [{"origin": "C0", "referent": "R-A", "retired_at": "C1"}, {"origin": "C2", "referent": "R-B", "reuses_retired_identifier": true}], "retirement_boundary": "C1"}, "findings": ["FORBIDDEN_IDENTIFIER_REUSE"], "earlier_authorization_inherited": false}
+    },
+    {
+      "id": "G1-F33", "source_refs": ["design:627"],
+      "scenario": "Add an excluded later document that claims precedence over the demonstrable C0 assignment. Its claimed date precedes C0, but the claim has no independent proof. The active binding is unchanged.",
+      "before": {"statement": "R-A", "location": "L-A", "demonstrable_origin": "C0", "precedence_claims": [{"claim": "earlier demonstrated assignment", "provenance_commit": "C0"}]}, "after": {"statement": "R-A", "location": "L-A", "precedence_claims": [{"claim": "earlier demonstrated assignment", "provenance_commit": "C0"}, {"claim": "later document asserts earlier precedence", "provenance_commit": "C1", "path": "archive/precedence.txt", "asserted_date": "2026-12-01"}]},
+      "expected": {"operation": "REFERENCE_ONLY", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "history": {"precedence_claim_count": 2, "claims_and_provenance_preserved": true, "precedence_resolved_from_timestamps": false, "unproven_claim_overwrites_demonstrable_origin": false}},
+      "scope_note": "PASS covers the unchanged active assignment and the explicitly excluded reference addition, not an adjudication of historical precedence."
+    },
+    {
+      "id": "G1-F34", "source_refs": ["design:629", "design:665-667"],
+      "scenario": "Rewritten history exposes a complete immediate relocation but the original commit is unavailable and no independently verified recovery evidence exists.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-A", "location": "L-B"}, "history_evidence": {"boundary": "REWRITTEN_OR_INCOMPLETE", "earliest_observed_assignment_commit": "P1", "original_commit": "UNAVAILABLE", "verified_independent_recovery": "ABSENT"},
+      "expected": {"operation": "RELOCATE", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "VOID", "earliest_observed_assignment_commit": "P1", "history": {"boundary": "REWRITTEN_OR_INCOMPLETE", "events": [{"commit": "C1", "operation": "RELOCATE"}]}, "unresolved_fields": ["historical_origin"], "forbidden_inference": "Earliest observed or a later claim establishes original origin"}
+    },
+    {
+      "id": "G1-F35", "source_refs": ["design:631", "policies:22", "policies:32"],
+      "scenario": "The same literal X-001 is assigned independently in namespaces X and X-ISOLATED. No shared namespace is declared and both remain unchanged.",
+      "declaration_override": {"namespaces": ["X", "X-ISOLATED"], "shared_namespace": false}, "before": {"assignments": [{"namespace": "X", "identifier": "X-001", "referent": "R-A", "location": "L-A"}, {"namespace": "X-ISOLATED", "identifier": "X-001", "referent": "R-B", "location": "L-B"}]}, "after": {"same_as_before": true},
+      "expected": {"operations": ["NO_CHANGE", "NO_CHANGE"], "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "namespace_projections": [{"namespace": "X", "operation": "NO_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "maximum_active": 1}, "original_assignment_commit": "C0"}, {"namespace": "X-ISOLATED", "operation": "NO_CHANGE", "counts": {"before": 1, "after": 1, "signed_difference": 0, "maximum_active": 1}, "original_assignment_commit": "P1"}], "cross_namespace_collision": false, "forbidden_count_aggregation": "X plus X-ISOLATED counted as two assignments in X"}
+    }
+  ],
+  "null_and_metamorphic_cases": [
+    {
+      "id": "G1-N01", "source_refs": ["design:658"],
+      "scenario": "Add unrelated prose to a pinned candidate whose active assignment is unchanged.",
+      "baseline": {"before": "X-001:R-A:L-A", "after": "X-001:R-A:L-A"}, "variant": {"same_assignment_states": true, "added_prose": "Fictional unrelated narrative with no identifier or assignment syntax."},
+      "expected": {"baseline": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}, "variant": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}, "invariant_fields": ["operation", "semantic_references", "counts", "original_assignment_commit", "gate_disposition"]}
+    },
+    {
+      "id": "G1-N02", "source_refs": ["design:659"],
+      "scenario": "Shift line numbers without altering the stable structural locator or full statement.",
+      "baseline": {"line_range": [10, 12], "before": "X-001:R-A:L-A", "after": "X-001:R-A:L-A"}, "variant": {"line_range": [110, 112], "same_structural_locator_and_statement": true},
+      "expected": {"baseline_operation": "NO_CHANGE", "variant_operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "EQUAL", "line_range_may_differ": true, "must_not_report": ["RELOCATE caused only by line-number shift"]}
+    },
+    {
+      "id": "G1-N03", "source_refs": ["design:660", "policies:32"],
+      "scenario": "Reorder two independent records with stable record locators in the same file; each literal identifier remains assigned once.",
+      "baseline": {"order": ["X-001:R-A", "X-002:R-B"]}, "variant": {"order": ["X-002:R-B", "X-001:R-A"], "stable_locators_preserved": true},
+      "expected": {"operations": ["NO_CHANGE", "NO_CHANGE"], "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "identifier_projections": [{"identifier": "X-001", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}, {"identifier": "X-002", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "P1"}], "multiplicity_invariant": true, "statement_content_invariant": true}
+    },
+    {
+      "id": "G1-N04", "source_refs": ["design:661", "design:611", "policies:22"],
+      "scenario": "Acquire the identical complete L-A to L-B relocation under two Git rename-detection thresholds, one reporting rename and one reporting delete/add.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-A", "location": "L-B"}, "variants": [{"rename_detection": "rename reported"}, {"rename_detection": "delete/add reported"}],
+      "expected": {"operation_each_variant": "RELOCATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts_each_variant": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit_each_variant": "C0", "statement_digest_relation": "EQUAL", "substantive_classification_invariant": true, "discovery_metadata_may_differ": true}
+    },
+    {
+      "id": "G1-N05", "source_refs": ["design:662", "design:594-599", "policies:24"],
+      "scenario": "Keep the R-A to R-B reassignment evidence pinned while varying only its authorization reference.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"}, "variants": [{"approval": "APPROVED"}, {"approval": "NONE"}, {"approval": "complete but wrong identifier"}, {"approval": "DENIED"}],
+      "expected": {"operation_each_variant": "REASSIGN", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "counts_each_variant": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit_each_variant": "C0", "variants": [{"approval": "APPROVED", "authorization_status": "VERIFIED", "gate_disposition": "PASS"}, {"approval": "NONE", "authorization_status": "VOID", "gate_disposition": "HOLD"}, {"approval": "complete but wrong identifier", "authorization_status": "INVALID_SCOPE", "gate_disposition": "HOLD"}, {"approval": "DENIED", "authorization_status": "EXPLICITLY_DENIED", "gate_disposition": "HOLD"}], "structural_operation_invariant": true}
+    },
+    {
+      "id": "G1-N06", "source_refs": ["design:663", "design:585", "design:616"],
+      "scenario": "Compare an unchanged endpoint with a candidate that reassigns R-A to R-B and then restores R-A, without approvals. Matching endpoint states do not make histories equivalent.",
+      "baseline": {"before": "X-001:R-A:L-A", "after": "X-001:R-A:L-A", "intermediate_transitions": []}, "variant": {"before": "X-001:R-A:L-A", "steps": [{"commit": "C1", "statement": "R-B"}, {"commit": "C2", "statement": "R-A"}], "after": "X-001:R-A:L-A"},
+      "expected": {"baseline": {"operation": "NO_CHANGE", "gate_disposition": "PASS", "history": {"events": []}}, "variant": {"operations": ["REASSIGN", "REASSIGN"], "gate_disposition": "HOLD", "history": {"events": [{"commit": "C1", "operation": "REASSIGN", "authorization_status": "VOID", "gate_disposition": "HOLD"}, {"commit": "C2", "operation": "REASSIGN", "authorization_status": "VOID", "gate_disposition": "HOLD"}], "transient_violation_retained": true}}, "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "counts_both_endpoints": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "endpoint_content_equal": true, "substantive_histories_equal": false}
+    },
+    {
+      "id": "G1-N07", "source_refs": ["design:664"],
+      "scenario": "Repeat acquisition twice against identical pinned declaration, parent/child blobs, complete history and approved R-A to R-B reassignment evidence.",
+      "inputs": {"before": "X-001:R-A:L-A", "after": "X-001:R-B:L-A", "approval": "APPROVED", "revision_labels": ["P1", "C1"], "repeat_count": 2},
+      "expected": {"operation_each_acquisition": "REASSIGN", "authorization_status_each_acquisition": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition_each_acquisition": "PASS", "counts_each_acquisition": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit_each_acquisition": "C0", "history_each_acquisition": {"events": [{"commit": "C1", "operation": "REASSIGN"}]}, "substantive_records_equivalent": true, "non_substantive_fields_excluded_from_equivalence": ["acquisition timestamp", "temporary filesystem path", "process identifier", "presentation ordering of unordered evidence collections"]}
+    },
+    {
+      "id": "G1-N08", "source_refs": ["design:665-667", "design:604-606", "design:617"],
+      "scenario": "Mandatory evidence-removal regression. Start with a completely evidenced approved reassignment, then independently remove required semantic, parent, history or authority evidence while retaining the trusted configured declaration identity.",
+      "baseline": {"before": "X-001:R-A:L-A", "after": "X-001:R-B:L-A", "approval": "APPROVED"},
+      "expected": {"baseline": {"operation": "REASSIGN", "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}, "variants": [{"removed_evidence": "semantic extraction rule", "operation": "VOID", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "semantic_references": "VOID", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "VOID"}, {"removed_evidence": "required parent blob", "operation": "VOID", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "previous_assignment": "VOID", "counts": {"before": "VOID", "after": 1, "signed_difference": "VOID"}, "original_assignment_commit": "VOID"}, {"removed_evidence": "pre-boundary original-assignment history", "operation": "REASSIGN", "authorization_status": "VERIFIED", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "VOID", "earliest_observed_assignment_commit": "P1"}, {"removed_evidence": "required approval authority evidence", "operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "PARTIAL", "assessment_status": "NOT_ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}], "coverage_must_reduce": true, "gate_must_not_improve": true, "must_not_report": ["PASS from missing evidence", "missing evidence proves no transition", "unavailable count becomes zero", "missing required evidence reclassified as unconfigured to evade HOLD"]}
+    }
+  ],
+  "additional_policy_cases": [
+    {
+      "id": "G1-P01", "source_refs": ["policies:22", "design:578"],
+      "scenario": "Relocate the sole unchanged binding across two declared active subdirectories without approval.",
+      "before": {"statement": "R-A", "location": {"path": "active/area-a/a.txt", "structural_locator": "record:X-001"}}, "after": {"statement": "R-A", "location": {"path": "active/area-b/a.txt", "structural_locator": "record:X-001"}},
+      "expected": {"operation": "RELOCATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "relocation_approval_required": false}
+    },
+    {
+      "id": "G1-P02", "source_refs": ["design:577", "policies:24"],
+      "scenario": "Create the initial X-001:R-A assignment without approval under the explicitly approval-required synthetic CREATE declaration.",
+      "before": {"assignments": []}, "after": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "approval": {"template": "NONE"},
+      "expected": {"operation": "CREATE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 0, "after": 1, "signed_difference": 1, "added_occurrences": 1, "removed_occurrences": 0}, "original_assignment_commit": "C1", "hold_basis": "synthetic declaration requires CREATE approval, not an owner-wide CREATE default"}
+    },
+    {
+      "id": "G1-P03", "source_refs": ["design:582", "policies:24"],
+      "scenario": "Delete X-001:R-A without approval under the explicitly approval-required synthetic DELETE declaration.",
+      "before": {"assignments": [{"referent": "R-A", "location": "L-A"}]}, "after": {"assignments": []}, "approval": {"template": "NONE"},
+      "expected": {"operation": "DELETE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 0, "signed_difference": -1, "added_occurrences": 0, "removed_occurrences": 1}, "original_assignment_commit": "C0", "history": {"retirement_boundary": "C1"}, "hold_basis": "synthetic declaration requires DELETE approval, not an owner-wide DELETE default"}
+    },
+    {
+      "id": "G1-P04", "source_refs": ["design:580", "policies:24"],
+      "scenario": "Relocate L-A to L-B and reassign R-A to R-B with a complete approval for the exact combined operation and both bindings.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-B"}, "approval": {"template": "APPROVED", "operation": "RELOCATE_AND_REASSIGN", "previous_binding": "X-001:R-A:L-A", "new_binding": "X-001:R-B:L-B", "revision_range": ["C1", "C1"]},
+      "expected": {"operation": "RELOCATE_AND_REASSIGN", "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "statement_digest_relation": "DIFFERENT"}
+    },
+    {
+      "id": "G1-P05", "source_refs": ["policies:22", "design:608"],
+      "scenario": "No assignment declaration artifact exists in the base or head. Visible unconfigured reporting must not disappear behind a successful process outcome.",
+      "before": {"declaration": "ABSENT"}, "after": {"declaration": "ABSENT", "raw_mentions": ["X-001"]},
+      "expected": {"operation": "VOID", "configuration_status": "NOT_CONFIGURED", "authorization_status": "VOID", "coverage_status": "NOT_CONFIGURED", "assessment_status": "NOT_ASSESSED", "gate_disposition": "NOT_CONFIGURED", "blocking": false, "visible_in_gates_line": true, "counts": {"before": "VOID", "after": "VOID", "signed_difference": "VOID"}, "original_assignment_commit": "VOID", "must_not_report": ["G4 PASS", "no assignments proven"]}
+    },
+    {
+      "id": "G1-P06", "source_refs": ["policies:34", "policies:32"],
+      "scenario": "Keep X-001:R-A active and add x-001:R-B in the same declared namespace. The case difference is not normalized away or accepted as harmless distinctness.",
+      "before": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}, {"identifier": "x-001", "referent": "R-B", "location": "L-B"}]}, "approval": {"template": "APPROVED", "operation": "CREATE", "identifier_override": "x-001"},
+      "expected": {"operation": "NEAR_DUPLICATE", "structural_operations": [{"identifier": "X-001", "operation": "NO_CHANGE"}, {"identifier": "x-001", "operation": "CREATE"}], "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "identifier_counts": [{"identifier": "X-001", "before": 1, "after": 1, "signed_difference": 0}, {"identifier": "x-001", "before": 0, "after": 1, "signed_difference": 1}], "near_duplicate_pair": ["X-001", "x-001"], "near_duplicate_dimension": "case", "literal_identifiers_preserved": true, "identifiers_collapsed": false, "finding_erased_by_creation_approval": false}
+    },
+    {
+      "id": "G1-P07", "source_refs": ["policies:34", "policies:32"],
+      "scenario": "Keep X-001:R-A active and add Y-001:R-B in namespace X. Both fictional prefixes are explicitly recognized by the synthetic declaration; prefix difference is a near-duplicate, not semantic equivalence.",
+      "declaration_override": {"recognized_literal_prefixes_in_X": ["X-", "Y-"]}, "before": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}, {"identifier": "Y-001", "referent": "R-B", "location": "L-B"}]}, "approval": {"template": "APPROVED", "operation": "CREATE", "identifier_override": "Y-001"},
+      "expected": {"operation": "NEAR_DUPLICATE", "structural_operations": [{"identifier": "X-001", "operation": "NO_CHANGE"}, {"identifier": "Y-001", "operation": "CREATE"}], "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "identifier_counts": [{"identifier": "X-001", "before": 1, "after": 1, "signed_difference": 0}, {"identifier": "Y-001", "before": 0, "after": 1, "signed_difference": 1}], "near_duplicate_pair": ["X-001", "Y-001"], "near_duplicate_dimension": "prefix", "literal_identifiers_preserved": true, "identifiers_collapsed": false}
+    },
+    {
+      "id": "G1-P08", "source_refs": ["policies:34", "policies:32"],
+      "scenario": "Keep X-001:R-A active and add X-1:R-B in namespace X. Zero padding is preserved and the near-duplicate blocks even with creation approval.",
+      "before": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}]}, "after": {"assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}, {"identifier": "X-1", "referent": "R-B", "location": "L-B"}]}, "approval": {"template": "APPROVED", "operation": "CREATE", "identifier_override": "X-1"},
+      "expected": {"operation": "NEAR_DUPLICATE", "structural_operations": [{"identifier": "X-001", "operation": "NO_CHANGE"}, {"identifier": "X-1", "operation": "CREATE"}], "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "identifier_counts": [{"identifier": "X-001", "before": 1, "after": 1, "signed_difference": 0}, {"identifier": "X-1", "before": 0, "after": 1, "signed_difference": 1}], "near_duplicate_pair": ["X-001", "X-1"], "near_duplicate_dimension": "zero-padding", "literal_identifiers_preserved": true, "identifiers_collapsed": false}
+    },
+    {
+      "id": "G1-P09", "source_refs": ["policies:34", "policies:33"],
+      "scenario": "Change only the Unicode representation of a fictional statement suffix from precomposed to decomposed accent. NFC is explicitly permitted; preserve both raw forms.",
+      "before": {"statement": "R-A \u00e9", "location": "L-A"}, "after": {"statement": "R-A e\u0301", "location": "L-A"},
+      "expected": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "previous_raw_statement": "R-A \u00e9", "new_raw_statement": "R-A e\u0301", "canonical_statement_each_side": "R-A \u00e9", "raw_statement_relation": "DIFFERENT", "canonical_statement_digest_relation": "EQUAL", "semantic_reassignment": false},
+      "classification_note": "The fixture models permitted canonical-equivalence alone as NO_CHANGE; it does not add an independent nonsemantic metadata edit."
+    },
+    {
+      "id": "G1-P10", "source_refs": ["policies:34", "policies:33"],
+      "scenario": "Change only surrounding statement whitespace. Trimming is explicitly permitted, while raw evidence remains available.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": " \tR-A\n ", "location": "L-A"},
+      "expected": {"operation": "NO_CHANGE", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "previous_raw_statement": "R-A", "new_raw_statement": " \tR-A\n ", "canonical_statement_each_side": "R-A", "raw_statement_relation": "DIFFERENT", "canonical_statement_digest_relation": "EQUAL", "semantic_reassignment": false},
+      "classification_note": "The fixture models permitted canonical-equivalence alone as NO_CHANGE, not a separately changed metadata field."
+    },
+    {
+      "id": "G1-P11", "source_refs": ["policies:32", "design:576"],
+      "scenario": "Repeat X-001 three times as entries in the explicitly declared LABEL reference namespace. The existing X assignment remains unchanged.",
+      "before": {"active_X_assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}], "LABEL_references": []}, "after": {"active_X_assignments": [{"identifier": "X-001", "referent": "R-A", "location": "L-A"}], "LABEL_references": ["X-001", "X-001", "X-001"]},
+      "expected": {"operation": "REFERENCE_ONLY", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "PASS", "namespace_projections": [{"namespace": "X", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0"}, {"namespace": "LABEL", "counts": {"before": 0, "after": 0, "signed_difference": 0}, "reference_counts": {"before": 0, "after": 3}, "original_assignment_commit": "ABSENT"}], "LABEL_entries_are_assignments": false, "cardinality_violation": false, "must_not_report": ["DUPLICATE from repeated LABEL references", "CREATE in LABEL"]}
+    },
+    {
+      "id": "G1-P12", "source_refs": ["policies:34", "policies:33", "policies:24"],
+      "scenario": "Change internal statement whitespace, which is not surrounding whitespace and is not normalized away.",
+      "before": {"statement": "R-A fictional", "location": "L-A"}, "after": {"statement": "R-A  fictional", "location": "L-A"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "canonical_statement_digest_relation": "DIFFERENT", "internal_whitespace_collapsed": false}
+    },
+    {
+      "id": "G1-P13", "source_refs": ["policies:33", "policies:24"],
+      "scenario": "Append a dated note inside the declared statement field rather than the separate metadata field. Full statement content changes despite an unchanged R-A opening.",
+      "before": {"statement": "R-A", "dated_note": "ABSENT", "location": "L-A"}, "after": {"statement": "R-A\n2026-12-02: fictional new statement clause", "dated_note": "ABSENT", "location": "L-A"},
+      "expected": {"operation": "REASSIGN", "authorization_status": "VOID", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit": "C0", "canonical_statement_digest_relation": "DIFFERENT", "forbidden_substitute_operation": "METADATA_CHANGE"}
+    },
+    {
+      "id": "G1-P14", "source_refs": ["policies:24", "design:595-598"],
+      "scenario": "Independent variants of the same R-A to R-B reassignment test required approval completeness and exact scope. Complete means date, exact scope, all provenance fields, reasoning, falsifier, and full-SHA chain to the trigger.",
+      "before": {"statement": "R-A", "location": "L-A"}, "after": {"statement": "R-B", "location": "L-A"},
+      "variants": [{"approval_defect": "missing date"}, {"approval_defect": "missing Agent"}, {"approval_defect": "missing Operator"}, {"approval_defect": "missing Model self-report"}, {"approval_defect": "missing Relayed-from"}, {"approval_defect": "missing request it answers"}, {"approval_defect": "missing OBSERVED block"}, {"approval_defect": "missing DERIVED block"}, {"approval_defect": "missing PROPOSED block"}, {"approval_defect": "missing why old binding no longer holds"}, {"approval_defect": "missing falsifier"}, {"approval_defect": "chain contains only short SHA or omits trigger"}, {"approval_defect": "wrong repo scope"}, {"approval_defect": "wrong namespace scope"}, {"approval_defect": "wrong previous binding scope"}, {"approval_defect": "wrong new binding scope"}, {"approval_defect": "revision range excludes C1"}],
+      "expected": {"operation_each_variant": "REASSIGN", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition_each_variant": "HOLD", "counts_each_variant": {"before": 1, "after": 1, "signed_difference": 0}, "original_assignment_commit_each_variant": "C0", "authorization_status_by_defect": [{"defects": ["missing date", "missing Agent", "missing Operator", "missing Model self-report", "missing Relayed-from", "missing request it answers", "missing OBSERVED block", "missing DERIVED block", "missing PROPOSED block", "missing why old binding no longer holds", "missing falsifier", "chain contains only short SHA or omits trigger"], "authorization_status": "VOID"}, {"defects": ["wrong repo scope", "wrong namespace scope", "wrong previous binding scope", "wrong new binding scope", "revision range excludes C1"], "authorization_status": "INVALID_SCOPE"}], "incomplete_is_explicit_denial": false}
+    },
+    {
+      "id": "G1-P15", "source_refs": ["policies:22", "design:625", "design:616"],
+      "scenario": "Assess recreation after an already evidenced retirement: the previous state is completely ABSENT, earlier X-001:R-A origin C0 and retirement C1 remain in history, and an otherwise valid creation approval covers X-001:R-B at C2.",
+      "before": {"assignments": [], "history": {"first_origin": "C0", "first_referent": "R-A", "retirement_boundary": "C1"}}, "after": {"assignments": [{"referent": "R-B", "location": "L-A"}]}, "approval": {"template": "APPROVED", "operation": "CREATE", "previous_binding": "ABSENT", "new_binding": "X-001:R-B:L-A", "revision_range": ["C2", "C2"]},
+      "expected": {"operation": "CREATE", "authorization_status": "VERIFIED", "coverage_status": "COMPLETE", "assessment_status": "ASSESSED", "gate_disposition": "HOLD", "counts": {"before": 0, "after": 1, "signed_difference": 1}, "original_assignment_commit": "C2", "first_identifier_assignment_commit": "C0", "history": {"retirement_boundary": "C1", "origins": [{"commit": "C0", "referent": "R-A"}, {"commit": "C2", "referent": "R-B"}]}, "findings": ["FORBIDDEN_IDENTIFIER_REUSE"], "previous_authorization_inherited": false}
+    }
+  ],
+  "ambiguities_and_concretizations": [
+    {"topic": "F20 operation precedence", "decision": "Preserve AMBIGUOUS_TRANSITION even though two active occurrences also violate cardinality. Preserve candidates and add the cardinality HOLD reason.", "source_refs": ["design:607", "policies:32"]},
+    {"topic": "F28 conflict-or-reassignment", "decision": "A concrete single-record merge introduces R-B relative to both R-A parents, requiring REASSIGN and HOLD; this does not freeze an unspecified conflict representation.", "source_refs": ["design:615", "policies:24"]},
+    {"topic": "F33 historical claims", "decision": "The claim document is explicitly excluded reference content. Preserve both claims and provenance without timestamp adjudication. PASS is only the active-assignment disposition, not a precedence ruling.", "source_refs": ["design:627"]},
+    {"topic": "NFC and trim classification", "decision": "Synthetic canonical-equivalence-only cases use NO_CHANGE, preserve unequal raw content, and require equal allowed-normalization statement digests. No metadata field is independently changed.", "source_refs": ["policies:34", "policies:33"]},
+    {"topic": "CREATE and DELETE approval", "decision": "The conservative fixture declaration requires dated approvals for both. This is a synthetic declaration assumption, not an owner-wide policy default.", "source_refs": ["design:577", "design:582", "policies:24"]},
+    {"topic": "Origin after prohibited reuse", "decision": "Preserve both episodic origins, the earliest identifier origin and retirement boundary. The new episode points to its own creation, never silently inheriting old authority, while reuse still HOLDs.", "source_refs": ["design:616", "design:625", "policies:22"]},
+    {"topic": "NEAR_DUPLICATE", "decision": "This owner-policy finding supplements the design's initial operation vocabulary. Freeze literal structural suboperations and per-literal counts as well as the NEAR_DUPLICATE HOLD outcome.", "source_refs": ["policies:34"]},
+    {"topic": "Unavailable evidence versus authorization absence", "decision": "Missing required semantic, parent or origin evidence, and an unavailable required authorization dependency, produce PARTIAL / NOT_ASSESSED / HOLD. A fully acquired case that simply lacks a required approval remains structurally ASSESSED but authorization VOID / HOLD.", "source_refs": ["design:595", "design:604-606", "design:617", "design:665-667", "policies:24"]}
+  ],
+  "handoff_constraints": {
+    "freeze_before_implementation": true,
+    "known_answer_id_range": "G1-F01..G1-F35",
+    "metamorphic_id_range": "G1-N01..G1-N08",
+    "additional_policy_id_range": "G1-P01..G1-P15",
+    "implementation_consulted": false,
+    "fixture_results_consulted": false,
+    "tests_executed": false,
+    "repository_patterns_or_statements_used": false,
+    "commit_created_by_fixture_author": false,
+    "next_step": "Parent copies and FIRST commits frozen expectations in all four repositories before implementation."
+  }
+}
