@@ -63,6 +63,7 @@
       "what": "The exit 37 option is on I-94 at Rothsay, Minnesota: a different event from this descent. It is not one of this case's rejections.",
       "source": "owner, voice 2026-12-07 20:12 (exit 37 is on I-94, a different event) and 20:14 (confirmed exit 37 = Rothsay; reads 37 or 38 by direction and labelling); JinnZ2 dispatch/QUEUE.md lines 376-377",
       "moved_to": "constraint-assembly/cases_split/rothsay-exit37.json (outside cases/: components not recorded, so not scored)",
+      "owner_answer": "2026-12-08 07:45 CST, voice: \"No, exit 37 got confused somehow into Thompson Hill.\" The row was a conflation; it is not a rejection from this descent or from the Rothsay trip.",
       "effect": "3 rejections grounded in this event (Highway 2 exit, 21st Street exit, full brake application), not 4. OPEN_RESEARCH CA_012 and CA_013 say four; see the dated note there."
     }
   ]
