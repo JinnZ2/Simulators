@@ -20,13 +20,17 @@
   "budget_terms": "VOID",
   "date": "UNKNOWN",
   "open": [
-    "Where the ruled_out_by wording came from (which session or model wrote it) is not traced.",
-    "Whether the Thompson Hill descent had a third exit option that the exit 37 row displaced: UNKNOWN."
+    "Which session first wrote '37th Street exit' as 'exit 37': not traced."
   ],
   "owner_answer": {
     "date": "2026-12-08 07:45 CST",
     "source": "owner, voice",
     "quote": "No, exit 37 got confused somehow into Thompson Hill.",
     "reading": "CONFLATION: the exit 37 row was mixed into the Thompson Hill (grade-stop) case. It is not a rejection from the Rothsay 2025-11-25 trip either; on that trip she took exit 37 to reach the truck stop at 38."
+  },
+  "owner_answer_2": {
+    "date": "2026-12-08 07:48 CST",
+    "source": "owner, voice",
+    "reading": "The row's origin: her description of the 37th Street exit on the Thompson Hill descent. Restored to grade-stop.json as '37th Street exit'. This file stays as the record of the label drift (37th Street -> exit 37 -> Rothsay)."
   }
 }

@@ -517,3 +517,7 @@ This framework does not pretend otherwise.
 ## Correction note, 2026-12-08 (CA_012, CA_013)
 
 CA_012 and CA_013 above say grade-stop has four grounded rejections. The owner placed the exit 37 row on I-94 at Rothsay, a different event (voice 2026-12-07 20:12, 20:14). That row now sits in `cases_split/rothsay-exit37.json` (outside `cases/`, unscored until its components are recorded) (PROPOSED), and `grade-stop.json` moves it out of `rejected` into a `corrections` field, text verbatim. Grounded rejections from this descent: 3. CA_013's claim (assembly, not selection) still rests on three rejections, each grounded in a named constraint. The rows above are left unedited.
+
+## Correction note, 2026-12-08 07:48 (supersedes the three-rejection note above)
+
+Owner, voice: the row was the **37th Street exit** on this descent (runs into residential, stop sign on a downhill grade; a semi out of brakes cannot stop there without risk to people). Only the label drifted: "37th Street exit" -> "exit 37" -> I-94 Rothsay. Restored to `grade-stop.json`; CA_012 and CA_013's "four grounded rejections" stand as originally written.

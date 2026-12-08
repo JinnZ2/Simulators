@@ -37,6 +37,7 @@
     }
   ],
   "rejected": [
+    {"option": "37th Street exit", "ruled_out_by": "runs straight into residential; stop sign at the bottom on a downhill grade. With no brakes a semi cannot stop there in time, and there is no guarantee of not running into people", "provenance": "owner, voice 2026-12-08 07:48 CST: \"There's a 37th Street exit there, but I could not take that ... you're going to run straight in to residential. There's a stop sign there, and it's a downhill grade. You can't take that exit if you're out of brakes. You can't stop a semi there in time ... and guarantee you're not going to run into people.\" Restored 2026-12-08; the earlier row read \"exit 37\" (label lost in transcription, see corrections[1])"},
     {"option": "Highway 2 exit", "ruled_out_by": "geometry and speed carried into it"},
     {"option": "21st Street exit", "ruled_out_by": "vehicles backed up on the ramp — the exit terminates in stationary mass"},
     {"option": "full brake application on the roadway", "ruled_out_by": "insufficient air to complete the stop, and a following semi with no gap. Spends the consumable and leaves nothing"}
@@ -65,6 +66,15 @@
       "moved_to": "constraint-assembly/cases_split/rothsay-exit37.json (outside cases/: components not recorded, so not scored)",
       "owner_answer": "2026-12-08 07:45 CST, voice: \"No, exit 37 got confused somehow into Thompson Hill.\" The row was a conflation; it is not a rejection from this descent or from the Rothsay trip.",
       "effect": "3 rejections grounded in this event (Highway 2 exit, 21st Street exit, full brake application), not 4. OPEN_RESEARCH CA_012 and CA_013 say four; see the dated note there."
+    },
+    {
+      "date": "2026-12-08",
+      "row": "rejected[0] (37th Street exit), RESTORED",
+      "state": "SUPERSEDES the conflation reading in corrections[0]",
+      "what": "The row was a real rejection from this descent: the 37th Street exit, not I-94 exit 37. The label \"37th Street exit\" became \"exit 37\" and was then read as the Rothsay exit. The owner's reasons match the moved row's wording (stop sign, downhill beyond), so the content was hers and only the label drifted.",
+      "source": "owner, voice 2026-12-08 07:48 CST (quoted in the row's provenance field)",
+      "effect": "4 rejections grounded in this event again: 37th Street exit, Highway 2 exit, 21st Street exit, full brake application. The 2026-12-08 README and OPEN_RESEARCH notes saying three are superseded by the notes beside them.",
+      "label_chain": "37th Street exit -> exit 37 (number kept, street dropped) -> I-94 exit 37 at Rothsay (wrong event). A transcript-repair (TN2) instance."
     }
   ]
 }
