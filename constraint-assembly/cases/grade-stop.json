@@ -41,6 +41,10 @@
     {"option": "21st Street exit", "ruled_out_by": "vehicles backed up on the ramp — the exit terminates in stationary mass"},
     {"option": "full brake application on the roadway", "ruled_out_by": "insufficient air to complete the stop, and a following semi with no gap. Spends the consumable and leaves nothing"}
   ],
+  "route_context": [
+    {"name": "37th Street exit", "described": "runs straight into residential; stop sign on a downhill grade; a semi out of brakes cannot stop there in time without risk to people", "status": "NAMED_IN_RETRIEVAL, not weighed in the event"},
+    {"name": "27th Street exit", "described": "VOID (named only)", "status": "NAMED_IN_RETRIEVAL, not weighed in the event"}
+  ],
   "budget_terms": ["stored air pressure", "distance remaining before terminal geometry", "physical force available for unassisted steering"],
   "diagnostic": {
     "cause_known": false,
@@ -65,6 +69,27 @@
       "moved_to": "constraint-assembly/cases_split/rothsay-exit37.json (outside cases/: components not recorded, so not scored)",
       "owner_answer": "2026-12-08 07:45 CST, voice: \"No, exit 37 got confused somehow into Thompson Hill.\" The row was a conflation; it is not a rejection from this descent or from the Rothsay trip.",
       "effect": "3 rejections grounded in this event (Highway 2 exit, 21st Street exit, full brake application), not 4. OPEN_RESEARCH CA_012 and CA_013 say four; see the dated note there."
+    },
+    {
+      "date": "2026-12-08",
+      "row": "rejected[0] (37th Street exit), RESTORED",
+      "state": "SUPERSEDES the conflation reading in corrections[0]",
+      "what": "The row was a real rejection from this descent: the 37th Street exit, not I-94 exit 37. The label \"37th Street exit\" became \"exit 37\" and was then read as the Rothsay exit. The owner's reasons match the moved row's wording (stop sign, downhill beyond), so the content was hers and only the label drifted.",
+      "source": "owner, voice 2026-12-08 07:48 CST (quoted in the row's provenance field)",
+      "effect": "4 rejections grounded in this event again: 37th Street exit, Highway 2 exit, 21st Street exit, full brake application. The 2026-12-08 README and OPEN_RESEARCH notes saying three are superseded by the notes beside them.",
+      "label_chain": "37th Street exit -> exit 37 (number kept, street dropped) -> I-94 exit 37 at Rothsay (wrong event). A transcript-repair (TN2) instance."
+    },
+    {
+      "date": "2026-12-08",
+      "row": "37th Street exit, moved from rejected[] to route_context; 27th Street exit added there",
+      "state": "SUPERSEDES corrections[1] (the restore)",
+      "what": "Both exits were named while the owner put a shape-stored memory into words, not weighed as options during the descent. A rejection row records an option weighed in the event; a name surfaced in retrieval goes to route_context and is not scored.",
+      "source": "owner, voice 2026-12-08 07:49-07:50 CST: \"that wasn't like part of what was needed\"; \"I use words to try to pull out the memories to put into words ... I store things in memory in geometry and shapes ... sometimes I do stream of consciousness ... or I start speaking and then I correct myself ... halfway through\"",
+      "effect": "3 rejections grounded in this event: Highway 2 exit, 21st Street exit, full brake application.",
+      "attribution": "owner, voice 2026-12-08 07:51 CST: \"say that that was my mistake ... I know what the exits look like. I know the shape of them. I know which one comes which. But finding the names for them is difficult. And so I talk to try to find the names ... Names, dates, places ... are not strongly associated with my memory. Spatial geometry. The environment, the circumstances, and the physics. Those are very strong.\" Error class: LABEL (name retrieval), not STRUCTURE (exit shapes and sequence held).",
+      "anchor_strength": "STRONG (owner): spatial geometry, environment, circumstances, physics. WEAK (owner): names (incl. place names), dates. Places themselves are held by geography (corrected 07:54, below). Read the account for structure; treat every name, number and date in it as a CANDIDATE to check against a map or record (TN1 date candidate; JinnZ2 two_maps), never as the fixed point.",
+      "place_encoding": "owner, voice 2026-12-08 07:54 CST, correcting 'places' as weak: a place is held as a general symbol, condensed. Names work the same way: the names heard frequently in a setting (India, America, the reservation) form a compressed baseline, and what is remembered is the DEVIATION from that baseline; the deviation is the marker used to pull a memory out. Owner, same call, 07:54: \"I don't remember places by their names. I remember them by their geography.\" Reading: a PLACE is held by its geography (strong anchor); its NAME is a separate label, recovered through the name baseline and its deviations. So an exact place name in her account is a candidate to check against a map or record; the geography is the held signal.",
+      "intake_rule": "PROPOSED for field-case intake (TN3): keep NAMED_IN_RETRIEVAL apart from WEIGHED_IN_EVENT; a spoken account surfaces nearby names on the way to the event, and a reader that scores every named option as a rejection inflates the case."
     }
   ]
 }

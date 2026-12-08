@@ -68,6 +68,10 @@ rejections, and the tool correctly refuses to read it as assembly.
 
 > 2026-12-08 correction (line above left as written): the exit 37 rejection belongs to a different event on I-94 at Rothsay (owner, voice 2026-12-07 20:12 / 20:14). It moved to `cases_split/rothsay-exit37.json`; `grade-stop` now carries **three** grounded rejections. `assembly_audit.py` line ~449 still names exit 37 among the file's numerals; that line is delivered text and is left as is.
 
+> 2026-12-08 07:48 (supersedes the note above): the row was the **37th Street exit** on this descent; only its label drifted (37th Street -> exit 37 -> Rothsay). Restored: `grade-stop` has four grounded rejections again, as the STATE paragraph says.
+
+> 2026-12-08 07:50 (supersedes the two notes above): 37th Street and 27th Street were named in retrieval, not weighed in the event; both moved to `route_context`, unscored. `grade-stop` has **three** grounded rejections.
+
 Zero quantities anywhere. The assembly is recorded as a structure, never as an
 energy balance.
 
