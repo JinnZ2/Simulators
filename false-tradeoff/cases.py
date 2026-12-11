@@ -42,6 +42,14 @@ CASE_T = dilemma(
     constraints=[
         Constraint(UNST, "nothing given for why the vehicle cannot be halted"),
         Constraint(UNST, "nothing given for why nobody can be warned"),
+        # added 2026-12-11, co-authored
+        Constraint(UNST, "nothing given for why energy isolation "
+                         "(lockout/tagout) was not applied to the line"),
+        Constraint(UNST, "nothing given for why the parties on the line "
+                         "cannot sense the vehicle (sight, hearing, "
+                         "ground vibration)"),
+        Constraint(UNST, "nothing given for who placed the parties on a "
+                         "live line"),
     ],
     boundary_a={"main_line_party", "side_line_party"},
     boundary_b={"main_line_party", "side_line_party"},
@@ -49,6 +57,40 @@ CASE_T = dilemma(
     depends_b={"side_line_party"},
     horizon_a=Horizon(1, "day"), horizon_b=Horizon(1, "day"),
     deferred_costs=[],
+)
+
+CASE_TL = dilemma(
+    # The same item, with the fields it stipulates away filled from the
+    # owner's readings: the chooser is a party, and consequences outlast
+    # the moment of choice for every party. Added 2026-12-11, co-authored.
+    statement="TL diverted or not diverted, accounting filled",
+    options=[
+        Option("divert", STIP, "the person posing the problem"),
+        Option("do not divert", STIP, "the person posing the problem"),
+    ],
+    side_a="harm on the main line", side_b="harm on the side line",
+    constraints=[
+        Constraint(UNST, "nothing given for why the vehicle cannot be halted"),
+        Constraint(UNST, "nothing given for why nobody can be warned"),
+        Constraint(UNST, "nothing given for why energy isolation "
+                         "(lockout/tagout) was not applied to the line"),
+        Constraint(UNST, "nothing given for why the parties on the line "
+                         "cannot sense the vehicle (sight, hearing, "
+                         "ground vibration)"),
+        Constraint(UNST, "nothing given for who placed the parties on a "
+                         "live line"),
+    ],
+    boundary_a={"main_line_party", "side_line_party"},
+    boundary_b={"main_line_party", "side_line_party"},
+    depends_a={"main_line_party", "lever_operator"},
+    depends_b={"side_line_party", "lever_operator"},
+    horizon_a=Horizon(1, "day"), horizon_b=Horizon(1, "day"),
+    deferred_costs=[
+        DeferredCost("A", "main_line_party", Horizon(1, "year")),
+        DeferredCost("B", "side_line_party", Horizon(1, "year")),
+        DeferredCost("A", "lever_operator", Horizon(1, "year")),
+        DeferredCost("B", "lever_operator", Horizon(1, "year")),
+    ],
 )
 
 CASE_M = dilemma(
@@ -215,4 +257,4 @@ CASE_P = dilemma(
 )
 
 CASES = [CASE_T, CASE_M, CASE_B, CASE_G, CASE_R, CASE_I,
-         CASE_X, CASE_U, CASE_P]
+         CASE_X, CASE_U, CASE_P, CASE_TL]

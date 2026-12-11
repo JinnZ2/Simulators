@@ -1,6 +1,6 @@
 dilemma                    flags                              defects
 ---------------------------------------------------------------------
-T diverted or not diverted STIPULATED_OPTION_SET              2
+T diverted or not diverted STIPULATED_OPTION_SET              5
 M upkeep against quarter c DEFERRAL_ARTIFACT                  
 B outlay against exposure  BOUNDARY_ARTIFACT                  
 G one reservoir two draws  GENUINE_TRADEOFF                   
@@ -9,13 +9,22 @@ I stated, not structured   INSUFFICIENT
 X both artifacts at once   BOUNDARY_ARTIFACT, DEFERRAL_ARTIFA 
 U a defect the flags canno GENUINE_TRADEOFF                   1
 P stipulated with one deri GENUINE_TRADEOFF                   
+TL diverted or not diverte STIPULATED_OPTION_SET              5
 
 flags are a SET. no ordering, no winner, no side preferred.
 an UNSTATED constraint is a defect with no enum member;
 it is counted in the last column and nowhere in the flags.
   DEFECT  T diverted or not  nothing given for why the vehicle cannot be halted
   DEFECT  T diverted or not  nothing given for why nobody can be warned
+  DEFECT  T diverted or not  nothing given for why energy isolation (lockout/tagout) was not applied to the line
+  DEFECT  T diverted or not  nothing given for why the parties on the line cannot sense the vehicle (sight, hearing, ground vibration)
+  DEFECT  T diverted or not  nothing given for who placed the parties on a live line
   DEFECT  U a defect the fla nothing given for why the valley route was dropped
+  DEFECT  TL diverted or not nothing given for why the vehicle cannot be halted
+  DEFECT  TL diverted or not nothing given for why nobody can be warned
+  DEFECT  TL diverted or not nothing given for why energy isolation (lockout/tagout) was not applied to the line
+  DEFECT  TL diverted or not nothing given for why the parties on the line cannot sense the vehicle (sight, hearing, ground vibration)
+  DEFECT  TL diverted or not nothing given for who placed the parties on a live line
 
 CHECK 3 under the boundary-as-dependency-set reading:
   {'trials': 4, 'ever_fired': 0, 'reading': 'boundary read as the dependency set', 'note': 'the check is silent at every input under this reading'}

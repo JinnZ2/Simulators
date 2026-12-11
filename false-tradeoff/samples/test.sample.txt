@@ -14,6 +14,7 @@ ok     case 'I stated, not structured' resolves as marked
 ok     case 'X both artifacts at once' resolves as marked
 ok     case 'U a defect the flags can' resolves as marked
 ok     case 'P stipulated with one de' resolves as marked
+ok     case 'TL diverted or not diver' resolves as marked
 ok     at least 6 hand-built cases
 ok     FALSIFIER: case G returns GENUINE_TRADEOFF
 ok     FALSIFIER: case G returns it ALONE
@@ -34,6 +35,7 @@ ok     swapping sides does not move the flags: I stated, not structured
 ok     swapping sides does not move the flags: X both artifacts at once
 ok     swapping sides does not move the flags: U a defect the flags can
 ok     swapping sides does not move the flags: P stipulated with one de
+ok     swapping sides does not move the flags: TL diverted or not diver
 ok     every returned flag is a TradeoffRead member, never a side
 ok     DECLARATION states it does not resolve tradeoffs
 ok     DECLARATION lists every return
@@ -66,4 +68,4 @@ ok     the module refuses --selftest and names where the checks live
 ok     no case carries an expected flag set
 ok     the statement string is carried and read by nothing
 
-67 checks, 0 failed
+69 checks, 0 failed

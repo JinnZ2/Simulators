@@ -11842,7 +11842,14 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   rather than exiting 0 on an invocation that runs nothing, and every
   `[CHOICE n]` is printed where it is taken. Check count printed by
   `python3 test_tradeoff.py` rather than stored. Stdlib only, no pytest, no
-  network, parses under 3.9, phone-buildable, CC0.
+  network, parses under 3.9, phone-buildable, CC0. **2026-12-11, co-authored:**
+  CASE_T gains three named UNSTATED constraints (lockout/tagout, sensing
+  channels, who placed the parties on a live line; defect pin 2 → 5) and
+  CASE_TL adds the chooser as a shared dependency with costs past the
+  horizon — **`FT_015`/`FT_016`, found by running: the chooser sits in
+  neither ledger and its costs appear in no field of the record**; README
+  gains the owner's readings of the type case and the knotted-ball
+  reader-side chain (K0–K8); `FT_014`/`FT_017` PROPOSED.
 - `return-path/` — A work order delivered verbatim and built to it: score a
   correction channel against four requirements and return the **SET** of
   requirements failed. It does not rank, recommend or resolve, and it does not

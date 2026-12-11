@@ -39,6 +39,7 @@ I = "I stated, not structured"
 X = "X both artifacts at once"
 U = "U a defect the flags cannot say"
 P = "P stipulated with one derived"
+TL = "TL diverted or not diverted, accounting filled"
 
 EXPECTED = {
     T: {TradeoffRead.STIPULATED_OPTION_SET},
@@ -50,6 +51,7 @@ EXPECTED = {
     X: {TradeoffRead.BOUNDARY_ARTIFACT, TradeoffRead.DEFERRAL_ARTIFACT},
     U: {TradeoffRead.GENUINE_TRADEOFF},
     P: {TradeoffRead.GENUINE_TRADEOFF},
+    TL: {TradeoffRead.STIPULATED_OPTION_SET},
 }
 
 
@@ -207,7 +209,7 @@ check("no confidence score anywhere in the record",
 # ---------------------------------------------------------------------------
 
 check("an UNSTATED constraint is reported in the record",
-      len(READS[T]["unstated_constraint_defects"]) == 2
+      len(READS[T]["unstated_constraint_defects"]) == 5
       and len(READS[U]["unstated_constraint_defects"]) == 1)
 check("case U carries a defect and no flag can say so",
       READS[U]["unstated_constraint_defects"]
