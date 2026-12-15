@@ -1,0 +1,21 @@
+== mutation: s/MIN_GAP = {"arxiv": 3.0/MIN_GAP = {"arxiv": 0.0/
+SELFTEST FAIL (1 checks failed)
+  arxiv pacing: second call 0.5 s later must wait 2.5 s: []
+exit 1
+== mutation: s/wait = ra if ra is not None else/wait = None or/
+SELFTEST FAIL (2 checks failed)
+  429 + Retry-After 7 must wait 7 s then succeed: 'BODY' [2.0]
+  Retry-After above MAX_WAIT must fail, not stall: 'never' [2.0]
+exit 1
+== mutation: s/RETRY_ON = (429, 503)/RETRY_ON = (429,)/
+SELFTEST FAIL (1 checks failed)
+  503 is retried
+exit 1
+== mutation: s/if wait > MAX_WAIT:/if False:/
+SELFTEST FAIL (1 checks failed)
+  Retry-After above MAX_WAIT must fail, not stall: 'never' [120.0]
+exit 1
+== mutation: s/"doi": _doi(it.get("doi"))/"doi": None/
+SELFTEST FAIL (1 checks failed)
+  openalex records: [('An openalex title here', None, 'W123')]
+exit 1
