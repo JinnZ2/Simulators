@@ -15318,6 +15318,16 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   in their place; the gated schema is ABSENT. KNOWN_RED §11/§12 carry the
   tree-level failures the landing found. Stdlib only, parses under 3.9,
   phone-buildable, CC0.
+- `benchmark-query-provenance/` — Study-method rule, PROPOSED: before
+  comparing two benchmark numbers, check how each benchmark's queries were
+  elicited (read-the-document, real users, translated, generated). Sourced
+  to two runs of the Indus review agent on low-resource Indic retrieval,
+  landed verbatim in `SOURCE_DROP.md` with the grader's fixes left out on
+  the owner's word. `CLAIM_TABLE.md` carries `BQP_001..BQP_016`, every row
+  SAME_FAMILY: six grader-CHECKED MIRACL / INDIC-MARCO numbers, two
+  competing explanations UNRESOLVED, three OWED gaps, one OUT_OF_ENVELOPE
+  specimen. The Mr. TyDi average conflict is an arXiv v1/v2 split, read
+  through a fetch summary; a hand read is owed. No code.
 - `SYNTHESIS.md` — Top-level synthesis describing how the three folders
   fit together, how claims flow between them, and how to read the
   artifacts in order.
