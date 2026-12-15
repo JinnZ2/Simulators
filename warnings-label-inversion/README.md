@@ -141,3 +141,17 @@ after the VERIFY resolution 2241436e455ecdb7;
 78f94d67d792cbbd; `model_corpus_arm.py` first version 05f6e3a32212bfda, with authors / window / mini 741489ea3e2dbdfd.
 
 CC0.
+
+## historical_gradient_table.py (added 2026-11-30, co-authored)
+
+Cases on one axis, POWER_OVER (hold a lead by delaying or denying the other
+side) to GET_BETTER (own precision / innovation), modelled on
+`warnings_branch_table.py`: rows by case, a strategy per row, VOID slots kept
+and counted. Seed rows: chip export controls vs DeepSeek and Huawei-SMIC; race
+framing shedding checks (Minab, operator-named, every slot VOID); Thermopylae
+and a guerrilla/Fabian class row; Arreguin-Toft (2001) and Lyall & Wilson
+(2009), both VERIFY (stated from memory, not opened). "Delay" carries two
+senses (deny vs buy_time); buy_time rows are kept off the axis. The tally is
+axis x outcome over rows with both filled (n = 2, both CONTESTED); no rule is
+picked. `python3 historical_gradient_table.py --selftest` (6 checks).
+
