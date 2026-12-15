@@ -1,0 +1,2 @@
+VERDICT: PASS cases=16 checks=404 failed=0
+exit=0
