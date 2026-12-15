@@ -1,0 +1,38 @@
+{
+ "schema": "perplexity-mg-repro-pin/1",
+ "frozen_inputs_origin": {
+  "repository": "JinnZ2/Simulators",
+  "pull_request": 360,
+  "author_agent": "Manus",
+  "freeze_commit": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "freeze_time": "2026-12-02T20:57Z",
+  "folder": "methodological-calibration/"
+ },
+ "frozen_files": {
+  "frozen/EXPECTED_RESULTS.json": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "frozen/FIXTURE_MANIFEST.json": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+  "frozen/fixtures/cross.json": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+  "frozen/fixtures/metamorphic.json": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+  "frozen/fixtures/mg001.json": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+  "frozen/fixtures/mg002.json": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+  "frozen/fixtures/mg003.json": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17"
+ },
+ "copy_rule": "byte-identical copies; runner refuses to run if any hash differs",
+ "spec": {
+  "repository": "JinnZ2/JinnZ2",
+  "branch": "claude/work-orders/2026-12-02-dispatch",
+  "commit": "d406f88dc2329a865c8029a9f73b2aa27b0ecdb3",
+  "wo_g2": {
+   "path": "audit/work-orders/2026-12-02/WO-G2_DESIGN_GPT-6.2.txt",
+   "sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51"
+  },
+  "k1d": {
+   "path": "audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+   "sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1"
+  }
+ },
+ "own_frozen_files": {
+  "empirical/fixtures.json": "9e939a184cf4bda86245f1d4704e189614158477ca3f3887c521c92a369d04dd",
+  "empirical/EXPECTED_RESULTS.json": "b32cc5df1cce2a69db446515e8aeba9e1fabcd711d6d457311b26ecb483522a7"
+ }
+}
