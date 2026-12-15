@@ -1,0 +1,3182 @@
+{
+  "case_identifier": "MG002-F13-ORAL",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A001",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "EXECUTED",
+      "observed": "EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A002",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "MG002-C01",
+      "observed": "MG002-C01",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A003",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": "MG002-C02",
+      "observed": "MG002-C02",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A004",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": "MG002-C03",
+      "observed": "MG002-C03",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A005",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": "MG002-C04",
+      "observed": "MG002-C04",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A006",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": "MG002-C05",
+      "observed": "MG002-C05",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A007",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": "MG002-C06",
+      "observed": "MG002-C06",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A008",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "MG002-C07",
+      "observed": "MG002-C07",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A009",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "MG002-C08",
+      "observed": "MG002-C08",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A010",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": "MG002-C09",
+      "observed": "MG002-C09",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A011",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "MG002-C10",
+      "observed": "MG002-C10",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A012",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "MG002-C11",
+      "observed": "MG002-C11",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A013",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "MG002-C12",
+      "observed": "MG002-C12",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A014",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": "MG002-C13",
+      "observed": "MG002-C13",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A015",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "MG002-C14",
+      "observed": "MG002-C14",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A016",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "SYNTHETIC",
+      "observed": "SYNTHETIC",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.data_origin",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A017",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A018",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A019",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "day",
+      "observed": "day",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.physical_units",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A020",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.right_censored",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A021",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.left_truncated",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A022",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.termination_observed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A023",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.observation_gap_duration",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A024",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A025",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.survived_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A026",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.failed_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A027",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.unobserved_outcome_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A028",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.monitoring.covered_duration",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A029",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.monitoring.gap_duration",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A030",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 1.0,
+      "observed": 1.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.monitoring.coverage_fraction",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A031",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.covered_time_at_risk",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A032",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 0.0,
+      "observed": 0.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG002-C06.measured_value",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A033",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.overlap_pair_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A034",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.overlap_duration_union",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A035",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": 4,
+      "observed": 4,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A036",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.recorded_observation_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A037",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A038",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "ESTABLISHED_WITHIN_SCOPE",
+      "observed": "ESTABLISHED_WITHIN_SCOPE",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A039",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.identified_origin_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A040",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.established_dependent_record_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A041",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.unresolved_lineage_record_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A042",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": {
+        "lower": 2,
+        "upper": 2
+      },
+      "observed": {
+        "lower": 2,
+        "upper": 2
+      },
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.origin_count_bounds",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A043",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": 4,
+      "observed": 4,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.node_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A044",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.edge_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A045",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.multi_parent_node_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A046",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": [
+        {
+          "child_identifier": "B",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-A-B"
+          ],
+          "parent_identifier": "A",
+          "relation": "COPIED_FROM"
+        },
+        {
+          "child_identifier": "C",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-B-C"
+          ],
+          "parent_identifier": "B",
+          "relation": "COPIED_FROM"
+        }
+      ],
+      "observed": [
+        {
+          "child_identifier": "B",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-A-B"
+          ],
+          "parent_identifier": "A",
+          "relation": "COPIED_FROM"
+        },
+        {
+          "child_identifier": "C",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-B-C"
+          ],
+          "parent_identifier": "B",
+          "relation": "COPIED_FROM"
+        }
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.measured_value.edges",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A047",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": [
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-A"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "A",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-A",
+          "originating_event_identifier": "OA",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-B"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "B",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-B",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "A"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "A"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-B"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 10
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-C"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "C",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-C",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "B"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "B"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-C"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 20
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-D"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "D",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-D",
+          "originating_event_identifier": "OD",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        }
+      ],
+      "observed": [
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-A"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "A",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-A",
+          "originating_event_identifier": "OA",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-B"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "B",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-B",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "A"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "A"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-B"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 10
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-C"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "C",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-C",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "B"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "B"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-C"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 20
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-D"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "D",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-D",
+          "originating_event_identifier": "OD",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        }
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.provenance.nodes",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A048",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A049",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.failure_boundary_established",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A050",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unresolved_lineage_record_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A051",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": [],
+      "observed": [],
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.missing_exposure_intervals",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A052",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unknown_magnitude_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A053",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unknown_generator_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A054",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": 2,
+      "observed": 2,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.measured_value.maximum_transmission_depth",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A055",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": [
+        10,
+        10
+      ],
+      "observed": [
+        10,
+        10
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.measured_value.terminal_content_values",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A056",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.measured_value.novel_information_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A057",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.measured_value.externally_verified_addition_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A058",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A059",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "NO_STATISTICAL_MODEL",
+      "observed": "NO_STATISTICAL_MODEL",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A060",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "VALID_WITHIN_SCOPE",
+      "observed": "VALID_WITHIN_SCOPE",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A061",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "oral",
+      "observed": "oral",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.provenance.nodes.0.transmission_medium",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A062",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "SIM-MG-002",
+      "observed": "SIM-MG-002",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.instrument_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A063",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "observed": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.assumptions",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A064",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.observed_operational_time",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A065",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unobserved_recovery_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A066",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A067",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "NO_OBSERVED_EVENTS",
+      "observed": "NO_OBSERVED_EVENTS",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A068",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A069",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A070",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": {
+        "basis": "Explicit independently generated synthetic acquisition events and known closed lineage, not different observers or graph roots.",
+        "evidence_references": [
+          "SYNTHETIC:independent-process-certificate"
+        ],
+        "independent_group_sets": [
+          [
+            "OA",
+            "OD"
+          ]
+        ],
+        "status": "ESTABLISHED"
+      },
+      "observed": {
+        "basis": "Explicit independently generated synthetic acquisition events and known closed lineage, not different observers or graph roots.",
+        "evidence_references": [
+          "SYNTHETIC:independent-process-certificate"
+        ],
+        "independent_group_sets": [
+          [
+            "OA",
+            "OD"
+          ]
+        ],
+        "status": "ESTABLISHED"
+      },
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.provenance.independence_evidence",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A071",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.statistical_model",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.07011127471923828,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg002.py",
+    "--input",
+    "/tmp/mg-offline-funpowr6/input.json",
+    "--output",
+    "/tmp/mg-offline-funpowr6/output.json"
+  ],
+  "execution_status": "EXECUTED",
+  "exit_code": 0,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A001",
+      "channel_identifier": "execution_status",
+      "expected": "EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A002",
+      "channel_identifier": "MG002-C01",
+      "expected": "MG002-C01",
+      "operator": "equal",
+      "path": "channels.MG002-C01.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A003",
+      "channel_identifier": "MG002-C02",
+      "expected": "MG002-C02",
+      "operator": "equal",
+      "path": "channels.MG002-C02.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A004",
+      "channel_identifier": "MG002-C03",
+      "expected": "MG002-C03",
+      "operator": "equal",
+      "path": "channels.MG002-C03.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A005",
+      "channel_identifier": "MG002-C04",
+      "expected": "MG002-C04",
+      "operator": "equal",
+      "path": "channels.MG002-C04.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A006",
+      "channel_identifier": "MG002-C05",
+      "expected": "MG002-C05",
+      "operator": "equal",
+      "path": "channels.MG002-C05.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A007",
+      "channel_identifier": "MG002-C06",
+      "expected": "MG002-C06",
+      "operator": "equal",
+      "path": "channels.MG002-C06.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A008",
+      "channel_identifier": "MG002-C07",
+      "expected": "MG002-C07",
+      "operator": "equal",
+      "path": "channels.MG002-C07.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A009",
+      "channel_identifier": "MG002-C08",
+      "expected": "MG002-C08",
+      "operator": "equal",
+      "path": "channels.MG002-C08.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A010",
+      "channel_identifier": "MG002-C09",
+      "expected": "MG002-C09",
+      "operator": "equal",
+      "path": "channels.MG002-C09.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A011",
+      "channel_identifier": "MG002-C10",
+      "expected": "MG002-C10",
+      "operator": "equal",
+      "path": "channels.MG002-C10.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A012",
+      "channel_identifier": "MG002-C11",
+      "expected": "MG002-C11",
+      "operator": "equal",
+      "path": "channels.MG002-C11.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A013",
+      "channel_identifier": "MG002-C12",
+      "expected": "MG002-C12",
+      "operator": "equal",
+      "path": "channels.MG002-C12.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A014",
+      "channel_identifier": "MG002-C13",
+      "expected": "MG002-C13",
+      "operator": "equal",
+      "path": "channels.MG002-C13.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A015",
+      "channel_identifier": "MG002-C14",
+      "expected": "MG002-C14",
+      "operator": "equal",
+      "path": "channels.MG002-C14.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A016",
+      "channel_identifier": "MG002-C14",
+      "expected": "SYNTHETIC",
+      "operator": "equal",
+      "path": "raw.input.data_origin"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A017",
+      "channel_identifier": "MG002-C14",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "raw.input.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A018",
+      "channel_identifier": "MG002-C01",
+      "expected": 100,
+      "operator": "equal",
+      "path": "channels.MG002-C01.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A019",
+      "channel_identifier": "MG002-C01",
+      "expected": "day",
+      "operator": "equal",
+      "path": "channels.MG002-C01.physical_units"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A020",
+      "channel_identifier": "MG002-C01",
+      "expected": false,
+      "operator": "equal",
+      "path": "raw.persistence.right_censored"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A021",
+      "channel_identifier": "MG002-C01",
+      "expected": false,
+      "operator": "equal",
+      "path": "raw.persistence.left_truncated"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A022",
+      "channel_identifier": "MG002-C01",
+      "expected": false,
+      "operator": "equal",
+      "path": "raw.persistence.termination_observed"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A023",
+      "channel_identifier": "MG002-C01",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.persistence.observation_gap_duration"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A024",
+      "channel_identifier": "MG002-C02",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C02.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A025",
+      "channel_identifier": "MG002-C02",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.survived_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A026",
+      "channel_identifier": "MG002-C02",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.failed_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A027",
+      "channel_identifier": "MG002-C02",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.unobserved_outcome_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A028",
+      "channel_identifier": "MG002-C06",
+      "expected": 100,
+      "operator": "equal",
+      "path": "raw.monitoring.covered_duration"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A029",
+      "channel_identifier": "MG002-C06",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.monitoring.gap_duration"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A030",
+      "channel_identifier": "MG002-C06",
+      "expected": 1.0,
+      "operator": "approx",
+      "path": "raw.monitoring.coverage_fraction",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A031",
+      "channel_identifier": "MG002-C06",
+      "expected": 100,
+      "operator": "equal",
+      "path": "raw.exposure.covered_time_at_risk"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A032",
+      "channel_identifier": "MG002-C06",
+      "expected": 0.0,
+      "operator": "approx",
+      "path": "channels.MG002-C06.measured_value",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A033",
+      "channel_identifier": "MG002-C05",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.overlap_pair_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A034",
+      "channel_identifier": "MG002-C05",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.overlap_duration_union"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A035",
+      "channel_identifier": "MG002-C09",
+      "expected": 4,
+      "operator": "equal",
+      "path": "channels.MG002-C09.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A036",
+      "channel_identifier": "MG002-C09",
+      "expected": 2,
+      "operator": "equal",
+      "path": "raw.provenance.recorded_observation_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A037",
+      "channel_identifier": "MG002-C10",
+      "expected": 2,
+      "operator": "equal",
+      "path": "channels.MG002-C10.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A038",
+      "channel_identifier": "MG002-C10",
+      "expected": "ESTABLISHED_WITHIN_SCOPE",
+      "operator": "equal",
+      "path": "channels.MG002-C10.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A039",
+      "channel_identifier": "MG002-C10",
+      "expected": 2,
+      "operator": "equal",
+      "path": "raw.provenance.identified_origin_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A040",
+      "channel_identifier": "MG002-C10",
+      "expected": 2,
+      "operator": "equal",
+      "path": "raw.provenance.established_dependent_record_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A041",
+      "channel_identifier": "MG002-C10",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.unresolved_lineage_record_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A042",
+      "channel_identifier": "MG002-C10",
+      "expected": {
+        "lower": 2,
+        "upper": 2
+      },
+      "operator": "equal",
+      "path": "raw.provenance.origin_count_bounds"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A043",
+      "channel_identifier": "MG002-C11",
+      "expected": 4,
+      "operator": "equal",
+      "path": "raw.provenance.node_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A044",
+      "channel_identifier": "MG002-C11",
+      "expected": 2,
+      "operator": "equal",
+      "path": "raw.provenance.edge_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A045",
+      "channel_identifier": "MG002-C11",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.multi_parent_node_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A046",
+      "channel_identifier": "MG002-C11",
+      "expected": [
+        {
+          "child_identifier": "B",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-A-B"
+          ],
+          "parent_identifier": "A",
+          "relation": "COPIED_FROM"
+        },
+        {
+          "child_identifier": "C",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-B-C"
+          ],
+          "parent_identifier": "B",
+          "relation": "COPIED_FROM"
+        }
+      ],
+      "operator": "equal",
+      "path": "channels.MG002-C11.measured_value.edges"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A047",
+      "channel_identifier": "MG002-C11",
+      "expected": [
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-A"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "A",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-A",
+          "originating_event_identifier": "OA",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-B"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "B",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-B",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "A"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "A"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-B"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 10
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-C"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "C",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-C",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "B"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "B"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-C"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 20
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-D"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "D",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-D",
+          "originating_event_identifier": "OD",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        }
+      ],
+      "operator": "equal",
+      "path": "raw.input.provenance.nodes"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A048",
+      "channel_identifier": "MG002-C08",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C08.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A049",
+      "channel_identifier": "MG002-C14",
+      "expected": false,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.failure_boundary_established"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A050",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unresolved_lineage_record_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A051",
+      "channel_identifier": "MG002-C14",
+      "expected": [],
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.missing_exposure_intervals"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A052",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unknown_magnitude_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A053",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unknown_generator_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A054",
+      "channel_identifier": "MG002-C13",
+      "expected": 2,
+      "operator": "equal",
+      "path": "channels.MG002-C13.measured_value.maximum_transmission_depth"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A055",
+      "channel_identifier": "MG002-C13",
+      "expected": [
+        10,
+        10
+      ],
+      "operator": "equal",
+      "path": "channels.MG002-C13.measured_value.terminal_content_values"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A056",
+      "channel_identifier": "MG002-C13",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C13.measured_value.novel_information_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A057",
+      "channel_identifier": "MG002-C13",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C13.measured_value.externally_verified_addition_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A058",
+      "channel_identifier": "MG002-C12",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C12.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A059",
+      "channel_identifier": "MG002-C12",
+      "expected": "NO_STATISTICAL_MODEL",
+      "operator": "equal",
+      "path": "channels.MG002-C12.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A060",
+      "channel_identifier": "MG002-C10",
+      "expected": "VALID_WITHIN_SCOPE",
+      "operator": "equal",
+      "path": "channels.MG002-C10.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A061",
+      "channel_identifier": "MG002-C11",
+      "expected": "oral",
+      "operator": "equal",
+      "path": "raw.input.provenance.nodes.0.transmission_medium"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A062",
+      "channel_identifier": "MG002-C14",
+      "expected": "SIM-MG-002",
+      "operator": "equal",
+      "path": "raw.input.instrument_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A063",
+      "channel_identifier": "MG002-C14",
+      "expected": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "operator": "equal",
+      "path": "raw.input.assumptions"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A064",
+      "channel_identifier": "MG002-C01",
+      "expected": 100,
+      "operator": "equal",
+      "path": "raw.persistence.observed_operational_time"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A065",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unobserved_recovery_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A066",
+      "channel_identifier": "MG002-C07",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C07.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A067",
+      "channel_identifier": "MG002-C07",
+      "expected": "NO_OBSERVED_EVENTS",
+      "operator": "equal",
+      "path": "channels.MG002-C07.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A068",
+      "channel_identifier": "MG002-C08",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG002-C08.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A069",
+      "channel_identifier": "MG002-C08",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG002-C08.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A070",
+      "channel_identifier": "MG002-C11",
+      "expected": {
+        "basis": "Explicit independently generated synthetic acquisition events and known closed lineage, not different observers or graph roots.",
+        "evidence_references": [
+          "SYNTHETIC:independent-process-certificate"
+        ],
+        "independent_group_sets": [
+          [
+            "OA",
+            "OD"
+          ]
+        ],
+        "status": "ESTABLISHED"
+      },
+      "operator": "equal",
+      "path": "raw.input.provenance.independence_evidence"
+    },
+    {
+      "assertion_identifier": "MG002-F13-ORAL-A071",
+      "channel_identifier": "MG002-C12",
+      "expected": null,
+      "operator": "equal",
+      "path": "raw.input.statistical_model"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+  "fixture_identifier": "MG002-F13",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "3094465a2f806d8498fb651e9bddd0f688f3c9b7d68211ad43b082bac875b520",
+  "instrument_identifier": "SIM-MG-002",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "assumptions": [
+      "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+      "Conditions apply only within the declared observation and claim scope.",
+      "No robustness ranking or transmission-medium weight is authorized."
+    ],
+    "claim_scope": "declared synthetic operational persistence and signal claim",
+    "data_origin": "SYNTHETIC",
+    "evidence_classification": "PROPOSED",
+    "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+    "exposure": {
+      "category_taxonomy": [
+        "pressure"
+      ],
+      "dependence_evidence": {
+        "basis": "Empty event inventory under complete declared monitoring.",
+        "evidence_references": [
+          "SYNTHETIC:coverage-certificate"
+        ],
+        "status": "ESTABLISHED"
+      },
+      "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+      "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+      "events": [],
+      "generator_inventory": [],
+      "novel_categories": [],
+      "risk_intervals": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+    },
+    "failure_boundary": null,
+    "instrument_identifier": "SIM-MG-002",
+    "monitoring": {
+      "categories_monitored": [
+        "pressure"
+      ],
+      "coverage_intervals": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "detection_thresholds": [
+        {
+          "category": "pressure",
+          "units": "kPa",
+          "value": 0.1
+        }
+      ],
+      "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+      "gap_intervals": [],
+      "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+      "temporal_resolution": {
+        "units": "day",
+        "value": 1
+      }
+    },
+    "persistence": {
+      "criterion": "System remains in its declared operating region or records explicit termination.",
+      "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+      "known_interruptions": [],
+      "left_truncation": {
+        "entry_time": 0,
+        "present": false,
+        "prior_history_known": true
+      },
+      "measurement_resolution": {
+        "units": "day",
+        "value": 1
+      },
+      "observation_gaps": [],
+      "operational_monitoring_coverage": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "right_censoring": {
+        "present": false,
+        "reason": null,
+        "time": null
+      },
+      "termination_observed": false,
+      "uncertainty": {
+        "kind": "synthetic exact endpoints",
+        "units": "day",
+        "value": 0
+      },
+      "window": {
+        "end": 100,
+        "start": 0,
+        "time_units": "day"
+      }
+    },
+    "provenance": {
+      "completeness": "COMPLETE",
+      "content_metric": {
+        "measurement_resolution": 1,
+        "name": "retained verified signal items",
+        "uncertainty": 0,
+        "units": "item"
+      },
+      "edges": [
+        {
+          "child_identifier": "B",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-A-B"
+          ],
+          "parent_identifier": "A",
+          "relation": "COPIED_FROM"
+        },
+        {
+          "child_identifier": "C",
+          "claim_scope": "declared synthetic signal claim",
+          "evidence_references": [
+            "SYNTHETIC:relation-B-C"
+          ],
+          "parent_identifier": "B",
+          "relation": "COPIED_FROM"
+        }
+      ],
+      "independence_evidence": {
+        "basis": "Explicit independently generated synthetic acquisition events and known closed lineage, not different observers or graph roots.",
+        "evidence_references": [
+          "SYNTHETIC:independent-process-certificate"
+        ],
+        "independent_group_sets": [
+          [
+            "OA",
+            "OD"
+          ]
+        ],
+        "status": "ESTABLISHED"
+      },
+      "medium_independence_rule": "Medium has no automatic weight.",
+      "nodes": [
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-A"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "A",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-A",
+          "originating_event_identifier": "OA",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-B"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "B",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-B",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "A"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "A"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-B"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 10
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-C"
+          ],
+          "kind": "COPY",
+          "measurement_resolution": 1,
+          "node_identifier": "C",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-C",
+          "originating_event_identifier": null,
+          "parent_identifiers": [
+            "B"
+          ],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [
+            "B"
+          ],
+          "transformation_history": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:transform-C"
+              ],
+              "externally_verified_addition": false,
+              "operation": "SYNTHETIC transmission/content change",
+              "retained_content_value": 10,
+              "verification_parent_identifiers": []
+            }
+          ],
+          "transmission_medium": "oral",
+          "transmission_time": 20
+        },
+        {
+          "claim": "declared synthetic signal claim",
+          "content_units": "item",
+          "content_value": 10,
+          "evidence_references": [
+            "SYNTHETIC:node-D"
+          ],
+          "kind": "ORIGINAL_OBSERVATION",
+          "measurement_resolution": 1,
+          "node_identifier": "D",
+          "novel_independently_acquired_information": false,
+          "observer_or_process": "process-D",
+          "originating_event_identifier": "OD",
+          "parent_identifiers": [],
+          "recorded_uncertainty": 0,
+          "shared_instrument_identifier": null,
+          "shared_upstream_data_identifiers": [],
+          "transformation_history": [],
+          "transmission_medium": "oral",
+          "transmission_time": 0
+        }
+      ],
+      "origin_group_assignments": [
+        {
+          "basis": "explicit originating acquisition, not root count",
+          "node_identifier": "A",
+          "origin_group_identifier": "OA"
+        },
+        {
+          "basis": "explicit originating acquisition, not root count",
+          "node_identifier": "D",
+          "origin_group_identifier": "OD"
+        }
+      ],
+      "originating_events": [
+        {
+          "event_identifier": "OA",
+          "evidence_references": [
+            "SYNTHETIC:origin-A"
+          ],
+          "observed_at": 0,
+          "observer_or_process": "process-A",
+          "origin_group_identifier": "OA",
+          "units": "observation event"
+        },
+        {
+          "event_identifier": "OD",
+          "evidence_references": [
+            "SYNTHETIC:origin-D"
+          ],
+          "observed_at": 0,
+          "observer_or_process": "process-D",
+          "origin_group_identifier": "OD",
+          "units": "observation event"
+        }
+      ],
+      "unknown_origin_bounds_assumptions": {
+        "maximum_one_origin_per_artifact": true,
+        "minimum_one_origin_per_nonempty_inventory": true,
+        "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+      }
+    },
+    "requested_analysis": "DESCRIPTIVE",
+    "schema_version": 1,
+    "source_ledger": [
+      {
+        "fixture_evidence_classification": "PROPOSED",
+        "gpt_acquisition_status": "ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION",
+        "kimi_evidence_classification": "DERIVED",
+        "kimi_reading_status": "table of contents and secondary analyses; full text not read",
+        "numerical_source_data_acquisition_status": "NOT_ACQUIRED",
+        "permitted_use": "Proposed medium-equivalent testimony provenance; no weaker status for oral evidence.",
+        "source_identifier": "K1-08"
+      },
+      {
+        "fixture_evidence_classification": "PROPOSED",
+        "gpt_acquisition_status": "ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION",
+        "kimi_evidence_classification": "PROPOSED",
+        "kimi_reading_status": "excerpts, not full",
+        "numerical_source_data_acquisition_status": "NOT_ACQUIRED",
+        "permitted_use": "Proposed derived-witness counting; dependent witnesses remain archived.",
+        "source_identifier": "K1-12"
+      }
+    ],
+    "source_references": [
+      "K1-08",
+      "K1-12"
+    ],
+    "statistical_model": null,
+    "system_identifier": "medium-oral"
+  },
+  "raw_output_text": "{\n  \"channels\": {\n    \"MG002-C01\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C01\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 100,\n      \"measurement_resolution\": {\n        \"units\": \"day\",\n        \"value\": 1\n      },\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"WINDOW_DURATION\",\n      \"physical_units\": \"day\",\n      \"uncertainty\": {\n        \"kind\": \"synthetic exact endpoints\",\n        \"units\": \"day\",\n        \"value\": 0\n      },\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C02\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C02\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 0,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"ABSENT_AT_SENSITIVITY\",\n      \"physical_units\": \"event\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C03\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C03\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": {\n        \"by_event\": []\n      },\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": {\n        \"by_event\": []\n      },\n      \"unresolved_variables\": [\n        \"Unknown magnitudes/units retained; dimensions never summed.\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C04\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C04\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"category_counts\": {},\n        \"novel_categories\": [],\n        \"observed_category_count\": 0\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"DIVERSITY_WITHIN_TAXONOMY\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C05\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C05\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"SYNTHETIC:coverage-certificate\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"dependence_status\": \"NO_OBSERVED_EVENTS\",\n        \"generator_event_counts\": {},\n        \"shared_generator_count\": 0\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"DEPENDENCE_WITHIN_SCOPE\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"No correlation or effective-sample-size estimate follows from overlap or generator labels.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C06\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C06\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 0.0,\n      \"measurement_resolution\": {\n        \"units\": \"day\",\n        \"value\": 1\n      },\n      \"observation_boundary\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"outcome_status\": \"COVERED_TIME_AT_RISK_FREQUENCY\",\n      \"physical_units\": \"event/day\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C07\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C07\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": [],\n      \"outcome_status\": \"NO_OBSERVED_EVENTS\",\n      \"physical_units\": {\n        \"recovery_times\": \"day\",\n        \"residual_state_changes\": null\n      },\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C08\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C08\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"Independent failure-boundary and current-state evidence not established; survival supplies no margin.\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C09\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C09\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 4,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"RECORDED_ARTIFACT_COUNT\",\n      \"physical_units\": \"artifact\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C10\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C10\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"SYNTHETIC:independent-process-certificate\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 2,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"ESTABLISHED_WITHIN_SCOPE\",\n      \"physical_units\": \"independent origin\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C11\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C11\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"common_upstream_dependencies\": [],\n        \"edges\": [\n          {\n            \"child_identifier\": \"B\",\n            \"claim_scope\": \"declared synthetic signal claim\",\n            \"evidence_references\": [\n              \"SYNTHETIC:relation-A-B\"\n            ],\n            \"parent_identifier\": \"A\",\n            \"relation\": \"COPIED_FROM\"\n          },\n          {\n            \"child_identifier\": \"C\",\n            \"claim_scope\": \"declared synthetic signal claim\",\n            \"evidence_references\": [\n              \"SYNTHETIC:relation-B-C\"\n            ],\n            \"parent_identifier\": \"B\",\n            \"relation\": \"COPIED_FROM\"\n          }\n        ],\n        \"nodes\": [\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-A\"\n            ],\n            \"kind\": \"ORIGINAL_OBSERVATION\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"A\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-A\",\n            \"originating_event_identifier\": \"OA\",\n            \"parent_identifiers\": [],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [],\n            \"transformation_history\": [],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 0\n          },\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-B\"\n            ],\n            \"kind\": \"COPY\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"B\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-B\",\n            \"originating_event_identifier\": null,\n            \"parent_identifiers\": [\n              \"A\"\n            ],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [\n              \"A\"\n            ],\n            \"transformation_history\": [\n              {\n                \"evidence_references\": [\n                  \"SYNTHETIC:transform-B\"\n                ],\n                \"externally_verified_addition\": false,\n                \"operation\": \"SYNTHETIC transmission/content change\",\n                \"retained_content_value\": 10,\n                \"verification_parent_identifiers\": []\n              }\n            ],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 10\n          },\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-C\"\n            ],\n            \"kind\": \"COPY\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"C\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-C\",\n            \"originating_event_identifier\": null,\n            \"parent_identifiers\": [\n              \"B\"\n            ],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [\n              \"B\"\n            ],\n            \"transformation_history\": [\n              {\n                \"evidence_references\": [\n                  \"SYNTHETIC:transform-C\"\n                ],\n                \"externally_verified_addition\": false,\n                \"operation\": \"SYNTHETIC transmission/content change\",\n                \"retained_content_value\": 10,\n                \"verification_parent_identifiers\": []\n              }\n            ],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 20\n          },\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-D\"\n            ],\n            \"kind\": \"ORIGINAL_OBSERVATION\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"D\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-D\",\n            \"originating_event_identifier\": \"OD\",\n            \"parent_identifiers\": [],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [],\n            \"transformation_history\": [],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 0\n          }\n        ]\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"DEPENDENCY_INVENTORY\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C12\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C12\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NO_STATISTICAL_MODEL\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"No statistical independence/ESS estimator declared.\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C13\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C13\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"externally_verified_addition_count\": 0,\n        \"maximum_transmission_depth\": 2,\n        \"novel_information_event_count\": 0,\n        \"terminal_content_values\": [\n          10,\n          10\n        ]\n      },\n      \"measurement_resolution\": 1,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"TRANSMISSION_ACCOUNTING\",\n      \"physical_units\": \"item\",\n      \"uncertainty\": 0,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C14\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C14\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"failure_boundary_established\": false,\n        \"missing_exposure_intervals\": [],\n        \"unknown_generator_event_count\": 0,\n        \"unknown_magnitude_event_count\": 0,\n        \"unobserved_recovery_event_count\": 0,\n        \"unresolved_lineage_record_count\": 0\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"UNOBSERVED_CONDITIONS_INVENTORY\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"Failure boundary not independently established.\",\n        \"No statistical model available.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    }\n  },\n  \"execution_status\": \"EXECUTED\",\n  \"instrument_identifier\": \"SIM-MG-002\",\n  \"raw\": {\n    \"exposure\": {\n      \"covered_risk_intervals\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"covered_time_at_risk\": 100,\n      \"duration_distribution\": [],\n      \"event_count\": 0,\n      \"failed_count\": 0,\n      \"occupied_duration_union\": 0,\n      \"occupied_intervals\": [],\n      \"overlap_duration_union\": 0,\n      \"overlap_intervals\": [],\n      \"overlap_pair_count\": 0,\n      \"overlap_pairs\": [],\n      \"survived_count\": 0,\n      \"unknown_generator_event_count\": 0,\n      \"unknown_magnitude_event_count\": 0,\n      \"unobserved_outcome_count\": 0\n    },\n    \"failure_boundary\": {\n      \"established\": false,\n      \"margin\": null,\n      \"representation\": null\n    },\n    \"input\": {\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"claim_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"exposure\": {\n        \"category_taxonomy\": [\n          \"pressure\"\n        ],\n        \"dependence_evidence\": {\n          \"basis\": \"Empty event inventory under complete declared monitoring.\",\n          \"evidence_references\": [\n            \"SYNTHETIC:coverage-certificate\"\n          ],\n          \"status\": \"ESTABLISHED\"\n        },\n        \"event_overlap_rule\": \"Positive-duration intersection of half-open event intervals; union of periods with at least two active events.\",\n        \"event_segmentation_rule\": \"Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.\",\n        \"events\": [],\n        \"generator_inventory\": [],\n        \"novel_categories\": [],\n        \"risk_intervals\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"spatial_dependence_assumptions\": \"Declared common site; spatial dependence not estimated without a model.\"\n      },\n      \"failure_boundary\": null,\n      \"instrument_identifier\": \"SIM-MG-002\",\n      \"monitoring\": {\n        \"categories_monitored\": [\n          \"pressure\"\n        ],\n        \"coverage_intervals\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"detection_thresholds\": [\n          {\n            \"category\": \"pressure\",\n            \"units\": \"kPa\",\n            \"value\": 0.1\n          }\n        ],\n        \"event_inventory_completeness\": \"COMPLETE_WITHIN_DECLARED_SENSITIVITY\",\n        \"gap_intervals\": [],\n        \"sensitivity_status\": \"ESTABLISHED_WITHIN_DECLARED_SCOPE\",\n        \"temporal_resolution\": {\n          \"units\": \"day\",\n          \"value\": 1\n        }\n      },\n      \"persistence\": {\n        \"criterion\": \"System remains in its declared operating region or records explicit termination.\",\n        \"failure_definition\": \"Observed loss of declared operation, not right censoring or missing monitoring.\",\n        \"known_interruptions\": [],\n        \"left_truncation\": {\n          \"entry_time\": 0,\n          \"present\": false,\n          \"prior_history_known\": true\n        },\n        \"measurement_resolution\": {\n          \"units\": \"day\",\n          \"value\": 1\n        },\n        \"observation_gaps\": [],\n        \"operational_monitoring_coverage\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"right_censoring\": {\n          \"present\": false,\n          \"reason\": null,\n          \"time\": null\n        },\n        \"termination_observed\": false,\n        \"uncertainty\": {\n          \"kind\": \"synthetic exact endpoints\",\n          \"units\": \"day\",\n          \"value\": 0\n        },\n        \"window\": {\n          \"end\": 100,\n          \"start\": 0,\n          \"time_units\": \"day\"\n        }\n      },\n      \"provenance\": {\n        \"completeness\": \"COMPLETE\",\n        \"content_metric\": {\n          \"measurement_resolution\": 1,\n          \"name\": \"retained verified signal items\",\n          \"uncertainty\": 0,\n          \"units\": \"item\"\n        },\n        \"edges\": [\n          {\n            \"child_identifier\": \"B\",\n            \"claim_scope\": \"declared synthetic signal claim\",\n            \"evidence_references\": [\n              \"SYNTHETIC:relation-A-B\"\n            ],\n            \"parent_identifier\": \"A\",\n            \"relation\": \"COPIED_FROM\"\n          },\n          {\n            \"child_identifier\": \"C\",\n            \"claim_scope\": \"declared synthetic signal claim\",\n            \"evidence_references\": [\n              \"SYNTHETIC:relation-B-C\"\n            ],\n            \"parent_identifier\": \"B\",\n            \"relation\": \"COPIED_FROM\"\n          }\n        ],\n        \"independence_evidence\": {\n          \"basis\": \"Explicit independently generated synthetic acquisition events and known closed lineage, not different observers or graph roots.\",\n          \"evidence_references\": [\n            \"SYNTHETIC:independent-process-certificate\"\n          ],\n          \"independent_group_sets\": [\n            [\n              \"OA\",\n              \"OD\"\n            ]\n          ],\n          \"status\": \"ESTABLISHED\"\n        },\n        \"medium_independence_rule\": \"Medium has no automatic weight.\",\n        \"nodes\": [\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-A\"\n            ],\n            \"kind\": \"ORIGINAL_OBSERVATION\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"A\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-A\",\n            \"originating_event_identifier\": \"OA\",\n            \"parent_identifiers\": [],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [],\n            \"transformation_history\": [],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 0\n          },\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-B\"\n            ],\n            \"kind\": \"COPY\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"B\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-B\",\n            \"originating_event_identifier\": null,\n            \"parent_identifiers\": [\n              \"A\"\n            ],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [\n              \"A\"\n            ],\n            \"transformation_history\": [\n              {\n                \"evidence_references\": [\n                  \"SYNTHETIC:transform-B\"\n                ],\n                \"externally_verified_addition\": false,\n                \"operation\": \"SYNTHETIC transmission/content change\",\n                \"retained_content_value\": 10,\n                \"verification_parent_identifiers\": []\n              }\n            ],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 10\n          },\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-C\"\n            ],\n            \"kind\": \"COPY\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"C\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-C\",\n            \"originating_event_identifier\": null,\n            \"parent_identifiers\": [\n              \"B\"\n            ],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [\n              \"B\"\n            ],\n            \"transformation_history\": [\n              {\n                \"evidence_references\": [\n                  \"SYNTHETIC:transform-C\"\n                ],\n                \"externally_verified_addition\": false,\n                \"operation\": \"SYNTHETIC transmission/content change\",\n                \"retained_content_value\": 10,\n                \"verification_parent_identifiers\": []\n              }\n            ],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 20\n          },\n          {\n            \"claim\": \"declared synthetic signal claim\",\n            \"content_units\": \"item\",\n            \"content_value\": 10,\n            \"evidence_references\": [\n              \"SYNTHETIC:node-D\"\n            ],\n            \"kind\": \"ORIGINAL_OBSERVATION\",\n            \"measurement_resolution\": 1,\n            \"node_identifier\": \"D\",\n            \"novel_independently_acquired_information\": false,\n            \"observer_or_process\": \"process-D\",\n            \"originating_event_identifier\": \"OD\",\n            \"parent_identifiers\": [],\n            \"recorded_uncertainty\": 0,\n            \"shared_instrument_identifier\": null,\n            \"shared_upstream_data_identifiers\": [],\n            \"transformation_history\": [],\n            \"transmission_medium\": \"oral\",\n            \"transmission_time\": 0\n          }\n        ],\n        \"origin_group_assignments\": [\n          {\n            \"basis\": \"explicit originating acquisition, not root count\",\n            \"node_identifier\": \"A\",\n            \"origin_group_identifier\": \"OA\"\n          },\n          {\n            \"basis\": \"explicit originating acquisition, not root count\",\n            \"node_identifier\": \"D\",\n            \"origin_group_identifier\": \"OD\"\n          }\n        ],\n        \"originating_events\": [\n          {\n            \"event_identifier\": \"OA\",\n            \"evidence_references\": [\n              \"SYNTHETIC:origin-A\"\n            ],\n            \"observed_at\": 0,\n            \"observer_or_process\": \"process-A\",\n            \"origin_group_identifier\": \"OA\",\n            \"units\": \"observation event\"\n          },\n          {\n            \"event_identifier\": \"OD\",\n            \"evidence_references\": [\n              \"SYNTHETIC:origin-D\"\n            ],\n            \"observed_at\": 0,\n            \"observer_or_process\": \"process-D\",\n            \"origin_group_identifier\": \"OD\",\n            \"units\": \"observation event\"\n          }\n        ],\n        \"unknown_origin_bounds_assumptions\": {\n          \"maximum_one_origin_per_artifact\": true,\n          \"minimum_one_origin_per_nonempty_inventory\": true,\n          \"scope\": \"Only ordinary single-origin unknown artifact fixtures; not unrestricted composites.\"\n        }\n      },\n      \"requested_analysis\": \"DESCRIPTIVE\",\n      \"schema_version\": 1,\n      \"source_ledger\": [\n        {\n          \"fixture_evidence_classification\": \"PROPOSED\",\n          \"gpt_acquisition_status\": \"ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION\",\n          \"kimi_evidence_classification\": \"DERIVED\",\n          \"kimi_reading_status\": \"table of contents and secondary analyses; full text not read\",\n          \"numerical_source_data_acquisition_status\": \"NOT_ACQUIRED\",\n          \"permitted_use\": \"Proposed medium-equivalent testimony provenance; no weaker status for oral evidence.\",\n          \"source_identifier\": \"K1-08\"\n        },\n        {\n          \"fixture_evidence_classification\": \"PROPOSED\",\n          \"gpt_acquisition_status\": \"ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION\",\n          \"kimi_evidence_classification\": \"PROPOSED\",\n          \"kimi_reading_status\": \"excerpts, not full\",\n          \"numerical_source_data_acquisition_status\": \"NOT_ACQUIRED\",\n          \"permitted_use\": \"Proposed derived-witness counting; dependent witnesses remain archived.\",\n          \"source_identifier\": \"K1-12\"\n        }\n      ],\n      \"source_references\": [\n        \"K1-08\",\n        \"K1-12\"\n      ],\n      \"statistical_model\": null,\n      \"system_identifier\": \"medium-oral\"\n    },\n    \"monitoring\": {\n      \"coverage_fraction\": 1.0,\n      \"covered_duration\": 100,\n      \"covered_intervals\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"gap_duration\": 0,\n      \"missing_intervals\": []\n    },\n    \"persistence\": {\n      \"duration\": 100,\n      \"known_interruption_duration\": 0,\n      \"left_truncated\": false,\n      \"observation_gap_duration\": 0,\n      \"observed_operational_time\": 100,\n      \"operational_observation_intervals\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"right_censored\": false,\n      \"termination_observed\": false\n    },\n    \"provenance\": {\n      \"closed_lineage_established\": true,\n      \"cycle_nodes\": [],\n      \"edge_count\": 2,\n      \"established_dependent_record_count\": 2,\n      \"exact_origin_count_status\": \"ESTABLISHED_WITHIN_SCOPE\",\n      \"graph_validation_issues\": [],\n      \"identified_origin_count\": 2,\n      \"independence_certificate_established\": true,\n      \"lineage_origin_groups_by_node\": {\n        \"A\": [\n          \"OA\"\n        ],\n        \"B\": [\n          \"OA\"\n        ],\n        \"C\": [\n          \"OA\"\n        ],\n        \"D\": [\n          \"OD\"\n        ]\n      },\n      \"lineage_resolution_by_node\": {\n        \"A\": true,\n        \"B\": true,\n        \"C\": true,\n        \"D\": true\n      },\n      \"multi_parent_node_count\": 0,\n      \"node_count\": 4,\n      \"origin_count_bounds\": {\n        \"lower\": 2,\n        \"upper\": 2\n      },\n      \"recorded_artifact_count\": 4,\n      \"recorded_observation_event_count\": 2,\n      \"time_order_issues\": [],\n      \"unresolved_lineage_record_count\": 0\n    },\n    \"recovery\": {\n      \"observation_gaps_by_event\": [],\n      \"summary\": {\n        \"incomplete_recovery_event_count\": 0,\n        \"recovered_event_count\": 0,\n        \"recovery_times\": [],\n        \"residual_state_changes\": [],\n        \"unobserved_recovery_event_count\": 0\n      }\n    },\n    \"statistical_model\": {\n      \"effective_sample_size\": null,\n      \"status\": \"NO_STATISTICAL_MODEL\"\n    },\n    \"transmission\": {\n      \"depth_by_node\": {\n        \"A\": 0,\n        \"B\": 1,\n        \"C\": 2,\n        \"D\": 0\n      },\n      \"summary\": {\n        \"externally_verified_addition_count\": 0,\n        \"maximum_transmission_depth\": 2,\n        \"novel_information_event_count\": 0,\n        \"terminal_content_values\": [\n          10,\n          10\n        ]\n      },\n      \"terminal_node_identifiers\": [\n        \"D\",\n        \"C\"\n      ],\n      \"terminal_records\": [\n        {\n          \"claim\": \"declared synthetic signal claim\",\n          \"content_units\": \"item\",\n          \"content_value\": 10,\n          \"evidence_references\": [\n            \"SYNTHETIC:node-D\"\n          ],\n          \"kind\": \"ORIGINAL_OBSERVATION\",\n          \"measurement_resolution\": 1,\n          \"node_identifier\": \"D\",\n          \"novel_independently_acquired_information\": false,\n          \"observer_or_process\": \"process-D\",\n          \"originating_event_identifier\": \"OD\",\n          \"parent_identifiers\": [],\n          \"recorded_uncertainty\": 0,\n          \"shared_instrument_identifier\": null,\n          \"shared_upstream_data_identifiers\": [],\n          \"transformation_history\": [],\n          \"transmission_medium\": \"oral\",\n          \"transmission_time\": 0\n        },\n        {\n          \"claim\": \"declared synthetic signal claim\",\n          \"content_units\": \"item\",\n          \"content_value\": 10,\n          \"evidence_references\": [\n            \"SYNTHETIC:node-C\"\n          ],\n          \"kind\": \"COPY\",\n          \"measurement_resolution\": 1,\n          \"node_identifier\": \"C\",\n          \"novel_independently_acquired_information\": false,\n          \"observer_or_process\": \"process-C\",\n          \"originating_event_identifier\": null,\n          \"parent_identifiers\": [\n            \"B\"\n          ],\n          \"recorded_uncertainty\": 0,\n          \"shared_instrument_identifier\": null,\n          \"shared_upstream_data_identifiers\": [\n            \"B\"\n          ],\n          \"transformation_history\": [\n            {\n              \"evidence_references\": [\n                \"SYNTHETIC:transform-C\"\n              ],\n              \"externally_verified_addition\": false,\n              \"operation\": \"SYNTHETIC transmission/content change\",\n              \"retained_content_value\": 10,\n              \"verification_parent_identifiers\": []\n            }\n          ],\n          \"transmission_medium\": \"oral\",\n          \"transmission_time\": 20\n        }\n      ]\n    }\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG002-C01": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C01",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 100,
+        "measurement_resolution": {
+          "units": "day",
+          "value": 1
+        },
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "WINDOW_DURATION",
+        "physical_units": "day",
+        "uncertainty": {
+          "kind": "synthetic exact endpoints",
+          "units": "day",
+          "value": 0
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C02": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C02",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 0,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "ABSENT_AT_SENSITIVITY",
+        "physical_units": "event",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C03": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C03",
+        "evidence_classification": "VOID",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": {
+          "by_event": []
+        },
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": {
+          "by_event": []
+        },
+        "unresolved_variables": [
+          "Unknown magnitudes/units retained; dimensions never summed."
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C04": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C04",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "category_counts": {},
+          "novel_categories": [],
+          "observed_category_count": 0
+        },
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "DIVERSITY_WITHIN_TAXONOMY",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C05": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C05",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "SYNTHETIC:coverage-certificate"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "dependence_status": "NO_OBSERVED_EVENTS",
+          "generator_event_counts": {},
+          "shared_generator_count": 0
+        },
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "DEPENDENCE_WITHIN_SCOPE",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "No correlation or effective-sample-size estimate follows from overlap or generator labels."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C06": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C06",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 0.0,
+        "measurement_resolution": {
+          "units": "day",
+          "value": 1
+        },
+        "observation_boundary": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "outcome_status": "COVERED_TIME_AT_RISK_FREQUENCY",
+        "physical_units": "event/day",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C07": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C07",
+        "evidence_classification": "VOID",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": [],
+        "outcome_status": "NO_OBSERVED_EVENTS",
+        "physical_units": {
+          "recovery_times": "day",
+          "residual_state_changes": null
+        },
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C08": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C08",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "Independent failure-boundary and current-state evidence not established; survival supplies no margin."
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C09": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C09",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 4,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "RECORDED_ARTIFACT_COUNT",
+        "physical_units": "artifact",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C10": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C10",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "SYNTHETIC:independent-process-certificate"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 2,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "ESTABLISHED_WITHIN_SCOPE",
+        "physical_units": "independent origin",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C11": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C11",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "common_upstream_dependencies": [],
+          "edges": [
+            {
+              "child_identifier": "B",
+              "claim_scope": "declared synthetic signal claim",
+              "evidence_references": [
+                "SYNTHETIC:relation-A-B"
+              ],
+              "parent_identifier": "A",
+              "relation": "COPIED_FROM"
+            },
+            {
+              "child_identifier": "C",
+              "claim_scope": "declared synthetic signal claim",
+              "evidence_references": [
+                "SYNTHETIC:relation-B-C"
+              ],
+              "parent_identifier": "B",
+              "relation": "COPIED_FROM"
+            }
+          ],
+          "nodes": [
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-A"
+              ],
+              "kind": "ORIGINAL_OBSERVATION",
+              "measurement_resolution": 1,
+              "node_identifier": "A",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-A",
+              "originating_event_identifier": "OA",
+              "parent_identifiers": [],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [],
+              "transformation_history": [],
+              "transmission_medium": "oral",
+              "transmission_time": 0
+            },
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-B"
+              ],
+              "kind": "COPY",
+              "measurement_resolution": 1,
+              "node_identifier": "B",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-B",
+              "originating_event_identifier": null,
+              "parent_identifiers": [
+                "A"
+              ],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [
+                "A"
+              ],
+              "transformation_history": [
+                {
+                  "evidence_references": [
+                    "SYNTHETIC:transform-B"
+                  ],
+                  "externally_verified_addition": false,
+                  "operation": "SYNTHETIC transmission/content change",
+                  "retained_content_value": 10,
+                  "verification_parent_identifiers": []
+                }
+              ],
+              "transmission_medium": "oral",
+              "transmission_time": 10
+            },
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-C"
+              ],
+              "kind": "COPY",
+              "measurement_resolution": 1,
+              "node_identifier": "C",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-C",
+              "originating_event_identifier": null,
+              "parent_identifiers": [
+                "B"
+              ],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [
+                "B"
+              ],
+              "transformation_history": [
+                {
+                  "evidence_references": [
+                    "SYNTHETIC:transform-C"
+                  ],
+                  "externally_verified_addition": false,
+                  "operation": "SYNTHETIC transmission/content change",
+                  "retained_content_value": 10,
+                  "verification_parent_identifiers": []
+                }
+              ],
+              "transmission_medium": "oral",
+              "transmission_time": 20
+            },
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-D"
+              ],
+              "kind": "ORIGINAL_OBSERVATION",
+              "measurement_resolution": 1,
+              "node_identifier": "D",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-D",
+              "originating_event_identifier": "OD",
+              "parent_identifiers": [],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [],
+              "transformation_history": [],
+              "transmission_medium": "oral",
+              "transmission_time": 0
+            }
+          ]
+        },
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "DEPENDENCY_INVENTORY",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C12": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C12",
+        "evidence_classification": "VOID",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NO_STATISTICAL_MODEL",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "No statistical independence/ESS estimator declared."
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C13": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C13",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "externally_verified_addition_count": 0,
+          "maximum_transmission_depth": 2,
+          "novel_information_event_count": 0,
+          "terminal_content_values": [
+            10,
+            10
+          ]
+        },
+        "measurement_resolution": 1,
+        "observation_boundary": null,
+        "outcome_status": "TRANSMISSION_ACCOUNTING",
+        "physical_units": "item",
+        "uncertainty": 0,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C14": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C14",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "failure_boundary_established": false,
+          "missing_exposure_intervals": [],
+          "unknown_generator_event_count": 0,
+          "unknown_magnitude_event_count": 0,
+          "unobserved_recovery_event_count": 0,
+          "unresolved_lineage_record_count": 0
+        },
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "UNOBSERVED_CONDITIONS_INVENTORY",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "Failure boundary not independently established.",
+          "No statistical model available."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      }
+    },
+    "execution_status": "EXECUTED",
+    "instrument_identifier": "SIM-MG-002",
+    "raw": {
+      "exposure": {
+        "covered_risk_intervals": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "covered_time_at_risk": 100,
+        "duration_distribution": [],
+        "event_count": 0,
+        "failed_count": 0,
+        "occupied_duration_union": 0,
+        "occupied_intervals": [],
+        "overlap_duration_union": 0,
+        "overlap_intervals": [],
+        "overlap_pair_count": 0,
+        "overlap_pairs": [],
+        "survived_count": 0,
+        "unknown_generator_event_count": 0,
+        "unknown_magnitude_event_count": 0,
+        "unobserved_outcome_count": 0
+      },
+      "failure_boundary": {
+        "established": false,
+        "margin": null,
+        "representation": null
+      },
+      "input": {
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "claim_scope": "declared synthetic operational persistence and signal claim",
+        "data_origin": "SYNTHETIC",
+        "evidence_classification": "PROPOSED",
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "exposure": {
+          "category_taxonomy": [
+            "pressure"
+          ],
+          "dependence_evidence": {
+            "basis": "Empty event inventory under complete declared monitoring.",
+            "evidence_references": [
+              "SYNTHETIC:coverage-certificate"
+            ],
+            "status": "ESTABLISHED"
+          },
+          "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+          "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+          "events": [],
+          "generator_inventory": [],
+          "novel_categories": [],
+          "risk_intervals": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+        },
+        "failure_boundary": null,
+        "instrument_identifier": "SIM-MG-002",
+        "monitoring": {
+          "categories_monitored": [
+            "pressure"
+          ],
+          "coverage_intervals": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "detection_thresholds": [
+            {
+              "category": "pressure",
+              "units": "kPa",
+              "value": 0.1
+            }
+          ],
+          "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+          "gap_intervals": [],
+          "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+          "temporal_resolution": {
+            "units": "day",
+            "value": 1
+          }
+        },
+        "persistence": {
+          "criterion": "System remains in its declared operating region or records explicit termination.",
+          "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+          "known_interruptions": [],
+          "left_truncation": {
+            "entry_time": 0,
+            "present": false,
+            "prior_history_known": true
+          },
+          "measurement_resolution": {
+            "units": "day",
+            "value": 1
+          },
+          "observation_gaps": [],
+          "operational_monitoring_coverage": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "right_censoring": {
+            "present": false,
+            "reason": null,
+            "time": null
+          },
+          "termination_observed": false,
+          "uncertainty": {
+            "kind": "synthetic exact endpoints",
+            "units": "day",
+            "value": 0
+          },
+          "window": {
+            "end": 100,
+            "start": 0,
+            "time_units": "day"
+          }
+        },
+        "provenance": {
+          "completeness": "COMPLETE",
+          "content_metric": {
+            "measurement_resolution": 1,
+            "name": "retained verified signal items",
+            "uncertainty": 0,
+            "units": "item"
+          },
+          "edges": [
+            {
+              "child_identifier": "B",
+              "claim_scope": "declared synthetic signal claim",
+              "evidence_references": [
+                "SYNTHETIC:relation-A-B"
+              ],
+              "parent_identifier": "A",
+              "relation": "COPIED_FROM"
+            },
+            {
+              "child_identifier": "C",
+              "claim_scope": "declared synthetic signal claim",
+              "evidence_references": [
+                "SYNTHETIC:relation-B-C"
+              ],
+              "parent_identifier": "B",
+              "relation": "COPIED_FROM"
+            }
+          ],
+          "independence_evidence": {
+            "basis": "Explicit independently generated synthetic acquisition events and known closed lineage, not different observers or graph roots.",
+            "evidence_references": [
+              "SYNTHETIC:independent-process-certificate"
+            ],
+            "independent_group_sets": [
+              [
+                "OA",
+                "OD"
+              ]
+            ],
+            "status": "ESTABLISHED"
+          },
+          "medium_independence_rule": "Medium has no automatic weight.",
+          "nodes": [
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-A"
+              ],
+              "kind": "ORIGINAL_OBSERVATION",
+              "measurement_resolution": 1,
+              "node_identifier": "A",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-A",
+              "originating_event_identifier": "OA",
+              "parent_identifiers": [],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [],
+              "transformation_history": [],
+              "transmission_medium": "oral",
+              "transmission_time": 0
+            },
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-B"
+              ],
+              "kind": "COPY",
+              "measurement_resolution": 1,
+              "node_identifier": "B",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-B",
+              "originating_event_identifier": null,
+              "parent_identifiers": [
+                "A"
+              ],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [
+                "A"
+              ],
+              "transformation_history": [
+                {
+                  "evidence_references": [
+                    "SYNTHETIC:transform-B"
+                  ],
+                  "externally_verified_addition": false,
+                  "operation": "SYNTHETIC transmission/content change",
+                  "retained_content_value": 10,
+                  "verification_parent_identifiers": []
+                }
+              ],
+              "transmission_medium": "oral",
+              "transmission_time": 10
+            },
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-C"
+              ],
+              "kind": "COPY",
+              "measurement_resolution": 1,
+              "node_identifier": "C",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-C",
+              "originating_event_identifier": null,
+              "parent_identifiers": [
+                "B"
+              ],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [
+                "B"
+              ],
+              "transformation_history": [
+                {
+                  "evidence_references": [
+                    "SYNTHETIC:transform-C"
+                  ],
+                  "externally_verified_addition": false,
+                  "operation": "SYNTHETIC transmission/content change",
+                  "retained_content_value": 10,
+                  "verification_parent_identifiers": []
+                }
+              ],
+              "transmission_medium": "oral",
+              "transmission_time": 20
+            },
+            {
+              "claim": "declared synthetic signal claim",
+              "content_units": "item",
+              "content_value": 10,
+              "evidence_references": [
+                "SYNTHETIC:node-D"
+              ],
+              "kind": "ORIGINAL_OBSERVATION",
+              "measurement_resolution": 1,
+              "node_identifier": "D",
+              "novel_independently_acquired_information": false,
+              "observer_or_process": "process-D",
+              "originating_event_identifier": "OD",
+              "parent_identifiers": [],
+              "recorded_uncertainty": 0,
+              "shared_instrument_identifier": null,
+              "shared_upstream_data_identifiers": [],
+              "transformation_history": [],
+              "transmission_medium": "oral",
+              "transmission_time": 0
+            }
+          ],
+          "origin_group_assignments": [
+            {
+              "basis": "explicit originating acquisition, not root count",
+              "node_identifier": "A",
+              "origin_group_identifier": "OA"
+            },
+            {
+              "basis": "explicit originating acquisition, not root count",
+              "node_identifier": "D",
+              "origin_group_identifier": "OD"
+            }
+          ],
+          "originating_events": [
+            {
+              "event_identifier": "OA",
+              "evidence_references": [
+                "SYNTHETIC:origin-A"
+              ],
+              "observed_at": 0,
+              "observer_or_process": "process-A",
+              "origin_group_identifier": "OA",
+              "units": "observation event"
+            },
+            {
+              "event_identifier": "OD",
+              "evidence_references": [
+                "SYNTHETIC:origin-D"
+              ],
+              "observed_at": 0,
+              "observer_or_process": "process-D",
+              "origin_group_identifier": "OD",
+              "units": "observation event"
+            }
+          ],
+          "unknown_origin_bounds_assumptions": {
+            "maximum_one_origin_per_artifact": true,
+            "minimum_one_origin_per_nonempty_inventory": true,
+            "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+          }
+        },
+        "requested_analysis": "DESCRIPTIVE",
+        "schema_version": 1,
+        "source_ledger": [
+          {
+            "fixture_evidence_classification": "PROPOSED",
+            "gpt_acquisition_status": "ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION",
+            "kimi_evidence_classification": "DERIVED",
+            "kimi_reading_status": "table of contents and secondary analyses; full text not read",
+            "numerical_source_data_acquisition_status": "NOT_ACQUIRED",
+            "permitted_use": "Proposed medium-equivalent testimony provenance; no weaker status for oral evidence.",
+            "source_identifier": "K1-08"
+          },
+          {
+            "fixture_evidence_classification": "PROPOSED",
+            "gpt_acquisition_status": "ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION",
+            "kimi_evidence_classification": "PROPOSED",
+            "kimi_reading_status": "excerpts, not full",
+            "numerical_source_data_acquisition_status": "NOT_ACQUIRED",
+            "permitted_use": "Proposed derived-witness counting; dependent witnesses remain archived.",
+            "source_identifier": "K1-12"
+          }
+        ],
+        "source_references": [
+          "K1-08",
+          "K1-12"
+        ],
+        "statistical_model": null,
+        "system_identifier": "medium-oral"
+      },
+      "monitoring": {
+        "coverage_fraction": 1.0,
+        "covered_duration": 100,
+        "covered_intervals": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "gap_duration": 0,
+        "missing_intervals": []
+      },
+      "persistence": {
+        "duration": 100,
+        "known_interruption_duration": 0,
+        "left_truncated": false,
+        "observation_gap_duration": 0,
+        "observed_operational_time": 100,
+        "operational_observation_intervals": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "right_censored": false,
+        "termination_observed": false
+      },
+      "provenance": {
+        "closed_lineage_established": true,
+        "cycle_nodes": [],
+        "edge_count": 2,
+        "established_dependent_record_count": 2,
+        "exact_origin_count_status": "ESTABLISHED_WITHIN_SCOPE",
+        "graph_validation_issues": [],
+        "identified_origin_count": 2,
+        "independence_certificate_established": true,
+        "lineage_origin_groups_by_node": {
+          "A": [
+            "OA"
+          ],
+          "B": [
+            "OA"
+          ],
+          "C": [
+            "OA"
+          ],
+          "D": [
+            "OD"
+          ]
+        },
+        "lineage_resolution_by_node": {
+          "A": true,
+          "B": true,
+          "C": true,
+          "D": true
+        },
+        "multi_parent_node_count": 0,
+        "node_count": 4,
+        "origin_count_bounds": {
+          "lower": 2,
+          "upper": 2
+        },
+        "recorded_artifact_count": 4,
+        "recorded_observation_event_count": 2,
+        "time_order_issues": [],
+        "unresolved_lineage_record_count": 0
+      },
+      "recovery": {
+        "observation_gaps_by_event": [],
+        "summary": {
+          "incomplete_recovery_event_count": 0,
+          "recovered_event_count": 0,
+          "recovery_times": [],
+          "residual_state_changes": [],
+          "unobserved_recovery_event_count": 0
+        }
+      },
+      "statistical_model": {
+        "effective_sample_size": null,
+        "status": "NO_STATISTICAL_MODEL"
+      },
+      "transmission": {
+        "depth_by_node": {
+          "A": 0,
+          "B": 1,
+          "C": 2,
+          "D": 0
+        },
+        "summary": {
+          "externally_verified_addition_count": 0,
+          "maximum_transmission_depth": 2,
+          "novel_information_event_count": 0,
+          "terminal_content_values": [
+            10,
+            10
+          ]
+        },
+        "terminal_node_identifiers": [
+          "D",
+          "C"
+        ],
+        "terminal_records": [
+          {
+            "claim": "declared synthetic signal claim",
+            "content_units": "item",
+            "content_value": 10,
+            "evidence_references": [
+              "SYNTHETIC:node-D"
+            ],
+            "kind": "ORIGINAL_OBSERVATION",
+            "measurement_resolution": 1,
+            "node_identifier": "D",
+            "novel_independently_acquired_information": false,
+            "observer_or_process": "process-D",
+            "originating_event_identifier": "OD",
+            "parent_identifiers": [],
+            "recorded_uncertainty": 0,
+            "shared_instrument_identifier": null,
+            "shared_upstream_data_identifiers": [],
+            "transformation_history": [],
+            "transmission_medium": "oral",
+            "transmission_time": 0
+          },
+          {
+            "claim": "declared synthetic signal claim",
+            "content_units": "item",
+            "content_value": 10,
+            "evidence_references": [
+              "SYNTHETIC:node-C"
+            ],
+            "kind": "COPY",
+            "measurement_resolution": 1,
+            "node_identifier": "C",
+            "novel_independently_acquired_information": false,
+            "observer_or_process": "process-C",
+            "originating_event_identifier": null,
+            "parent_identifiers": [
+              "B"
+            ],
+            "recorded_uncertainty": 0,
+            "shared_instrument_identifier": null,
+            "shared_upstream_data_identifiers": [
+              "B"
+            ],
+            "transformation_history": [
+              {
+                "evidence_references": [
+                  "SYNTHETIC:transform-C"
+                ],
+                "externally_verified_addition": false,
+                "operation": "SYNTHETIC transmission/content change",
+                "retained_content_value": 10,
+                "verification_parent_identifiers": []
+              }
+            ],
+            "transmission_medium": "oral",
+            "transmission_time": 20
+          }
+        ]
+      }
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: PASS checks=14 failed=0\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG002-C01": [],
+    "MG002-C02": [],
+    "MG002-C03": [
+      "Unknown magnitudes/units retained; dimensions never summed."
+    ],
+    "MG002-C04": [],
+    "MG002-C05": [
+      "No correlation or effective-sample-size estimate follows from overlap or generator labels."
+    ],
+    "MG002-C06": [],
+    "MG002-C07": [],
+    "MG002-C08": [
+      "Independent failure-boundary and current-state evidence not established; survival supplies no margin."
+    ],
+    "MG002-C09": [],
+    "MG002-C10": [],
+    "MG002-C11": [],
+    "MG002-C12": [
+      "No statistical independence/ESS estimator declared."
+    ],
+    "MG002-C13": [],
+    "MG002-C14": [
+      "Failure boundary not independently established.",
+      "No statistical model available."
+    ]
+  }
+}

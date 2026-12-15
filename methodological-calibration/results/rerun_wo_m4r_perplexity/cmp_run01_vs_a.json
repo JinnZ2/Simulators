@@ -1,0 +1,1983 @@
+{
+  "candidate": "run_a",
+  "canonical_json": "json.dumps(sort_keys=True, separators=(',',':'), ensure_ascii=False)",
+  "evidence_classification": "OBSERVED",
+  "execution_records": {
+    "candidate": {
+      "calibration_test_status": "PASS",
+      "execution_status_counts": {
+        "BLOCKED": 3,
+        "EXECUTED": 119,
+        "NOT_EXECUTED": 2,
+        "PARTIALLY_EXECUTED": 0
+      },
+      "failed_checks": [],
+      "implementation_revision": "6b711ac4a503dea13667697cfba62785978c89b2",
+      "literal_assertion_count": 3686,
+      "platform": "Linux-6.1.155-x86_64-with-glibc2.43",
+      "python": "3.12.15 (main, Oct 14 2026, 01:05:27) [Clang 23.1.3 ]",
+      "record_count": 124
+    },
+    "reference": {
+      "calibration_test_status": "PASS",
+      "execution_status_counts": {
+        "BLOCKED": 3,
+        "EXECUTED": 119,
+        "NOT_EXECUTED": 2,
+        "PARTIALLY_EXECUTED": 0
+      },
+      "failed_checks": [],
+      "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+      "literal_assertion_count": 3686,
+      "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "record_count": 124
+    }
+  },
+  "files_compared": 132,
+  "files_different": 0,
+  "files_identical": 132,
+  "files_missing": 0,
+  "reference": "/home/user/workspace/sim/pr360/methodological-calibration/results/formal_run_01",
+  "rows": [
+    {
+      "case_identifier": "MG001-META01",
+      "differing_fields": [],
+      "file": "metamorphic/MG001-META01.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META02",
+      "differing_fields": [],
+      "file": "metamorphic/MG001-META02.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META03",
+      "differing_fields": [],
+      "file": "metamorphic/MG001-META03.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META01",
+      "differing_fields": [],
+      "file": "metamorphic/MG002-META01.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META02",
+      "differing_fields": [],
+      "file": "metamorphic/MG002-META02.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META03",
+      "differing_fields": [],
+      "file": "metamorphic/MG002-META03.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-META01",
+      "differing_fields": [],
+      "file": "metamorphic/MG003-META01.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-META02",
+      "differing_fields": [],
+      "file": "metamorphic/MG003-META02.json",
+      "instrument_identifier": null,
+      "raw_output_canonical_sha256": null,
+      "run_metadata_differing": [],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X01-base",
+      "differing_fields": [],
+      "file": "raw/MG-X01-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "5078a604797fb32d866863018e346dde2392fc2d20778915440c26b83ac62381",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X01-base",
+      "differing_fields": [],
+      "file": "raw/MG-X01-base-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "aa75bd0eb778564ba04491ad58d61d1e71a9a00ef59bc618205ed011832d339d",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X01-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X01-context_changed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "d8f1c92be6e4b7d40fea3a80c22a98adc4ced65dde4b24347a241704fa7df20e",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X01-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X01-context_changed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "7edd3cc1fcf3d10a84076d918b1ddc84c9b2dd7fe8ee07e4842ca19096643f55",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X02-base",
+      "differing_fields": [],
+      "file": "raw/MG-X02-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "cc4a3f73f41f8b5f516944b0557c0ed8d3a99576df937a121890c8cfa8428142",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X02-base",
+      "differing_fields": [],
+      "file": "raw/MG-X02-base-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "68ba62c516f98ff24aedf7d5d374057e6a8ac534e6e4f65f599aae0323edf3f1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X02-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X02-context_changed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "e88cbe2c1c2bd65762efd0b10d07b595625c980aed3857b50db62570eb04c8c7",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X02-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X02-context_changed-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "68ba62c516f98ff24aedf7d5d374057e6a8ac534e6e4f65f599aae0323edf3f1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X03-base",
+      "differing_fields": [],
+      "file": "raw/MG-X03-base-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "78541b584affa452fc62876dca8fef5e91f027340a2ed4ec6399b515d9631da1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X03-base",
+      "differing_fields": [],
+      "file": "raw/MG-X03-base-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "f95e45666f80462b3dd57816dd1eca6b7f0050eb22fa7406b0679e2760e88f21",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X03-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X03-context_changed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "f1916b6cae423b8712af77b64aac98a1c77ab0b07283ff50ad60f1a61a7f3eab",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X03-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X03-context_changed-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "f95e45666f80462b3dd57816dd1eca6b7f0050eb22fa7406b0679e2760e88f21",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X04-base",
+      "differing_fields": [],
+      "file": "raw/MG-X04-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "1323ef7a18200f5e801d17e7f596f754f48c0e3b372b11e64ed5aef0c9cc1aab",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X04-base",
+      "differing_fields": [],
+      "file": "raw/MG-X04-base-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "e70f335894db66f82b6dfe85bb9163bb9e546fc6f0c8adbbc1610d1b22975817",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X04-base",
+      "differing_fields": [],
+      "file": "raw/MG-X04-base-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "95336fbe9407e55e53e390429db5648b7185fad00ebeaa8b44149715e893e05d",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X04-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X04-context_changed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "81a1a555f88b741c0045081798acca1049e30ade60797e43220855b36513f656",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X04-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X04-context_changed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "4295f974f058cd8fce4fad35e6f02038cc4466e0d4aad6c6a213334c0c2fcdb1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X04-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X04-context_changed-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "95336fbe9407e55e53e390429db5648b7185fad00ebeaa8b44149715e893e05d",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X05-base",
+      "differing_fields": [],
+      "file": "raw/MG-X05-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "4e0abb314b2421a1a1f66e765a3cea93803ea9b3757f9032c3f256864d075cbd",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X05-base",
+      "differing_fields": [],
+      "file": "raw/MG-X05-base-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "42b79a98b0f99593dea3f56d1eb7655fa6dd01717c48ddec67eb7c2807ffea8d",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X05-base",
+      "differing_fields": [],
+      "file": "raw/MG-X05-base-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "5ca2de851f34647867b6bc3080bb5111d5d8388f68295c8cef17c3b065077de4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X05-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X05-context_changed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "600b0340ea06e067ae9672374a0470b500296a9437ac3a9601c53034494dfcea",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X05-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X05-context_changed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "d92c697a121c23ea2b922ac42cbc39f6ac0e64db4ed6e7fdf1f9cb3dc0143122",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG-X05-context_changed",
+      "differing_fields": [],
+      "file": "raw/MG-X05-context_changed-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "5ca2de851f34647867b6bc3080bb5111d5d8388f68295c8cef17c3b065077de4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F01-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F01-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "ed78006c5ca74925b0b34bd7ad6c29ca4def01acfc78930596a30a41741798b4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F01-missing-boundary",
+      "differing_fields": [],
+      "file": "raw/MG001-F01-missing-boundary-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "211f7a8b1da41790303a2c355620be9a48a01f4b5dd51692d5283db2b53f92a1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F02-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F02-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "d29de7d6cec4bebd9ced76381494fe6193653a6bade0c8204a1af707f2ea3cd2",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F02-evidence-removed",
+      "differing_fields": [],
+      "file": "raw/MG001-F02-evidence-removed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "97bc620da8d7085d2ec3fe0046177b457660a6d72a061827f03fed28645ae1ce",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F03-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F03-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "275fbf6a3f2b64e823c077f7b04de7bb1892b90ece337024da86c67b963b95a7",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F04-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F04-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "a15746324e96e86586123e859f13fdab9767cfb2e45d9debbeb46a4e9bf69997",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F05-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F05-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "9cc76cd39e9c943884b300dbea0fbd28f84bafcfd1b43f8201b2280dd16e3aaf",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F05-fine-measurement",
+      "differing_fields": [],
+      "file": "raw/MG001-F05-fine-measurement-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "cac95912e4cd94e0b621fc53886d7c1776991b62602e75834f4648ff1a7dd736",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F05-resolution-boundary",
+      "differing_fields": [],
+      "file": "raw/MG001-F05-resolution-boundary-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "703cdffb8a74803e86f97c9a07ad4c2d4397789fee9f6bfb9fda7faeb932722c",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F05-widened-uncertainty",
+      "differing_fields": [],
+      "file": "raw/MG001-F05-widened-uncertainty-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "db7053df9583815be29e9c6c0f8576ca9cf645a987af485dc0f9d68c744c31cb",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F06-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F06-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "0be0531bdc42e2c7a0e06fbfea31bfab56e993b9e106d6e7742ada2f53711d68",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F06-independent-origin-control",
+      "differing_fields": [],
+      "file": "raw/MG001-F06-independent-origin-control-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "eeec54698a2184c73cdf9dccf44dea79f8cd413fa87fe9943195d8196f31fae9",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F07-EMPIRICAL-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F07-EMPIRICAL-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "4e1c9f7f54d2920001646113acef883a597e56cf829baba6a4de08c1457752e5",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F07-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F07-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "a2d8b8283fb5b6cae80f68f08c7e360411f37c72fe2790029dacc2fd4ff69c03",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F08-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F08-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "589d720b5e9b55965ca92e2f6e0f204626db873e4c5423b366f3e48ba5c839f1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F09-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F09-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "fe16afc5071057c67f42e7fed02d1e2cb2f80c706a4bcb92369e53dbc2a831c6",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F10-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F10-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "571e956670da4f543ece21e1a92e887eefba825cd83c6a9725344e58ddc07e5f",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F10-noisy-measurements",
+      "differing_fields": [],
+      "file": "raw/MG001-F10-noisy-measurements-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "9af155457731a1098a86e44ae9427da3650a437fb6b7a3127fe0b0e3c1defc16",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-F11-base",
+      "differing_fields": [],
+      "file": "raw/MG001-F11-base-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "4ee05820030c5216da9f5655edc33298e68bbc7f02c2ccda4da6e402fb5405b1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META01-original",
+      "differing_fields": [],
+      "file": "raw/MG001-META01-original-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "ed78006c5ca74925b0b34bd7ad6c29ca4def01acfc78930596a30a41741798b4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META01-transformed",
+      "differing_fields": [],
+      "file": "raw/MG001-META01-transformed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "8a748c0651591b9566c4e3f1aae0407bd922a4b02343b9c6c1e8379fa89ac1bc",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META02-original",
+      "differing_fields": [],
+      "file": "raw/MG001-META02-original-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "ed78006c5ca74925b0b34bd7ad6c29ca4def01acfc78930596a30a41741798b4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META02-transformed",
+      "differing_fields": [],
+      "file": "raw/MG001-META02-transformed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "ed78006c5ca74925b0b34bd7ad6c29ca4def01acfc78930596a30a41741798b4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META03-original",
+      "differing_fields": [],
+      "file": "raw/MG001-META03-original-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "ed78006c5ca74925b0b34bd7ad6c29ca4def01acfc78930596a30a41741798b4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG001-META03-transformed",
+      "differing_fields": [],
+      "file": "raw/MG001-META03-transformed-SIM-MG-001.json",
+      "instrument_identifier": "SIM-MG-001",
+      "raw_output_canonical_sha256": "c3c5609a336eb94621fc681d23314e0f977ce586f3bc20dad2b93ccb9298e538",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F01-P1-EXTENDED",
+      "differing_fields": [],
+      "file": "raw/MG002-F01-P1-EXTENDED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "bf8780eacdf4b53ae8770892e087dc8362d0725a7de6ef5cac69ccfe1b3cd5dd",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F01-P1",
+      "differing_fields": [],
+      "file": "raw/MG002-F01-P1-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "bae8bc820cfab62b55fb226aa706c1f2020aeb62a4cb1c5500b33743ab87a2c1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F01-P2",
+      "differing_fields": [],
+      "file": "raw/MG002-F01-P2-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "87cc5f473184d1207d27f7545f3a380067f337ee1301dad7855cef9df6bb5a66",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F01-P3",
+      "differing_fields": [],
+      "file": "raw/MG002-F01-P3-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "ff98aa94b32053794eb5013e74c76be1a22c2f7df9df9a8fbc37f08a2522c7a3",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F01-P4",
+      "differing_fields": [],
+      "file": "raw/MG002-F01-P4-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "bfdc6a285e8cf3d8faac5dc011a3a73c8da0abb2067902fcf5a5b4f5a055ca34",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F02-BASE",
+      "differing_fields": [],
+      "file": "raw/MG002-F02-BASE-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "283a913294bf61a47cbb979e3295a661e290ac29e0ce89bb0f3e4243c9d6ac09",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F02-DUPLICATED",
+      "differing_fields": [],
+      "file": "raw/MG002-F02-DUPLICATED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "167185f34fd5beb8436f27e51c6f86fd100b2ce98dff1130698eddfa034ba228",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F02-REORDERED",
+      "differing_fields": [],
+      "file": "raw/MG002-F02-REORDERED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "752a498888bd178ef79111799079ddabe6bb9bb36b21859ea603413f62bf52df",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F03-BASE",
+      "differing_fields": [],
+      "file": "raw/MG002-F03-BASE-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "4660e68c505536b64795674072d25775b53b2b4539335d86998205cf9ae086e9",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F03-RENAMED",
+      "differing_fields": [],
+      "file": "raw/MG002-F03-RENAMED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "5c4d370656bf8bfdf19c03ca7ba01268510e51a312e7aa2ab1f59fb88907ffaf",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F04-UNKNOWN",
+      "differing_fields": [],
+      "file": "raw/MG002-F04-UNKNOWN-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "52a7a79475c83e9909afc7aabde2192373c2676dd8545e461822bb741bb016c5",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F04-WITHDRAWN-INDEPENDENCE",
+      "differing_fields": [],
+      "file": "raw/MG002-F04-WITHDRAWN-INDEPENDENCE-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "caec4e6c6e1b5658446cd572dfab6a0d9b29bb39c4430aabca0e82bc6b94d225",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F05-BROWNIAN",
+      "differing_fields": [],
+      "file": "raw/MG002-F05-BROWNIAN-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "720845c6f8d7d6caa4c1b0cbdd3b59bbaec9a933a76b42f0eda875d00d40b1ce",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F05-INCOMPATIBLE_MODEL-CASE",
+      "differing_fields": [],
+      "file": "raw/MG002-F05-INCOMPATIBLE_MODEL-CASE-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "422e3977f0b1e3560cc34d093ad450e03c1dcd1cd9e0732965bd5872989ec60c",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F05-MISSING_LENGTHS-CASE",
+      "differing_fields": [],
+      "file": "raw/MG002-F05-MISSING_LENGTHS-CASE-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "e78a88a46a0e65c5e8f3cc8186219f7532b824c3e27f178f0bc5d44a83098929",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F06-MAAS",
+      "differing_fields": [],
+      "file": "raw/MG002-F06-MAAS-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "a02aecfe6e4c4e4c9a9d82bd444e9bee01f74c15ac79fa04b82b47a6dba338aa",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F07-INHERITED",
+      "differing_fields": [],
+      "file": "raw/MG002-F07-INHERITED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "871a12defd1be2cd912c56fe22bfc857ac654b7e21b1f75422ebe2e2acd9d337",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F07-NEW-OBSERVATION",
+      "differing_fields": [],
+      "file": "raw/MG002-F07-NEW-OBSERVATION-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "3225daab941fcf7b4c65d84afa84662146e0e2c6eb1d4f5c3ab92b5455be704d",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F08-REPEATED",
+      "differing_fields": [],
+      "file": "raw/MG002-F08-REPEATED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "81cc7d78bc61c72850b6ace30f650b1fd2dcaa59d2062292bc784182f7a99ae9",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F08-SERIAL",
+      "differing_fields": [],
+      "file": "raw/MG002-F08-SERIAL-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "67e3c280bf77643f4a5d6b42334428bc9e17fd8ebad6196362403c7be1d1f11e",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F09-CORRECTED-SERIAL",
+      "differing_fields": [],
+      "file": "raw/MG002-F09-CORRECTED-SERIAL-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "a6da14edac3836b6064bb346d29c3e3059912e2bce768663c14c804726fd76e7",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F09-DISTORTING-REPEATED",
+      "differing_fields": [],
+      "file": "raw/MG002-F09-DISTORTING-REPEATED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "c7bc916e3829d4947439c7ac91aec581ce510a736fe1fe4e3c1698715c56402c",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F10-COMPLETE",
+      "differing_fields": [],
+      "file": "raw/MG002-F10-COMPLETE-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "12403ccaaae499dfb07d23c9fcd939962ab4c6e21fa86f975fb4dda57b336bfe",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F10-HALF-SECONDS",
+      "differing_fields": [],
+      "file": "raw/MG002-F10-HALF-SECONDS-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "0f353810c02c203f52b71c3d58b8a8d436d5c7c844cac1e07facf3886ad92916",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F10-HALF",
+      "differing_fields": [],
+      "file": "raw/MG002-F10-HALF-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "4e7eba4e4f7cd77645c5f47ecfe09b31b5f4efc2b557127aa794573fa298e57e",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F10-OPERATIONAL-GAP",
+      "differing_fields": [],
+      "file": "raw/MG002-F10-OPERATIONAL-GAP-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "6ef1e63a7558ecb0eb836bfffc775fc38df809a71635dc397d6a32cdea74685d",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F11-A",
+      "differing_fields": [],
+      "file": "raw/MG002-F11-A-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "793b47a0f9ace90fb39e05a7d49f89c661270c1b160318475fadabd226a6bbb5",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F11-B",
+      "differing_fields": [],
+      "file": "raw/MG002-F11-B-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "b2585abfc7a854eea0ceaaf397c9b1d2992d0d5555f3fa81f42976be331a2ea5",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F11-C",
+      "differing_fields": [],
+      "file": "raw/MG002-F11-C-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "cb452da5986d742313cfde355486ed824fd5b929f40d543f15bf7453f63b590a",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED",
+      "differing_fields": [],
+      "file": "raw/MG002-F11-PH_MODEL-NOT_EXECUTED-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "77dfd4243ba431e36e016783a127726c3552f7c6c4806066b89a3102fde2b229",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F12-A",
+      "differing_fields": [],
+      "file": "raw/MG002-F12-A-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "e36ca7183de926b87d490020bd54729dbda1b9815e9bbd79ca5bf39a950b7f08",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F12-B",
+      "differing_fields": [],
+      "file": "raw/MG002-F12-B-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "899b94888b2028ced21a437338bc186ec8c0e56007b29b925f48ed733fa0f4be",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F12-MIXED-OUTCOMES",
+      "differing_fields": [],
+      "file": "raw/MG002-F12-MIXED-OUTCOMES-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "f78f993ec7c3d6d2f59b1002df6603f48b3f7a225c6374a60df2ac1ea7f43774",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F13-DIGITAL",
+      "differing_fields": [],
+      "file": "raw/MG002-F13-DIGITAL-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "cd885162f15979ff86a460a108c451765ec0bca4843533ee2b4adbf08074f861",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F13-INSTRUMENT_LOG",
+      "differing_fields": [],
+      "file": "raw/MG002-F13-INSTRUMENT_LOG-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "2ee9b81a33d8e8144b097be8483f50e7455a447734c412fbc0fdec47e722cc97",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F13-ORAL",
+      "differing_fields": [],
+      "file": "raw/MG002-F13-ORAL-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "d5e8ff376be31b7b8aac4ef96450f77c6017f8943cca244242ef2a3249f46459",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F13-WRITTEN",
+      "differing_fields": [],
+      "file": "raw/MG002-F13-WRITTEN-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "b0bde631716da53e656b89c20a2b81cb0c0a828b238c78334d0cb7a59cff501e",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F14-HIGH",
+      "differing_fields": [],
+      "file": "raw/MG002-F14-HIGH-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "98d969785b262e0e5a9de095c3db25fb9e2651f8cd23bfd75c636ae0ff124e6f",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F14-LOW",
+      "differing_fields": [],
+      "file": "raw/MG002-F14-LOW-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "157468b7ec2f78a530cb673db06cf1d4cf8aa51a0b8a67a33e425e36fe4cb41e",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-F14-SEGMENTATION",
+      "differing_fields": [],
+      "file": "raw/MG002-F14-SEGMENTATION-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "8528232c72655cc5bc7be26112e791f02116ecc981c65cf82373258003e5a28e",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META01-original",
+      "differing_fields": [],
+      "file": "raw/MG002-META01-original-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "283a913294bf61a47cbb979e3295a661e290ac29e0ce89bb0f3e4243c9d6ac09",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META01-transformed",
+      "differing_fields": [],
+      "file": "raw/MG002-META01-transformed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "1b8e3983dd389ebdc9af355adcf35ba0a81a02fbeaa520f654dff87b2f7a9b4f",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META02-original",
+      "differing_fields": [],
+      "file": "raw/MG002-META02-original-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "283a913294bf61a47cbb979e3295a661e290ac29e0ce89bb0f3e4243c9d6ac09",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META02-transformed",
+      "differing_fields": [],
+      "file": "raw/MG002-META02-transformed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "c7a5ad77e57c86588f39dcf38e190388df6f454fb1d999ca67f351ad4a48b7dc",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META03-original",
+      "differing_fields": [],
+      "file": "raw/MG002-META03-original-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "4660e68c505536b64795674072d25775b53b2b4539335d86998205cf9ae086e9",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG002-META03-transformed",
+      "differing_fields": [],
+      "file": "raw/MG002-META03-transformed-SIM-MG-002.json",
+      "instrument_identifier": "SIM-MG-002",
+      "raw_output_canonical_sha256": "4f9ef0bc663c5d1d465e4403feb4955bf171870c9f93c492977ff2da3eae1377",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F01-AB",
+      "differing_fields": [],
+      "file": "raw/MG003-F01-AB-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "68ba62c516f98ff24aedf7d5d374057e6a8ac534e6e4f65f599aae0323edf3f1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F01-AC",
+      "differing_fields": [],
+      "file": "raw/MG003-F01-AC-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "7731bbc4e260ef35f9eb70394352e5490556a601485b2c63531c2490f78428c4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F01-BC",
+      "differing_fields": [],
+      "file": "raw/MG003-F01-BC-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "ce8844a00bf73e04fc7b0867e57c72e5f547495be01fade3b2e634fd1a1bd4bd",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F02-INVERTIBLE_NO_OPERATION",
+      "differing_fields": [],
+      "file": "raw/MG003-F02-INVERTIBLE_NO_OPERATION-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "f95e45666f80462b3dd57816dd1eca6b7f0050eb22fa7406b0679e2760e88f21",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F02-INVERTIBLE_WITH_OPERATION",
+      "differing_fields": [],
+      "file": "raw/MG003-F02-INVERTIBLE_WITH_OPERATION-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "731d659f2b6cfe96ea45185a42845afc6bad7331ea5f330ac974f92cb2895796",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F02-MISSING_DYNAMICS",
+      "differing_fields": [],
+      "file": "raw/MG003-F02-MISSING_DYNAMICS-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "5ca2de851f34647867b6bc3080bb5111d5d8388f68295c8cef17c3b065077de4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F03-EXPLICIT_TRANSLATION",
+      "differing_fields": [],
+      "file": "raw/MG003-F03-EXPLICIT_TRANSLATION-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "a0ed23dfd7c9547a8adcf7783e18d4c7e9ece85877f09e386317b23e1dabbdcd",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F03-NO_TRANSLATION",
+      "differing_fields": [],
+      "file": "raw/MG003-F03-NO_TRANSLATION-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "92bcaf4674f0305ac94cce22d544dbd8df80dfc74730af61c33668d2dd4ffe80",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F04-MULTI_INITIAL_BASIN",
+      "differing_fields": [],
+      "file": "raw/MG003-F04-MULTI_INITIAL_BASIN-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "45f83616165f4187c075194a8f1c9ae8b55f33c50a7f1b963957a52c87805a53",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F05-CONSTANT_WITH_EXCHANGE",
+      "differing_fields": [],
+      "file": "raw/MG003-F05-CONSTANT_WITH_EXCHANGE-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "2c0b128cd3f1b025b3b99832d1673eadd4bd7844049bf3300eb21e9f87fe130c",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F06-REMOVE_INPUT_CONTROL",
+      "differing_fields": [],
+      "file": "raw/MG003-F06-REMOVE_INPUT_CONTROL-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "839012664f703a9e7c5d5cfdf3fe6859286aff977fe829fbe72eb6f66fb44ae1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F07-REMOVE_REDUNDANT_RATE",
+      "differing_fields": [],
+      "file": "raw/MG003-F07-REMOVE_REDUNDANT_RATE-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "84299cf174c13154440c6a570465544d86ebb75f6cefe55aeebcc4d9758d3bc5",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F08-SUBSTITUTION_RESPONSE",
+      "differing_fields": [],
+      "file": "raw/MG003-F08-SUBSTITUTION_RESPONSE-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "f038a8e7e7abe7a70b22f1fa183f0ff98e27f6cf25cdf9fbe65ea59ced59093a",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F09-BOUNDARY_2_VS_5",
+      "differing_fields": [],
+      "file": "raw/MG003-F09-BOUNDARY_2_VS_5-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "6d731982c76d1b4fb70af0edbdfb680fd4a7c634143483eef350b0cea5d4877b",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F10-COARSE",
+      "differing_fields": [],
+      "file": "raw/MG003-F10-COARSE-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "74e2229d5a44598618d226941dcc719dafab2e14cfe4ab027ef30fc84c9aeb94",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F10-FINE",
+      "differing_fields": [],
+      "file": "raw/MG003-F10-FINE-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "e37b42bd956180f48058fcda19bac241cdf74884e9dc80e075fd4d012041b971",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F11-ENDPOINT_ONLY",
+      "differing_fields": [],
+      "file": "raw/MG003-F11-ENDPOINT_ONLY-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "e32379b9cf31c6253482ece387c8e0ab25c475257917cc8ad1a713eeb407feaa",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F11-WITH_TRANSIENT",
+      "differing_fields": [],
+      "file": "raw/MG003-F11-WITH_TRANSIENT-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "5871186f32e0d6ff430ea0a7474943272d23b3838f891f52a9d03e2e2517aa28",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F12-PULSE_VS_SUSTAINED",
+      "differing_fields": [],
+      "file": "raw/MG003-F12-PULSE_VS_SUSTAINED-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "1998c5e482f3b2d192f368c2d6dd7e9ea9aea87e7a969fb0c316ee90898c6665",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL",
+      "differing_fields": [],
+      "file": "raw/MG003-F13-SYNTHETIC_REMOVAL_CONTROL-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "af8c419e1000a613057e1183eb2a04ede3f687a6c6ef4f2f4d9ad969ee255339",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F14-SHAM_CONTROL",
+      "differing_fields": [],
+      "file": "raw/MG003-F14-SHAM_CONTROL-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "36ba4a334e911fcea644fa6aa110852e49c2a54fa22d1a571897abceefbc1991",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F15-NEGATIVE_TARGET",
+      "differing_fields": [],
+      "file": "raw/MG003-F15-NEGATIVE_TARGET-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "656b397a6814c528f86d8630b2b5dc8843155dda0d7b1d26fdadecb144f38e42",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F15-POSITIVE_TARGET",
+      "differing_fields": [],
+      "file": "raw/MG003-F15-POSITIVE_TARGET-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "98fd4a22d8a2a3b6f2049b9f928cae9abfa625af445cdcf12ae6d63a0f9f77f8",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F15-ZERO_TARGET",
+      "differing_fields": [],
+      "file": "raw/MG003-F15-ZERO_TARGET-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "3f56557c24774e056c8cb822400b3b247370dde054bb824fb7c454bf6a9b77b4",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-F16-HIDDEN_INTERNAL_PROJECTION",
+      "differing_fields": [],
+      "file": "raw/MG003-F16-HIDDEN_INTERNAL_PROJECTION-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "dd80ba31ce8990e80d626dbfb63e6e84aef8f5e39f479f85fa1a50d0f6ed3a58",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-META01-original",
+      "differing_fields": [],
+      "file": "raw/MG003-META01-original-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "68ba62c516f98ff24aedf7d5d374057e6a8ac534e6e4f65f599aae0323edf3f1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-META01-transformed",
+      "differing_fields": [],
+      "file": "raw/MG003-META01-transformed-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "68ba62c516f98ff24aedf7d5d374057e6a8ac534e6e4f65f599aae0323edf3f1",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-META02-original",
+      "differing_fields": [],
+      "file": "raw/MG003-META02-original-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "731d659f2b6cfe96ea45185a42845afc6bad7331ea5f330ac974f92cb2895796",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    },
+    {
+      "case_identifier": "MG003-META02-transformed",
+      "differing_fields": [],
+      "file": "raw/MG003-META02-transformed-SIM-MG-003.json",
+      "instrument_identifier": "SIM-MG-003",
+      "raw_output_canonical_sha256": "731d659f2b6cfe96ea45185a42845afc6bad7331ea5f330ac974f92cb2895796",
+      "run_metadata_differing": [
+        "duration_seconds",
+        "environment_manifest",
+        "execution_command",
+        "implementation_revision",
+        "interpreter_version"
+      ],
+      "status": "IDENTICAL"
+    }
+  ],
+  "run_metadata_fields_differing": [
+    "duration_seconds",
+    "environment_manifest",
+    "execution_command",
+    "implementation_revision",
+    "interpreter_version"
+  ]
+}

@@ -1,0 +1,2468 @@
+{
+  "case_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A001",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A002",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "MG002-C01",
+      "observed": "MG002-C01",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A003",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": "MG002-C02",
+      "observed": "MG002-C02",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A004",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": "MG002-C03",
+      "observed": "MG002-C03",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A005",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": "MG002-C04",
+      "observed": "MG002-C04",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A006",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": "MG002-C05",
+      "observed": "MG002-C05",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A007",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": "MG002-C06",
+      "observed": "MG002-C06",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A008",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "MG002-C07",
+      "observed": "MG002-C07",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A009",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "MG002-C08",
+      "observed": "MG002-C08",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A010",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": "MG002-C09",
+      "observed": "MG002-C09",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A011",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "MG002-C10",
+      "observed": "MG002-C10",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A012",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "MG002-C11",
+      "observed": "MG002-C11",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A013",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "MG002-C12",
+      "observed": "MG002-C12",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A014",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": "MG002-C13",
+      "observed": "MG002-C13",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A015",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "MG002-C14",
+      "observed": "MG002-C14",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A016",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "SYNTHETIC",
+      "observed": "SYNTHETIC",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.data_origin",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A017",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A018",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A019",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A020",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A021",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A022",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A023",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A024",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A025",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A026",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A027",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A028",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A029",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A030",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A031",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A032",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A033",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A034",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A035",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A036",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A037",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A038",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A039",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A040",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A041",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A042",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A043",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A044",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A045",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A046",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A047",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A048",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A049",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A050",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A051",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A052",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A053",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A054",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A055",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A056",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A057",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A058",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A059",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A060",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A061",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A062",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A063",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A064",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A065",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A066",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A067",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A068",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A069",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A070",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A071",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A072",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A073",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A074",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": {
+        "assumptions": [
+          "Proportional hazards must be assessed; not established by this fixture.",
+          "Independent censoring conditional on declared covariates is an unverified model assumption.",
+          "Time-varying covariates use explicit interval values.",
+          "No hazard ratio is a universal robustness score."
+        ],
+        "cohort": [
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": false,
+            "right_censored": true,
+            "system_identifier": "survival-A",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": false,
+            "right_censored": true,
+            "system_identifier": "survival-B",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 4
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": true,
+            "right_censored": false,
+            "system_identifier": "survival-C",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 2
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 2
+              }
+            ]
+          }
+        ],
+        "covariate_units": "kPa",
+        "evidence_references": [
+          "SYNTHETIC:optional-PH-design"
+        ],
+        "implementation_status": "NOT_IMPLEMENTED",
+        "model_identifier": "COX_PROPORTIONAL_HAZARDS",
+        "requested_outputs": [
+          "conditional coefficient",
+          "assumption diagnostics"
+        ],
+        "ties_method": "BRESLOW_PROPOSED_NOT_EXECUTED",
+        "time_units": "day"
+      },
+      "observed": {
+        "assumptions": [
+          "Proportional hazards must be assessed; not established by this fixture.",
+          "Independent censoring conditional on declared covariates is an unverified model assumption.",
+          "Time-varying covariates use explicit interval values.",
+          "No hazard ratio is a universal robustness score."
+        ],
+        "cohort": [
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": false,
+            "right_censored": true,
+            "system_identifier": "survival-A",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": false,
+            "right_censored": true,
+            "system_identifier": "survival-B",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 4
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": true,
+            "right_censored": false,
+            "system_identifier": "survival-C",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 2
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 2
+              }
+            ]
+          }
+        ],
+        "covariate_units": "kPa",
+        "evidence_references": [
+          "SYNTHETIC:optional-PH-design"
+        ],
+        "implementation_status": "NOT_IMPLEMENTED",
+        "model_identifier": "COX_PROPORTIONAL_HAZARDS",
+        "requested_outputs": [
+          "conditional coefficient",
+          "assumption diagnostics"
+        ],
+        "ties_method": "BRESLOW_PROPOSED_NOT_EXECUTED",
+        "time_units": "day"
+      },
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.statistical_model",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A075",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "SIM-MG-002",
+      "observed": "SIM-MG-002",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.instrument_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A076",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "observed": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.assumptions",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.06799817085266113,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg002.py",
+    "--input",
+    "/tmp/mg-offline-9kv_4scz/input.json",
+    "--output",
+    "/tmp/mg-offline-9kv_4scz/output.json"
+  ],
+  "execution_status": "NOT_EXECUTED",
+  "exit_code": 3,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A001",
+      "channel_identifier": "execution_status",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A002",
+      "channel_identifier": "MG002-C01",
+      "expected": "MG002-C01",
+      "operator": "equal",
+      "path": "channels.MG002-C01.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A003",
+      "channel_identifier": "MG002-C02",
+      "expected": "MG002-C02",
+      "operator": "equal",
+      "path": "channels.MG002-C02.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A004",
+      "channel_identifier": "MG002-C03",
+      "expected": "MG002-C03",
+      "operator": "equal",
+      "path": "channels.MG002-C03.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A005",
+      "channel_identifier": "MG002-C04",
+      "expected": "MG002-C04",
+      "operator": "equal",
+      "path": "channels.MG002-C04.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A006",
+      "channel_identifier": "MG002-C05",
+      "expected": "MG002-C05",
+      "operator": "equal",
+      "path": "channels.MG002-C05.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A007",
+      "channel_identifier": "MG002-C06",
+      "expected": "MG002-C06",
+      "operator": "equal",
+      "path": "channels.MG002-C06.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A008",
+      "channel_identifier": "MG002-C07",
+      "expected": "MG002-C07",
+      "operator": "equal",
+      "path": "channels.MG002-C07.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A009",
+      "channel_identifier": "MG002-C08",
+      "expected": "MG002-C08",
+      "operator": "equal",
+      "path": "channels.MG002-C08.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A010",
+      "channel_identifier": "MG002-C09",
+      "expected": "MG002-C09",
+      "operator": "equal",
+      "path": "channels.MG002-C09.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A011",
+      "channel_identifier": "MG002-C10",
+      "expected": "MG002-C10",
+      "operator": "equal",
+      "path": "channels.MG002-C10.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A012",
+      "channel_identifier": "MG002-C11",
+      "expected": "MG002-C11",
+      "operator": "equal",
+      "path": "channels.MG002-C11.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A013",
+      "channel_identifier": "MG002-C12",
+      "expected": "MG002-C12",
+      "operator": "equal",
+      "path": "channels.MG002-C12.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A014",
+      "channel_identifier": "MG002-C13",
+      "expected": "MG002-C13",
+      "operator": "equal",
+      "path": "channels.MG002-C13.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A015",
+      "channel_identifier": "MG002-C14",
+      "expected": "MG002-C14",
+      "operator": "equal",
+      "path": "channels.MG002-C14.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A016",
+      "channel_identifier": "MG002-C14",
+      "expected": "SYNTHETIC",
+      "operator": "equal",
+      "path": "raw.input.data_origin"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A017",
+      "channel_identifier": "MG002-C14",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "raw.input.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A018",
+      "channel_identifier": "MG002-C01",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C01.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A019",
+      "channel_identifier": "MG002-C01",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C01.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A020",
+      "channel_identifier": "MG002-C01",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C01.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A021",
+      "channel_identifier": "MG002-C01",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C01.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A022",
+      "channel_identifier": "MG002-C02",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C02.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A023",
+      "channel_identifier": "MG002-C02",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C02.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A024",
+      "channel_identifier": "MG002-C02",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C02.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A025",
+      "channel_identifier": "MG002-C02",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C02.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A026",
+      "channel_identifier": "MG002-C03",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C03.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A027",
+      "channel_identifier": "MG002-C03",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C03.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A028",
+      "channel_identifier": "MG002-C03",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C03.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A029",
+      "channel_identifier": "MG002-C03",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C03.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A030",
+      "channel_identifier": "MG002-C04",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C04.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A031",
+      "channel_identifier": "MG002-C04",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C04.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A032",
+      "channel_identifier": "MG002-C04",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C04.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A033",
+      "channel_identifier": "MG002-C04",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C04.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A034",
+      "channel_identifier": "MG002-C05",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C05.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A035",
+      "channel_identifier": "MG002-C05",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C05.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A036",
+      "channel_identifier": "MG002-C05",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C05.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A037",
+      "channel_identifier": "MG002-C05",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C05.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A038",
+      "channel_identifier": "MG002-C06",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C06.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A039",
+      "channel_identifier": "MG002-C06",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C06.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A040",
+      "channel_identifier": "MG002-C06",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C06.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A041",
+      "channel_identifier": "MG002-C06",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C06.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A042",
+      "channel_identifier": "MG002-C07",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C07.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A043",
+      "channel_identifier": "MG002-C07",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C07.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A044",
+      "channel_identifier": "MG002-C07",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C07.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A045",
+      "channel_identifier": "MG002-C07",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C07.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A046",
+      "channel_identifier": "MG002-C08",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C08.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A047",
+      "channel_identifier": "MG002-C08",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C08.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A048",
+      "channel_identifier": "MG002-C08",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C08.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A049",
+      "channel_identifier": "MG002-C08",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C08.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A050",
+      "channel_identifier": "MG002-C09",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C09.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A051",
+      "channel_identifier": "MG002-C09",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C09.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A052",
+      "channel_identifier": "MG002-C09",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C09.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A053",
+      "channel_identifier": "MG002-C09",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C09.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A054",
+      "channel_identifier": "MG002-C10",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C10.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A055",
+      "channel_identifier": "MG002-C10",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C10.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A056",
+      "channel_identifier": "MG002-C10",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C10.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A057",
+      "channel_identifier": "MG002-C10",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C10.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A058",
+      "channel_identifier": "MG002-C11",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C11.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A059",
+      "channel_identifier": "MG002-C11",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C11.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A060",
+      "channel_identifier": "MG002-C11",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C11.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A061",
+      "channel_identifier": "MG002-C11",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C11.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A062",
+      "channel_identifier": "MG002-C12",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C12.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A063",
+      "channel_identifier": "MG002-C12",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C12.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A064",
+      "channel_identifier": "MG002-C12",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C12.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A065",
+      "channel_identifier": "MG002-C12",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C12.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A066",
+      "channel_identifier": "MG002-C13",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C13.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A067",
+      "channel_identifier": "MG002-C13",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C13.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A068",
+      "channel_identifier": "MG002-C13",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C13.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A069",
+      "channel_identifier": "MG002-C13",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C13.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A070",
+      "channel_identifier": "MG002-C14",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A071",
+      "channel_identifier": "MG002-C14",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG002-C14.validity_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A072",
+      "channel_identifier": "MG002-C14",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "channels.MG002-C14.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A073",
+      "channel_identifier": "MG002-C14",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG002-C14.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A074",
+      "channel_identifier": "MG002-C12",
+      "expected": {
+        "assumptions": [
+          "Proportional hazards must be assessed; not established by this fixture.",
+          "Independent censoring conditional on declared covariates is an unverified model assumption.",
+          "Time-varying covariates use explicit interval values.",
+          "No hazard ratio is a universal robustness score."
+        ],
+        "cohort": [
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": false,
+            "right_censored": true,
+            "system_identifier": "survival-A",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": false,
+            "right_censored": true,
+            "system_identifier": "survival-B",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 4
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "end_time": 100,
+            "entry_time": 0,
+            "event_observed": true,
+            "right_censored": false,
+            "system_identifier": "survival-C",
+            "time_varying_covariates": [
+              {
+                "end": 50,
+                "start": 0,
+                "units": "kPa",
+                "value": 2
+              },
+              {
+                "end": 100,
+                "start": 50,
+                "units": "kPa",
+                "value": 2
+              }
+            ]
+          }
+        ],
+        "covariate_units": "kPa",
+        "evidence_references": [
+          "SYNTHETIC:optional-PH-design"
+        ],
+        "implementation_status": "NOT_IMPLEMENTED",
+        "model_identifier": "COX_PROPORTIONAL_HAZARDS",
+        "requested_outputs": [
+          "conditional coefficient",
+          "assumption diagnostics"
+        ],
+        "ties_method": "BRESLOW_PROPOSED_NOT_EXECUTED",
+        "time_units": "day"
+      },
+      "operator": "equal",
+      "path": "raw.input.statistical_model"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A075",
+      "channel_identifier": "MG002-C14",
+      "expected": "SIM-MG-002",
+      "operator": "equal",
+      "path": "raw.input.instrument_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED-A076",
+      "channel_identifier": "MG002-C14",
+      "expected": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "operator": "equal",
+      "path": "raw.input.assumptions"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+  "fixture_identifier": "MG002-F11-PH_MODEL",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "3094465a2f806d8498fb651e9bddd0f688f3c9b7d68211ad43b082bac875b520",
+  "instrument_identifier": "SIM-MG-002",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "assumptions": [
+      "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+      "Conditions apply only within the declared observation and claim scope.",
+      "No robustness ranking or transmission-medium weight is authorized."
+    ],
+    "claim_scope": "declared synthetic operational persistence and signal claim",
+    "data_origin": "SYNTHETIC",
+    "evidence_classification": "PROPOSED",
+    "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+    "exposure": {
+      "category_taxonomy": [
+        "pressure"
+      ],
+      "dependence_evidence": {
+        "basis": "Empty event inventory under complete declared monitoring.",
+        "evidence_references": [
+          "SYNTHETIC:coverage-certificate"
+        ],
+        "status": "ESTABLISHED"
+      },
+      "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+      "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+      "events": [],
+      "generator_inventory": [],
+      "novel_categories": [],
+      "risk_intervals": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+    },
+    "failure_boundary": null,
+    "instrument_identifier": "SIM-MG-002",
+    "monitoring": {
+      "categories_monitored": [
+        "pressure"
+      ],
+      "coverage_intervals": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "detection_thresholds": [
+        {
+          "category": "pressure",
+          "units": "kPa",
+          "value": 0.1
+        }
+      ],
+      "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+      "gap_intervals": [],
+      "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+      "temporal_resolution": {
+        "units": "day",
+        "value": 1
+      }
+    },
+    "persistence": {
+      "criterion": "System remains in its declared operating region or records explicit termination.",
+      "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+      "known_interruptions": [],
+      "left_truncation": {
+        "entry_time": 0,
+        "present": false,
+        "prior_history_known": true
+      },
+      "measurement_resolution": {
+        "units": "day",
+        "value": 1
+      },
+      "observation_gaps": [],
+      "operational_monitoring_coverage": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "right_censoring": {
+        "present": false,
+        "reason": null,
+        "time": null
+      },
+      "termination_observed": false,
+      "uncertainty": {
+        "kind": "synthetic exact endpoints",
+        "units": "day",
+        "value": 0
+      },
+      "window": {
+        "end": 100,
+        "start": 0,
+        "time_units": "day"
+      }
+    },
+    "provenance": {
+      "completeness": "COMPLETE",
+      "content_metric": {
+        "measurement_resolution": 1,
+        "name": "retained verified signal items",
+        "uncertainty": 0,
+        "units": "item"
+      },
+      "edges": [],
+      "independence_evidence": {
+        "basis": "Complete empty recorded observation inventory.",
+        "evidence_references": [
+          "SYNTHETIC:empty-inventory"
+        ],
+        "independent_group_sets": [
+          []
+        ],
+        "status": "ESTABLISHED"
+      },
+      "medium_independence_rule": "Medium has no automatic weight.",
+      "nodes": [],
+      "origin_group_assignments": [],
+      "originating_events": [],
+      "unknown_origin_bounds_assumptions": {
+        "maximum_one_origin_per_artifact": true,
+        "minimum_one_origin_per_nonempty_inventory": true,
+        "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+      }
+    },
+    "requested_analysis": "COX_PROPORTIONAL_HAZARDS",
+    "schema_version": 1,
+    "source_ledger": [
+      {
+        "fixture_evidence_classification": "PROPOSED",
+        "gpt_acquisition_status": "ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION",
+        "kimi_evidence_classification": "PROPOSED",
+        "kimi_reading_status": "substantial excerpts including discussion",
+        "numerical_source_data_acquisition_status": "NOT_ACQUIRED",
+        "permitted_use": "Proposed exposure/duration/censoring fixtures; PH assumptions are not universal.",
+        "source_identifier": "K1-07"
+      }
+    ],
+    "source_references": [
+      "K1-07"
+    ],
+    "statistical_model": {
+      "assumptions": [
+        "Proportional hazards must be assessed; not established by this fixture.",
+        "Independent censoring conditional on declared covariates is an unverified model assumption.",
+        "Time-varying covariates use explicit interval values.",
+        "No hazard ratio is a universal robustness score."
+      ],
+      "cohort": [
+        {
+          "end_time": 100,
+          "entry_time": 0,
+          "event_observed": false,
+          "right_censored": true,
+          "system_identifier": "survival-A",
+          "time_varying_covariates": [
+            {
+              "end": 50,
+              "start": 0,
+              "units": "kPa",
+              "value": 1
+            },
+            {
+              "end": 100,
+              "start": 50,
+              "units": "kPa",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "end_time": 100,
+          "entry_time": 0,
+          "event_observed": false,
+          "right_censored": true,
+          "system_identifier": "survival-B",
+          "time_varying_covariates": [
+            {
+              "end": 50,
+              "start": 0,
+              "units": "kPa",
+              "value": 4
+            },
+            {
+              "end": 100,
+              "start": 50,
+              "units": "kPa",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "end_time": 100,
+          "entry_time": 0,
+          "event_observed": true,
+          "right_censored": false,
+          "system_identifier": "survival-C",
+          "time_varying_covariates": [
+            {
+              "end": 50,
+              "start": 0,
+              "units": "kPa",
+              "value": 2
+            },
+            {
+              "end": 100,
+              "start": 50,
+              "units": "kPa",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "covariate_units": "kPa",
+      "evidence_references": [
+        "SYNTHETIC:optional-PH-design"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "model_identifier": "COX_PROPORTIONAL_HAZARDS",
+      "requested_outputs": [
+        "conditional coefficient",
+        "assumption diagnostics"
+      ],
+      "ties_method": "BRESLOW_PROPOSED_NOT_EXECUTED",
+      "time_units": "day"
+    },
+    "system_identifier": "optional-PH-cohort"
+  },
+  "raw_output_text": "{\n  \"channels\": {\n    \"MG002-C01\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C01\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C02\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C02\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C03\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C03\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C04\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C04\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C05\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C05\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C06\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C06\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C07\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C07\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C08\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C08\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C09\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C09\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C10\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C10\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C11\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C11\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C12\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C12\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C13\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C13\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C14\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C14\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"evidence_references\": [\n        \"K1-07\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NOT_EXECUTED\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"NOT_ASSESSED\"\n    }\n  },\n  \"execution_status\": \"NOT_EXECUTED\",\n  \"instrument_identifier\": \"SIM-MG-002\",\n  \"raw\": {\n    \"execution_reason\": \"Optional proportional-hazards companion is not implemented; no hazard fitting or score.\",\n    \"input\": {\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"claim_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"exposure\": {\n        \"category_taxonomy\": [\n          \"pressure\"\n        ],\n        \"dependence_evidence\": {\n          \"basis\": \"Empty event inventory under complete declared monitoring.\",\n          \"evidence_references\": [\n            \"SYNTHETIC:coverage-certificate\"\n          ],\n          \"status\": \"ESTABLISHED\"\n        },\n        \"event_overlap_rule\": \"Positive-duration intersection of half-open event intervals; union of periods with at least two active events.\",\n        \"event_segmentation_rule\": \"Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.\",\n        \"events\": [],\n        \"generator_inventory\": [],\n        \"novel_categories\": [],\n        \"risk_intervals\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"spatial_dependence_assumptions\": \"Declared common site; spatial dependence not estimated without a model.\"\n      },\n      \"failure_boundary\": null,\n      \"instrument_identifier\": \"SIM-MG-002\",\n      \"monitoring\": {\n        \"categories_monitored\": [\n          \"pressure\"\n        ],\n        \"coverage_intervals\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"detection_thresholds\": [\n          {\n            \"category\": \"pressure\",\n            \"units\": \"kPa\",\n            \"value\": 0.1\n          }\n        ],\n        \"event_inventory_completeness\": \"COMPLETE_WITHIN_DECLARED_SENSITIVITY\",\n        \"gap_intervals\": [],\n        \"sensitivity_status\": \"ESTABLISHED_WITHIN_DECLARED_SCOPE\",\n        \"temporal_resolution\": {\n          \"units\": \"day\",\n          \"value\": 1\n        }\n      },\n      \"persistence\": {\n        \"criterion\": \"System remains in its declared operating region or records explicit termination.\",\n        \"failure_definition\": \"Observed loss of declared operation, not right censoring or missing monitoring.\",\n        \"known_interruptions\": [],\n        \"left_truncation\": {\n          \"entry_time\": 0,\n          \"present\": false,\n          \"prior_history_known\": true\n        },\n        \"measurement_resolution\": {\n          \"units\": \"day\",\n          \"value\": 1\n        },\n        \"observation_gaps\": [],\n        \"operational_monitoring_coverage\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"right_censoring\": {\n          \"present\": false,\n          \"reason\": null,\n          \"time\": null\n        },\n        \"termination_observed\": false,\n        \"uncertainty\": {\n          \"kind\": \"synthetic exact endpoints\",\n          \"units\": \"day\",\n          \"value\": 0\n        },\n        \"window\": {\n          \"end\": 100,\n          \"start\": 0,\n          \"time_units\": \"day\"\n        }\n      },\n      \"provenance\": {\n        \"completeness\": \"COMPLETE\",\n        \"content_metric\": {\n          \"measurement_resolution\": 1,\n          \"name\": \"retained verified signal items\",\n          \"uncertainty\": 0,\n          \"units\": \"item\"\n        },\n        \"edges\": [],\n        \"independence_evidence\": {\n          \"basis\": \"Complete empty recorded observation inventory.\",\n          \"evidence_references\": [\n            \"SYNTHETIC:empty-inventory\"\n          ],\n          \"independent_group_sets\": [\n            []\n          ],\n          \"status\": \"ESTABLISHED\"\n        },\n        \"medium_independence_rule\": \"Medium has no automatic weight.\",\n        \"nodes\": [],\n        \"origin_group_assignments\": [],\n        \"originating_events\": [],\n        \"unknown_origin_bounds_assumptions\": {\n          \"maximum_one_origin_per_artifact\": true,\n          \"minimum_one_origin_per_nonempty_inventory\": true,\n          \"scope\": \"Only ordinary single-origin unknown artifact fixtures; not unrestricted composites.\"\n        }\n      },\n      \"requested_analysis\": \"COX_PROPORTIONAL_HAZARDS\",\n      \"schema_version\": 1,\n      \"source_ledger\": [\n        {\n          \"fixture_evidence_classification\": \"PROPOSED\",\n          \"gpt_acquisition_status\": \"ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION\",\n          \"kimi_evidence_classification\": \"PROPOSED\",\n          \"kimi_reading_status\": \"substantial excerpts including discussion\",\n          \"numerical_source_data_acquisition_status\": \"NOT_ACQUIRED\",\n          \"permitted_use\": \"Proposed exposure/duration/censoring fixtures; PH assumptions are not universal.\",\n          \"source_identifier\": \"K1-07\"\n        }\n      ],\n      \"source_references\": [\n        \"K1-07\"\n      ],\n      \"statistical_model\": {\n        \"assumptions\": [\n          \"Proportional hazards must be assessed; not established by this fixture.\",\n          \"Independent censoring conditional on declared covariates is an unverified model assumption.\",\n          \"Time-varying covariates use explicit interval values.\",\n          \"No hazard ratio is a universal robustness score.\"\n        ],\n        \"cohort\": [\n          {\n            \"end_time\": 100,\n            \"entry_time\": 0,\n            \"event_observed\": false,\n            \"right_censored\": true,\n            \"system_identifier\": \"survival-A\",\n            \"time_varying_covariates\": [\n              {\n                \"end\": 50,\n                \"start\": 0,\n                \"units\": \"kPa\",\n                \"value\": 1\n              },\n              {\n                \"end\": 100,\n                \"start\": 50,\n                \"units\": \"kPa\",\n                \"value\": 1\n              }\n            ]\n          },\n          {\n            \"end_time\": 100,\n            \"entry_time\": 0,\n            \"event_observed\": false,\n            \"right_censored\": true,\n            \"system_identifier\": \"survival-B\",\n            \"time_varying_covariates\": [\n              {\n                \"end\": 50,\n                \"start\": 0,\n                \"units\": \"kPa\",\n                \"value\": 4\n              },\n              {\n                \"end\": 100,\n                \"start\": 50,\n                \"units\": \"kPa\",\n                \"value\": 8\n              }\n            ]\n          },\n          {\n            \"end_time\": 100,\n            \"entry_time\": 0,\n            \"event_observed\": true,\n            \"right_censored\": false,\n            \"system_identifier\": \"survival-C\",\n            \"time_varying_covariates\": [\n              {\n                \"end\": 50,\n                \"start\": 0,\n                \"units\": \"kPa\",\n                \"value\": 2\n              },\n              {\n                \"end\": 100,\n                \"start\": 50,\n                \"units\": \"kPa\",\n                \"value\": 2\n              }\n            ]\n          }\n        ],\n        \"covariate_units\": \"kPa\",\n        \"evidence_references\": [\n          \"SYNTHETIC:optional-PH-design\"\n        ],\n        \"implementation_status\": \"NOT_IMPLEMENTED\",\n        \"model_identifier\": \"COX_PROPORTIONAL_HAZARDS\",\n        \"requested_outputs\": [\n          \"conditional coefficient\",\n          \"assumption diagnostics\"\n        ],\n        \"ties_method\": \"BRESLOW_PROPOSED_NOT_EXECUTED\",\n        \"time_units\": \"day\"\n      },\n      \"system_identifier\": \"optional-PH-cohort\"\n    }\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG002-C01": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C01",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C02": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C02",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C03": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C03",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C04": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C04",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C05": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C05",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C06": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C06",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C07": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C07",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C08": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C08",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C09": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C09",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C10": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C10",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C11": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C11",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C12": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C12",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C13": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C13",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C14": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C14",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "K1-07"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NOT_EXECUTED",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "NOT_ASSESSED"
+      }
+    },
+    "execution_status": "NOT_EXECUTED",
+    "instrument_identifier": "SIM-MG-002",
+    "raw": {
+      "execution_reason": "Optional proportional-hazards companion is not implemented; no hazard fitting or score.",
+      "input": {
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "claim_scope": "declared synthetic operational persistence and signal claim",
+        "data_origin": "SYNTHETIC",
+        "evidence_classification": "PROPOSED",
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "exposure": {
+          "category_taxonomy": [
+            "pressure"
+          ],
+          "dependence_evidence": {
+            "basis": "Empty event inventory under complete declared monitoring.",
+            "evidence_references": [
+              "SYNTHETIC:coverage-certificate"
+            ],
+            "status": "ESTABLISHED"
+          },
+          "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+          "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+          "events": [],
+          "generator_inventory": [],
+          "novel_categories": [],
+          "risk_intervals": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+        },
+        "failure_boundary": null,
+        "instrument_identifier": "SIM-MG-002",
+        "monitoring": {
+          "categories_monitored": [
+            "pressure"
+          ],
+          "coverage_intervals": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "detection_thresholds": [
+            {
+              "category": "pressure",
+              "units": "kPa",
+              "value": 0.1
+            }
+          ],
+          "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+          "gap_intervals": [],
+          "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+          "temporal_resolution": {
+            "units": "day",
+            "value": 1
+          }
+        },
+        "persistence": {
+          "criterion": "System remains in its declared operating region or records explicit termination.",
+          "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+          "known_interruptions": [],
+          "left_truncation": {
+            "entry_time": 0,
+            "present": false,
+            "prior_history_known": true
+          },
+          "measurement_resolution": {
+            "units": "day",
+            "value": 1
+          },
+          "observation_gaps": [],
+          "operational_monitoring_coverage": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "right_censoring": {
+            "present": false,
+            "reason": null,
+            "time": null
+          },
+          "termination_observed": false,
+          "uncertainty": {
+            "kind": "synthetic exact endpoints",
+            "units": "day",
+            "value": 0
+          },
+          "window": {
+            "end": 100,
+            "start": 0,
+            "time_units": "day"
+          }
+        },
+        "provenance": {
+          "completeness": "COMPLETE",
+          "content_metric": {
+            "measurement_resolution": 1,
+            "name": "retained verified signal items",
+            "uncertainty": 0,
+            "units": "item"
+          },
+          "edges": [],
+          "independence_evidence": {
+            "basis": "Complete empty recorded observation inventory.",
+            "evidence_references": [
+              "SYNTHETIC:empty-inventory"
+            ],
+            "independent_group_sets": [
+              []
+            ],
+            "status": "ESTABLISHED"
+          },
+          "medium_independence_rule": "Medium has no automatic weight.",
+          "nodes": [],
+          "origin_group_assignments": [],
+          "originating_events": [],
+          "unknown_origin_bounds_assumptions": {
+            "maximum_one_origin_per_artifact": true,
+            "minimum_one_origin_per_nonempty_inventory": true,
+            "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+          }
+        },
+        "requested_analysis": "COX_PROPORTIONAL_HAZARDS",
+        "schema_version": 1,
+        "source_ledger": [
+          {
+            "fixture_evidence_classification": "PROPOSED",
+            "gpt_acquisition_status": "ACQUIRED_K1_RETURN_NOT_ORIGINAL_PUBLICATION",
+            "kimi_evidence_classification": "PROPOSED",
+            "kimi_reading_status": "substantial excerpts including discussion",
+            "numerical_source_data_acquisition_status": "NOT_ACQUIRED",
+            "permitted_use": "Proposed exposure/duration/censoring fixtures; PH assumptions are not universal.",
+            "source_identifier": "K1-07"
+          }
+        ],
+        "source_references": [
+          "K1-07"
+        ],
+        "statistical_model": {
+          "assumptions": [
+            "Proportional hazards must be assessed; not established by this fixture.",
+            "Independent censoring conditional on declared covariates is an unverified model assumption.",
+            "Time-varying covariates use explicit interval values.",
+            "No hazard ratio is a universal robustness score."
+          ],
+          "cohort": [
+            {
+              "end_time": 100,
+              "entry_time": 0,
+              "event_observed": false,
+              "right_censored": true,
+              "system_identifier": "survival-A",
+              "time_varying_covariates": [
+                {
+                  "end": 50,
+                  "start": 0,
+                  "units": "kPa",
+                  "value": 1
+                },
+                {
+                  "end": 100,
+                  "start": 50,
+                  "units": "kPa",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "end_time": 100,
+              "entry_time": 0,
+              "event_observed": false,
+              "right_censored": true,
+              "system_identifier": "survival-B",
+              "time_varying_covariates": [
+                {
+                  "end": 50,
+                  "start": 0,
+                  "units": "kPa",
+                  "value": 4
+                },
+                {
+                  "end": 100,
+                  "start": 50,
+                  "units": "kPa",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "end_time": 100,
+              "entry_time": 0,
+              "event_observed": true,
+              "right_censored": false,
+              "system_identifier": "survival-C",
+              "time_varying_covariates": [
+                {
+                  "end": 50,
+                  "start": 0,
+                  "units": "kPa",
+                  "value": 2
+                },
+                {
+                  "end": 100,
+                  "start": 50,
+                  "units": "kPa",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "covariate_units": "kPa",
+          "evidence_references": [
+            "SYNTHETIC:optional-PH-design"
+          ],
+          "implementation_status": "NOT_IMPLEMENTED",
+          "model_identifier": "COX_PROPORTIONAL_HAZARDS",
+          "requested_outputs": [
+            "conditional coefficient",
+            "assumption diagnostics"
+          ],
+          "ties_method": "BRESLOW_PROPOSED_NOT_EXECUTED",
+          "time_units": "day"
+        },
+        "system_identifier": "optional-PH-cohort"
+      }
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: SKIP reason=Optional proportional-hazards companion is not implemented; no hazard fitting or score.\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG002-C01": [],
+    "MG002-C02": [],
+    "MG002-C03": [],
+    "MG002-C04": [],
+    "MG002-C05": [],
+    "MG002-C06": [],
+    "MG002-C07": [],
+    "MG002-C08": [],
+    "MG002-C09": [],
+    "MG002-C10": [],
+    "MG002-C11": [],
+    "MG002-C12": [],
+    "MG002-C13": [],
+    "MG002-C14": []
+  }
+}

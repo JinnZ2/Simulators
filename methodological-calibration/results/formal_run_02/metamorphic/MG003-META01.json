@@ -1,0 +1,39 @@
+{
+  "comparison": [
+    {
+      "assertion_identifier": "MG003-META01:channels.MG003-C01.outcome_status",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "MATCH_WITHIN_TOLERANCE",
+      "observed": "MATCH_WITHIN_TOLERANCE",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-META01:channels.MG003-C02.outcome_status",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-META01:channels.MG003-C03.outcome_status",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C03.outcome_status",
+      "tolerance": null
+    }
+  ],
+  "fixture_identifier": "MG003-META01",
+  "transformation": "REVERSE_SYSTEM_STORAGE_ORDER"
+}

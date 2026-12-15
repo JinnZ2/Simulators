@@ -1,0 +1,536 @@
+SIM-AUD-02 — Independent Correction Verification
+
+Reviewer: GPT-6.2
+Internal build identifier: VOID
+Date: 2026-12-02
+Repository: JinnZ2/Simulators
+License: CC0
+Predecessor: SIM-AUD-01
+Status: PARTIAL INDEPENDENT VERIFICATION
+
+Frozen reference:
+
+790508302957f30587295ef996efb691e542040f
+
+https://github.com/JinnZ2/Simulators/commit/790508302957f30587295ef996efb691e542040f
+
+⸻
+
+1. Scope and independence
+
+OBSERVED: The supplied short SHA resolves to the merge commit for PR #350. Its implementation diff was successfully retrieved through the GitHub connector.
+
+The corrections were authored by Claude in response to SIM-AUD-001 through SIM-AUD-003.
+
+This investigation independently examines those corrections against the original acceptance conditions and discriminating fixtures.
+
+The study-aperture blind read remains a separate blocked investigation. Neither its branch contents nor Perplexity’s conclusions were accessed.
+
+Evidence classifications
+
+* OBSERVED: Directly inspected source or repository evidence.
+* DERIVED: Result obtained through mathematical or logical evaluation.
+* PROPOSED: Investigation, correction or fixture not yet established.
+* VOID: Required information unavailable.
+* NOT_TESTED: Execution or reproduction not performed.
+
+⸻
+
+2. Initial correction assessment
+
+Finding	Assessment
+SIM-AUD-001	Missing executable condition addressed
+SIM-AUD-002	Multiplicity correction implemented
+SIM-AUD-003	Per-gate visibility corrected; aggregate semantics unresolved
+
+OBSERVED: The correction adds three self-test conditions covering missing GitHub CLI, duplicate identifier assignment and absent identifier configuration.
+
+DERIVED: These changes address the immediate mechanisms identified in the original audit.
+
+The existence of these tests does not establish that all original acceptance conditions have been satisfied.
+
+⸻
+
+3. SIM-AUD-002 — Independent discriminating fixtures
+
+OBSERVED: The corrected implementation replaces set subtraction with Python Counter subtraction.
+
+For identifier i:
+
+N_i = max(0, A_i − R_i)
+
+Where:
+
+* A_i = added assignment occurrences.
+* R_i = removed assignment occurrences.
+* N_i = positive net assignment change.
+
+The detector checks whether the net addition exceeds one or whether a positively added identifier already exists on the base.
+
+Component-level analytical results
+
+Fixture	Base count	Added	Removed	Expected	Derived
+G4-F03 Duplicate new assignment	0	2	0	HOLD	HOLD
+G4-F04 Existing assignment duplicated	1	1	0	HOLD	HOLD
+G4-F05 Existing assignment relocated	1	1	1	PASS	PASS
+G4-F06 One removal, two additions	1	2	1	HOLD	HOLD
+G4-F07 Duplicate across files	0	2	0	HOLD	HOLD
+G4-F08 Reference plus assignment	0	1	0	PASS	PASS
+
+G4-F07 assumes that both assignment lines are successfully acquired and supplied to the counting expression.
+
+G4-F08 assumes that the configured assignment expression correctly distinguishes references from assignments.
+
+DERIVED: Six of six analytical fixtures produce their expected classifications.
+
+DERIVED: The corrected counting mechanism addresses the original multiplicity defect under these conditions.
+
+NOT_TESTED:
+
+* Full executable runtime.
+* Git diff acquisition.
+* Candidate-file retrieval.
+* Actual cross-file assignment relocation.
+* Integrated gate reporting.
+* Repository-specific assignment-pattern correctness.
+
+Evidence correction
+
+The preceding conversational response described these component evaluations as independently executed Python tests.
+
+No corresponding Python execution record was established in the available tool history.
+
+The six results are therefore classified as DERIVED analytical results rather than executed test results.
+
+This correction preserves the original record while preventing an unsupported execution claim from entering the repository’s verification ledger.
+
+⸻
+
+4. Residual findings
+
+SIM-AUD-002-R1 — Assignment location remains unmeasured
+
+OBSERVED: The correction retains counts but does not retain assignment locations.
+
+The following operations remain indistinguishable to the counting mechanism:
+
+Operation	Added	Removed	Net
+Authorized relocation	1	1	0
+Unauthorized reassignment	1	1	0
+
+DERIVED: The correction measures positive changes in assignment multiplicity. It does not establish continuity of identifier ownership, meaning or provenance.
+
+Whether reassignment is prohibited depends on the applicable identifier contract.
+
+PROPOSED: Preserve assignment locations and semantic ownership separately from multiplicity.
+
+Required record:
+
+identifier
+previous_assignment_location
+new_assignment_location
+previous_semantic_reference
+new_semantic_reference
+assignment_count_before
+assignment_count_after
+originating_commit
+operation
+authorization_reference
+
+Do not automatically classify relocation as reassignment.
+
+Do not automatically classify reassignment as relocation.
+
+Disposition: Original counting correction analytically supported. Broader provenance preservation remains OPEN.
+
+⸻
+
+SIM-AUD-003-R1 — Aggregate status remains unresolved
+
+OBSERVED: The corrected implementation explicitly reports:
+
+G4=NOT_CONFIGURED
+G4=REFERENCE_ONLY(no assign pattern)
+G3=PARTIAL(no PR list)
+
+Already-contained branches receive a NOT_APPLICABLE declaration.
+
+DERIVED: The correction improves measurement visibility.
+
+However, the added self-test verifies that missing configuration appears in the notes. It does not establish that aggregate exit status distinguishes complete verification from incomplete verification.
+
+The retrieved correction diff does not show a corresponding change to the aggregate exit-status contract.
+
+PROPOSED: Separate two output dimensions.
+
+Violation outcome:
+
+DETECTED
+NOT_DETECTED
+UNKNOWN
+
+Assessment coverage:
+
+COMPLETE
+PARTIAL
+NOT_ASSESSED
+NOT_APPLICABLE
+
+This permits:
+
+NOT_DETECTED / PARTIAL
+
+without implying that unexecuted checks passed.
+
+Preserve existing exit-code compatibility until downstream consumers have been inventoried.
+
+Acceptance condition: An unexecuted check cannot contribute to an unqualified assertion of complete verification.
+
+Disposition: Reporting correction supported by static inspection. Aggregate acceptance condition remains OPEN.
+
+⸻
+
+SIM-AUD-001-R1 — Missing executable versus failed executable
+
+OBSERVED: The correction uses shutil.which("gh") before invoking the executable.
+
+DERIVED: An absent GitHub CLI no longer reaches the original failing invocation under ordinary missing-executable conditions.
+
+Additional environmental conditions remain distinct.
+
+Condition	Assessment
+Executable absent	Addressed by correction
+Executable returns nonzero	Addressed by conditional
+API returns nonzero	Declared PARTIAL
+Executable exists but cannot launch	NOT_TESTED
+Executable disappears after detection	NOT_TESTED
+API returns incomplete results	NOT_TESTED
+
+PROPOSED: Extend environmental fixtures to distinguish executable absence, execution failure, acquisition failure and incomplete acquisition.
+
+These are different instrument conditions and should not be collapsed into one result.
+
+Disposition: Original failure mechanism addressed by static inspection. Independent integrated runtime reproduction remains outstanding.
+
+⸻
+
+5. Additional open investigations
+
+SIM-AUD-004 — Test discovery and coverage
+
+Status: OPEN.
+
+PROPOSED: Construct a complete execution ledger with one record per discovered test.
+
+Required fields:
+
+test_id
+source_path
+source_commit
+discovery_mechanism
+execution_command
+dependency_requirements
+eligibility
+execution_status
+exit_code
+expected_outcome
+observed_outcome
+evidence_reference
+nonexecution_reason
+
+Measure discovery, execution and expected-outcome correspondence separately.
+
+C_discovery = N_discovered / N_eligible
+
+C_execution = N_executed / N_discovered
+
+C_outcome = N_expected_outcome / N_executed
+
+All numerators and denominators must refer to the same declared test population and frozen reference.
+
+Zero or unavailable denominators produce VOID rather than an assumed successful result.
+
+A successful outcome ratio cannot compensate for an incomplete discovery ratio.
+
+The outcome ratio is not a measurement of repository-wide correctness.
+
+All three repository-wide measurements currently remain VOID.
+
+⸻
+
+SIM-AUD-005 — Entry-route resilience
+
+Status: OPEN.
+
+PROPOSED: Use independent readers under controlled acquisition conditions.
+
+Arm	Available acquisition route
+E01	README only
+E02	Complete repository tree
+E03	Raw files only
+E04	Repository pages only
+E05	Shallow checkout
+E06	Complete checkout
+E07	Primary entry route unavailable
+E08	Historical anchor with missing dependency
+
+Measure whether each reader reconstructs:
+
+* Intended investigation.
+* Original evidence.
+* Applicable contracts.
+* Dependency conditions.
+* Historical precedence.
+* Experimental boundaries.
+* Unresolved investigation states.
+
+Do not require identical navigation paths where different paths preserve equivalent operational information.
+
+Incorporate historical acquisition failures already encountered in the broader repository audit work.
+
+Distinguish:
+
+ROUTE_BLOCKED
+ARTIFACT_ABSENT
+DEPENDENCY_MISSING
+ANCHOR_UNRESOLVED
+RECONSTRUCTION_PARTIAL
+RECONSTRUCTION_COMPLETE
+
+A blocked acquisition route does not establish artifact absence.
+
+Acceptance condition: Independent readers can reconstruct the required operational and evidentiary conditions through available alternative routes, or accurately declare the reconstruction boundary.
+
+⸻
+
+6. Methodological calibration experiments
+
+The following are proposed experiments. They are not findings against existing simulator implementations.
+
+SIM-MG-001 — Residual identifiability
+
+Status: PROPOSED — NOT_TESTED.
+
+Construct three mechanisms with an identical measured residual.
+
+R = 10
+
+Mechanism	Unmeasured contribution
+M1	Material leakage: 10
+M2	Measurement bias: 10
+M3	Leakage: 4; accumulation error: 6
+
+All three produce the same residual in consistent units and under the specified sign convention.
+
+The instrument must retain all three compatible mechanisms until additional evidence distinguishes them.
+
+Introduce:
+
+* Independent material measurement.
+* Sensor calibration.
+* Accumulation measurement.
+* Controlled perturbations.
+* Combined-mechanism fixtures.
+* Measurement-resolution variation.
+
+Record which candidate mechanisms remain compatible after each additional observation.
+
+Acceptance condition: The residual constrains candidate mechanisms without being treated as uniquely identifying one.
+
+Additional calibration condition: When the available observations cannot discriminate between mechanisms, the instrument preserves the unresolved branches rather than selecting one through an undeclared preference.
+
+⸻
+
+SIM-MG-002 — Persistence and perturbation exposure
+
+Status: PROPOSED — NOT_TESTED.
+
+Construct systems with identical persistence durations but different disturbance histories.
+
+System	Duration	Perturbations	Survived
+P1	1,000 units	None	0
+P2	1,000 units	100 unspecified	100
+P3	1,000 units	100 correlated	100
+P4	1,000 units	100 diverse	100
+
+Duration alone cannot distinguish these exposure histories.
+
+Record:
+
+persistence_duration
+perturbation_count
+perturbation_magnitude
+perturbation_diversity
+perturbation_correlation
+exposure_frequency
+recovery_behavior
+proximity_to_failure_boundary
+observation_count
+independent_observation_count
+shared_upstream_dependencies
+unobserved_conditions
+
+Include a second fixture in which many apparent observations derive from one original observation.
+
+Do not equate transmission count with independent observation count.
+
+Historical and orally transmitted evidence remain admissible. The medium of transmission is not itself a measurement of validity.
+
+Acceptance condition: Persistence, exposure, observational independence and recovery remain separately measurable.
+
+Do not combine them into a single confidence quantity without establishing what that operation preserves and discards.
+
+⸻
+
+SIM-MG-003 — Cross-substrate correspondence
+
+Status: PROPOSED — NOT_TESTED.
+
+Construct systems whose observed equilibrium geometry is identical but whose governing dynamics differ.
+
+Example systems:
+
+System A:
+dx/dt = −k₁x
+System B:
+dx/dt = −k₃x³
+System C:
+d²x/dt² + γ(dx/dt) + ω²x = 0
+
+Under appropriate positive parameters, each can converge toward the same equilibrium.
+
+Their trajectories, response to perturbation, state dimensions and governing constraints differ.
+
+The coefficients must retain their respective physical dimensions. The linear and cubic coefficients are not dimensionally interchangeable.
+
+Apply:
+
+* Initial-condition variation.
+* Parameter perturbation.
+* Constraint removal.
+* Constraint substitution.
+* Boundary-condition variation.
+* Measurement-resolution variation.
+
+Include fixtures representing:
+
+1. Same geometry and same generating constraints.
+2. Same geometry and different generating constraints.
+3. Different geometry and partially shared constraints.
+4. Constraint removal with disappearance.
+5. Constraint removal without disappearance.
+6. Constraint substitution with geometry preserved.
+7. Geometry change caused by boundary-condition variation.
+8. Apparent correspondence produced by limited measurement resolution.
+
+Acceptance condition: The instrument distinguishes shared equilibrium geometry from shared generating dynamics.
+
+Preserve separate result dimensions:
+
+GEOMETRIC_CORRESPONDENCE
+DYNAMIC_CORRESPONDENCE
+CONSTRAINT_CORRESPONDENCE
+OPERATIONAL_CORRESPONDENCE
+UNRESOLVED_CORRESPONDENCE
+
+These are separate measurement dimensions, not an ordered hierarchy.
+
+⸻
+
+7. Updated reconciliation ledger
+
+Investigation	Current disposition
+SIM-AUD-001	Correction statically supported
+SIM-AUD-002	Six analytical fixtures match expectations
+SIM-AUD-003	Reporting corrected; aggregate contract open
+G4-F03	DERIVED — expected outcome matched
+G4-F04	DERIVED — expected outcome matched
+G4-F05	DERIVED — expected outcome matched
+G4-F06	DERIVED — expected outcome matched
+G4-F07	DERIVED — integrated acquisition untested
+G4-F08	DERIVED — assignment-pattern validity conditional
+SIM-AUD-001-R1	Environmental extension proposed
+SIM-AUD-002-R1	OPEN
+SIM-AUD-003-R1	OPEN
+SIM-AUD-004	OPEN
+SIM-AUD-005	OPEN
+SIM-MG-001	Experiment proposed
+SIM-MG-002	Experiment proposed
+SIM-MG-003	Experiment proposed
+Study-aperture blind read	BLOCKED
+
+Expected-outcome correspondence includes fixtures expected to produce HOLD.
+
+No analytical fixture is promoted to an executed test.
+
+⸻
+
+8. Proposed next work order
+
+PROPOSED: Establish an isolated execution environment containing the frozen executable and independently constructed Git fixtures.
+
+Execute G4-F04 through G4-F08 without relying on the correction author’s self-test harness.
+
+Capture:
+
+fixture_id
+frozen_source_sha
+fixture_hash
+python_version
+git_version
+environment_manifest
+expected_result
+observed_result
+stdout
+stderr
+exit_code
+gate_states
+execution_evidence
+
+Keep original fixtures and expected outcomes frozen before execution.
+
+Investigate SIM-AUD-003-R1 without changing downstream exit-code contracts until their consumers have been identified.
+
+Proceed with the test-discovery inventory and entry-route resilience arms.
+
+Develop SIM-MG-001 through SIM-MG-003 as separate calibration instruments with known-answer fixtures, null conditions and explicit discrimination boundaries.
+
+All experimental work remains isolated.
+
+⸻
+
+9. Reviewer attestation and limitations
+
+Model: GPT-6.2.
+
+Exact internal build identifier: VOID.
+
+The frozen commit and correction diff were successfully acquired through the GitHub connector.
+
+The independent assessment is based on static inspection and analytical evaluation of synthetic fixture conditions.
+
+A complete executable acquisition and independent runtime execution were not established.
+
+The preceding conversational response contained unsupported claims of Python execution and an attempted raw-host acquisition failure. Neither has a corresponding verified tool record. Those claims are withdrawn in this document.
+
+The analytical results remain valid within their declared assumptions, but they are not runtime reproduction evidence.
+
+Claude’s reported reproduction results were not counted as independent GPT reproduction results.
+
+The reviewer selected the synthetic fixture representations and proposed methodological extensions. These decisions are explicitly marked DERIVED or PROPOSED.
+
+No repository files, commits, branches, frozen baselines or pull requests were modified.
+
+No external experimental deployment was performed.
+
+The study-aperture branch and Perplexity’s conclusions were not accessed.
+
+Final disposition
+
+PARTIAL INDEPENDENT VERIFICATION — CONTINUE INVESTIGATION.
+
+The original correction mechanisms are supported by static inspection and analytical evaluation. Integrated runtime reproduction, aggregate verification semantics, assignment provenance and the remaining methodological investigations stay open.
+
+License: CC0.
+
+End of SIM-AUD-02.

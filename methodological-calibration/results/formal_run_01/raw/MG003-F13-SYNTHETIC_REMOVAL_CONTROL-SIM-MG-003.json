@@ -1,0 +1,2733 @@
+{
+  "case_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A01",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "EXECUTED",
+      "observed": "EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A02",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A03",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A04",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "DIFFERENCE_DETECTED",
+      "observed": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C03.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A05",
+      "channel_identifier": "MG003-C04",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C04.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A06",
+      "channel_identifier": "MG003-C05",
+      "error": null,
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C05.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A07",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A08",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "species",
+      "observed": "species",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C01.physical_units",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A09",
+      "channel_identifier": "MG003-C04",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C04.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A10",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG003-C02.measured_value.global_equivalence_established",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A11",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.state_space_dimension",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A12",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 1,
+      "observed": 1,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.CONTROL.state_space_dimension",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A13",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 15,
+      "observed": 15,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.trajectories.half_step.0.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A14",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 13,
+      "observed": 13,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.trajectories.half_step.1.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A15",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 11,
+      "observed": 11,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A16",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.trajectories.half_step.3.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A17",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 8,
+      "observed": 8,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.trajectories.half_step.4.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A18",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": 15,
+      "observed": 15,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.systems.CONTROL.trajectories.half_step.4.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A19",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.equilibrium.status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A20",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.CONTROL.equilibrium.status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A21",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": [],
+      "observed": [],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.equilibrium.locations",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A22",
+      "channel_identifier": "MG003-C02",
+      "error": null,
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.stability.status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A23",
+      "channel_identifier": "MG003-C03",
+      "error": null,
+      "expected": "SYNTHETIC",
+      "observed": "SYNTHETIC",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.interventions.SYNTHETIC_PREDATOR_REMOVAL.data_origin",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A24",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 7,
+      "observed": 7,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG003-C01.measured_value.max_absolute_difference",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A25",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 8,
+      "observed": 8,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.REMOVAL.observables.species_count.4.value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A26",
+      "channel_identifier": "MG003-C01",
+      "error": null,
+      "expected": 15,
+      "observed": 15,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.systems.CONTROL.observables.species_count.4.value",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.07965564727783203,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg003.py",
+    "--input",
+    "/tmp/mg-offline-vvipslep/input.json",
+    "--output",
+    "/tmp/mg-offline-vvipslep/output.json"
+  ],
+  "execution_status": "EXECUTED",
+  "exit_code": 0,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A01",
+      "channel_identifier": "execution_status",
+      "expected": "EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A02",
+      "channel_identifier": "MG003-C01",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C01.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A03",
+      "channel_identifier": "MG003-C02",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C02.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A04",
+      "channel_identifier": "MG003-C03",
+      "expected": "DIFFERENCE_DETECTED",
+      "operator": "equal",
+      "path": "channels.MG003-C03.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A05",
+      "channel_identifier": "MG003-C04",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG003-C04.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A06",
+      "channel_identifier": "MG003-C05",
+      "expected": "UNRESOLVED",
+      "operator": "equal",
+      "path": "channels.MG003-C05.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A07",
+      "channel_identifier": "MG003-C01",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "channels.MG003-C01.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A08",
+      "channel_identifier": "MG003-C01",
+      "expected": "species",
+      "operator": "equal",
+      "path": "channels.MG003-C01.physical_units"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A09",
+      "channel_identifier": "MG003-C04",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG003-C04.measured_value"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A10",
+      "channel_identifier": "MG003-C02",
+      "expected": false,
+      "operator": "equal",
+      "path": "channels.MG003-C02.measured_value.global_equivalence_established"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A11",
+      "channel_identifier": "MG003-C02",
+      "expected": 1,
+      "operator": "equal",
+      "path": "raw.systems.REMOVAL.state_space_dimension"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A12",
+      "channel_identifier": "MG003-C02",
+      "expected": 1,
+      "operator": "equal",
+      "path": "raw.systems.CONTROL.state_space_dimension"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A13",
+      "channel_identifier": "MG003-C02",
+      "expected": 15,
+      "operator": "approx",
+      "path": "raw.systems.REMOVAL.trajectories.half_step.0.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A14",
+      "channel_identifier": "MG003-C02",
+      "expected": 13,
+      "operator": "approx",
+      "path": "raw.systems.REMOVAL.trajectories.half_step.1.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A15",
+      "channel_identifier": "MG003-C02",
+      "expected": 11,
+      "operator": "approx",
+      "path": "raw.systems.REMOVAL.trajectories.half_step.2.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A16",
+      "channel_identifier": "MG003-C02",
+      "expected": 10,
+      "operator": "approx",
+      "path": "raw.systems.REMOVAL.trajectories.half_step.3.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A17",
+      "channel_identifier": "MG003-C02",
+      "expected": 8,
+      "operator": "approx",
+      "path": "raw.systems.REMOVAL.trajectories.half_step.4.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A18",
+      "channel_identifier": "MG003-C02",
+      "expected": 15,
+      "operator": "approx",
+      "path": "raw.systems.CONTROL.trajectories.half_step.4.state.x",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A19",
+      "channel_identifier": "MG003-C01",
+      "expected": "NOT_ESTABLISHED",
+      "operator": "equal",
+      "path": "raw.systems.REMOVAL.equilibrium.status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A20",
+      "channel_identifier": "MG003-C01",
+      "expected": "NOT_ESTABLISHED",
+      "operator": "equal",
+      "path": "raw.systems.CONTROL.equilibrium.status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A21",
+      "channel_identifier": "MG003-C01",
+      "expected": [],
+      "operator": "equal",
+      "path": "raw.systems.REMOVAL.equilibrium.locations"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A22",
+      "channel_identifier": "MG003-C02",
+      "expected": "NOT_ESTABLISHED",
+      "operator": "equal",
+      "path": "raw.systems.REMOVAL.stability.status"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A23",
+      "channel_identifier": "MG003-C03",
+      "expected": "SYNTHETIC",
+      "operator": "equal",
+      "path": "raw.interventions.SYNTHETIC_PREDATOR_REMOVAL.data_origin"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A24",
+      "channel_identifier": "MG003-C01",
+      "expected": 7,
+      "operator": "approx",
+      "path": "channels.MG003-C01.measured_value.max_absolute_difference",
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A25",
+      "channel_identifier": "MG003-C01",
+      "expected": 8,
+      "operator": "equal",
+      "path": "raw.systems.REMOVAL.observables.species_count.4.value"
+    },
+    {
+      "assertion_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL-A26",
+      "channel_identifier": "MG003-C01",
+      "expected": 15,
+      "operator": "equal",
+      "path": "raw.systems.CONTROL.observables.species_count.4.value"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+  "fixture_identifier": "MG003-F13",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "aad595693cf5a8dd8b329c4011572e5ada449ec901cd1188d094268c9cb29595",
+  "instrument_identifier": "SIM-MG-003",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "calibration_observations": [],
+    "comparison_systems": [
+      "REMOVAL",
+      "CONTROL"
+    ],
+    "comparisons": {
+      "constraints": {
+        "inventory_completeness": "declared model only",
+        "paired_roles": [
+          "predator_presence"
+        ],
+        "scope": "declared constraints and executed synthetic interventions only"
+      },
+      "dynamics": {
+        "compared_variables": [
+          "x"
+        ],
+        "coverage": "finite_transient_samples",
+        "full_state_mapping_established": true,
+        "requires_full_state": true,
+        "sampling_times": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "state_mapping": {
+          "domain": "all declared compared coordinates",
+          "inverse": {
+            "matrix": [
+              [
+                1.0
+              ]
+            ],
+            "offset": [
+              0.0
+            ]
+          },
+          "invertible": true,
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "offset": [
+            0
+          ],
+          "provenance": "explicit synthetic declaration",
+          "source": "CONTROL",
+          "source_units": [
+            "species"
+          ],
+          "target": "REMOVAL",
+          "target_units": [
+            "species"
+          ],
+          "type": "affine"
+        },
+        "time_mapping": {
+          "domain": [
+            0,
+            4
+          ],
+          "inverse_offset": 0,
+          "inverse_scale": 1,
+          "offset": 0,
+          "scale": 1,
+          "source_units": "year",
+          "target_units": "year",
+          "type": "affine"
+        }
+      },
+      "geometry": {
+        "absolute_geometry": true,
+        "coordinate_frame": "shared absolute frame",
+        "mapping": {
+          "domain": "all declared compared coordinates",
+          "inverse": {
+            "matrix": [
+              [
+                1.0
+              ]
+            ],
+            "offset": [
+              0.0
+            ]
+          },
+          "invertible": true,
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "offset": [
+            0
+          ],
+          "provenance": "explicit synthetic declaration",
+          "source": "CONTROL",
+          "source_units": [
+            "species"
+          ],
+          "target": "REMOVAL",
+          "target_units": [
+            "species"
+          ],
+          "type": "affine"
+        },
+        "physical_units": "species",
+        "representation": "finite_final_projected_state",
+        "required_dimensions": [
+          "x"
+        ]
+      },
+      "operation": null
+    },
+    "evidence_boundary": {
+      "candidate_inventory": "open-ended",
+      "data_origin": "SYNTHETIC",
+      "empirical_validation": "NOT_EXECUTED",
+      "fixture_truth": "PROPOSED",
+      "non_equilibrium_coverage": "finite schedule only; no acquired stationary or stability evidence",
+      "resource_observations": "unavailable",
+      "thermodynamic_observations": "unavailable"
+    },
+    "interventions": [
+      {
+        "affected_constraints": [
+          "predator"
+        ],
+        "condition": "sustained",
+        "constraint_updates": {
+          "predator": {
+            "active": false
+          }
+        },
+        "control_provenance": "wholly invented synthetic constant control; no empirical numerical control inferred",
+        "control_system_identifier": "CONTROL",
+        "data_origin": "SYNTHETIC",
+        "end_time": null,
+        "intervention_identifier": "SYNTHETIC_PREDATOR_REMOVAL",
+        "physical_change": true,
+        "region_identifier": "REMOVAL_synthetic_region",
+        "replacement_model": {
+          "continuation_after_domain": "unavailable",
+          "equations": {
+            "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+          },
+          "increments": {
+            "x": [
+              -2,
+              -2,
+              -1,
+              -2
+            ]
+          },
+          "time_domain": {
+            "end": 4,
+            "physical_units": "year",
+            "start": 0
+          },
+          "type": "discrete_update",
+          "update_times": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "replacement_parameters": {
+          "d": {
+            "dimension": {
+              "N": 1
+            },
+            "domain": {
+              "integer_only": true,
+              "lower": 0,
+              "upper": 20
+            },
+            "physical_units": "species",
+            "value": [
+              2,
+              2,
+              1,
+              2
+            ]
+          }
+        },
+        "source_classification": "PROPOSED",
+        "system_identifier": "REMOVAL",
+        "time": 0,
+        "time_units": "year",
+        "type": "constraint_removal"
+      }
+    ],
+    "metrology": {
+      "comparison_rule": "absolute difference <= max(physical_difference_tolerance,pairwise_difference_resolution,pairwise_uncertainty_bound)",
+      "pairwise_difference_resolution": 1,
+      "pairwise_uncertainty_bound": 0,
+      "parameter_uncertainty": {
+        "CONTROL": {
+          "d": 0
+        },
+        "REMOVAL": {
+          "d": 0
+        }
+      },
+      "physical_difference_tolerance": 1e-06,
+      "physical_units": "species",
+      "uncertainty_representation": "deterministic interval bound; synthetic exact parameters unless stated"
+    },
+    "numerics": {
+      "analytical_reference_required": true,
+      "floating_point_tolerance": 0,
+      "integration_absolute_tolerance": null,
+      "requested_method": "EXACT_DISCRETE_UPDATE",
+      "status": "PROPOSED_NOT_RUN",
+      "step_h": null,
+      "step_half_h": null,
+      "time_units": "year"
+    },
+    "observation_boundary": {
+      "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+      "end": 4,
+      "observed_variables": [
+        "species_count"
+      ],
+      "right_censored": true,
+      "sampling_times": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "spatial_boundary": "declared lumped systems only",
+      "start": 0,
+      "time_units": "year"
+    },
+    "operations": [],
+    "requested_execution": "EXECUTE",
+    "systems": [
+      {
+        "basin": {
+          "domain": null,
+          "initial_state_membership": null,
+          "type": "not established for finite schedule"
+        },
+        "boundary_conditions": {
+          "coordinate_frame": "absolute species count",
+          "cross_region_exchange": "unobserved",
+          "spatial_domain": "REMOVAL_invented_region",
+          "type": "synthetic bounded region"
+        },
+        "constraints": [
+          {
+            "active": true,
+            "constraint_identifier": "predator",
+            "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+            "parameter_identifiers": [
+              "d"
+            ],
+            "role": "predator_presence"
+          }
+        ],
+        "initial_state": {
+          "x": 15
+        },
+        "initial_time": 0,
+        "measurement_projection": {
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "observable_identifiers": [
+            "species_count"
+          ],
+          "observable_map": {
+            "species_count": {
+              "offset": 0,
+              "physical_units": "species",
+              "scale": 1,
+              "source_state": "x"
+            }
+          },
+          "observed_variables": [
+            "x"
+          ],
+          "offset": [
+            0
+          ],
+          "physical_units": [
+            "species"
+          ],
+          "unobserved_variables": [
+            "species identities",
+            "interaction network",
+            "migration"
+          ]
+        },
+        "model": {
+          "continuation_after_domain": "unavailable",
+          "equations": {
+            "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+          },
+          "increments": {
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "time_domain": {
+            "end": 4,
+            "physical_units": "year",
+            "start": 0
+          },
+          "type": "discrete_update",
+          "update_times": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "openness": {
+          "energy": "unobserved",
+          "exchange_terms": [],
+          "material": "unobserved",
+          "thermodynamic_boundary": "NOT_ESTABLISHED"
+        },
+        "parameters": {
+          "d": {
+            "dimension": {
+              "N": 1
+            },
+            "domain": {
+              "integer_only": true,
+              "lower": 0,
+              "upper": 20
+            },
+            "physical_units": "species",
+            "value": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "state_space_dimension": 1,
+        "state_variables": [
+          {
+            "dimension": {
+              "N": 1
+            },
+            "domain": {
+              "integer_only": true,
+              "lower": 0,
+              "upper": 20
+            },
+            "identifier": "x",
+            "physical_quantity": "integer species count",
+            "physical_units": "species"
+          }
+        ],
+        "substrate": "synthetic ecological region; integer species count",
+        "system_identifier": "REMOVAL"
+      },
+      {
+        "basin": {
+          "domain": null,
+          "initial_state_membership": null,
+          "type": "not established for finite schedule"
+        },
+        "boundary_conditions": {
+          "coordinate_frame": "absolute species count",
+          "cross_region_exchange": "unobserved",
+          "spatial_domain": "CONTROL_invented_region",
+          "type": "synthetic bounded region"
+        },
+        "constraints": [
+          {
+            "active": true,
+            "constraint_identifier": "predator",
+            "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+            "parameter_identifiers": [
+              "d"
+            ],
+            "role": "predator_presence"
+          }
+        ],
+        "initial_state": {
+          "x": 15
+        },
+        "initial_time": 0,
+        "measurement_projection": {
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "observable_identifiers": [
+            "species_count"
+          ],
+          "observable_map": {
+            "species_count": {
+              "offset": 0,
+              "physical_units": "species",
+              "scale": 1,
+              "source_state": "x"
+            }
+          },
+          "observed_variables": [
+            "x"
+          ],
+          "offset": [
+            0
+          ],
+          "physical_units": [
+            "species"
+          ],
+          "unobserved_variables": [
+            "species identities",
+            "interaction network",
+            "migration"
+          ]
+        },
+        "model": {
+          "continuation_after_domain": "unavailable",
+          "equations": {
+            "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+          },
+          "increments": {
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "time_domain": {
+            "end": 4,
+            "physical_units": "year",
+            "start": 0
+          },
+          "type": "discrete_update",
+          "update_times": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "openness": {
+          "energy": "unobserved",
+          "exchange_terms": [],
+          "material": "unobserved",
+          "thermodynamic_boundary": "NOT_ESTABLISHED"
+        },
+        "parameters": {
+          "d": {
+            "dimension": {
+              "N": 1
+            },
+            "domain": {
+              "integer_only": true,
+              "lower": 0,
+              "upper": 20
+            },
+            "physical_units": "species",
+            "value": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "state_space_dimension": 1,
+        "state_variables": [
+          {
+            "dimension": {
+              "N": 1
+            },
+            "domain": {
+              "integer_only": true,
+              "lower": 0,
+              "upper": 20
+            },
+            "identifier": "x",
+            "physical_quantity": "integer species count",
+            "physical_units": "species"
+          }
+        ],
+        "substrate": "synthetic ecological region; integer species count",
+        "system_identifier": "CONTROL"
+      }
+    ]
+  },
+  "raw_output_text": "{\n  \"instrument_identifier\": \"SIM-MG-003\",\n  \"execution_status\": \"EXECUTED\",\n  \"channels\": {\n    \"MG003-C01\": {\n      \"channel_identifier\": \"MG003-C01\",\n      \"measured_value\": {\n        \"max_absolute_difference\": 7,\n        \"coordinate_differences\": [\n          7\n        ],\n        \"comparison_space\": \"shared absolute frame\",\n        \"mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"CONTROL\",\n          \"source_units\": [\n            \"species\"\n          ],\n          \"target\": \"REMOVAL\",\n          \"target_units\": [\n            \"species\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"projected_dimensions\": [\n          \"x\"\n        ],\n        \"required_dimensions\": [\n          \"x\"\n        ],\n        \"representation\": \"finite_final_projected_state\",\n        \"full_state_mapping\": null,\n        \"geometry_values\": {\n          \"REMOVAL\": [\n            8\n          ],\n          \"CONTROL\": [\n            15\n          ]\n        },\n        \"detection_threshold\": 1\n      },\n      \"physical_units\": \"species\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"CONTROL\": {\n            \"d\": 0\n          },\n          \"REMOVAL\": {\n            \"d\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1\n      },\n      \"applicable_scope\": {\n        \"absolute_geometry\": true,\n        \"coordinate_frame\": \"shared absolute frame\",\n        \"mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"CONTROL\",\n          \"source_units\": [\n            \"species\"\n          ],\n          \"target\": \"REMOVAL\",\n          \"target_units\": [\n            \"species\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"physical_units\": \"species\",\n        \"representation\": \"finite_final_projected_state\",\n        \"required_dimensions\": [\n          \"x\"\n        ]\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 4,\n        \"observed_variables\": [\n          \"species_count\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2,\n          3,\n          4\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"year\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C02\": {\n      \"channel_identifier\": \"MG003-C02\",\n      \"measured_value\": {\n        \"max_absolute_difference\": 7,\n        \"compared_samples\": [\n          {\n            \"target_time\": 0,\n            \"source_time\": 0.0,\n            \"target\": [\n              15\n            ],\n            \"mapped_source\": [\n              15\n            ],\n            \"coordinate_differences\": [\n              0\n            ]\n          },\n          {\n            \"target_time\": 1,\n            \"source_time\": 1.0,\n            \"target\": [\n              13\n            ],\n            \"mapped_source\": [\n              15\n            ],\n            \"coordinate_differences\": [\n              2\n            ]\n          },\n          {\n            \"target_time\": 2,\n            \"source_time\": 2.0,\n            \"target\": [\n              11\n            ],\n            \"mapped_source\": [\n              15\n            ],\n            \"coordinate_differences\": [\n              4\n            ]\n          },\n          {\n            \"target_time\": 3,\n            \"source_time\": 3.0,\n            \"target\": [\n              10\n            ],\n            \"mapped_source\": [\n              15\n            ],\n            \"coordinate_differences\": [\n              5\n            ]\n          },\n          {\n            \"target_time\": 4,\n            \"source_time\": 4.0,\n            \"target\": [\n              8\n            ],\n            \"mapped_source\": [\n              15\n            ],\n            \"coordinate_differences\": [\n              7\n            ]\n          }\n        ],\n        \"state_dimensions\": {\n          \"REMOVAL\": 1,\n          \"CONTROL\": 1\n        },\n        \"state_mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"CONTROL\",\n          \"source_units\": [\n            \"species\"\n          ],\n          \"target\": \"REMOVAL\",\n          \"target_units\": [\n            \"species\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"time_mapping\": {\n          \"domain\": [\n            0,\n            4\n          ],\n          \"inverse_offset\": 0,\n          \"inverse_scale\": 1,\n          \"offset\": 0,\n          \"scale\": 1,\n          \"source_units\": \"year\",\n          \"target_units\": \"year\",\n          \"type\": \"affine\"\n        },\n        \"full_state_correspondence\": \"DIFFERENCE_DETECTED\",\n        \"global_equivalence_established\": false,\n        \"detection_threshold\": 1,\n        \"stability_evidence_references\": [\n          \"raw.systems.REMOVAL.stability\",\n          \"raw.systems.CONTROL.stability\"\n        ],\n        \"intervention_evidence_references\": [\n          \"raw.interventions.SYNTHETIC_PREDATOR_REMOVAL\"\n        ],\n        \"coverage\": \"finite_transient_samples\"\n      },\n      \"physical_units\": \"species\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"CONTROL\": {\n            \"d\": 0\n          },\n          \"REMOVAL\": {\n            \"d\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1\n      },\n      \"applicable_scope\": {\n        \"compared_variables\": [\n          \"x\"\n        ],\n        \"coverage\": \"finite_transient_samples\",\n        \"full_state_mapping_established\": true,\n        \"requires_full_state\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2,\n          3,\n          4\n        ],\n        \"state_mapping\": {\n          \"domain\": \"all declared compared coordinates\",\n          \"inverse\": {\n            \"matrix\": [\n              [\n                1.0\n              ]\n            ],\n            \"offset\": [\n              0.0\n            ]\n          },\n          \"invertible\": true,\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"offset\": [\n            0\n          ],\n          \"provenance\": \"explicit synthetic declaration\",\n          \"source\": \"CONTROL\",\n          \"source_units\": [\n            \"species\"\n          ],\n          \"target\": \"REMOVAL\",\n          \"target_units\": [\n            \"species\"\n          ],\n          \"type\": \"affine\"\n        },\n        \"time_mapping\": {\n          \"domain\": [\n            0,\n            4\n          ],\n          \"inverse_offset\": 0,\n          \"inverse_scale\": 1,\n          \"offset\": 0,\n          \"scale\": 1,\n          \"source_units\": \"year\",\n          \"target_units\": \"year\",\n          \"type\": \"affine\"\n        }\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 4,\n        \"observed_variables\": [\n          \"species_count\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2,\n          3,\n          4\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"year\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C03\": {\n      \"channel_identifier\": \"MG003-C03\",\n      \"measured_value\": {\n        \"declared_law_relation\": \"DIFFERENT_DECLARED_LAWS\",\n        \"parameter_difference_detected\": true,\n        \"boundary_difference_detected\": false,\n        \"constraint_pairing\": [\n          \"predator_presence\"\n        ],\n        \"effective_constraints\": {\n          \"REMOVAL\": [\n            {\n              \"active\": false,\n              \"constraint_identifier\": \"predator\",\n              \"equation\": \"predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred\",\n              \"parameter_identifiers\": [\n                \"d\"\n              ],\n              \"role\": \"predator_presence\"\n            }\n          ],\n          \"CONTROL\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"predator\",\n              \"equation\": \"predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred\",\n              \"parameter_identifiers\": [\n                \"d\"\n              ],\n              \"role\": \"predator_presence\"\n            }\n          ]\n        },\n        \"intervention_coverage\": [\n          \"SYNTHETIC_PREDATOR_REMOVAL\"\n        ],\n        \"removal_responses\": {\n          \"SYNTHETIC_PREDATOR_REMOVAL\": {\n            \"endpoint_change\": 7,\n            \"max_trajectory_change\": 7,\n            \"status\": \"CALCULATED_WITHIN_SCOPE\",\n            \"control_system_identifier\": \"CONTROL\",\n            \"scope\": \"declared compared arms over observation boundary; not exclusive causal attribution\",\n            \"stationary_geometry_change\": null\n          }\n        },\n        \"substitution_responses\": {},\n        \"sham_responses\": {}\n      },\n      \"physical_units\": \"species\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"CONTROL\": {\n            \"d\": 0\n          },\n          \"REMOVAL\": {\n            \"d\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1\n      },\n      \"applicable_scope\": {\n        \"inventory_completeness\": \"declared model only\",\n        \"paired_roles\": [\n          \"predator_presence\"\n        ],\n        \"scope\": \"declared constraints and executed synthetic interventions only\"\n      },\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 4,\n        \"observed_variables\": [\n          \"species_count\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2,\n          3,\n          4\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"year\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"DIFFERENCE_DETECTED\",\n      \"unresolved_variables\": [],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C04\": {\n      \"channel_identifier\": \"MG003-C04\",\n      \"measured_value\": null,\n      \"physical_units\": \"species\",\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"CONTROL\": {\n            \"d\": 0\n          },\n          \"REMOVAL\": {\n            \"d\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1\n      },\n      \"applicable_scope\": [],\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 4,\n        \"observed_variables\": [\n          \"species_count\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2,\n          3,\n          4\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"year\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\",\n      \"outcome_status\": \"VOID\",\n      \"unresolved_variables\": [\n        \"candidate_inventory_completeness\",\n        \"equilibrium:CONTROL\",\n        \"equilibrium:REMOVAL\",\n        \"global_dynamic_equivalence\",\n        \"resource_correspondence\",\n        \"thermodynamic_conditions\",\n        \"unobserved_state:CONTROL:interaction network\",\n        \"unobserved_state:CONTROL:migration\",\n        \"unobserved_state:CONTROL:species identities\",\n        \"unobserved_state:REMOVAL:interaction network\",\n        \"unobserved_state:REMOVAL:migration\",\n        \"unobserved_state:REMOVAL:species identities\",\n        \"untested_or_unestablished_operations\"\n      ],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    },\n    \"MG003-C05\": {\n      \"channel_identifier\": \"MG003-C05\",\n      \"measured_value\": {\n        \"variables\": [\n          \"candidate_inventory_completeness\",\n          \"equilibrium:CONTROL\",\n          \"equilibrium:REMOVAL\",\n          \"global_dynamic_equivalence\",\n          \"resource_correspondence\",\n          \"thermodynamic_conditions\",\n          \"unobserved_state:CONTROL:interaction network\",\n          \"unobserved_state:CONTROL:migration\",\n          \"unobserved_state:CONTROL:species identities\",\n          \"unobserved_state:REMOVAL:interaction network\",\n          \"unobserved_state:REMOVAL:migration\",\n          \"unobserved_state:REMOVAL:species identities\",\n          \"untested_or_unestablished_operations\"\n        ]\n      },\n      \"physical_units\": null,\n      \"uncertainty\": {\n        \"pairwise_uncertainty_bound\": 0,\n        \"representation\": \"deterministic interval bound; synthetic exact parameters unless stated\",\n        \"parameter_uncertainty\": {\n          \"CONTROL\": {\n            \"d\": 0\n          },\n          \"REMOVAL\": {\n            \"d\": 0\n          }\n        }\n      },\n      \"measurement_resolution\": {\n        \"pairwise_difference_resolution\": 1\n      },\n      \"applicable_scope\": \"inventory of missing evidence, not a numeric score\",\n      \"observation_boundary\": {\n        \"coverage\": \"complete at listed samples; continuous-band claims require analytical evidence\",\n        \"end\": 4,\n        \"observed_variables\": [\n          \"species_count\"\n        ],\n        \"right_censored\": true,\n        \"sampling_times\": [\n          0,\n          1,\n          2,\n          3,\n          4\n        ],\n        \"spatial_boundary\": \"declared lumped systems only\",\n        \"start\": 0,\n        \"time_units\": \"year\"\n      },\n      \"assumptions\": {\n        \"model_terms_authoritative\": true,\n        \"no_empirical_validation\": true,\n        \"physical_difference_tolerance\": 1e-06\n      },\n      \"evidence_references\": [\n        \"input systems\",\n        \"input comparisons\",\n        \"raw systems\",\n        \"raw interventions\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\",\n      \"outcome_status\": \"UNRESOLVED\",\n      \"unresolved_variables\": [\n        \"candidate_inventory_completeness\",\n        \"equilibrium:CONTROL\",\n        \"equilibrium:REMOVAL\",\n        \"global_dynamic_equivalence\",\n        \"resource_correspondence\",\n        \"thermodynamic_conditions\",\n        \"unobserved_state:CONTROL:interaction network\",\n        \"unobserved_state:CONTROL:migration\",\n        \"unobserved_state:CONTROL:species identities\",\n        \"unobserved_state:REMOVAL:interaction network\",\n        \"unobserved_state:REMOVAL:migration\",\n        \"unobserved_state:REMOVAL:species identities\",\n        \"untested_or_unestablished_operations\"\n      ],\n      \"expiry_condition\": \"Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment\",\n      \"evidence_classification\": \"PROPOSED\"\n    }\n  },\n  \"raw\": {\n    \"systems\": {\n      \"REMOVAL\": {\n        \"basin\": {\n          \"domain\": null,\n          \"initial_state_membership\": null,\n          \"type\": \"not established for finite schedule\"\n        },\n        \"boundary_conditions\": {\n          \"coordinate_frame\": \"absolute species count\",\n          \"cross_region_exchange\": \"unobserved\",\n          \"spatial_domain\": \"REMOVAL_invented_region\",\n          \"type\": \"synthetic bounded region\"\n        },\n        \"constraints\": [\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"predator\",\n            \"equation\": \"predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred\",\n            \"parameter_identifiers\": [\n              \"d\"\n            ],\n            \"role\": \"predator_presence\"\n          }\n        ],\n        \"initial_state\": {\n          \"x\": 15\n        },\n        \"initial_time\": 0,\n        \"measurement_projection\": {\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"observable_identifiers\": [\n            \"species_count\"\n          ],\n          \"observable_map\": {\n            \"species_count\": {\n              \"offset\": 0,\n              \"physical_units\": \"species\",\n              \"scale\": 1,\n              \"source_state\": \"x\"\n            }\n          },\n          \"observed_variables\": [\n            \"x\"\n          ],\n          \"offset\": [\n            0\n          ],\n          \"physical_units\": [\n            \"species\"\n          ],\n          \"unobserved_variables\": [\n            \"species identities\",\n            \"interaction network\",\n            \"migration\"\n          ]\n        },\n        \"model\": {\n          \"continuation_after_domain\": \"unavailable\",\n          \"equations\": {\n            \"x\": \"x(t_j+) = x(t_j-) - d_j; unchanged between listed events\"\n          },\n          \"increments\": {\n            \"x\": [\n              0,\n              0,\n              0,\n              0\n            ]\n          },\n          \"time_domain\": {\n            \"end\": 4,\n            \"physical_units\": \"year\",\n            \"start\": 0\n          },\n          \"type\": \"discrete_update\",\n          \"update_times\": [\n            1,\n            2,\n            3,\n            4\n          ]\n        },\n        \"openness\": {\n          \"energy\": \"unobserved\",\n          \"exchange_terms\": [],\n          \"material\": \"unobserved\",\n          \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n        },\n        \"parameters\": {\n          \"d\": {\n            \"dimension\": {\n              \"N\": 1\n            },\n            \"domain\": {\n              \"integer_only\": true,\n              \"lower\": 0,\n              \"upper\": 20\n            },\n            \"physical_units\": \"species\",\n            \"value\": [\n              0,\n              0,\n              0,\n              0\n            ]\n          }\n        },\n        \"state_space_dimension\": 1,\n        \"state_variables\": [\n          {\n            \"dimension\": {\n              \"N\": 1\n            },\n            \"domain\": {\n              \"integer_only\": true,\n              \"lower\": 0,\n              \"upper\": 20\n            },\n            \"identifier\": \"x\",\n            \"physical_quantity\": \"integer species count\",\n            \"physical_units\": \"species\"\n          }\n        ],\n        \"substrate\": \"synthetic ecological region; integer species count\",\n        \"system_identifier\": \"REMOVAL\",\n        \"equilibrium\": {\n          \"status\": \"NOT_ESTABLISHED\",\n          \"locations\": [],\n          \"assessment_scope\": \"declared terminal model and state domain only\"\n        },\n        \"stability\": {\n          \"status\": \"NOT_ESTABLISHED\",\n          \"basis\": null,\n          \"domain\": {\n            \"state_domains\": {\n              \"x\": {\n                \"integer_only\": true,\n                \"lower\": 0,\n                \"upper\": 20\n              }\n            },\n            \"basin\": {\n              \"domain\": null,\n              \"initial_state_membership\": null,\n              \"type\": \"not established for finite schedule\"\n            }\n          }\n        },\n        \"observation_window_duration\": 4,\n        \"terminal_declaration\": {\n          \"basin\": {\n            \"domain\": null,\n            \"initial_state_membership\": null,\n            \"type\": \"not established for finite schedule\"\n          },\n          \"boundary_conditions\": {\n            \"coordinate_frame\": \"absolute species count\",\n            \"cross_region_exchange\": \"unobserved\",\n            \"spatial_domain\": \"REMOVAL_invented_region\",\n            \"type\": \"synthetic bounded region\"\n          },\n          \"constraints\": [\n            {\n              \"active\": false,\n              \"constraint_identifier\": \"predator\",\n              \"equation\": \"predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred\",\n              \"parameter_identifiers\": [\n                \"d\"\n              ],\n              \"role\": \"predator_presence\"\n            }\n          ],\n          \"initial_state\": {\n            \"x\": 15\n          },\n          \"initial_time\": 0,\n          \"measurement_projection\": {\n            \"matrix\": [\n              [\n                1\n              ]\n            ],\n            \"observable_identifiers\": [\n              \"species_count\"\n            ],\n            \"observable_map\": {\n              \"species_count\": {\n                \"offset\": 0,\n                \"physical_units\": \"species\",\n                \"scale\": 1,\n                \"source_state\": \"x\"\n              }\n            },\n            \"observed_variables\": [\n              \"x\"\n            ],\n            \"offset\": [\n              0\n            ],\n            \"physical_units\": [\n              \"species\"\n            ],\n            \"unobserved_variables\": [\n              \"species identities\",\n              \"interaction network\",\n              \"migration\"\n            ]\n          },\n          \"model\": {\n            \"continuation_after_domain\": \"unavailable\",\n            \"equations\": {\n              \"x\": \"x(t_j+) = x(t_j-) - d_j; unchanged between listed events\"\n            },\n            \"increments\": {\n              \"x\": [\n                -2,\n                -2,\n                -1,\n                -2\n              ]\n            },\n            \"time_domain\": {\n              \"end\": 4,\n              \"physical_units\": \"year\",\n              \"start\": 0\n            },\n            \"type\": \"discrete_update\",\n            \"update_times\": [\n              1,\n              2,\n              3,\n              4\n            ]\n          },\n          \"openness\": {\n            \"energy\": \"unobserved\",\n            \"exchange_terms\": [],\n            \"material\": \"unobserved\",\n            \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n          },\n          \"parameters\": {\n            \"d\": {\n              \"dimension\": {\n                \"N\": 1\n              },\n              \"domain\": {\n                \"integer_only\": true,\n                \"lower\": 0,\n                \"upper\": 20\n              },\n              \"physical_units\": \"species\",\n              \"value\": [\n                2,\n                2,\n                1,\n                2\n              ]\n            }\n          },\n          \"state_space_dimension\": 1,\n          \"state_variables\": [\n            {\n              \"dimension\": {\n                \"N\": 1\n              },\n              \"domain\": {\n                \"integer_only\": true,\n                \"lower\": 0,\n                \"upper\": 20\n              },\n              \"identifier\": \"x\",\n              \"physical_quantity\": \"integer species count\",\n              \"physical_units\": \"species\"\n            }\n          ],\n          \"substrate\": \"synthetic ecological region; integer species count\",\n          \"system_identifier\": \"REMOVAL\"\n        },\n        \"prediction_provenance\": \"declared model calculation; not acquired observations\",\n        \"exchange\": {\n          \"material\": null,\n          \"energy\": null\n        },\n        \"exchange_units\": {\n          \"material\": {},\n          \"energy\": {}\n        },\n        \"trajectories\": {\n          \"h_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 13\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 11\n              }\n            },\n            {\n              \"time\": 3,\n              \"state\": {\n                \"x\": 10\n              }\n            },\n            {\n              \"time\": 4,\n              \"state\": {\n                \"x\": 8\n              }\n            }\n          ],\n          \"half_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 13\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 11\n              }\n            },\n            {\n              \"time\": 3,\n              \"state\": {\n                \"x\": 10\n              }\n            },\n            {\n              \"time\": 4,\n              \"state\": {\n                \"x\": 8\n              }\n            }\n          ]\n        },\n        \"state_derivative_at_initial\": null,\n        \"analytical_reference\": [\n          {\n            \"time\": 0,\n            \"state\": {\n              \"x\": 15\n            }\n          },\n          {\n            \"time\": 1,\n            \"state\": {\n              \"x\": 13\n            }\n          },\n          {\n            \"time\": 2,\n            \"state\": {\n              \"x\": 11\n            }\n          },\n          {\n            \"time\": 3,\n            \"state\": {\n              \"x\": 10\n            }\n          },\n          {\n            \"time\": 4,\n            \"state\": {\n              \"x\": 8\n            }\n          }\n        ],\n        \"supplemental_predictions\": [],\n        \"numerical_validity\": \"VALID_WITHIN_SCOPE\",\n        \"observables\": {\n          \"species_count\": [\n            {\n              \"time\": 0,\n              \"value\": 15,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 1,\n              \"value\": 13,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 2,\n              \"value\": 11,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 3,\n              \"value\": 10,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 4,\n              \"value\": 8,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            }\n          ]\n        }\n      },\n      \"CONTROL\": {\n        \"basin\": {\n          \"domain\": null,\n          \"initial_state_membership\": null,\n          \"type\": \"not established for finite schedule\"\n        },\n        \"boundary_conditions\": {\n          \"coordinate_frame\": \"absolute species count\",\n          \"cross_region_exchange\": \"unobserved\",\n          \"spatial_domain\": \"CONTROL_invented_region\",\n          \"type\": \"synthetic bounded region\"\n        },\n        \"constraints\": [\n          {\n            \"active\": true,\n            \"constraint_identifier\": \"predator\",\n            \"equation\": \"predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred\",\n            \"parameter_identifiers\": [\n              \"d\"\n            ],\n            \"role\": \"predator_presence\"\n          }\n        ],\n        \"initial_state\": {\n          \"x\": 15\n        },\n        \"initial_time\": 0,\n        \"measurement_projection\": {\n          \"matrix\": [\n            [\n              1\n            ]\n          ],\n          \"observable_identifiers\": [\n            \"species_count\"\n          ],\n          \"observable_map\": {\n            \"species_count\": {\n              \"offset\": 0,\n              \"physical_units\": \"species\",\n              \"scale\": 1,\n              \"source_state\": \"x\"\n            }\n          },\n          \"observed_variables\": [\n            \"x\"\n          ],\n          \"offset\": [\n            0\n          ],\n          \"physical_units\": [\n            \"species\"\n          ],\n          \"unobserved_variables\": [\n            \"species identities\",\n            \"interaction network\",\n            \"migration\"\n          ]\n        },\n        \"model\": {\n          \"continuation_after_domain\": \"unavailable\",\n          \"equations\": {\n            \"x\": \"x(t_j+) = x(t_j-) - d_j; unchanged between listed events\"\n          },\n          \"increments\": {\n            \"x\": [\n              0,\n              0,\n              0,\n              0\n            ]\n          },\n          \"time_domain\": {\n            \"end\": 4,\n            \"physical_units\": \"year\",\n            \"start\": 0\n          },\n          \"type\": \"discrete_update\",\n          \"update_times\": [\n            1,\n            2,\n            3,\n            4\n          ]\n        },\n        \"openness\": {\n          \"energy\": \"unobserved\",\n          \"exchange_terms\": [],\n          \"material\": \"unobserved\",\n          \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n        },\n        \"parameters\": {\n          \"d\": {\n            \"dimension\": {\n              \"N\": 1\n            },\n            \"domain\": {\n              \"integer_only\": true,\n              \"lower\": 0,\n              \"upper\": 20\n            },\n            \"physical_units\": \"species\",\n            \"value\": [\n              0,\n              0,\n              0,\n              0\n            ]\n          }\n        },\n        \"state_space_dimension\": 1,\n        \"state_variables\": [\n          {\n            \"dimension\": {\n              \"N\": 1\n            },\n            \"domain\": {\n              \"integer_only\": true,\n              \"lower\": 0,\n              \"upper\": 20\n            },\n            \"identifier\": \"x\",\n            \"physical_quantity\": \"integer species count\",\n            \"physical_units\": \"species\"\n          }\n        ],\n        \"substrate\": \"synthetic ecological region; integer species count\",\n        \"system_identifier\": \"CONTROL\",\n        \"equilibrium\": {\n          \"status\": \"NOT_ESTABLISHED\",\n          \"locations\": [],\n          \"assessment_scope\": \"declared terminal model and state domain only\"\n        },\n        \"stability\": {\n          \"status\": \"NOT_ESTABLISHED\",\n          \"basis\": null,\n          \"domain\": {\n            \"state_domains\": {\n              \"x\": {\n                \"integer_only\": true,\n                \"lower\": 0,\n                \"upper\": 20\n              }\n            },\n            \"basin\": {\n              \"domain\": null,\n              \"initial_state_membership\": null,\n              \"type\": \"not established for finite schedule\"\n            }\n          }\n        },\n        \"observation_window_duration\": 4,\n        \"terminal_declaration\": {\n          \"basin\": {\n            \"domain\": null,\n            \"initial_state_membership\": null,\n            \"type\": \"not established for finite schedule\"\n          },\n          \"boundary_conditions\": {\n            \"coordinate_frame\": \"absolute species count\",\n            \"cross_region_exchange\": \"unobserved\",\n            \"spatial_domain\": \"CONTROL_invented_region\",\n            \"type\": \"synthetic bounded region\"\n          },\n          \"constraints\": [\n            {\n              \"active\": true,\n              \"constraint_identifier\": \"predator\",\n              \"equation\": \"predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred\",\n              \"parameter_identifiers\": [\n                \"d\"\n              ],\n              \"role\": \"predator_presence\"\n            }\n          ],\n          \"initial_state\": {\n            \"x\": 15\n          },\n          \"initial_time\": 0,\n          \"measurement_projection\": {\n            \"matrix\": [\n              [\n                1\n              ]\n            ],\n            \"observable_identifiers\": [\n              \"species_count\"\n            ],\n            \"observable_map\": {\n              \"species_count\": {\n                \"offset\": 0,\n                \"physical_units\": \"species\",\n                \"scale\": 1,\n                \"source_state\": \"x\"\n              }\n            },\n            \"observed_variables\": [\n              \"x\"\n            ],\n            \"offset\": [\n              0\n            ],\n            \"physical_units\": [\n              \"species\"\n            ],\n            \"unobserved_variables\": [\n              \"species identities\",\n              \"interaction network\",\n              \"migration\"\n            ]\n          },\n          \"model\": {\n            \"continuation_after_domain\": \"unavailable\",\n            \"equations\": {\n              \"x\": \"x(t_j+) = x(t_j-) - d_j; unchanged between listed events\"\n            },\n            \"increments\": {\n              \"x\": [\n                0,\n                0,\n                0,\n                0\n              ]\n            },\n            \"time_domain\": {\n              \"end\": 4,\n              \"physical_units\": \"year\",\n              \"start\": 0\n            },\n            \"type\": \"discrete_update\",\n            \"update_times\": [\n              1,\n              2,\n              3,\n              4\n            ]\n          },\n          \"openness\": {\n            \"energy\": \"unobserved\",\n            \"exchange_terms\": [],\n            \"material\": \"unobserved\",\n            \"thermodynamic_boundary\": \"NOT_ESTABLISHED\"\n          },\n          \"parameters\": {\n            \"d\": {\n              \"dimension\": {\n                \"N\": 1\n              },\n              \"domain\": {\n                \"integer_only\": true,\n                \"lower\": 0,\n                \"upper\": 20\n              },\n              \"physical_units\": \"species\",\n              \"value\": [\n                0,\n                0,\n                0,\n                0\n              ]\n            }\n          },\n          \"state_space_dimension\": 1,\n          \"state_variables\": [\n            {\n              \"dimension\": {\n                \"N\": 1\n              },\n              \"domain\": {\n                \"integer_only\": true,\n                \"lower\": 0,\n                \"upper\": 20\n              },\n              \"identifier\": \"x\",\n              \"physical_quantity\": \"integer species count\",\n              \"physical_units\": \"species\"\n            }\n          ],\n          \"substrate\": \"synthetic ecological region; integer species count\",\n          \"system_identifier\": \"CONTROL\"\n        },\n        \"prediction_provenance\": \"declared model calculation; not acquired observations\",\n        \"exchange\": {\n          \"material\": null,\n          \"energy\": null\n        },\n        \"exchange_units\": {\n          \"material\": {},\n          \"energy\": {}\n        },\n        \"trajectories\": {\n          \"h_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 3,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 4,\n              \"state\": {\n                \"x\": 15\n              }\n            }\n          ],\n          \"half_step\": [\n            {\n              \"time\": 0,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 1,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 2,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 3,\n              \"state\": {\n                \"x\": 15\n              }\n            },\n            {\n              \"time\": 4,\n              \"state\": {\n                \"x\": 15\n              }\n            }\n          ]\n        },\n        \"state_derivative_at_initial\": null,\n        \"analytical_reference\": [\n          {\n            \"time\": 0,\n            \"state\": {\n              \"x\": 15\n            }\n          },\n          {\n            \"time\": 1,\n            \"state\": {\n              \"x\": 15\n            }\n          },\n          {\n            \"time\": 2,\n            \"state\": {\n              \"x\": 15\n            }\n          },\n          {\n            \"time\": 3,\n            \"state\": {\n              \"x\": 15\n            }\n          },\n          {\n            \"time\": 4,\n            \"state\": {\n              \"x\": 15\n            }\n          }\n        ],\n        \"supplemental_predictions\": [],\n        \"numerical_validity\": \"VALID_WITHIN_SCOPE\",\n        \"observables\": {\n          \"species_count\": [\n            {\n              \"time\": 0,\n              \"value\": 15,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 1,\n              \"value\": 15,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 2,\n              \"value\": 15,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 3,\n              \"value\": 15,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            },\n            {\n              \"time\": 4,\n              \"value\": 15,\n              \"physical_units\": \"species\",\n              \"evidence_classification\": \"PROPOSED\"\n            }\n          ]\n        }\n      }\n    },\n    \"numerics\": {\n      \"REMOVAL\": {\n        \"method\": \"EXACT_DISCRETE_UPDATE\",\n        \"h\": null,\n        \"half_h\": null,\n        \"max_step_difference\": null,\n        \"max_analytical_error_h\": null,\n        \"max_analytical_error_half_h\": null,\n        \"step_sensitivity_passed\": null,\n        \"analytical_reference_passed\": true,\n        \"integration\": \"NOT_APPLICABLE\",\n        \"exact_update_schedule_verified\": true\n      },\n      \"CONTROL\": {\n        \"method\": \"EXACT_DISCRETE_UPDATE\",\n        \"h\": null,\n        \"half_h\": null,\n        \"max_step_difference\": null,\n        \"max_analytical_error_h\": null,\n        \"max_analytical_error_half_h\": null,\n        \"step_sensitivity_passed\": null,\n        \"analytical_reference_passed\": true,\n        \"integration\": \"NOT_APPLICABLE\",\n        \"exact_update_schedule_verified\": true\n      }\n    },\n    \"interventions\": {\n      \"SYNTHETIC_PREDATOR_REMOVAL\": {\n        \"affected_constraints\": [\n          \"predator\"\n        ],\n        \"condition\": \"sustained\",\n        \"constraint_updates\": {\n          \"predator\": {\n            \"active\": false\n          }\n        },\n        \"control_provenance\": \"wholly invented synthetic constant control; no empirical numerical control inferred\",\n        \"control_system_identifier\": \"CONTROL\",\n        \"data_origin\": \"SYNTHETIC\",\n        \"end_time\": null,\n        \"intervention_identifier\": \"SYNTHETIC_PREDATOR_REMOVAL\",\n        \"physical_change\": true,\n        \"region_identifier\": \"REMOVAL_synthetic_region\",\n        \"replacement_model\": {\n          \"continuation_after_domain\": \"unavailable\",\n          \"equations\": {\n            \"x\": \"x(t_j+) = x(t_j-) - d_j; unchanged between listed events\"\n          },\n          \"increments\": {\n            \"x\": [\n              -2,\n              -2,\n              -1,\n              -2\n            ]\n          },\n          \"time_domain\": {\n            \"end\": 4,\n            \"physical_units\": \"year\",\n            \"start\": 0\n          },\n          \"type\": \"discrete_update\",\n          \"update_times\": [\n            1,\n            2,\n            3,\n            4\n          ]\n        },\n        \"replacement_parameters\": {\n          \"d\": {\n            \"dimension\": {\n              \"N\": 1\n            },\n            \"domain\": {\n              \"integer_only\": true,\n              \"lower\": 0,\n              \"upper\": 20\n            },\n            \"physical_units\": \"species\",\n            \"value\": [\n              2,\n              2,\n              1,\n              2\n            ]\n          }\n        },\n        \"source_classification\": \"PROPOSED\",\n        \"system_identifier\": \"REMOVAL\",\n        \"time\": 0,\n        \"time_units\": \"year\",\n        \"type\": \"constraint_removal\",\n        \"measured_response\": {\n          \"endpoint_change\": 7,\n          \"max_trajectory_change\": 7,\n          \"status\": \"CALCULATED_WITHIN_SCOPE\",\n          \"control_system_identifier\": \"CONTROL\",\n          \"scope\": \"declared compared arms over observation boundary; not exclusive causal attribution\",\n          \"stationary_geometry_change\": null\n        }\n      }\n    },\n    \"candidate_compatibility\": {\n      \"endpoint\": {\n        \"REMOVAL\": \"NOT_TESTED\",\n        \"CONTROL\": \"NOT_TESTED\"\n      },\n      \"transient\": {\n        \"REMOVAL\": \"NOT_TESTED\",\n        \"CONTROL\": \"NOT_TESTED\"\n      }\n    },\n    \"candidate_selection\": null,\n    \"supporting\": {\n      \"thermodynamic_equilibrium\": \"NOT_ESTABLISHED\"\n    },\n    \"blockers\": [],\n    \"unexecuted_assertions\": [],\n    \"computational_provenance\": {\n      \"method\": \"local standard-library arithmetic from declared inputs\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"classification\": \"PROPOSED\",\n      \"empirical_validation\": \"NOT_EXECUTED\"\n    },\n    \"mapping_errors\": {},\n    \"evidence_boundary\": {\n      \"candidate_inventory\": \"open-ended\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"empirical_validation\": \"NOT_EXECUTED\",\n      \"fixture_truth\": \"PROPOSED\",\n      \"non_equilibrium_coverage\": \"finite schedule only; no acquired stationary or stability evidence\",\n      \"resource_observations\": \"unavailable\",\n      \"thermodynamic_observations\": \"unavailable\"\n    },\n    \"candidate_compatibility_evidence\": {\n      \"endpoint\": {\n        \"REMOVAL\": [],\n        \"CONTROL\": []\n      },\n      \"transient\": {\n        \"REMOVAL\": [],\n        \"CONTROL\": []\n      }\n    },\n    \"unresolved_variables\": [\n      \"candidate_inventory_completeness\",\n      \"equilibrium:CONTROL\",\n      \"equilibrium:REMOVAL\",\n      \"global_dynamic_equivalence\",\n      \"resource_correspondence\",\n      \"thermodynamic_conditions\",\n      \"unobserved_state:CONTROL:interaction network\",\n      \"unobserved_state:CONTROL:migration\",\n      \"unobserved_state:CONTROL:species identities\",\n      \"unobserved_state:REMOVAL:interaction network\",\n      \"unobserved_state:REMOVAL:migration\",\n      \"unobserved_state:REMOVAL:species identities\",\n      \"untested_or_unestablished_operations\"\n    ]\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG003-C01": {
+        "applicable_scope": {
+          "absolute_geometry": true,
+          "coordinate_frame": "shared absolute frame",
+          "mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "CONTROL",
+            "source_units": [
+              "species"
+            ],
+            "target": "REMOVAL",
+            "target_units": [
+              "species"
+            ],
+            "type": "affine"
+          },
+          "physical_units": "species",
+          "representation": "finite_final_projected_state",
+          "required_dimensions": [
+            "x"
+          ]
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C01",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "comparison_space": "shared absolute frame",
+          "coordinate_differences": [
+            7
+          ],
+          "detection_threshold": 1,
+          "full_state_mapping": null,
+          "geometry_values": {
+            "CONTROL": [
+              15
+            ],
+            "REMOVAL": [
+              8
+            ]
+          },
+          "mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "CONTROL",
+            "source_units": [
+              "species"
+            ],
+            "target": "REMOVAL",
+            "target_units": [
+              "species"
+            ],
+            "type": "affine"
+          },
+          "max_absolute_difference": 7,
+          "projected_dimensions": [
+            "x"
+          ],
+          "representation": "finite_final_projected_state",
+          "required_dimensions": [
+            "x"
+          ]
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 4,
+          "observed_variables": [
+            "species_count"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "year"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "species",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "CONTROL": {
+              "d": 0
+            },
+            "REMOVAL": {
+              "d": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C02": {
+        "applicable_scope": {
+          "compared_variables": [
+            "x"
+          ],
+          "coverage": "finite_transient_samples",
+          "full_state_mapping_established": true,
+          "requires_full_state": true,
+          "sampling_times": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "state_mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "CONTROL",
+            "source_units": [
+              "species"
+            ],
+            "target": "REMOVAL",
+            "target_units": [
+              "species"
+            ],
+            "type": "affine"
+          },
+          "time_mapping": {
+            "domain": [
+              0,
+              4
+            ],
+            "inverse_offset": 0,
+            "inverse_scale": 1,
+            "offset": 0,
+            "scale": 1,
+            "source_units": "year",
+            "target_units": "year",
+            "type": "affine"
+          }
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C02",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "compared_samples": [
+            {
+              "coordinate_differences": [
+                0
+              ],
+              "mapped_source": [
+                15
+              ],
+              "source_time": 0.0,
+              "target": [
+                15
+              ],
+              "target_time": 0
+            },
+            {
+              "coordinate_differences": [
+                2
+              ],
+              "mapped_source": [
+                15
+              ],
+              "source_time": 1.0,
+              "target": [
+                13
+              ],
+              "target_time": 1
+            },
+            {
+              "coordinate_differences": [
+                4
+              ],
+              "mapped_source": [
+                15
+              ],
+              "source_time": 2.0,
+              "target": [
+                11
+              ],
+              "target_time": 2
+            },
+            {
+              "coordinate_differences": [
+                5
+              ],
+              "mapped_source": [
+                15
+              ],
+              "source_time": 3.0,
+              "target": [
+                10
+              ],
+              "target_time": 3
+            },
+            {
+              "coordinate_differences": [
+                7
+              ],
+              "mapped_source": [
+                15
+              ],
+              "source_time": 4.0,
+              "target": [
+                8
+              ],
+              "target_time": 4
+            }
+          ],
+          "coverage": "finite_transient_samples",
+          "detection_threshold": 1,
+          "full_state_correspondence": "DIFFERENCE_DETECTED",
+          "global_equivalence_established": false,
+          "intervention_evidence_references": [
+            "raw.interventions.SYNTHETIC_PREDATOR_REMOVAL"
+          ],
+          "max_absolute_difference": 7,
+          "stability_evidence_references": [
+            "raw.systems.REMOVAL.stability",
+            "raw.systems.CONTROL.stability"
+          ],
+          "state_dimensions": {
+            "CONTROL": 1,
+            "REMOVAL": 1
+          },
+          "state_mapping": {
+            "domain": "all declared compared coordinates",
+            "inverse": {
+              "matrix": [
+                [
+                  1.0
+                ]
+              ],
+              "offset": [
+                0.0
+              ]
+            },
+            "invertible": true,
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "offset": [
+              0
+            ],
+            "provenance": "explicit synthetic declaration",
+            "source": "CONTROL",
+            "source_units": [
+              "species"
+            ],
+            "target": "REMOVAL",
+            "target_units": [
+              "species"
+            ],
+            "type": "affine"
+          },
+          "time_mapping": {
+            "domain": [
+              0,
+              4
+            ],
+            "inverse_offset": 0,
+            "inverse_scale": 1,
+            "offset": 0,
+            "scale": 1,
+            "source_units": "year",
+            "target_units": "year",
+            "type": "affine"
+          }
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 4,
+          "observed_variables": [
+            "species_count"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "year"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "species",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "CONTROL": {
+              "d": 0
+            },
+            "REMOVAL": {
+              "d": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C03": {
+        "applicable_scope": {
+          "inventory_completeness": "declared model only",
+          "paired_roles": [
+            "predator_presence"
+          ],
+          "scope": "declared constraints and executed synthetic interventions only"
+        },
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C03",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "boundary_difference_detected": false,
+          "constraint_pairing": [
+            "predator_presence"
+          ],
+          "declared_law_relation": "DIFFERENT_DECLARED_LAWS",
+          "effective_constraints": {
+            "CONTROL": [
+              {
+                "active": true,
+                "constraint_identifier": "predator",
+                "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+                "parameter_identifiers": [
+                  "d"
+                ],
+                "role": "predator_presence"
+              }
+            ],
+            "REMOVAL": [
+              {
+                "active": false,
+                "constraint_identifier": "predator",
+                "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+                "parameter_identifiers": [
+                  "d"
+                ],
+                "role": "predator_presence"
+              }
+            ]
+          },
+          "intervention_coverage": [
+            "SYNTHETIC_PREDATOR_REMOVAL"
+          ],
+          "parameter_difference_detected": true,
+          "removal_responses": {
+            "SYNTHETIC_PREDATOR_REMOVAL": {
+              "control_system_identifier": "CONTROL",
+              "endpoint_change": 7,
+              "max_trajectory_change": 7,
+              "scope": "declared compared arms over observation boundary; not exclusive causal attribution",
+              "stationary_geometry_change": null,
+              "status": "CALCULATED_WITHIN_SCOPE"
+            }
+          },
+          "sham_responses": {},
+          "substitution_responses": {}
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 4,
+          "observed_variables": [
+            "species_count"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "year"
+        },
+        "outcome_status": "DIFFERENCE_DETECTED",
+        "physical_units": "species",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "CONTROL": {
+              "d": 0
+            },
+            "REMOVAL": {
+              "d": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG003-C04": {
+        "applicable_scope": [],
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C04",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": null,
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 4,
+          "observed_variables": [
+            "species_count"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "year"
+        },
+        "outcome_status": "VOID",
+        "physical_units": "species",
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "CONTROL": {
+              "d": 0
+            },
+            "REMOVAL": {
+              "d": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [
+          "candidate_inventory_completeness",
+          "equilibrium:CONTROL",
+          "equilibrium:REMOVAL",
+          "global_dynamic_equivalence",
+          "resource_correspondence",
+          "thermodynamic_conditions",
+          "unobserved_state:CONTROL:interaction network",
+          "unobserved_state:CONTROL:migration",
+          "unobserved_state:CONTROL:species identities",
+          "unobserved_state:REMOVAL:interaction network",
+          "unobserved_state:REMOVAL:migration",
+          "unobserved_state:REMOVAL:species identities",
+          "untested_or_unestablished_operations"
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG003-C05": {
+        "applicable_scope": "inventory of missing evidence, not a numeric score",
+        "assumptions": {
+          "model_terms_authoritative": true,
+          "no_empirical_validation": true,
+          "physical_difference_tolerance": 1e-06
+        },
+        "channel_identifier": "MG003-C05",
+        "evidence_classification": "PROPOSED",
+        "evidence_references": [
+          "input systems",
+          "input comparisons",
+          "raw systems",
+          "raw interventions"
+        ],
+        "expiry_condition": "Changed model, mapping, constraints, domain, observation coverage or metrology requires reassessment",
+        "measured_value": {
+          "variables": [
+            "candidate_inventory_completeness",
+            "equilibrium:CONTROL",
+            "equilibrium:REMOVAL",
+            "global_dynamic_equivalence",
+            "resource_correspondence",
+            "thermodynamic_conditions",
+            "unobserved_state:CONTROL:interaction network",
+            "unobserved_state:CONTROL:migration",
+            "unobserved_state:CONTROL:species identities",
+            "unobserved_state:REMOVAL:interaction network",
+            "unobserved_state:REMOVAL:migration",
+            "unobserved_state:REMOVAL:species identities",
+            "untested_or_unestablished_operations"
+          ]
+        },
+        "measurement_resolution": {
+          "pairwise_difference_resolution": 1
+        },
+        "observation_boundary": {
+          "coverage": "complete at listed samples; continuous-band claims require analytical evidence",
+          "end": 4,
+          "observed_variables": [
+            "species_count"
+          ],
+          "right_censored": true,
+          "sampling_times": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "spatial_boundary": "declared lumped systems only",
+          "start": 0,
+          "time_units": "year"
+        },
+        "outcome_status": "UNRESOLVED",
+        "physical_units": null,
+        "uncertainty": {
+          "pairwise_uncertainty_bound": 0,
+          "parameter_uncertainty": {
+            "CONTROL": {
+              "d": 0
+            },
+            "REMOVAL": {
+              "d": 0
+            }
+          },
+          "representation": "deterministic interval bound; synthetic exact parameters unless stated"
+        },
+        "unresolved_variables": [
+          "candidate_inventory_completeness",
+          "equilibrium:CONTROL",
+          "equilibrium:REMOVAL",
+          "global_dynamic_equivalence",
+          "resource_correspondence",
+          "thermodynamic_conditions",
+          "unobserved_state:CONTROL:interaction network",
+          "unobserved_state:CONTROL:migration",
+          "unobserved_state:CONTROL:species identities",
+          "unobserved_state:REMOVAL:interaction network",
+          "unobserved_state:REMOVAL:migration",
+          "unobserved_state:REMOVAL:species identities",
+          "untested_or_unestablished_operations"
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      }
+    },
+    "execution_status": "EXECUTED",
+    "instrument_identifier": "SIM-MG-003",
+    "raw": {
+      "blockers": [],
+      "candidate_compatibility": {
+        "endpoint": {
+          "CONTROL": "NOT_TESTED",
+          "REMOVAL": "NOT_TESTED"
+        },
+        "transient": {
+          "CONTROL": "NOT_TESTED",
+          "REMOVAL": "NOT_TESTED"
+        }
+      },
+      "candidate_compatibility_evidence": {
+        "endpoint": {
+          "CONTROL": [],
+          "REMOVAL": []
+        },
+        "transient": {
+          "CONTROL": [],
+          "REMOVAL": []
+        }
+      },
+      "candidate_selection": null,
+      "computational_provenance": {
+        "classification": "PROPOSED",
+        "data_origin": "SYNTHETIC",
+        "empirical_validation": "NOT_EXECUTED",
+        "method": "local standard-library arithmetic from declared inputs"
+      },
+      "evidence_boundary": {
+        "candidate_inventory": "open-ended",
+        "data_origin": "SYNTHETIC",
+        "empirical_validation": "NOT_EXECUTED",
+        "fixture_truth": "PROPOSED",
+        "non_equilibrium_coverage": "finite schedule only; no acquired stationary or stability evidence",
+        "resource_observations": "unavailable",
+        "thermodynamic_observations": "unavailable"
+      },
+      "interventions": {
+        "SYNTHETIC_PREDATOR_REMOVAL": {
+          "affected_constraints": [
+            "predator"
+          ],
+          "condition": "sustained",
+          "constraint_updates": {
+            "predator": {
+              "active": false
+            }
+          },
+          "control_provenance": "wholly invented synthetic constant control; no empirical numerical control inferred",
+          "control_system_identifier": "CONTROL",
+          "data_origin": "SYNTHETIC",
+          "end_time": null,
+          "intervention_identifier": "SYNTHETIC_PREDATOR_REMOVAL",
+          "measured_response": {
+            "control_system_identifier": "CONTROL",
+            "endpoint_change": 7,
+            "max_trajectory_change": 7,
+            "scope": "declared compared arms over observation boundary; not exclusive causal attribution",
+            "stationary_geometry_change": null,
+            "status": "CALCULATED_WITHIN_SCOPE"
+          },
+          "physical_change": true,
+          "region_identifier": "REMOVAL_synthetic_region",
+          "replacement_model": {
+            "continuation_after_domain": "unavailable",
+            "equations": {
+              "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+            },
+            "increments": {
+              "x": [
+                -2,
+                -2,
+                -1,
+                -2
+              ]
+            },
+            "time_domain": {
+              "end": 4,
+              "physical_units": "year",
+              "start": 0
+            },
+            "type": "discrete_update",
+            "update_times": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "replacement_parameters": {
+            "d": {
+              "dimension": {
+                "N": 1
+              },
+              "domain": {
+                "integer_only": true,
+                "lower": 0,
+                "upper": 20
+              },
+              "physical_units": "species",
+              "value": [
+                2,
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "source_classification": "PROPOSED",
+          "system_identifier": "REMOVAL",
+          "time": 0,
+          "time_units": "year",
+          "type": "constraint_removal"
+        }
+      },
+      "mapping_errors": {},
+      "numerics": {
+        "CONTROL": {
+          "analytical_reference_passed": true,
+          "exact_update_schedule_verified": true,
+          "h": null,
+          "half_h": null,
+          "integration": "NOT_APPLICABLE",
+          "max_analytical_error_h": null,
+          "max_analytical_error_half_h": null,
+          "max_step_difference": null,
+          "method": "EXACT_DISCRETE_UPDATE",
+          "step_sensitivity_passed": null
+        },
+        "REMOVAL": {
+          "analytical_reference_passed": true,
+          "exact_update_schedule_verified": true,
+          "h": null,
+          "half_h": null,
+          "integration": "NOT_APPLICABLE",
+          "max_analytical_error_h": null,
+          "max_analytical_error_half_h": null,
+          "max_step_difference": null,
+          "method": "EXACT_DISCRETE_UPDATE",
+          "step_sensitivity_passed": null
+        }
+      },
+      "supporting": {
+        "thermodynamic_equilibrium": "NOT_ESTABLISHED"
+      },
+      "systems": {
+        "CONTROL": {
+          "analytical_reference": [
+            {
+              "state": {
+                "x": 15
+              },
+              "time": 0
+            },
+            {
+              "state": {
+                "x": 15
+              },
+              "time": 1
+            },
+            {
+              "state": {
+                "x": 15
+              },
+              "time": 2
+            },
+            {
+              "state": {
+                "x": 15
+              },
+              "time": 3
+            },
+            {
+              "state": {
+                "x": 15
+              },
+              "time": 4
+            }
+          ],
+          "basin": {
+            "domain": null,
+            "initial_state_membership": null,
+            "type": "not established for finite schedule"
+          },
+          "boundary_conditions": {
+            "coordinate_frame": "absolute species count",
+            "cross_region_exchange": "unobserved",
+            "spatial_domain": "CONTROL_invented_region",
+            "type": "synthetic bounded region"
+          },
+          "constraints": [
+            {
+              "active": true,
+              "constraint_identifier": "predator",
+              "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+              "parameter_identifiers": [
+                "d"
+              ],
+              "role": "predator_presence"
+            }
+          ],
+          "equilibrium": {
+            "assessment_scope": "declared terminal model and state domain only",
+            "locations": [],
+            "status": "NOT_ESTABLISHED"
+          },
+          "exchange": {
+            "energy": null,
+            "material": null
+          },
+          "exchange_units": {
+            "energy": {},
+            "material": {}
+          },
+          "initial_state": {
+            "x": 15
+          },
+          "initial_time": 0,
+          "measurement_projection": {
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "observable_identifiers": [
+              "species_count"
+            ],
+            "observable_map": {
+              "species_count": {
+                "offset": 0,
+                "physical_units": "species",
+                "scale": 1,
+                "source_state": "x"
+              }
+            },
+            "observed_variables": [
+              "x"
+            ],
+            "offset": [
+              0
+            ],
+            "physical_units": [
+              "species"
+            ],
+            "unobserved_variables": [
+              "species identities",
+              "interaction network",
+              "migration"
+            ]
+          },
+          "model": {
+            "continuation_after_domain": "unavailable",
+            "equations": {
+              "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+            },
+            "increments": {
+              "x": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "time_domain": {
+              "end": 4,
+              "physical_units": "year",
+              "start": 0
+            },
+            "type": "discrete_update",
+            "update_times": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "numerical_validity": "VALID_WITHIN_SCOPE",
+          "observables": {
+            "species_count": [
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 0,
+                "value": 15
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 1,
+                "value": 15
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 2,
+                "value": 15
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 3,
+                "value": 15
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 4,
+                "value": 15
+              }
+            ]
+          },
+          "observation_window_duration": 4,
+          "openness": {
+            "energy": "unobserved",
+            "exchange_terms": [],
+            "material": "unobserved",
+            "thermodynamic_boundary": "NOT_ESTABLISHED"
+          },
+          "parameters": {
+            "d": {
+              "dimension": {
+                "N": 1
+              },
+              "domain": {
+                "integer_only": true,
+                "lower": 0,
+                "upper": 20
+              },
+              "physical_units": "species",
+              "value": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "prediction_provenance": "declared model calculation; not acquired observations",
+          "stability": {
+            "basis": null,
+            "domain": {
+              "basin": {
+                "domain": null,
+                "initial_state_membership": null,
+                "type": "not established for finite schedule"
+              },
+              "state_domains": {
+                "x": {
+                  "integer_only": true,
+                  "lower": 0,
+                  "upper": 20
+                }
+              }
+            },
+            "status": "NOT_ESTABLISHED"
+          },
+          "state_derivative_at_initial": null,
+          "state_space_dimension": 1,
+          "state_variables": [
+            {
+              "dimension": {
+                "N": 1
+              },
+              "domain": {
+                "integer_only": true,
+                "lower": 0,
+                "upper": 20
+              },
+              "identifier": "x",
+              "physical_quantity": "integer species count",
+              "physical_units": "species"
+            }
+          ],
+          "substrate": "synthetic ecological region; integer species count",
+          "supplemental_predictions": [],
+          "system_identifier": "CONTROL",
+          "terminal_declaration": {
+            "basin": {
+              "domain": null,
+              "initial_state_membership": null,
+              "type": "not established for finite schedule"
+            },
+            "boundary_conditions": {
+              "coordinate_frame": "absolute species count",
+              "cross_region_exchange": "unobserved",
+              "spatial_domain": "CONTROL_invented_region",
+              "type": "synthetic bounded region"
+            },
+            "constraints": [
+              {
+                "active": true,
+                "constraint_identifier": "predator",
+                "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+                "parameter_identifiers": [
+                  "d"
+                ],
+                "role": "predator_presence"
+              }
+            ],
+            "initial_state": {
+              "x": 15
+            },
+            "initial_time": 0,
+            "measurement_projection": {
+              "matrix": [
+                [
+                  1
+                ]
+              ],
+              "observable_identifiers": [
+                "species_count"
+              ],
+              "observable_map": {
+                "species_count": {
+                  "offset": 0,
+                  "physical_units": "species",
+                  "scale": 1,
+                  "source_state": "x"
+                }
+              },
+              "observed_variables": [
+                "x"
+              ],
+              "offset": [
+                0
+              ],
+              "physical_units": [
+                "species"
+              ],
+              "unobserved_variables": [
+                "species identities",
+                "interaction network",
+                "migration"
+              ]
+            },
+            "model": {
+              "continuation_after_domain": "unavailable",
+              "equations": {
+                "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+              },
+              "increments": {
+                "x": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "time_domain": {
+                "end": 4,
+                "physical_units": "year",
+                "start": 0
+              },
+              "type": "discrete_update",
+              "update_times": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "openness": {
+              "energy": "unobserved",
+              "exchange_terms": [],
+              "material": "unobserved",
+              "thermodynamic_boundary": "NOT_ESTABLISHED"
+            },
+            "parameters": {
+              "d": {
+                "dimension": {
+                  "N": 1
+                },
+                "domain": {
+                  "integer_only": true,
+                  "lower": 0,
+                  "upper": 20
+                },
+                "physical_units": "species",
+                "value": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "state_space_dimension": 1,
+            "state_variables": [
+              {
+                "dimension": {
+                  "N": 1
+                },
+                "domain": {
+                  "integer_only": true,
+                  "lower": 0,
+                  "upper": 20
+                },
+                "identifier": "x",
+                "physical_quantity": "integer species count",
+                "physical_units": "species"
+              }
+            ],
+            "substrate": "synthetic ecological region; integer species count",
+            "system_identifier": "CONTROL"
+          },
+          "trajectories": {
+            "h_step": [
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 2
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 3
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 4
+              }
+            ],
+            "half_step": [
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 2
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 3
+              },
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 4
+              }
+            ]
+          }
+        },
+        "REMOVAL": {
+          "analytical_reference": [
+            {
+              "state": {
+                "x": 15
+              },
+              "time": 0
+            },
+            {
+              "state": {
+                "x": 13
+              },
+              "time": 1
+            },
+            {
+              "state": {
+                "x": 11
+              },
+              "time": 2
+            },
+            {
+              "state": {
+                "x": 10
+              },
+              "time": 3
+            },
+            {
+              "state": {
+                "x": 8
+              },
+              "time": 4
+            }
+          ],
+          "basin": {
+            "domain": null,
+            "initial_state_membership": null,
+            "type": "not established for finite schedule"
+          },
+          "boundary_conditions": {
+            "coordinate_frame": "absolute species count",
+            "cross_region_exchange": "unobserved",
+            "spatial_domain": "REMOVAL_invented_region",
+            "type": "synthetic bounded region"
+          },
+          "constraints": [
+            {
+              "active": true,
+              "constraint_identifier": "predator",
+              "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+              "parameter_identifiers": [
+                "d"
+              ],
+              "role": "predator_presence"
+            }
+          ],
+          "equilibrium": {
+            "assessment_scope": "declared terminal model and state domain only",
+            "locations": [],
+            "status": "NOT_ESTABLISHED"
+          },
+          "exchange": {
+            "energy": null,
+            "material": null
+          },
+          "exchange_units": {
+            "energy": {},
+            "material": {}
+          },
+          "initial_state": {
+            "x": 15
+          },
+          "initial_time": 0,
+          "measurement_projection": {
+            "matrix": [
+              [
+                1
+              ]
+            ],
+            "observable_identifiers": [
+              "species_count"
+            ],
+            "observable_map": {
+              "species_count": {
+                "offset": 0,
+                "physical_units": "species",
+                "scale": 1,
+                "source_state": "x"
+              }
+            },
+            "observed_variables": [
+              "x"
+            ],
+            "offset": [
+              0
+            ],
+            "physical_units": [
+              "species"
+            ],
+            "unobserved_variables": [
+              "species identities",
+              "interaction network",
+              "migration"
+            ]
+          },
+          "model": {
+            "continuation_after_domain": "unavailable",
+            "equations": {
+              "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+            },
+            "increments": {
+              "x": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "time_domain": {
+              "end": 4,
+              "physical_units": "year",
+              "start": 0
+            },
+            "type": "discrete_update",
+            "update_times": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "numerical_validity": "VALID_WITHIN_SCOPE",
+          "observables": {
+            "species_count": [
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 0,
+                "value": 15
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 1,
+                "value": 13
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 2,
+                "value": 11
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 3,
+                "value": 10
+              },
+              {
+                "evidence_classification": "PROPOSED",
+                "physical_units": "species",
+                "time": 4,
+                "value": 8
+              }
+            ]
+          },
+          "observation_window_duration": 4,
+          "openness": {
+            "energy": "unobserved",
+            "exchange_terms": [],
+            "material": "unobserved",
+            "thermodynamic_boundary": "NOT_ESTABLISHED"
+          },
+          "parameters": {
+            "d": {
+              "dimension": {
+                "N": 1
+              },
+              "domain": {
+                "integer_only": true,
+                "lower": 0,
+                "upper": 20
+              },
+              "physical_units": "species",
+              "value": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "prediction_provenance": "declared model calculation; not acquired observations",
+          "stability": {
+            "basis": null,
+            "domain": {
+              "basin": {
+                "domain": null,
+                "initial_state_membership": null,
+                "type": "not established for finite schedule"
+              },
+              "state_domains": {
+                "x": {
+                  "integer_only": true,
+                  "lower": 0,
+                  "upper": 20
+                }
+              }
+            },
+            "status": "NOT_ESTABLISHED"
+          },
+          "state_derivative_at_initial": null,
+          "state_space_dimension": 1,
+          "state_variables": [
+            {
+              "dimension": {
+                "N": 1
+              },
+              "domain": {
+                "integer_only": true,
+                "lower": 0,
+                "upper": 20
+              },
+              "identifier": "x",
+              "physical_quantity": "integer species count",
+              "physical_units": "species"
+            }
+          ],
+          "substrate": "synthetic ecological region; integer species count",
+          "supplemental_predictions": [],
+          "system_identifier": "REMOVAL",
+          "terminal_declaration": {
+            "basin": {
+              "domain": null,
+              "initial_state_membership": null,
+              "type": "not established for finite schedule"
+            },
+            "boundary_conditions": {
+              "coordinate_frame": "absolute species count",
+              "cross_region_exchange": "unobserved",
+              "spatial_domain": "REMOVAL_invented_region",
+              "type": "synthetic bounded region"
+            },
+            "constraints": [
+              {
+                "active": false,
+                "constraint_identifier": "predator",
+                "equation": "predator present: d_j=0; predator removal: d_j supplied by intervention; no empirical mechanism inferred",
+                "parameter_identifiers": [
+                  "d"
+                ],
+                "role": "predator_presence"
+              }
+            ],
+            "initial_state": {
+              "x": 15
+            },
+            "initial_time": 0,
+            "measurement_projection": {
+              "matrix": [
+                [
+                  1
+                ]
+              ],
+              "observable_identifiers": [
+                "species_count"
+              ],
+              "observable_map": {
+                "species_count": {
+                  "offset": 0,
+                  "physical_units": "species",
+                  "scale": 1,
+                  "source_state": "x"
+                }
+              },
+              "observed_variables": [
+                "x"
+              ],
+              "offset": [
+                0
+              ],
+              "physical_units": [
+                "species"
+              ],
+              "unobserved_variables": [
+                "species identities",
+                "interaction network",
+                "migration"
+              ]
+            },
+            "model": {
+              "continuation_after_domain": "unavailable",
+              "equations": {
+                "x": "x(t_j+) = x(t_j-) - d_j; unchanged between listed events"
+              },
+              "increments": {
+                "x": [
+                  -2,
+                  -2,
+                  -1,
+                  -2
+                ]
+              },
+              "time_domain": {
+                "end": 4,
+                "physical_units": "year",
+                "start": 0
+              },
+              "type": "discrete_update",
+              "update_times": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "openness": {
+              "energy": "unobserved",
+              "exchange_terms": [],
+              "material": "unobserved",
+              "thermodynamic_boundary": "NOT_ESTABLISHED"
+            },
+            "parameters": {
+              "d": {
+                "dimension": {
+                  "N": 1
+                },
+                "domain": {
+                  "integer_only": true,
+                  "lower": 0,
+                  "upper": 20
+                },
+                "physical_units": "species",
+                "value": [
+                  2,
+                  2,
+                  1,
+                  2
+                ]
+              }
+            },
+            "state_space_dimension": 1,
+            "state_variables": [
+              {
+                "dimension": {
+                  "N": 1
+                },
+                "domain": {
+                  "integer_only": true,
+                  "lower": 0,
+                  "upper": 20
+                },
+                "identifier": "x",
+                "physical_quantity": "integer species count",
+                "physical_units": "species"
+              }
+            ],
+            "substrate": "synthetic ecological region; integer species count",
+            "system_identifier": "REMOVAL"
+          },
+          "trajectories": {
+            "h_step": [
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 13
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 11
+                },
+                "time": 2
+              },
+              {
+                "state": {
+                  "x": 10
+                },
+                "time": 3
+              },
+              {
+                "state": {
+                  "x": 8
+                },
+                "time": 4
+              }
+            ],
+            "half_step": [
+              {
+                "state": {
+                  "x": 15
+                },
+                "time": 0
+              },
+              {
+                "state": {
+                  "x": 13
+                },
+                "time": 1
+              },
+              {
+                "state": {
+                  "x": 11
+                },
+                "time": 2
+              },
+              {
+                "state": {
+                  "x": 10
+                },
+                "time": 3
+              },
+              {
+                "state": {
+                  "x": 8
+                },
+                "time": 4
+              }
+            ]
+          }
+        }
+      },
+      "unexecuted_assertions": [],
+      "unresolved_variables": [
+        "candidate_inventory_completeness",
+        "equilibrium:CONTROL",
+        "equilibrium:REMOVAL",
+        "global_dynamic_equivalence",
+        "resource_correspondence",
+        "thermodynamic_conditions",
+        "unobserved_state:CONTROL:interaction network",
+        "unobserved_state:CONTROL:migration",
+        "unobserved_state:CONTROL:species identities",
+        "unobserved_state:REMOVAL:interaction network",
+        "unobserved_state:REMOVAL:migration",
+        "unobserved_state:REMOVAL:species identities",
+        "untested_or_unestablished_operations"
+      ]
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: PASS checks=5 failed=0\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG003-C01": [],
+    "MG003-C02": [],
+    "MG003-C03": [],
+    "MG003-C04": [
+      "candidate_inventory_completeness",
+      "equilibrium:CONTROL",
+      "equilibrium:REMOVAL",
+      "global_dynamic_equivalence",
+      "resource_correspondence",
+      "thermodynamic_conditions",
+      "unobserved_state:CONTROL:interaction network",
+      "unobserved_state:CONTROL:migration",
+      "unobserved_state:CONTROL:species identities",
+      "unobserved_state:REMOVAL:interaction network",
+      "unobserved_state:REMOVAL:migration",
+      "unobserved_state:REMOVAL:species identities",
+      "untested_or_unestablished_operations"
+    ],
+    "MG003-C05": [
+      "candidate_inventory_completeness",
+      "equilibrium:CONTROL",
+      "equilibrium:REMOVAL",
+      "global_dynamic_equivalence",
+      "resource_correspondence",
+      "thermodynamic_conditions",
+      "unobserved_state:CONTROL:interaction network",
+      "unobserved_state:CONTROL:migration",
+      "unobserved_state:CONTROL:species identities",
+      "unobserved_state:REMOVAL:interaction network",
+      "unobserved_state:REMOVAL:migration",
+      "unobserved_state:REMOVAL:species identities",
+      "untested_or_unestablished_operations"
+    ]
+  }
+}

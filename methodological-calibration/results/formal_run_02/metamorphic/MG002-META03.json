@@ -1,0 +1,28 @@
+{
+  "comparison": [
+    {
+      "assertion_identifier": "MG002-META03:channels.MG002-C09.measured_value",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG002-C09.measured_value",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-META03:channels.MG002-C10.measured_value",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG002-C10.measured_value",
+      "tolerance": 1e-09
+    }
+  ],
+  "fixture_identifier": "MG002-META03",
+  "transformation": "RENAME_OBSERVERS"
+}

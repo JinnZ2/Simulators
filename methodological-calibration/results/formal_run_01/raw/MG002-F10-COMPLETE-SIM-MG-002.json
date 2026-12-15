@@ -1,0 +1,3561 @@
+{
+  "case_identifier": "MG002-F10-COMPLETE",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A001",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "EXECUTED",
+      "observed": "EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A002",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "MG002-C01",
+      "observed": "MG002-C01",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A003",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": "MG002-C02",
+      "observed": "MG002-C02",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A004",
+      "channel_identifier": "MG002-C03",
+      "error": null,
+      "expected": "MG002-C03",
+      "observed": "MG002-C03",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C03.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A005",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": "MG002-C04",
+      "observed": "MG002-C04",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A006",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": "MG002-C05",
+      "observed": "MG002-C05",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C05.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A007",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": "MG002-C06",
+      "observed": "MG002-C06",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C06.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A008",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": "MG002-C07",
+      "observed": "MG002-C07",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A009",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "MG002-C08",
+      "observed": "MG002-C08",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A010",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": "MG002-C09",
+      "observed": "MG002-C09",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A011",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "MG002-C10",
+      "observed": "MG002-C10",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A012",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": "MG002-C11",
+      "observed": "MG002-C11",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A013",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "MG002-C12",
+      "observed": "MG002-C12",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A014",
+      "channel_identifier": "MG002-C13",
+      "error": null,
+      "expected": "MG002-C13",
+      "observed": "MG002-C13",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C13.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A015",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "MG002-C14",
+      "observed": "MG002-C14",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.channel_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A016",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "SYNTHETIC",
+      "observed": "SYNTHETIC",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.data_origin",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A017",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "PROPOSED",
+      "observed": "PROPOSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A018",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A019",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": "day",
+      "observed": "day",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C01.physical_units",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A020",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.right_censored",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A021",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.left_truncated",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A022",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.termination_observed",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A023",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.observation_gap_duration",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A024",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C02.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A025",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.survived_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A026",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.failed_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A027",
+      "channel_identifier": "MG002-C02",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.unobserved_outcome_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A028",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.monitoring.covered_duration",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A029",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.monitoring.gap_duration",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A030",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 1.0,
+      "observed": 1.0,
+      "operator": "approx",
+      "passed": true,
+      "path": "raw.monitoring.coverage_fraction",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A031",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.covered_time_at_risk",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A032",
+      "channel_identifier": "MG002-C06",
+      "error": null,
+      "expected": 0.1,
+      "observed": 0.1,
+      "operator": "approx",
+      "passed": true,
+      "path": "channels.MG002-C06.measured_value",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A033",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.overlap_pair_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A034",
+      "channel_identifier": "MG002-C05",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.exposure.overlap_duration_union",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A035",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C09.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A036",
+      "channel_identifier": "MG002-C09",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.recorded_observation_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A037",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A038",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": "ESTABLISHED_WITHIN_SCOPE",
+      "observed": "ESTABLISHED_WITHIN_SCOPE",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C10.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A039",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.identified_origin_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A040",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.established_dependent_record_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A041",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.unresolved_lineage_record_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A042",
+      "channel_identifier": "MG002-C10",
+      "error": null,
+      "expected": {
+        "lower": 0,
+        "upper": 0
+      },
+      "observed": {
+        "lower": 0,
+        "upper": 0
+      },
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.origin_count_bounds",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A043",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.node_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A044",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.edge_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A045",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.provenance.multi_parent_node_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A046",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": [],
+      "observed": [],
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C11.measured_value.edges",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A047",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": [],
+      "observed": [],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.provenance.nodes",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A048",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A049",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": false,
+      "observed": false,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.failure_boundary_established",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A050",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unresolved_lineage_record_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A051",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": [],
+      "observed": [],
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.missing_exposure_intervals",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A052",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unknown_magnitude_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A053",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unknown_generator_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A054",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A055",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": "NO_STATISTICAL_MODEL",
+      "observed": "NO_STATISTICAL_MODEL",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C12.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A056",
+      "channel_identifier": "MG002-C04",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C04.measured_value.category_counts.pressure",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A057",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": "SIM-MG-002",
+      "observed": "SIM-MG-002",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.instrument_identifier",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A058",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "observed": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.assumptions",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A059",
+      "channel_identifier": "MG002-C01",
+      "error": null,
+      "expected": 100,
+      "observed": 100,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.persistence.observed_operational_time",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A060",
+      "channel_identifier": "MG002-C14",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C14.measured_value.unobserved_recovery_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A061",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.measured_value.recovered_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A062",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": 0,
+      "observed": 0,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.measured_value.incomplete_recovery_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A063",
+      "channel_identifier": "MG002-C07",
+      "error": null,
+      "expected": 10,
+      "observed": 10,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C07.measured_value.unobserved_recovery_event_count",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A064",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.outcome_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A065",
+      "channel_identifier": "MG002-C08",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG002-C08.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A066",
+      "channel_identifier": "MG002-C11",
+      "error": null,
+      "expected": {
+        "basis": "Complete empty recorded observation inventory.",
+        "evidence_references": [
+          "SYNTHETIC:empty-inventory"
+        ],
+        "independent_group_sets": [
+          []
+        ],
+        "status": "ESTABLISHED"
+      },
+      "observed": {
+        "basis": "Complete empty recorded observation inventory.",
+        "evidence_references": [
+          "SYNTHETIC:empty-inventory"
+        ],
+        "independent_group_sets": [
+          []
+        ],
+        "status": "ESTABLISHED"
+      },
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.provenance.independence_evidence",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A067",
+      "channel_identifier": "MG002-C12",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.input.statistical_model",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.07104969024658203,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/preflight-scan/Simulators/methodological-calibration/mg002.py",
+    "--input",
+    "/tmp/mg-offline-uyazz8ha/input.json",
+    "--output",
+    "/tmp/mg-offline-uyazz8ha/output.json"
+  ],
+  "execution_status": "EXECUTED",
+  "exit_code": 0,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A001",
+      "channel_identifier": "execution_status",
+      "expected": "EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A002",
+      "channel_identifier": "MG002-C01",
+      "expected": "MG002-C01",
+      "operator": "equal",
+      "path": "channels.MG002-C01.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A003",
+      "channel_identifier": "MG002-C02",
+      "expected": "MG002-C02",
+      "operator": "equal",
+      "path": "channels.MG002-C02.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A004",
+      "channel_identifier": "MG002-C03",
+      "expected": "MG002-C03",
+      "operator": "equal",
+      "path": "channels.MG002-C03.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A005",
+      "channel_identifier": "MG002-C04",
+      "expected": "MG002-C04",
+      "operator": "equal",
+      "path": "channels.MG002-C04.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A006",
+      "channel_identifier": "MG002-C05",
+      "expected": "MG002-C05",
+      "operator": "equal",
+      "path": "channels.MG002-C05.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A007",
+      "channel_identifier": "MG002-C06",
+      "expected": "MG002-C06",
+      "operator": "equal",
+      "path": "channels.MG002-C06.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A008",
+      "channel_identifier": "MG002-C07",
+      "expected": "MG002-C07",
+      "operator": "equal",
+      "path": "channels.MG002-C07.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A009",
+      "channel_identifier": "MG002-C08",
+      "expected": "MG002-C08",
+      "operator": "equal",
+      "path": "channels.MG002-C08.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A010",
+      "channel_identifier": "MG002-C09",
+      "expected": "MG002-C09",
+      "operator": "equal",
+      "path": "channels.MG002-C09.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A011",
+      "channel_identifier": "MG002-C10",
+      "expected": "MG002-C10",
+      "operator": "equal",
+      "path": "channels.MG002-C10.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A012",
+      "channel_identifier": "MG002-C11",
+      "expected": "MG002-C11",
+      "operator": "equal",
+      "path": "channels.MG002-C11.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A013",
+      "channel_identifier": "MG002-C12",
+      "expected": "MG002-C12",
+      "operator": "equal",
+      "path": "channels.MG002-C12.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A014",
+      "channel_identifier": "MG002-C13",
+      "expected": "MG002-C13",
+      "operator": "equal",
+      "path": "channels.MG002-C13.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A015",
+      "channel_identifier": "MG002-C14",
+      "expected": "MG002-C14",
+      "operator": "equal",
+      "path": "channels.MG002-C14.channel_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A016",
+      "channel_identifier": "MG002-C14",
+      "expected": "SYNTHETIC",
+      "operator": "equal",
+      "path": "raw.input.data_origin"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A017",
+      "channel_identifier": "MG002-C14",
+      "expected": "PROPOSED",
+      "operator": "equal",
+      "path": "raw.input.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A018",
+      "channel_identifier": "MG002-C01",
+      "expected": 100,
+      "operator": "equal",
+      "path": "channels.MG002-C01.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A019",
+      "channel_identifier": "MG002-C01",
+      "expected": "day",
+      "operator": "equal",
+      "path": "channels.MG002-C01.physical_units"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A020",
+      "channel_identifier": "MG002-C01",
+      "expected": false,
+      "operator": "equal",
+      "path": "raw.persistence.right_censored"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A021",
+      "channel_identifier": "MG002-C01",
+      "expected": false,
+      "operator": "equal",
+      "path": "raw.persistence.left_truncated"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A022",
+      "channel_identifier": "MG002-C01",
+      "expected": false,
+      "operator": "equal",
+      "path": "raw.persistence.termination_observed"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A023",
+      "channel_identifier": "MG002-C01",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.persistence.observation_gap_duration"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A024",
+      "channel_identifier": "MG002-C02",
+      "expected": 10,
+      "operator": "equal",
+      "path": "channels.MG002-C02.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A025",
+      "channel_identifier": "MG002-C02",
+      "expected": 10,
+      "operator": "equal",
+      "path": "raw.exposure.survived_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A026",
+      "channel_identifier": "MG002-C02",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.failed_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A027",
+      "channel_identifier": "MG002-C02",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.unobserved_outcome_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A028",
+      "channel_identifier": "MG002-C06",
+      "expected": 100,
+      "operator": "equal",
+      "path": "raw.monitoring.covered_duration"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A029",
+      "channel_identifier": "MG002-C06",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.monitoring.gap_duration"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A030",
+      "channel_identifier": "MG002-C06",
+      "expected": 1.0,
+      "operator": "approx",
+      "path": "raw.monitoring.coverage_fraction",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A031",
+      "channel_identifier": "MG002-C06",
+      "expected": 100,
+      "operator": "equal",
+      "path": "raw.exposure.covered_time_at_risk"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A032",
+      "channel_identifier": "MG002-C06",
+      "expected": 0.1,
+      "operator": "approx",
+      "path": "channels.MG002-C06.measured_value",
+      "tolerance": 1e-09
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A033",
+      "channel_identifier": "MG002-C05",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.overlap_pair_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A034",
+      "channel_identifier": "MG002-C05",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.exposure.overlap_duration_union"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A035",
+      "channel_identifier": "MG002-C09",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C09.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A036",
+      "channel_identifier": "MG002-C09",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.recorded_observation_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A037",
+      "channel_identifier": "MG002-C10",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C10.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A038",
+      "channel_identifier": "MG002-C10",
+      "expected": "ESTABLISHED_WITHIN_SCOPE",
+      "operator": "equal",
+      "path": "channels.MG002-C10.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A039",
+      "channel_identifier": "MG002-C10",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.identified_origin_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A040",
+      "channel_identifier": "MG002-C10",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.established_dependent_record_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A041",
+      "channel_identifier": "MG002-C10",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.unresolved_lineage_record_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A042",
+      "channel_identifier": "MG002-C10",
+      "expected": {
+        "lower": 0,
+        "upper": 0
+      },
+      "operator": "equal",
+      "path": "raw.provenance.origin_count_bounds"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A043",
+      "channel_identifier": "MG002-C11",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.node_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A044",
+      "channel_identifier": "MG002-C11",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.edge_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A045",
+      "channel_identifier": "MG002-C11",
+      "expected": 0,
+      "operator": "equal",
+      "path": "raw.provenance.multi_parent_node_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A046",
+      "channel_identifier": "MG002-C11",
+      "expected": [],
+      "operator": "equal",
+      "path": "channels.MG002-C11.measured_value.edges"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A047",
+      "channel_identifier": "MG002-C11",
+      "expected": [],
+      "operator": "equal",
+      "path": "raw.input.provenance.nodes"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A048",
+      "channel_identifier": "MG002-C08",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C08.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A049",
+      "channel_identifier": "MG002-C14",
+      "expected": false,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.failure_boundary_established"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A050",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unresolved_lineage_record_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A051",
+      "channel_identifier": "MG002-C14",
+      "expected": [],
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.missing_exposure_intervals"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A052",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unknown_magnitude_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A053",
+      "channel_identifier": "MG002-C14",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unknown_generator_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A054",
+      "channel_identifier": "MG002-C12",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG002-C12.measured_value"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A055",
+      "channel_identifier": "MG002-C12",
+      "expected": "NO_STATISTICAL_MODEL",
+      "operator": "equal",
+      "path": "channels.MG002-C12.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A056",
+      "channel_identifier": "MG002-C04",
+      "expected": 10,
+      "operator": "equal",
+      "path": "channels.MG002-C04.measured_value.category_counts.pressure"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A057",
+      "channel_identifier": "MG002-C14",
+      "expected": "SIM-MG-002",
+      "operator": "equal",
+      "path": "raw.input.instrument_identifier"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A058",
+      "channel_identifier": "MG002-C14",
+      "expected": [
+        "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+        "Conditions apply only within the declared observation and claim scope.",
+        "No robustness ranking or transmission-medium weight is authorized."
+      ],
+      "operator": "equal",
+      "path": "raw.input.assumptions"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A059",
+      "channel_identifier": "MG002-C01",
+      "expected": 100,
+      "operator": "equal",
+      "path": "raw.persistence.observed_operational_time"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A060",
+      "channel_identifier": "MG002-C14",
+      "expected": 10,
+      "operator": "equal",
+      "path": "channels.MG002-C14.measured_value.unobserved_recovery_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A061",
+      "channel_identifier": "MG002-C07",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C07.measured_value.recovered_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A062",
+      "channel_identifier": "MG002-C07",
+      "expected": 0,
+      "operator": "equal",
+      "path": "channels.MG002-C07.measured_value.incomplete_recovery_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A063",
+      "channel_identifier": "MG002-C07",
+      "expected": 10,
+      "operator": "equal",
+      "path": "channels.MG002-C07.measured_value.unobserved_recovery_event_count"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A064",
+      "channel_identifier": "MG002-C08",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG002-C08.outcome_status"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A065",
+      "channel_identifier": "MG002-C08",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG002-C08.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A066",
+      "channel_identifier": "MG002-C11",
+      "expected": {
+        "basis": "Complete empty recorded observation inventory.",
+        "evidence_references": [
+          "SYNTHETIC:empty-inventory"
+        ],
+        "independent_group_sets": [
+          []
+        ],
+        "status": "ESTABLISHED"
+      },
+      "operator": "equal",
+      "path": "raw.input.provenance.independence_evidence"
+    },
+    {
+      "assertion_identifier": "MG002-F10-COMPLETE-A067",
+      "channel_identifier": "MG002-C12",
+      "expected": null,
+      "operator": "equal",
+      "path": "raw.input.statistical_model"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+  "fixture_identifier": "MG002-F10",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "3094465a2f806d8498fb651e9bddd0f688f3c9b7d68211ad43b082bac875b520",
+  "instrument_identifier": "SIM-MG-002",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "assumptions": [
+      "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+      "Conditions apply only within the declared observation and claim scope.",
+      "No robustness ranking or transmission-medium weight is authorized."
+    ],
+    "claim_scope": "declared synthetic operational persistence and signal claim",
+    "data_origin": "SYNTHETIC",
+    "evidence_classification": "PROPOSED",
+    "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+    "exposure": {
+      "category_taxonomy": [
+        "pressure"
+      ],
+      "dependence_evidence": {
+        "basis": "Explicit synthetic process construction, scoped to these events; not inferred from labels alone.",
+        "classification": "ESTABLISHED_INDEPENDENT",
+        "evidence_references": [
+          "SYNTHETIC:generator-construction-certificate"
+        ],
+        "independent_generator_sets": [
+          [
+            "G1",
+            "G10",
+            "G2",
+            "G3",
+            "G4",
+            "G5",
+            "G6",
+            "G7",
+            "G8",
+            "G9"
+          ]
+        ],
+        "status": "ESTABLISHED"
+      },
+      "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+      "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+      "events": [
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E001",
+          "evidence_references": [
+            "SYNTHETIC:event-001"
+          ],
+          "generator_identifier": "G1",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 5,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 7,
+            "start": 5
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 7,
+                "start": 6
+              }
+            ],
+            "observation_window": {
+              "end": 7,
+              "start": 6
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E002",
+          "evidence_references": [
+            "SYNTHETIC:event-002"
+          ],
+          "generator_identifier": "G2",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 14,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 16,
+            "start": 14
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 16,
+                "start": 15
+              }
+            ],
+            "observation_window": {
+              "end": 16,
+              "start": 15
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E003",
+          "evidence_references": [
+            "SYNTHETIC:event-003"
+          ],
+          "generator_identifier": "G3",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 23,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 25,
+            "start": 23
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 25,
+                "start": 24
+              }
+            ],
+            "observation_window": {
+              "end": 25,
+              "start": 24
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E004",
+          "evidence_references": [
+            "SYNTHETIC:event-004"
+          ],
+          "generator_identifier": "G4",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 32,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 34,
+            "start": 32
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 34,
+                "start": 33
+              }
+            ],
+            "observation_window": {
+              "end": 34,
+              "start": 33
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E005",
+          "evidence_references": [
+            "SYNTHETIC:event-005"
+          ],
+          "generator_identifier": "G5",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 41,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 43,
+            "start": 41
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 43,
+                "start": 42
+              }
+            ],
+            "observation_window": {
+              "end": 43,
+              "start": 42
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E006",
+          "evidence_references": [
+            "SYNTHETIC:event-006"
+          ],
+          "generator_identifier": "G6",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 50,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 52,
+            "start": 50
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 52,
+                "start": 51
+              }
+            ],
+            "observation_window": {
+              "end": 52,
+              "start": 51
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E007",
+          "evidence_references": [
+            "SYNTHETIC:event-007"
+          ],
+          "generator_identifier": "G7",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 59,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 61,
+            "start": 59
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 61,
+                "start": 60
+              }
+            ],
+            "observation_window": {
+              "end": 61,
+              "start": 60
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E008",
+          "evidence_references": [
+            "SYNTHETIC:event-008"
+          ],
+          "generator_identifier": "G8",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 68,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 70,
+            "start": 68
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 70,
+                "start": 69
+              }
+            ],
+            "observation_window": {
+              "end": 70,
+              "start": 69
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E009",
+          "evidence_references": [
+            "SYNTHETIC:event-009"
+          ],
+          "generator_identifier": "G9",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 77,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 79,
+            "start": 77
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 79,
+                "start": 78
+              }
+            ],
+            "observation_window": {
+              "end": 79,
+              "start": 78
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        },
+        {
+          "category": "pressure",
+          "duration": 1,
+          "event_identifier": "E010",
+          "evidence_references": [
+            "SYNTHETIC:event-010"
+          ],
+          "generator_identifier": "G10",
+          "magnitude": {
+            "measurement_resolution": 0.1,
+            "uncertainty": 0,
+            "units": "kPa",
+            "value": 1
+          },
+          "onset": 86,
+          "outcome": "SURVIVED",
+          "outcome_observation_boundary": {
+            "end": 88,
+            "start": 86
+          },
+          "recovery": {
+            "criterion": "Return to pre-event operating region; not observed in this record.",
+            "observation_gaps": [
+              {
+                "end": 88,
+                "start": 87
+              }
+            ],
+            "observation_window": {
+              "end": 88,
+              "start": 87
+            },
+            "perturbed_state": null,
+            "post_state": null,
+            "pre_state": null,
+            "recovery_time": null,
+            "residual_state_change": null,
+            "state_units": null,
+            "status": "UNOBSERVED",
+            "trajectory": []
+          },
+          "source": "SYNTHETIC:disturbance-log",
+          "spatial_extent": {
+            "area": 1,
+            "description": "synthetic declared site",
+            "units": "m2"
+          }
+        }
+      ],
+      "generator_inventory": [
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G1"
+          ],
+          "generator_identifier": "G1",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G10"
+          ],
+          "generator_identifier": "G10",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G2"
+          ],
+          "generator_identifier": "G2",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G3"
+          ],
+          "generator_identifier": "G3",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G4"
+          ],
+          "generator_identifier": "G4",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G5"
+          ],
+          "generator_identifier": "G5",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G6"
+          ],
+          "generator_identifier": "G6",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G7"
+          ],
+          "generator_identifier": "G7",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G8"
+          ],
+          "generator_identifier": "G8",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        },
+        {
+          "evidence_references": [
+            "SYNTHETIC:generator-G9"
+          ],
+          "generator_identifier": "G9",
+          "process_description": "Explicit SYNTHETIC independent noise source"
+        }
+      ],
+      "novel_categories": [],
+      "risk_intervals": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+    },
+    "failure_boundary": null,
+    "instrument_identifier": "SIM-MG-002",
+    "monitoring": {
+      "categories_monitored": [
+        "pressure"
+      ],
+      "coverage_intervals": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "detection_thresholds": [
+        {
+          "category": "pressure",
+          "units": "kPa",
+          "value": 0.1
+        }
+      ],
+      "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+      "gap_intervals": [],
+      "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+      "temporal_resolution": {
+        "units": "day",
+        "value": 1
+      }
+    },
+    "persistence": {
+      "criterion": "System remains in its declared operating region or records explicit termination.",
+      "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+      "known_interruptions": [],
+      "left_truncation": {
+        "entry_time": 0,
+        "present": false,
+        "prior_history_known": true
+      },
+      "measurement_resolution": {
+        "units": "day",
+        "value": 1
+      },
+      "observation_gaps": [],
+      "operational_monitoring_coverage": [
+        {
+          "end": 100,
+          "start": 0
+        }
+      ],
+      "right_censoring": {
+        "present": false,
+        "reason": null,
+        "time": null
+      },
+      "termination_observed": false,
+      "uncertainty": {
+        "kind": "synthetic exact endpoints",
+        "units": "day",
+        "value": 0
+      },
+      "window": {
+        "end": 100,
+        "start": 0,
+        "time_units": "day"
+      }
+    },
+    "provenance": {
+      "completeness": "COMPLETE",
+      "content_metric": {
+        "measurement_resolution": 1,
+        "name": "retained verified signal items",
+        "uncertainty": 0,
+        "units": "item"
+      },
+      "edges": [],
+      "independence_evidence": {
+        "basis": "Complete empty recorded observation inventory.",
+        "evidence_references": [
+          "SYNTHETIC:empty-inventory"
+        ],
+        "independent_group_sets": [
+          []
+        ],
+        "status": "ESTABLISHED"
+      },
+      "medium_independence_rule": "Medium has no automatic weight.",
+      "nodes": [],
+      "origin_group_assignments": [],
+      "originating_events": [],
+      "unknown_origin_bounds_assumptions": {
+        "maximum_one_origin_per_artifact": true,
+        "minimum_one_origin_per_nonempty_inventory": true,
+        "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+      }
+    },
+    "requested_analysis": "DESCRIPTIVE",
+    "schema_version": 1,
+    "source_ledger": [],
+    "source_references": [],
+    "statistical_model": null,
+    "system_identifier": "complete-exposure-monitoring"
+  },
+  "raw_output_text": "{\n  \"channels\": {\n    \"MG002-C01\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C01\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 100,\n      \"measurement_resolution\": {\n        \"units\": \"day\",\n        \"value\": 1\n      },\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"WINDOW_DURATION\",\n      \"physical_units\": \"day\",\n      \"uncertainty\": {\n        \"kind\": \"synthetic exact endpoints\",\n        \"units\": \"day\",\n        \"value\": 0\n      },\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C02\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C02\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 10,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"OBSERVED_EVENT_COUNT\",\n      \"physical_units\": \"event\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C03\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C03\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"by_category\": [\n          {\n            \"category\": \"pressure\",\n            \"magnitudes\": [\n              1,\n              1,\n              1,\n              1,\n              1,\n              1,\n              1,\n              1,\n              1,\n              1\n            ],\n            \"units\": \"kPa\"\n          }\n        ]\n      },\n      \"measurement_resolution\": {\n        \"by_event\": [\n          {\n            \"event_identifier\": \"E001\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E002\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E003\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E004\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E005\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E006\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E007\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E008\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E009\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E010\",\n            \"measurement_resolution\": 0.1,\n            \"units\": \"kPa\"\n          }\n        ]\n      },\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"MAGNITUDES_BY_CATEGORY_AND_UNIT\",\n      \"physical_units\": {\n        \"by_category\": [\n          {\n            \"category\": \"pressure\",\n            \"units\": \"kPa\"\n          }\n        ]\n      },\n      \"uncertainty\": {\n        \"by_event\": [\n          {\n            \"event_identifier\": \"E001\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E002\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E003\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E004\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E005\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E006\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E007\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E008\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E009\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          },\n          {\n            \"event_identifier\": \"E010\",\n            \"uncertainty\": 0,\n            \"units\": \"kPa\"\n          }\n        ]\n      },\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C04\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C04\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"category_counts\": {\n          \"pressure\": 10\n        },\n        \"novel_categories\": [],\n        \"observed_category_count\": 1\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"DIVERSITY_WITHIN_TAXONOMY\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C05\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C05\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"SYNTHETIC:generator-construction-certificate\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"dependence_status\": \"ESTABLISHED_INDEPENDENT\",\n        \"generator_event_counts\": {\n          \"G1\": 1,\n          \"G10\": 1,\n          \"G2\": 1,\n          \"G3\": 1,\n          \"G4\": 1,\n          \"G5\": 1,\n          \"G6\": 1,\n          \"G7\": 1,\n          \"G8\": 1,\n          \"G9\": 1\n        },\n        \"shared_generator_count\": 0\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"end\": 100,\n        \"start\": 0,\n        \"time_units\": \"day\"\n      },\n      \"outcome_status\": \"DEPENDENCE_WITHIN_SCOPE\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"No correlation or effective-sample-size estimate follows from overlap or generator labels.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C06\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C06\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 0.1,\n      \"measurement_resolution\": {\n        \"units\": \"day\",\n        \"value\": 1\n      },\n      \"observation_boundary\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"outcome_status\": \"COVERED_TIME_AT_RISK_FREQUENCY\",\n      \"physical_units\": \"event/day\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C07\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C07\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"incomplete_recovery_event_count\": 0,\n        \"recovered_event_count\": 0,\n        \"recovery_times\": [],\n        \"residual_state_changes\": [],\n        \"unobserved_recovery_event_count\": 10\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": [\n        {\n          \"event_identifier\": \"E001\",\n          \"window\": {\n            \"end\": 7,\n            \"start\": 6\n          }\n        },\n        {\n          \"event_identifier\": \"E002\",\n          \"window\": {\n            \"end\": 16,\n            \"start\": 15\n          }\n        },\n        {\n          \"event_identifier\": \"E003\",\n          \"window\": {\n            \"end\": 25,\n            \"start\": 24\n          }\n        },\n        {\n          \"event_identifier\": \"E004\",\n          \"window\": {\n            \"end\": 34,\n            \"start\": 33\n          }\n        },\n        {\n          \"event_identifier\": \"E005\",\n          \"window\": {\n            \"end\": 43,\n            \"start\": 42\n          }\n        },\n        {\n          \"event_identifier\": \"E006\",\n          \"window\": {\n            \"end\": 52,\n            \"start\": 51\n          }\n        },\n        {\n          \"event_identifier\": \"E007\",\n          \"window\": {\n            \"end\": 61,\n            \"start\": 60\n          }\n        },\n        {\n          \"event_identifier\": \"E008\",\n          \"window\": {\n            \"end\": 70,\n            \"start\": 69\n          }\n        },\n        {\n          \"event_identifier\": \"E009\",\n          \"window\": {\n            \"end\": 79,\n            \"start\": 78\n          }\n        },\n        {\n          \"event_identifier\": \"E010\",\n          \"window\": {\n            \"end\": 88,\n            \"start\": 87\n          }\n        }\n      ],\n      \"outcome_status\": \"RECOVERY_ACCOUNTING\",\n      \"physical_units\": {\n        \"recovery_times\": \"day\",\n        \"residual_state_changes\": null\n      },\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"Unobserved recovery is not inferred from event outcome.\"\n      ],\n      \"validity_status\": \"PARTIAL\"\n    },\n    \"MG002-C08\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C08\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"Independent failure-boundary and current-state evidence not established; survival supplies no margin.\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C09\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C09\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 0,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"RECORDED_ARTIFACT_COUNT\",\n      \"physical_units\": \"artifact\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C10\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C10\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [\n        \"SYNTHETIC:empty-inventory\"\n      ],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": 0,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"ESTABLISHED_WITHIN_SCOPE\",\n      \"physical_units\": \"independent origin\",\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C11\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C11\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"common_upstream_dependencies\": [],\n        \"edges\": [],\n        \"nodes\": []\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"DEPENDENCY_INVENTORY\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C12\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C12\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"NO_STATISTICAL_MODEL\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"No statistical independence/ESS estimator declared.\"\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG002-C13\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C13\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"externally_verified_addition_count\": 0,\n        \"maximum_transmission_depth\": 0,\n        \"novel_information_event_count\": 0,\n        \"terminal_content_values\": []\n      },\n      \"measurement_resolution\": 1,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"TRANSMISSION_ACCOUNTING\",\n      \"physical_units\": \"item\",\n      \"uncertainty\": 0,\n      \"unresolved_variables\": [],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    },\n    \"MG002-C14\": {\n      \"applicable_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"channel_identifier\": \"MG002-C14\",\n      \"evidence_classification\": \"DERIVED\",\n      \"evidence_references\": [],\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"measured_value\": {\n        \"failure_boundary_established\": false,\n        \"missing_exposure_intervals\": [],\n        \"unknown_generator_event_count\": 0,\n        \"unknown_magnitude_event_count\": 0,\n        \"unobserved_recovery_event_count\": 10,\n        \"unresolved_lineage_record_count\": 0\n      },\n      \"measurement_resolution\": null,\n      \"observation_boundary\": null,\n      \"outcome_status\": \"UNOBSERVED_CONDITIONS_INVENTORY\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        \"Failure boundary not independently established.\",\n        \"No statistical model available.\",\n        \"Recovery gaps and missing observations retained in raw input.\"\n      ],\n      \"validity_status\": \"VALID_WITHIN_SCOPE\"\n    }\n  },\n  \"execution_status\": \"EXECUTED\",\n  \"instrument_identifier\": \"SIM-MG-002\",\n  \"raw\": {\n    \"exposure\": {\n      \"covered_risk_intervals\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"covered_time_at_risk\": 100,\n      \"duration_distribution\": [\n        1,\n        1,\n        1,\n        1,\n        1,\n        1,\n        1,\n        1,\n        1,\n        1\n      ],\n      \"event_count\": 10,\n      \"failed_count\": 0,\n      \"occupied_duration_union\": 10,\n      \"occupied_intervals\": [\n        {\n          \"end\": 6,\n          \"start\": 5\n        },\n        {\n          \"end\": 15,\n          \"start\": 14\n        },\n        {\n          \"end\": 24,\n          \"start\": 23\n        },\n        {\n          \"end\": 33,\n          \"start\": 32\n        },\n        {\n          \"end\": 42,\n          \"start\": 41\n        },\n        {\n          \"end\": 51,\n          \"start\": 50\n        },\n        {\n          \"end\": 60,\n          \"start\": 59\n        },\n        {\n          \"end\": 69,\n          \"start\": 68\n        },\n        {\n          \"end\": 78,\n          \"start\": 77\n        },\n        {\n          \"end\": 87,\n          \"start\": 86\n        }\n      ],\n      \"overlap_duration_union\": 0,\n      \"overlap_intervals\": [],\n      \"overlap_pair_count\": 0,\n      \"overlap_pairs\": [],\n      \"survived_count\": 10,\n      \"unknown_generator_event_count\": 0,\n      \"unknown_magnitude_event_count\": 0,\n      \"unobserved_outcome_count\": 0\n    },\n    \"failure_boundary\": {\n      \"established\": false,\n      \"margin\": null,\n      \"representation\": null\n    },\n    \"input\": {\n      \"assumptions\": [\n        \"All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.\",\n        \"Conditions apply only within the declared observation and claim scope.\",\n        \"No robustness ranking or transmission-medium weight is authorized.\"\n      ],\n      \"claim_scope\": \"declared synthetic operational persistence and signal claim\",\n      \"data_origin\": \"SYNTHETIC\",\n      \"evidence_classification\": \"PROPOSED\",\n      \"expiry_condition\": \"Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.\",\n      \"exposure\": {\n        \"category_taxonomy\": [\n          \"pressure\"\n        ],\n        \"dependence_evidence\": {\n          \"basis\": \"Explicit synthetic process construction, scoped to these events; not inferred from labels alone.\",\n          \"classification\": \"ESTABLISHED_INDEPENDENT\",\n          \"evidence_references\": [\n            \"SYNTHETIC:generator-construction-certificate\"\n          ],\n          \"independent_generator_sets\": [\n            [\n              \"G1\",\n              \"G10\",\n              \"G2\",\n              \"G3\",\n              \"G4\",\n              \"G5\",\n              \"G6\",\n              \"G7\",\n              \"G8\",\n              \"G9\"\n            ]\n          ],\n          \"status\": \"ESTABLISHED\"\n        },\n        \"event_overlap_rule\": \"Positive-duration intersection of half-open event intervals; union of periods with at least two active events.\",\n        \"event_segmentation_rule\": \"Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.\",\n        \"events\": [\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E001\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-001\"\n            ],\n            \"generator_identifier\": \"G1\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 5,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 7,\n              \"start\": 5\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 7,\n                  \"start\": 6\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 7,\n                \"start\": 6\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E002\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-002\"\n            ],\n            \"generator_identifier\": \"G2\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 14,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 16,\n              \"start\": 14\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 16,\n                  \"start\": 15\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 16,\n                \"start\": 15\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E003\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-003\"\n            ],\n            \"generator_identifier\": \"G3\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 23,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 25,\n              \"start\": 23\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 25,\n                  \"start\": 24\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 25,\n                \"start\": 24\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E004\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-004\"\n            ],\n            \"generator_identifier\": \"G4\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 32,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 34,\n              \"start\": 32\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 34,\n                  \"start\": 33\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 34,\n                \"start\": 33\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E005\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-005\"\n            ],\n            \"generator_identifier\": \"G5\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 41,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 43,\n              \"start\": 41\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 43,\n                  \"start\": 42\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 43,\n                \"start\": 42\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E006\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-006\"\n            ],\n            \"generator_identifier\": \"G6\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 50,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 52,\n              \"start\": 50\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 52,\n                  \"start\": 51\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 52,\n                \"start\": 51\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E007\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-007\"\n            ],\n            \"generator_identifier\": \"G7\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 59,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 61,\n              \"start\": 59\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 61,\n                  \"start\": 60\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 61,\n                \"start\": 60\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E008\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-008\"\n            ],\n            \"generator_identifier\": \"G8\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 68,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 70,\n              \"start\": 68\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 70,\n                  \"start\": 69\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 70,\n                \"start\": 69\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E009\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-009\"\n            ],\n            \"generator_identifier\": \"G9\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 77,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 79,\n              \"start\": 77\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 79,\n                  \"start\": 78\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 79,\n                \"start\": 78\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          },\n          {\n            \"category\": \"pressure\",\n            \"duration\": 1,\n            \"event_identifier\": \"E010\",\n            \"evidence_references\": [\n              \"SYNTHETIC:event-010\"\n            ],\n            \"generator_identifier\": \"G10\",\n            \"magnitude\": {\n              \"measurement_resolution\": 0.1,\n              \"uncertainty\": 0,\n              \"units\": \"kPa\",\n              \"value\": 1\n            },\n            \"onset\": 86,\n            \"outcome\": \"SURVIVED\",\n            \"outcome_observation_boundary\": {\n              \"end\": 88,\n              \"start\": 86\n            },\n            \"recovery\": {\n              \"criterion\": \"Return to pre-event operating region; not observed in this record.\",\n              \"observation_gaps\": [\n                {\n                  \"end\": 88,\n                  \"start\": 87\n                }\n              ],\n              \"observation_window\": {\n                \"end\": 88,\n                \"start\": 87\n              },\n              \"perturbed_state\": null,\n              \"post_state\": null,\n              \"pre_state\": null,\n              \"recovery_time\": null,\n              \"residual_state_change\": null,\n              \"state_units\": null,\n              \"status\": \"UNOBSERVED\",\n              \"trajectory\": []\n            },\n            \"source\": \"SYNTHETIC:disturbance-log\",\n            \"spatial_extent\": {\n              \"area\": 1,\n              \"description\": \"synthetic declared site\",\n              \"units\": \"m2\"\n            }\n          }\n        ],\n        \"generator_inventory\": [\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G1\"\n            ],\n            \"generator_identifier\": \"G1\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G10\"\n            ],\n            \"generator_identifier\": \"G10\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G2\"\n            ],\n            \"generator_identifier\": \"G2\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G3\"\n            ],\n            \"generator_identifier\": \"G3\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G4\"\n            ],\n            \"generator_identifier\": \"G4\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G5\"\n            ],\n            \"generator_identifier\": \"G5\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G6\"\n            ],\n            \"generator_identifier\": \"G6\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G7\"\n            ],\n            \"generator_identifier\": \"G7\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G8\"\n            ],\n            \"generator_identifier\": \"G8\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          },\n          {\n            \"evidence_references\": [\n              \"SYNTHETIC:generator-G9\"\n            ],\n            \"generator_identifier\": \"G9\",\n            \"process_description\": \"Explicit SYNTHETIC independent noise source\"\n          }\n        ],\n        \"novel_categories\": [],\n        \"risk_intervals\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"spatial_dependence_assumptions\": \"Declared common site; spatial dependence not estimated without a model.\"\n      },\n      \"failure_boundary\": null,\n      \"instrument_identifier\": \"SIM-MG-002\",\n      \"monitoring\": {\n        \"categories_monitored\": [\n          \"pressure\"\n        ],\n        \"coverage_intervals\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"detection_thresholds\": [\n          {\n            \"category\": \"pressure\",\n            \"units\": \"kPa\",\n            \"value\": 0.1\n          }\n        ],\n        \"event_inventory_completeness\": \"COMPLETE_WITHIN_DECLARED_SENSITIVITY\",\n        \"gap_intervals\": [],\n        \"sensitivity_status\": \"ESTABLISHED_WITHIN_DECLARED_SCOPE\",\n        \"temporal_resolution\": {\n          \"units\": \"day\",\n          \"value\": 1\n        }\n      },\n      \"persistence\": {\n        \"criterion\": \"System remains in its declared operating region or records explicit termination.\",\n        \"failure_definition\": \"Observed loss of declared operation, not right censoring or missing monitoring.\",\n        \"known_interruptions\": [],\n        \"left_truncation\": {\n          \"entry_time\": 0,\n          \"present\": false,\n          \"prior_history_known\": true\n        },\n        \"measurement_resolution\": {\n          \"units\": \"day\",\n          \"value\": 1\n        },\n        \"observation_gaps\": [],\n        \"operational_monitoring_coverage\": [\n          {\n            \"end\": 100,\n            \"start\": 0\n          }\n        ],\n        \"right_censoring\": {\n          \"present\": false,\n          \"reason\": null,\n          \"time\": null\n        },\n        \"termination_observed\": false,\n        \"uncertainty\": {\n          \"kind\": \"synthetic exact endpoints\",\n          \"units\": \"day\",\n          \"value\": 0\n        },\n        \"window\": {\n          \"end\": 100,\n          \"start\": 0,\n          \"time_units\": \"day\"\n        }\n      },\n      \"provenance\": {\n        \"completeness\": \"COMPLETE\",\n        \"content_metric\": {\n          \"measurement_resolution\": 1,\n          \"name\": \"retained verified signal items\",\n          \"uncertainty\": 0,\n          \"units\": \"item\"\n        },\n        \"edges\": [],\n        \"independence_evidence\": {\n          \"basis\": \"Complete empty recorded observation inventory.\",\n          \"evidence_references\": [\n            \"SYNTHETIC:empty-inventory\"\n          ],\n          \"independent_group_sets\": [\n            []\n          ],\n          \"status\": \"ESTABLISHED\"\n        },\n        \"medium_independence_rule\": \"Medium has no automatic weight.\",\n        \"nodes\": [],\n        \"origin_group_assignments\": [],\n        \"originating_events\": [],\n        \"unknown_origin_bounds_assumptions\": {\n          \"maximum_one_origin_per_artifact\": true,\n          \"minimum_one_origin_per_nonempty_inventory\": true,\n          \"scope\": \"Only ordinary single-origin unknown artifact fixtures; not unrestricted composites.\"\n        }\n      },\n      \"requested_analysis\": \"DESCRIPTIVE\",\n      \"schema_version\": 1,\n      \"source_ledger\": [],\n      \"source_references\": [],\n      \"statistical_model\": null,\n      \"system_identifier\": \"complete-exposure-monitoring\"\n    },\n    \"monitoring\": {\n      \"coverage_fraction\": 1.0,\n      \"covered_duration\": 100,\n      \"covered_intervals\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"gap_duration\": 0,\n      \"missing_intervals\": []\n    },\n    \"persistence\": {\n      \"duration\": 100,\n      \"known_interruption_duration\": 0,\n      \"left_truncated\": false,\n      \"observation_gap_duration\": 0,\n      \"observed_operational_time\": 100,\n      \"operational_observation_intervals\": [\n        {\n          \"end\": 100,\n          \"start\": 0\n        }\n      ],\n      \"right_censored\": false,\n      \"termination_observed\": false\n    },\n    \"provenance\": {\n      \"closed_lineage_established\": true,\n      \"cycle_nodes\": [],\n      \"edge_count\": 0,\n      \"established_dependent_record_count\": 0,\n      \"exact_origin_count_status\": \"ESTABLISHED_WITHIN_SCOPE\",\n      \"graph_validation_issues\": [],\n      \"identified_origin_count\": 0,\n      \"independence_certificate_established\": true,\n      \"lineage_origin_groups_by_node\": {},\n      \"lineage_resolution_by_node\": {},\n      \"multi_parent_node_count\": 0,\n      \"node_count\": 0,\n      \"origin_count_bounds\": {\n        \"lower\": 0,\n        \"upper\": 0\n      },\n      \"recorded_artifact_count\": 0,\n      \"recorded_observation_event_count\": 0,\n      \"time_order_issues\": [],\n      \"unresolved_lineage_record_count\": 0\n    },\n    \"recovery\": {\n      \"observation_gaps_by_event\": [\n        {\n          \"event_identifier\": \"E001\",\n          \"observation_gaps\": [\n            {\n              \"end\": 7,\n              \"start\": 6\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E002\",\n          \"observation_gaps\": [\n            {\n              \"end\": 16,\n              \"start\": 15\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E003\",\n          \"observation_gaps\": [\n            {\n              \"end\": 25,\n              \"start\": 24\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E004\",\n          \"observation_gaps\": [\n            {\n              \"end\": 34,\n              \"start\": 33\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E005\",\n          \"observation_gaps\": [\n            {\n              \"end\": 43,\n              \"start\": 42\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E006\",\n          \"observation_gaps\": [\n            {\n              \"end\": 52,\n              \"start\": 51\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E007\",\n          \"observation_gaps\": [\n            {\n              \"end\": 61,\n              \"start\": 60\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E008\",\n          \"observation_gaps\": [\n            {\n              \"end\": 70,\n              \"start\": 69\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E009\",\n          \"observation_gaps\": [\n            {\n              \"end\": 79,\n              \"start\": 78\n            }\n          ]\n        },\n        {\n          \"event_identifier\": \"E010\",\n          \"observation_gaps\": [\n            {\n              \"end\": 88,\n              \"start\": 87\n            }\n          ]\n        }\n      ],\n      \"summary\": {\n        \"incomplete_recovery_event_count\": 0,\n        \"recovered_event_count\": 0,\n        \"recovery_times\": [],\n        \"residual_state_changes\": [],\n        \"unobserved_recovery_event_count\": 10\n      }\n    },\n    \"statistical_model\": {\n      \"effective_sample_size\": null,\n      \"status\": \"NO_STATISTICAL_MODEL\"\n    },\n    \"transmission\": {\n      \"depth_by_node\": {},\n      \"summary\": {\n        \"externally_verified_addition_count\": 0,\n        \"maximum_transmission_depth\": 0,\n        \"novel_information_event_count\": 0,\n        \"terminal_content_values\": []\n      },\n      \"terminal_node_identifiers\": [],\n      \"terminal_records\": []\n    }\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG002-C01": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C01",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 100,
+        "measurement_resolution": {
+          "units": "day",
+          "value": 1
+        },
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "WINDOW_DURATION",
+        "physical_units": "day",
+        "uncertainty": {
+          "kind": "synthetic exact endpoints",
+          "units": "day",
+          "value": 0
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C02": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C02",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 10,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "OBSERVED_EVENT_COUNT",
+        "physical_units": "event",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C03": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C03",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "by_category": [
+            {
+              "category": "pressure",
+              "magnitudes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "units": "kPa"
+            }
+          ]
+        },
+        "measurement_resolution": {
+          "by_event": [
+            {
+              "event_identifier": "E001",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E002",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E003",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E004",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E005",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E006",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E007",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E008",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E009",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E010",
+              "measurement_resolution": 0.1,
+              "units": "kPa"
+            }
+          ]
+        },
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "MAGNITUDES_BY_CATEGORY_AND_UNIT",
+        "physical_units": {
+          "by_category": [
+            {
+              "category": "pressure",
+              "units": "kPa"
+            }
+          ]
+        },
+        "uncertainty": {
+          "by_event": [
+            {
+              "event_identifier": "E001",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E002",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E003",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E004",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E005",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E006",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E007",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E008",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E009",
+              "uncertainty": 0,
+              "units": "kPa"
+            },
+            {
+              "event_identifier": "E010",
+              "uncertainty": 0,
+              "units": "kPa"
+            }
+          ]
+        },
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C04": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C04",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "category_counts": {
+            "pressure": 10
+          },
+          "novel_categories": [],
+          "observed_category_count": 1
+        },
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "DIVERSITY_WITHIN_TAXONOMY",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C05": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C05",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "SYNTHETIC:generator-construction-certificate"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "dependence_status": "ESTABLISHED_INDEPENDENT",
+          "generator_event_counts": {
+            "G1": 1,
+            "G10": 1,
+            "G2": 1,
+            "G3": 1,
+            "G4": 1,
+            "G5": 1,
+            "G6": 1,
+            "G7": 1,
+            "G8": 1,
+            "G9": 1
+          },
+          "shared_generator_count": 0
+        },
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "end": 100,
+          "start": 0,
+          "time_units": "day"
+        },
+        "outcome_status": "DEPENDENCE_WITHIN_SCOPE",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "No correlation or effective-sample-size estimate follows from overlap or generator labels."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C06": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C06",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 0.1,
+        "measurement_resolution": {
+          "units": "day",
+          "value": 1
+        },
+        "observation_boundary": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "outcome_status": "COVERED_TIME_AT_RISK_FREQUENCY",
+        "physical_units": "event/day",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C07": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C07",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "incomplete_recovery_event_count": 0,
+          "recovered_event_count": 0,
+          "recovery_times": [],
+          "residual_state_changes": [],
+          "unobserved_recovery_event_count": 10
+        },
+        "measurement_resolution": null,
+        "observation_boundary": [
+          {
+            "event_identifier": "E001",
+            "window": {
+              "end": 7,
+              "start": 6
+            }
+          },
+          {
+            "event_identifier": "E002",
+            "window": {
+              "end": 16,
+              "start": 15
+            }
+          },
+          {
+            "event_identifier": "E003",
+            "window": {
+              "end": 25,
+              "start": 24
+            }
+          },
+          {
+            "event_identifier": "E004",
+            "window": {
+              "end": 34,
+              "start": 33
+            }
+          },
+          {
+            "event_identifier": "E005",
+            "window": {
+              "end": 43,
+              "start": 42
+            }
+          },
+          {
+            "event_identifier": "E006",
+            "window": {
+              "end": 52,
+              "start": 51
+            }
+          },
+          {
+            "event_identifier": "E007",
+            "window": {
+              "end": 61,
+              "start": 60
+            }
+          },
+          {
+            "event_identifier": "E008",
+            "window": {
+              "end": 70,
+              "start": 69
+            }
+          },
+          {
+            "event_identifier": "E009",
+            "window": {
+              "end": 79,
+              "start": 78
+            }
+          },
+          {
+            "event_identifier": "E010",
+            "window": {
+              "end": 88,
+              "start": 87
+            }
+          }
+        ],
+        "outcome_status": "RECOVERY_ACCOUNTING",
+        "physical_units": {
+          "recovery_times": "day",
+          "residual_state_changes": null
+        },
+        "uncertainty": null,
+        "unresolved_variables": [
+          "Unobserved recovery is not inferred from event outcome."
+        ],
+        "validity_status": "PARTIAL"
+      },
+      "MG002-C08": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C08",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "Independent failure-boundary and current-state evidence not established; survival supplies no margin."
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C09": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C09",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 0,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "RECORDED_ARTIFACT_COUNT",
+        "physical_units": "artifact",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C10": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C10",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [
+          "SYNTHETIC:empty-inventory"
+        ],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": 0,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "ESTABLISHED_WITHIN_SCOPE",
+        "physical_units": "independent origin",
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C11": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C11",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "common_upstream_dependencies": [],
+          "edges": [],
+          "nodes": []
+        },
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "DEPENDENCY_INVENTORY",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C12": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C12",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "NO_STATISTICAL_MODEL",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "No statistical independence/ESS estimator declared."
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG002-C13": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C13",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "externally_verified_addition_count": 0,
+          "maximum_transmission_depth": 0,
+          "novel_information_event_count": 0,
+          "terminal_content_values": []
+        },
+        "measurement_resolution": 1,
+        "observation_boundary": null,
+        "outcome_status": "TRANSMISSION_ACCOUNTING",
+        "physical_units": "item",
+        "uncertainty": 0,
+        "unresolved_variables": [],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      },
+      "MG002-C14": {
+        "applicable_scope": "declared synthetic operational persistence and signal claim",
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "channel_identifier": "MG002-C14",
+        "evidence_classification": "DERIVED",
+        "evidence_references": [],
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "measured_value": {
+          "failure_boundary_established": false,
+          "missing_exposure_intervals": [],
+          "unknown_generator_event_count": 0,
+          "unknown_magnitude_event_count": 0,
+          "unobserved_recovery_event_count": 10,
+          "unresolved_lineage_record_count": 0
+        },
+        "measurement_resolution": null,
+        "observation_boundary": null,
+        "outcome_status": "UNOBSERVED_CONDITIONS_INVENTORY",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          "Failure boundary not independently established.",
+          "No statistical model available.",
+          "Recovery gaps and missing observations retained in raw input."
+        ],
+        "validity_status": "VALID_WITHIN_SCOPE"
+      }
+    },
+    "execution_status": "EXECUTED",
+    "instrument_identifier": "SIM-MG-002",
+    "raw": {
+      "exposure": {
+        "covered_risk_intervals": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "covered_time_at_risk": 100,
+        "duration_distribution": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "event_count": 10,
+        "failed_count": 0,
+        "occupied_duration_union": 10,
+        "occupied_intervals": [
+          {
+            "end": 6,
+            "start": 5
+          },
+          {
+            "end": 15,
+            "start": 14
+          },
+          {
+            "end": 24,
+            "start": 23
+          },
+          {
+            "end": 33,
+            "start": 32
+          },
+          {
+            "end": 42,
+            "start": 41
+          },
+          {
+            "end": 51,
+            "start": 50
+          },
+          {
+            "end": 60,
+            "start": 59
+          },
+          {
+            "end": 69,
+            "start": 68
+          },
+          {
+            "end": 78,
+            "start": 77
+          },
+          {
+            "end": 87,
+            "start": 86
+          }
+        ],
+        "overlap_duration_union": 0,
+        "overlap_intervals": [],
+        "overlap_pair_count": 0,
+        "overlap_pairs": [],
+        "survived_count": 10,
+        "unknown_generator_event_count": 0,
+        "unknown_magnitude_event_count": 0,
+        "unobserved_outcome_count": 0
+      },
+      "failure_boundary": {
+        "established": false,
+        "margin": null,
+        "representation": null
+      },
+      "input": {
+        "assumptions": [
+          "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+          "Conditions apply only within the declared observation and claim scope.",
+          "No robustness ranking or transmission-medium weight is authorized."
+        ],
+        "claim_scope": "declared synthetic operational persistence and signal claim",
+        "data_origin": "SYNTHETIC",
+        "evidence_classification": "PROPOSED",
+        "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+        "exposure": {
+          "category_taxonomy": [
+            "pressure"
+          ],
+          "dependence_evidence": {
+            "basis": "Explicit synthetic process construction, scoped to these events; not inferred from labels alone.",
+            "classification": "ESTABLISHED_INDEPENDENT",
+            "evidence_references": [
+              "SYNTHETIC:generator-construction-certificate"
+            ],
+            "independent_generator_sets": [
+              [
+                "G1",
+                "G10",
+                "G2",
+                "G3",
+                "G4",
+                "G5",
+                "G6",
+                "G7",
+                "G8",
+                "G9"
+              ]
+            ],
+            "status": "ESTABLISHED"
+          },
+          "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+          "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+          "events": [
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E001",
+              "evidence_references": [
+                "SYNTHETIC:event-001"
+              ],
+              "generator_identifier": "G1",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 5,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 7,
+                "start": 5
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 7,
+                    "start": 6
+                  }
+                ],
+                "observation_window": {
+                  "end": 7,
+                  "start": 6
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E002",
+              "evidence_references": [
+                "SYNTHETIC:event-002"
+              ],
+              "generator_identifier": "G2",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 14,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 16,
+                "start": 14
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 16,
+                    "start": 15
+                  }
+                ],
+                "observation_window": {
+                  "end": 16,
+                  "start": 15
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E003",
+              "evidence_references": [
+                "SYNTHETIC:event-003"
+              ],
+              "generator_identifier": "G3",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 23,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 25,
+                "start": 23
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 25,
+                    "start": 24
+                  }
+                ],
+                "observation_window": {
+                  "end": 25,
+                  "start": 24
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E004",
+              "evidence_references": [
+                "SYNTHETIC:event-004"
+              ],
+              "generator_identifier": "G4",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 32,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 34,
+                "start": 32
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 34,
+                    "start": 33
+                  }
+                ],
+                "observation_window": {
+                  "end": 34,
+                  "start": 33
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E005",
+              "evidence_references": [
+                "SYNTHETIC:event-005"
+              ],
+              "generator_identifier": "G5",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 41,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 43,
+                "start": 41
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 43,
+                    "start": 42
+                  }
+                ],
+                "observation_window": {
+                  "end": 43,
+                  "start": 42
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E006",
+              "evidence_references": [
+                "SYNTHETIC:event-006"
+              ],
+              "generator_identifier": "G6",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 50,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 52,
+                "start": 50
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 52,
+                    "start": 51
+                  }
+                ],
+                "observation_window": {
+                  "end": 52,
+                  "start": 51
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E007",
+              "evidence_references": [
+                "SYNTHETIC:event-007"
+              ],
+              "generator_identifier": "G7",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 59,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 61,
+                "start": 59
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 61,
+                    "start": 60
+                  }
+                ],
+                "observation_window": {
+                  "end": 61,
+                  "start": 60
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E008",
+              "evidence_references": [
+                "SYNTHETIC:event-008"
+              ],
+              "generator_identifier": "G8",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 68,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 70,
+                "start": 68
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 70,
+                    "start": 69
+                  }
+                ],
+                "observation_window": {
+                  "end": 70,
+                  "start": 69
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E009",
+              "evidence_references": [
+                "SYNTHETIC:event-009"
+              ],
+              "generator_identifier": "G9",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 77,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 79,
+                "start": 77
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 79,
+                    "start": 78
+                  }
+                ],
+                "observation_window": {
+                  "end": 79,
+                  "start": 78
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            },
+            {
+              "category": "pressure",
+              "duration": 1,
+              "event_identifier": "E010",
+              "evidence_references": [
+                "SYNTHETIC:event-010"
+              ],
+              "generator_identifier": "G10",
+              "magnitude": {
+                "measurement_resolution": 0.1,
+                "uncertainty": 0,
+                "units": "kPa",
+                "value": 1
+              },
+              "onset": 86,
+              "outcome": "SURVIVED",
+              "outcome_observation_boundary": {
+                "end": 88,
+                "start": 86
+              },
+              "recovery": {
+                "criterion": "Return to pre-event operating region; not observed in this record.",
+                "observation_gaps": [
+                  {
+                    "end": 88,
+                    "start": 87
+                  }
+                ],
+                "observation_window": {
+                  "end": 88,
+                  "start": 87
+                },
+                "perturbed_state": null,
+                "post_state": null,
+                "pre_state": null,
+                "recovery_time": null,
+                "residual_state_change": null,
+                "state_units": null,
+                "status": "UNOBSERVED",
+                "trajectory": []
+              },
+              "source": "SYNTHETIC:disturbance-log",
+              "spatial_extent": {
+                "area": 1,
+                "description": "synthetic declared site",
+                "units": "m2"
+              }
+            }
+          ],
+          "generator_inventory": [
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G1"
+              ],
+              "generator_identifier": "G1",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G10"
+              ],
+              "generator_identifier": "G10",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G2"
+              ],
+              "generator_identifier": "G2",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G3"
+              ],
+              "generator_identifier": "G3",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G4"
+              ],
+              "generator_identifier": "G4",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G5"
+              ],
+              "generator_identifier": "G5",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G6"
+              ],
+              "generator_identifier": "G6",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G7"
+              ],
+              "generator_identifier": "G7",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G8"
+              ],
+              "generator_identifier": "G8",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            },
+            {
+              "evidence_references": [
+                "SYNTHETIC:generator-G9"
+              ],
+              "generator_identifier": "G9",
+              "process_description": "Explicit SYNTHETIC independent noise source"
+            }
+          ],
+          "novel_categories": [],
+          "risk_intervals": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+        },
+        "failure_boundary": null,
+        "instrument_identifier": "SIM-MG-002",
+        "monitoring": {
+          "categories_monitored": [
+            "pressure"
+          ],
+          "coverage_intervals": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "detection_thresholds": [
+            {
+              "category": "pressure",
+              "units": "kPa",
+              "value": 0.1
+            }
+          ],
+          "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+          "gap_intervals": [],
+          "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+          "temporal_resolution": {
+            "units": "day",
+            "value": 1
+          }
+        },
+        "persistence": {
+          "criterion": "System remains in its declared operating region or records explicit termination.",
+          "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+          "known_interruptions": [],
+          "left_truncation": {
+            "entry_time": 0,
+            "present": false,
+            "prior_history_known": true
+          },
+          "measurement_resolution": {
+            "units": "day",
+            "value": 1
+          },
+          "observation_gaps": [],
+          "operational_monitoring_coverage": [
+            {
+              "end": 100,
+              "start": 0
+            }
+          ],
+          "right_censoring": {
+            "present": false,
+            "reason": null,
+            "time": null
+          },
+          "termination_observed": false,
+          "uncertainty": {
+            "kind": "synthetic exact endpoints",
+            "units": "day",
+            "value": 0
+          },
+          "window": {
+            "end": 100,
+            "start": 0,
+            "time_units": "day"
+          }
+        },
+        "provenance": {
+          "completeness": "COMPLETE",
+          "content_metric": {
+            "measurement_resolution": 1,
+            "name": "retained verified signal items",
+            "uncertainty": 0,
+            "units": "item"
+          },
+          "edges": [],
+          "independence_evidence": {
+            "basis": "Complete empty recorded observation inventory.",
+            "evidence_references": [
+              "SYNTHETIC:empty-inventory"
+            ],
+            "independent_group_sets": [
+              []
+            ],
+            "status": "ESTABLISHED"
+          },
+          "medium_independence_rule": "Medium has no automatic weight.",
+          "nodes": [],
+          "origin_group_assignments": [],
+          "originating_events": [],
+          "unknown_origin_bounds_assumptions": {
+            "maximum_one_origin_per_artifact": true,
+            "minimum_one_origin_per_nonempty_inventory": true,
+            "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+          }
+        },
+        "requested_analysis": "DESCRIPTIVE",
+        "schema_version": 1,
+        "source_ledger": [],
+        "source_references": [],
+        "statistical_model": null,
+        "system_identifier": "complete-exposure-monitoring"
+      },
+      "monitoring": {
+        "coverage_fraction": 1.0,
+        "covered_duration": 100,
+        "covered_intervals": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "gap_duration": 0,
+        "missing_intervals": []
+      },
+      "persistence": {
+        "duration": 100,
+        "known_interruption_duration": 0,
+        "left_truncated": false,
+        "observation_gap_duration": 0,
+        "observed_operational_time": 100,
+        "operational_observation_intervals": [
+          {
+            "end": 100,
+            "start": 0
+          }
+        ],
+        "right_censored": false,
+        "termination_observed": false
+      },
+      "provenance": {
+        "closed_lineage_established": true,
+        "cycle_nodes": [],
+        "edge_count": 0,
+        "established_dependent_record_count": 0,
+        "exact_origin_count_status": "ESTABLISHED_WITHIN_SCOPE",
+        "graph_validation_issues": [],
+        "identified_origin_count": 0,
+        "independence_certificate_established": true,
+        "lineage_origin_groups_by_node": {},
+        "lineage_resolution_by_node": {},
+        "multi_parent_node_count": 0,
+        "node_count": 0,
+        "origin_count_bounds": {
+          "lower": 0,
+          "upper": 0
+        },
+        "recorded_artifact_count": 0,
+        "recorded_observation_event_count": 0,
+        "time_order_issues": [],
+        "unresolved_lineage_record_count": 0
+      },
+      "recovery": {
+        "observation_gaps_by_event": [
+          {
+            "event_identifier": "E001",
+            "observation_gaps": [
+              {
+                "end": 7,
+                "start": 6
+              }
+            ]
+          },
+          {
+            "event_identifier": "E002",
+            "observation_gaps": [
+              {
+                "end": 16,
+                "start": 15
+              }
+            ]
+          },
+          {
+            "event_identifier": "E003",
+            "observation_gaps": [
+              {
+                "end": 25,
+                "start": 24
+              }
+            ]
+          },
+          {
+            "event_identifier": "E004",
+            "observation_gaps": [
+              {
+                "end": 34,
+                "start": 33
+              }
+            ]
+          },
+          {
+            "event_identifier": "E005",
+            "observation_gaps": [
+              {
+                "end": 43,
+                "start": 42
+              }
+            ]
+          },
+          {
+            "event_identifier": "E006",
+            "observation_gaps": [
+              {
+                "end": 52,
+                "start": 51
+              }
+            ]
+          },
+          {
+            "event_identifier": "E007",
+            "observation_gaps": [
+              {
+                "end": 61,
+                "start": 60
+              }
+            ]
+          },
+          {
+            "event_identifier": "E008",
+            "observation_gaps": [
+              {
+                "end": 70,
+                "start": 69
+              }
+            ]
+          },
+          {
+            "event_identifier": "E009",
+            "observation_gaps": [
+              {
+                "end": 79,
+                "start": 78
+              }
+            ]
+          },
+          {
+            "event_identifier": "E010",
+            "observation_gaps": [
+              {
+                "end": 88,
+                "start": 87
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "incomplete_recovery_event_count": 0,
+          "recovered_event_count": 0,
+          "recovery_times": [],
+          "residual_state_changes": [],
+          "unobserved_recovery_event_count": 10
+        }
+      },
+      "statistical_model": {
+        "effective_sample_size": null,
+        "status": "NO_STATISTICAL_MODEL"
+      },
+      "transmission": {
+        "depth_by_node": {},
+        "summary": {
+          "externally_verified_addition_count": 0,
+          "maximum_transmission_depth": 0,
+          "novel_information_event_count": 0,
+          "terminal_content_values": []
+        },
+        "terminal_node_identifiers": [],
+        "terminal_records": []
+      }
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: PASS checks=14 failed=0\n",
+  "unexecuted_assertions": [],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG002-C01": [],
+    "MG002-C02": [],
+    "MG002-C03": [],
+    "MG002-C04": [],
+    "MG002-C05": [
+      "No correlation or effective-sample-size estimate follows from overlap or generator labels."
+    ],
+    "MG002-C06": [],
+    "MG002-C07": [
+      "Unobserved recovery is not inferred from event outcome."
+    ],
+    "MG002-C08": [
+      "Independent failure-boundary and current-state evidence not established; survival supplies no margin."
+    ],
+    "MG002-C09": [],
+    "MG002-C10": [],
+    "MG002-C11": [],
+    "MG002-C12": [
+      "No statistical independence/ESS estimator declared."
+    ],
+    "MG002-C13": [],
+    "MG002-C14": [
+      "Failure boundary not independently established.",
+      "No statistical model available.",
+      "Recovery gaps and missing observations retained in raw input."
+    ]
+  }
+}

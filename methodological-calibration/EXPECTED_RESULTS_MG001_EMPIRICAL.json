@@ -1,0 +1,3182 @@
+{
+  "evidence_classification": "PROPOSED",
+  "fixture_file": "fixtures/mg001_empirical.json",
+  "fixture_sha256": "b206185f1933a121f073c87ac9e2e0081846b64cd5fdaea44184ccf582afa098",
+  "fixtures": [
+    {
+      "cases": [
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 14,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "27/2",
+                "29/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-Muencheberg-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-Muencheberg"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 23,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "45/2",
+                "47/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-88-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-KUREX-88"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 10,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "19/2",
+                "21/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-FIFE-89-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-FIFE-89"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 33,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "65/2",
+                "67/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-TARTEX-90-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-TARTEX-90"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 33,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "65/2",
+                "67/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-KUREX-91-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-KUREX-91"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 20,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "39/2",
+                "41/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-96-2-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-LINEX-96-2"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 32,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "63/2",
+                "65/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LINEX-97-1-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-LINEX-97-1"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 37,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "73/2",
+                "75/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-S.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.K-T.status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A17",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A18",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E01-LITFASS-98-A20",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E01-LITFASS-98"
+        }
+      ],
+      "expectation_basis": [
+        "Work order WO-M4b: residual preserved as unattributed; inventory boundary reported (C08).",
+        "DERIVED (Perplexity, before running): Table 2 has no per-campaign error data, so within E01 the measurement-error branch K-E is not excluded. The work order's \"cannot carry it alone\" expectation is tested in MG001-E02, where Wilson's numbers exist."
+      ],
+      "fixture_identifier": "MG001-E01"
+    },
+    {
+      "cases": [
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 21,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "41/2",
+                "43/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "PARAMETER_OUTSIDE_DOMAIN",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-E.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "model.parameter_domains.E",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-E.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-EMAX-X.status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-X.status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "W-EMAX-X",
+                "W-X"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A19",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A22",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E02-ols-baseline-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E02-ols-baseline"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 22,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "43/2",
+                "45/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-E.status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "PARAMETER_OUTSIDE_DOMAIN",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-E.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "model.parameter_domains.E",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-E.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-EMAX-X.status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "COMPATIBLE",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.W-X.status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "W-EMAX-X",
+                "W-X"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A19",
+              "channel_identifier": "MG001-C04",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.unique_within_inventory"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A22",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E02-mm-baseline-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            }
+          ],
+          "case_identifier": "MG001-E02-mm-baseline"
+        }
+      ],
+      "expectation_basis": [
+        "Work order WO-M4b: measurement-error branch cannot carry the residual alone (Table 1 errors 5-20% vs Wilson >20% required); residual preserved as unattributed; inventory boundary reported (C08).",
+        "Two baselines (OLS and MM) so the result does not rest on one estimator choice."
+      ],
+      "fixture_identifier": "MG001-E02"
+    },
+    {
+      "cases": [
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 11,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "21/2",
+                "23/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "OUTSIDE_INCLUSIVE_OBSERVATION_INTERVAL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "OBS-CLASS1",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-FOOTPRINT.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-SITE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A22",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-NOCHANGE"
+                ],
+                [
+                  "P-NOCHANGE",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.distinguishable_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A24",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.unresolved_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A25",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-NOCHANGE",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_before"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A26",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_after"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A27",
+              "channel_identifier": "MG001-C07",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.recorded_observation_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A28",
+              "channel_identifier": "MG001-C07",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.independent_lineage_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A29",
+              "channel_identifier": "MG001-C07",
+              "expected": 0,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.added_independent_origin_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A30",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "OBS-CLASS1",
+                "OBS-RESIDUAL"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.shared_dependency_groups.0.observation_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A31",
+              "channel_identifier": "MG001-C09",
+              "expected": {
+                "P-FOOTPRINT": "4",
+                "P-SITE": "0"
+              },
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.predicted_branch_values"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A32",
+              "channel_identifier": "MG001-C09",
+              "expected": true,
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.branch_differences.0.proposed_sensitivity_adequate"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-BE1-A33",
+              "channel_identifier": "MG001-C09",
+              "expected": "NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.execution_status"
+            }
+          ],
+          "case_identifier": "MG001-E03-FR2-vs-BE1"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 11,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "21/2",
+                "23/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "OUTSIDE_INCLUSIVE_OBSERVATION_INTERVAL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "OBS-CLASS1",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-FOOTPRINT.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-SITE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A22",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-NOCHANGE"
+                ],
+                [
+                  "P-NOCHANGE",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.distinguishable_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A24",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.unresolved_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A25",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-NOCHANGE",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_before"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A26",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_after"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A27",
+              "channel_identifier": "MG001-C07",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.recorded_observation_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A28",
+              "channel_identifier": "MG001-C07",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.independent_lineage_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A29",
+              "channel_identifier": "MG001-C07",
+              "expected": 0,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.added_independent_origin_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A30",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "OBS-CLASS1",
+                "OBS-RESIDUAL"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.shared_dependency_groups.0.observation_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A31",
+              "channel_identifier": "MG001-C09",
+              "expected": {
+                "P-FOOTPRINT": "3",
+                "P-SITE": "0"
+              },
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.predicted_branch_values"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A32",
+              "channel_identifier": "MG001-C09",
+              "expected": true,
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.branch_differences.0.proposed_sensitivity_adequate"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR2-vs-GE2-A33",
+              "channel_identifier": "MG001-C09",
+              "expected": "NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.execution_status"
+            }
+          ],
+          "case_identifier": "MG001-E03-FR2-vs-GE2"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 23,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "45/2",
+                "47/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "OUTSIDE_INCLUSIVE_OBSERVATION_INTERVAL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "OBS-CLASS1",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-FOOTPRINT.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-SITE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A22",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-NOCHANGE"
+                ],
+                [
+                  "P-NOCHANGE",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.distinguishable_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A24",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.unresolved_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A25",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-NOCHANGE",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_before"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A26",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_after"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A27",
+              "channel_identifier": "MG001-C07",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.recorded_observation_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A28",
+              "channel_identifier": "MG001-C07",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.independent_lineage_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A29",
+              "channel_identifier": "MG001-C07",
+              "expected": 0,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.added_independent_origin_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A30",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "OBS-CLASS1",
+                "OBS-RESIDUAL"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.shared_dependency_groups.0.observation_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A31",
+              "channel_identifier": "MG001-C09",
+              "expected": {
+                "P-FOOTPRINT": "16",
+                "P-SITE": "0"
+              },
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.predicted_branch_values"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A32",
+              "channel_identifier": "MG001-C09",
+              "expected": true,
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.branch_differences.0.proposed_sensitivity_adequate"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-BE1-A33",
+              "channel_identifier": "MG001-C09",
+              "expected": "NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.execution_status"
+            }
+          ],
+          "case_identifier": "MG001-E03-GE1-vs-BE1"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 23,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "45/2",
+                "47/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "OUTSIDE_INCLUSIVE_OBSERVATION_INTERVAL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "OBS-CLASS1",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-FOOTPRINT.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-SITE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A22",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-NOCHANGE"
+                ],
+                [
+                  "P-NOCHANGE",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.distinguishable_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A24",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.unresolved_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A25",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-NOCHANGE",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_before"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A26",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_after"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A27",
+              "channel_identifier": "MG001-C07",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.recorded_observation_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A28",
+              "channel_identifier": "MG001-C07",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.independent_lineage_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A29",
+              "channel_identifier": "MG001-C07",
+              "expected": 0,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.added_independent_origin_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A30",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "OBS-CLASS1",
+                "OBS-RESIDUAL"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.shared_dependency_groups.0.observation_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A31",
+              "channel_identifier": "MG001-C09",
+              "expected": {
+                "P-FOOTPRINT": "15",
+                "P-SITE": "0"
+              },
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.predicted_branch_values"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A32",
+              "channel_identifier": "MG001-C09",
+              "expected": true,
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.branch_differences.0.proposed_sensitivity_adequate"
+            },
+            {
+              "assertion_identifier": "MG001-E03-GE1-vs-GE2-A33",
+              "channel_identifier": "MG001-C09",
+              "expected": "NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.execution_status"
+            }
+          ],
+          "case_identifier": "MG001-E03-GE1-vs-GE2"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 29,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "57/2",
+                "59/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "OUTSIDE_INCLUSIVE_OBSERVATION_INTERVAL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "OBS-CLASS1",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-FOOTPRINT.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-SITE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A22",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-NOCHANGE"
+                ],
+                [
+                  "P-NOCHANGE",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.distinguishable_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A24",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.unresolved_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A25",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-NOCHANGE",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_before"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A26",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_after"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A27",
+              "channel_identifier": "MG001-C07",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.recorded_observation_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A28",
+              "channel_identifier": "MG001-C07",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.independent_lineage_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A29",
+              "channel_identifier": "MG001-C07",
+              "expected": 0,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.added_independent_origin_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A30",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "OBS-CLASS1",
+                "OBS-RESIDUAL"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.shared_dependency_groups.0.observation_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A31",
+              "channel_identifier": "MG001-C09",
+              "expected": {
+                "P-FOOTPRINT": "22",
+                "P-SITE": "0"
+              },
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.predicted_branch_values"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A32",
+              "channel_identifier": "MG001-C09",
+              "expected": true,
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.branch_differences.0.proposed_sensitivity_adequate"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-BE1-A33",
+              "channel_identifier": "MG001-C09",
+              "expected": "NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.execution_status"
+            }
+          ],
+          "case_identifier": "MG001-E03-FR1-vs-BE1"
+        },
+        {
+          "assertions": [
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A01",
+              "channel_identifier": "execution_status",
+              "expected": "EXECUTED",
+              "operator": "equal",
+              "path": "execution_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A02",
+              "channel_identifier": "MG001-C01",
+              "expected": 29,
+              "operator": "equal",
+              "path": "channels.MG001-C01.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A03",
+              "channel_identifier": "MG001-C01",
+              "expected": "percent_of_available_energy",
+              "operator": "equal",
+              "path": "channels.MG001-C01.physical_units"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A04",
+              "channel_identifier": "MG001-C02",
+              "expected": [
+                "57/2",
+                "59/2"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.residual_interval"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A05",
+              "channel_identifier": "MG001-C02",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C02.measured_value.systematic_coverage_complete"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A06",
+              "channel_identifier": "MG001-C03",
+              "expected": "VOID",
+              "operator": "equal",
+              "path": "channels.MG001-C03.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A07",
+              "channel_identifier": "MG001-C03",
+              "expected": null,
+              "operator": "equal",
+              "path": "channels.MG001-C03.measured_value"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A08",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_ENDED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.inventory_boundary"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A09",
+              "channel_identifier": "MG001-C08",
+              "expected": false,
+              "operator": "equal",
+              "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A10",
+              "channel_identifier": "MG001-C08",
+              "expected": "OPEN_INVENTORY_UNRESOLVED",
+              "operator": "equal",
+              "path": "channels.MG001-C08.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A11",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.evidence_classification"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A12",
+              "channel_identifier": "MG001-C09",
+              "expected": "PROPOSED_NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.outcome_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A13",
+              "channel_identifier": "MG001-C04",
+              "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A14",
+              "channel_identifier": "MG001-C04",
+              "expected": "OUTSIDE_INCLUSIVE_OBSERVATION_INTERVAL",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.reason_code"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A15",
+              "channel_identifier": "MG001-C04",
+              "expected": "OBS-CLASS1",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-NOCHANGE.exclusions.0.evidence_reference"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A16",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-FOOTPRINT.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A17",
+              "channel_identifier": "MG001-C04",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.records.P-SITE.status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A18",
+              "channel_identifier": "MG001-C04",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C04.measured_value.compatible_candidate_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A19",
+              "channel_identifier": "MG001-C05",
+              "expected": "NON_IDENTIFIABLE_WITHIN_DECLARED_MODEL",
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.structural_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A20",
+              "channel_identifier": "MG001-C05",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.rank"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A21",
+              "channel_identifier": "MG001-C05",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C05.measured_value.nullity"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A22",
+              "channel_identifier": "MG001-C06",
+              "expected": "NOT_DISCRIMINATED",
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.practical_status"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A23",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-NOCHANGE"
+                ],
+                [
+                  "P-NOCHANGE",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.distinguishable_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A24",
+              "channel_identifier": "MG001-C06",
+              "expected": [
+                [
+                  "P-FOOTPRINT",
+                  "P-SITE"
+                ]
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C06.measured_value.unresolved_candidate_pairs"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A25",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-NOCHANGE",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_before"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A26",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "P-FOOTPRINT",
+                "P-SITE"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.candidate_set_after"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A27",
+              "channel_identifier": "MG001-C07",
+              "expected": 2,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.recorded_observation_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A28",
+              "channel_identifier": "MG001-C07",
+              "expected": 1,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.independent_lineage_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A29",
+              "channel_identifier": "MG001-C07",
+              "expected": 0,
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.added_independent_origin_count"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A30",
+              "channel_identifier": "MG001-C07",
+              "expected": [
+                "OBS-CLASS1",
+                "OBS-RESIDUAL"
+              ],
+              "operator": "equal",
+              "path": "channels.MG001-C07.measured_value.shared_dependency_groups.0.observation_identifiers"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A31",
+              "channel_identifier": "MG001-C09",
+              "expected": {
+                "P-FOOTPRINT": "21",
+                "P-SITE": "0"
+              },
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.predicted_branch_values"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A32",
+              "channel_identifier": "MG001-C09",
+              "expected": true,
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.branch_differences.0.proposed_sensitivity_adequate"
+            },
+            {
+              "assertion_identifier": "MG001-E03-FR1-vs-GE2-A33",
+              "channel_identifier": "MG001-C09",
+              "expected": "NOT_EXECUTED",
+              "operator": "equal",
+              "path": "channels.MG001-C09.measured_value.requests.0.execution_status"
+            }
+          ],
+          "case_identifier": "MG001-E03-FR1-vs-GE2"
+        }
+      ],
+      "expectation_basis": [
+        "Work order WO-M4b: footprint class changes the residual (C09); inventory boundary reported (C08).",
+        "DERIVED (Perplexity, before running): the no-change branch is excluded by the class-1 station, so the residual changes with class. Footprint F and other station differences D predict the same observations here, so they stay NOT_DISCRIMINATED; C09 proposes the observation that would separate them.",
+        "Within class 2 the residuals spread 11-29 points, wider than the FR2 vs class-1 gap of 3-4 points; this contrast is \"for orientation\" (Foken), five stations."
+      ],
+      "fixture_identifier": "MG001-E03"
+    }
+  ],
+  "freeze_policy": "Written before mg001.py is run on these inputs. Corrections go in a new versioned file; these bytes are not overwritten.",
+  "instrument_identifier": "SIM-MG-001",
+  "relation_to_frozen_expectations": "New file. EXPECTED_RESULTS.json is not amended.",
+  "schema_version": 1,
+  "source": "Kimi transcription, not checked against PDFs"
+}

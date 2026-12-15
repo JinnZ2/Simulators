@@ -1,0 +1,166 @@
+{
+  "baseline_census_not_a_whole_tree_green_claim": true,
+  "baseline_failure_summary": {
+    "base_revision": "e73b259e373f981d5133648ee857eb71737f153a",
+    "evidence_classification": "OBSERVED",
+    "failure_headings_verbatim": [
+      "FAIL: test_every_py_file_compiles (test_compile_gate.EveryModuleCompiles.test_every_py_file_compiles)",
+      "FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)",
+      "FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)",
+      "FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)",
+      "FAIL: test_opens_a_pull_request (test_study_watch.MergesNothing.test_opens_a_pull_request)"
+    ],
+    "run_time": "Before methodological-calibration implementation",
+    "scope": "Unrelated baseline failures; not silently repaired.",
+    "unittest_summary": [
+      "Ran 204 tests in 70.854s",
+      "FAILED (failures=5)"
+    ]
+  },
+  "calibration_test_status": "PASS",
+  "ci_scope_note": "Existing repository CI does not automatically execute methodological-calibration; its separate local suite and formal raw runs are preserved.",
+  "empirical_dataset_acquisition": "NOT_ACQUIRED",
+  "evidence_classification": "OBSERVED",
+  "execution_status_counts_per_run": {
+    "BLOCKED": 3,
+    "EXECUTED": 119,
+    "NOT_EXECUTED": 2,
+    "PARTIALLY_EXECUTED": 0
+  },
+  "failed_checks_per_run": [
+    0,
+    0
+  ],
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "formal_run_count": 2,
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "independent_blind_review": "NOT_EXECUTED",
+  "independent_operator_reproduction": "NOT_EXECUTED",
+  "instrument_fixture_results": {
+    "SIM-MG-001": {
+      "channel_assertions": {
+        "MG001-C01": 10,
+        "MG001-C02": 4,
+        "MG001-C03": 4,
+        "MG001-C04": 27,
+        "MG001-C05": 29,
+        "MG001-C06": 14,
+        "MG001-C07": 12,
+        "MG001-C08": 6,
+        "MG001-C09": 2,
+        "execution_status": 26
+      },
+      "execution_status_counts": {
+        "BLOCKED": 1,
+        "EXECUTED": 17,
+        "NOT_EXECUTED": 1
+      },
+      "failed_assertions": 0,
+      "instrument_case_count": 19,
+      "literal_assertion_count": 134
+    },
+    "SIM-MG-002": {
+      "channel_assertions": {
+        "MG002-C01": 323,
+        "MG002-C02": 204,
+        "MG002-C03": 65,
+        "MG002-C04": 51,
+        "MG002-C05": 137,
+        "MG002-C06": 247,
+        "MG002-C07": 144,
+        "MG002-C08": 166,
+        "MG002-C09": 122,
+        "MG002-C10": 289,
+        "MG002-C11": 286,
+        "MG002-C12": 192,
+        "MG002-C13": 116,
+        "MG002-C14": 438,
+        "execution_status": 40
+      },
+      "execution_status_counts": {
+        "BLOCKED": 2,
+        "EXECUTED": 37,
+        "NOT_EXECUTED": 1
+      },
+      "failed_assertions": 0,
+      "instrument_case_count": 40,
+      "literal_assertion_count": 2820
+    },
+    "SIM-MG-003": {
+      "channel_assertions": {
+        "MG003-C01": 141,
+        "MG003-C02": 320,
+        "MG003-C03": 36,
+        "MG003-C04": 57,
+        "MG003-C05": 25,
+        "execution_status": 25
+      },
+      "execution_status_counts": {
+        "EXECUTED": 25
+      },
+      "failed_assertions": 0,
+      "instrument_case_count": 25,
+      "literal_assertion_count": 604
+    }
+  },
+  "literal_assertions_per_run": 3686,
+  "literal_cross_assertions_per_run": 128,
+  "local_contract_and_instrument_unittests": {
+    "errors": 0,
+    "exit_code": 0,
+    "failures": 0,
+    "tests": 101
+  },
+  "metamorphic_assertion_count": 20,
+  "metamorphic_relations": {
+    "MG001-META01": {
+      "assertion_count": 3,
+      "failed_assertions": 0,
+      "transformation": "REVERSE_CANDIDATES"
+    },
+    "MG001-META02": {
+      "assertion_count": 2,
+      "failed_assertions": 0,
+      "transformation": "REVERSE_OBSERVATIONS"
+    },
+    "MG001-META03": {
+      "assertion_count": 3,
+      "failed_assertions": 0,
+      "transformation": "RENAME_CANDIDATES"
+    },
+    "MG002-META01": {
+      "assertion_count": 2,
+      "failed_assertions": 0,
+      "transformation": "REVERSE_PROVENANCE_NODES"
+    },
+    "MG002-META02": {
+      "assertion_count": 2,
+      "failed_assertions": 0,
+      "transformation": "CHANGE_MEDIUM"
+    },
+    "MG002-META03": {
+      "assertion_count": 2,
+      "failed_assertions": 0,
+      "transformation": "RENAME_OBSERVERS"
+    },
+    "MG003-META01": {
+      "assertion_count": 3,
+      "failed_assertions": 0,
+      "transformation": "REVERSE_SYSTEM_STORAGE_ORDER"
+    },
+    "MG003-META02": {
+      "assertion_count": 3,
+      "failed_assertions": 0,
+      "transformation": "REVERSE_SYSTEM_STORAGE_ORDER"
+    }
+  },
+  "postimplementation_root_unittest": {
+    "calibration_paths_in_failure_diagnostics": false,
+    "compile_red_and_duplicate_lists_unchanged": true,
+    "exit_code": 1,
+    "failures": 5,
+    "same_failure_headings_as_baseline": true,
+    "tests": 204
+  },
+  "records_per_run": 124
+}
