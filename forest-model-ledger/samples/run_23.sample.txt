@@ -1,44 +1,19 @@
-grid (x DEFAULTS) [0.6, 0.8, 1.0, 1.2, 1.4]; obs seeds 100-104; fit seeds 0-4; {'DCHI2': 9.0} [CHOICE]
-kG         RECOVERED        theta_hat x1.0  plausible [0.8, 1.0]   run_15 x1.1 / x0.9: HIDDEN / HIDDEN
-           chi2 0.6:    53.2  0.8:     9.8  1.0:     7.4  1.2:    26.6  1.4:    53.4   outputs skipped (se 0): -
-Wh         RECOVERED        theta_hat x1.0  plausible [1.0]   run_15 x1.1 / x0.9: HIDDEN / HIDDEN
-           chi2 0.6:    84.7  0.8:    20.5  1.0:     7.4  1.2:    35.4  1.4:   109.4   outputs skipped (se 0): -
-KG         RECOVERED        theta_hat x1.0  plausible [1.0, 1.2]   run_15 x1.1 / x0.9: ABSORBED / HIDDEN
-           chi2 0.6:    76.4  0.8:    18.7  1.0:     7.4  1.2:     9.4  1.4:    17.4   outputs skipped (se 0): -
-aT         RECOVERED        theta_hat x1.0  plausible [0.8, 1.0, 1.2]   run_15 x1.1 / x0.9: ABSORBED / ABSORBED
-           chi2 0.6:    27.7  0.8:    10.1  1.0:     7.4  1.2:    13.7  1.4:    30.6   outputs skipped (se 0): -
-b          RECOVERED        theta_hat x1.0  plausible [1.0]   run_15 x1.1 / x0.9: HIDDEN / HIDDEN
-           chi2 0.6:   314.7  0.8:    77.7  1.0:     7.4  1.2:    22.7  1.4:    79.7   outputs skipped (se 0): -
-Kf         RECOVERED        theta_hat x1.0  plausible [1.0]   run_15 x1.1 / x0.9: HIDDEN / HIDDEN
-           chi2 0.6:   168.1  0.8:    52.7  1.0:     7.4  1.2:    57.2  1.4:   206.6   outputs skipped (se 0): -
-W_dry      RECOVERED        theta_hat x1.0  plausible [1.0]   run_15 x1.1 / x0.9: HIDDEN / (x0.9 not in the 33)
-           chi2 0.6:273413.0  0.8:  1627.3  1.0:     7.4  1.2:    99.1  1.4:   194.3   outputs skipped (se 0): -
-kill_T     PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]   run_15 x1.1 / x0.9: HIDDEN / ABSORBED
-           chi2 0.6:    53.8  0.8:    21.9  1.0:     7.4  1.2:     4.7  1.4:    13.6   outputs skipped (se 0): -
-season     PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]   run_15 x1.1 / x0.9: ABSORBED / SEED_SPECIFIC
-           chi2 0.6:    48.2  0.8:    19.0  1.0:     7.4  1.2:     0.9  1.4:     5.0   outputs skipped (se 0): -
-et         RECOVERED        theta_hat x1.0  plausible [1.0]   run_15 x1.1 / x0.9: HIDDEN / HIDDEN
-           chi2 0.6:  6390.7  0.8:   386.0  1.0:     7.4  1.2:    46.2  1.4:   183.3   outputs skipped (se 0): -
-drain      RECOVERED        theta_hat x1.0  plausible [1.0]   run_15 x1.1 / x0.9: HIDDEN / HIDDEN
-           chi2 0.6:  2660.4  0.8:   340.6  1.0:     7.4  1.2:    67.1  1.4:   198.1   outputs skipped (se 0): -
-drought_sd PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]   run_15 x1.1 / x0.9: SEED_SPECIFIC / UNRESOLVED
-           chi2 0.6:    42.6  0.8:    19.8  1.0:     7.4  1.2:     3.1  1.4:     3.9   outputs skipped (se 0): -
-counts: {'PARTIAL': 3, 'RECOVERED': 9}
+grid (x DEFAULTS; dt x 1/52) [0.6, 0.8, 1.0, 1.2, 1.4]; obs seeds 100-104; fit seeds 0-4; {'DCHI2': 9.0} [CHOICE]
+simulations: 150
+dep    nine outputs  RECOVERED        theta_hat x1.0  plausible [1.0]
+       chi2 0.6:    7912.9  0.8:    1971.3  1.0:       7.4  1.2:    1798.6  1.4:    7860.8   skipped (se 0): -
+dep    nine + N_mis  RECOVERED        theta_hat x1.0  plausible [1.0]
+       chi2 0.6:   20680.2  0.8:    2342.8  1.0:      12.6  1.2:   12606.6  1.4:   45262.6   skipped (se 0): -
+dt     nine outputs  NOT_IDENTIFIABLE theta_hat x0.8  plausible [0.6, 0.8, 1.0, 1.2, 1.4]
+       chi2 0.6:       4.1  0.8:       2.6  1.0:       7.4  1.2:       7.0  1.4:       6.7   skipped (se 0): -
+dt     nine + N_mis  RECOVERED        theta_hat x1.0  plausible [1.0]
+       chi2 0.6:    4549.9  0.8:    5178.0  1.0:      12.6  1.2:     247.9  1.4:     193.7   skipped (se 0): -
+p_ign  nine outputs  PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]
+       chi2 0.6:      48.6  0.8:      16.5  1.0:       7.4  1.2:       2.5  1.4:       4.1   skipped (se 0): -
+p_ign  nine + N_mis  BIASED           theta_hat x1.2  plausible [1.2, 1.4]
+       chi2 0.6:      50.2  0.8:      16.8  1.0:      12.6  1.2:       2.7  1.4:       4.2   skipped (se 0): -
 
-== 2. PARTIAL / theta_hat x1.2 re-read on a second observation set (seeds 105-109), fit seeds 0-4
-p_ign      obs 100-104  PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]
-           chi2 0.6:    48.6  0.8:    16.5  1.0:     7.4  1.2:     2.5  1.4:     4.1
-p_ign      obs 105-109  PARTIAL          theta_hat x1.2  plausible [0.8, 1.0, 1.2, 1.4]
-           chi2 0.6:    29.6  0.8:     7.1  1.0:     2.1  1.2:     1.8  1.4:     6.6
-kill_T     obs 100-104  PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]
-           chi2 0.6:    53.8  0.8:    21.9  1.0:     7.4  1.2:     4.7  1.4:    13.6
-kill_T     obs 105-109  RECOVERED        theta_hat x1.0  plausible [1.0, 1.2]
-           chi2 0.6:    35.7  0.8:    11.2  1.0:     2.1  1.2:     4.8  1.4:    16.0
-season     obs 100-104  PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]
-           chi2 0.6:    48.2  0.8:    19.0  1.0:     7.4  1.2:     0.9  1.4:     5.0
-season     obs 105-109  RECOVERED        theta_hat x1.0  plausible [0.8, 1.0, 1.2]
-           chi2 0.6:    29.8  0.8:     9.1  1.0:     2.1  1.2:     4.5  1.4:    12.7
-drought_sd obs 100-104  PARTIAL          theta_hat x1.2  plausible [1.0, 1.2, 1.4]
-           chi2 0.6:    42.6  0.8:    19.8  1.0:     7.4  1.2:     3.1  1.4:     3.9
-drought_sd obs 105-109  PARTIAL          theta_hat x1.2  plausible [0.8, 1.0, 1.2, 1.4]
-           chi2 0.6:    27.9  0.8:     8.9  1.0:     2.1  1.2:     1.5  1.4:     8.3
+N_mis by grid value (mean over fit seeds 0-4; sd across them)
+  dep    0.6: -3.291e-11 (2.2e-13)  0.8: -4.707e-11 (4.1e-13)  1.0: -5.033e-11 (2.4e-13)  1.2: -6.570e-11 (2.1e-13)  1.4: -7.922e-11 (1.5e-13)
+  dt     0.6: -6.018e-11 (3.5e-13)  0.8: -6.086e-11 (2.4e-13)  1.0: -5.033e-11 (2.4e-13)  1.2: -5.233e-11 (2.2e-13)  1.4: -5.205e-11 (2.8e-13)
+  p_ign  0.6: -5.018e-11 (2.0e-13)  0.8: -5.006e-11 (1.5e-13)  1.0: -5.033e-11 (2.4e-13)  1.2: -4.992e-11 (2.7e-13)  1.4: -4.994e-11 (2.1e-13)

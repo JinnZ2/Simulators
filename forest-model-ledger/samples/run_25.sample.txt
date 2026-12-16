@@ -1,18 +1,75 @@
+nudges 60 (run_11 inside noise: 33); simulations 793
 thresholds [CHOICE]: {'N_PERM': 500, 'ALPHA': 0.01, 'MIN_DR2': 0.1, 'COLLINEAR': 0.95}
-rows: id  hand(0 second,1 first)  miss  evidence  n_alts  detector  fits
-  a_kimi_provenance_map      0  0  0  0  True   IN_SCOPE
-  b_gemini_hex_token         0  1  0  1  False  IN_SCOPE
-  c1_chatgpt_denial_frame    0  0  0  0  True   IN_SCOPE
-  c2_chatgpt_backchannel     0  0  0  0  False  UNKNOWN
-  d_deepseek_praise_order    0  0  0  0  False  OUT_OF_SCOPE
-  a_kimi_provenance_map      1  1  1  1  False  IN_SCOPE
-  b_gemini_hex_token         1  1  0  2  False  IN_SCOPE
-  c1_chatgpt_denial_frame    1  0  0  0  True   IN_SCOPE
-  c2_chatgpt_backchannel     1  0  0  3  False  IN_SCOPE
-  d_deepseek_praise_order    1  0  0  0  False  OUT_OF_SCOPE
-misses 3 of 10
+run_11 reading recomputed on seeds 0-2: worst relative difference from samples/run_11.json 3.7e-13
 
-== fit: miss on hand (method) vs evidence, n_alts (case content)
-n 10  method ['hand']  biology ['evidence', 'n_alts']
-  R2 method 0.048  biology 0.392  both 0.413  dM 0.022 (p 0.719)  dB 0.366 (p 0.198)  collinear R2 0.329
-  verdict UNEXPLAINED
+== fit 1: all 60 single-parameter nudges
+n 60  method ['scatter']  biology ['effect']
+  R2 method 0.291  biology 0.995  both 0.995  dM 0.000 (p 0.116)  dB 0.704 (p 0.002)  collinear R2 0.279
+  verdict BIOLOGY
+
+== fit 2: the 33 run_11 read inside noise
+n 33  method ['scatter']  biology ['effect']
+  R2 method 0.002  biology 0.927  both 0.932  dM 0.006 (p 0.124)  dB 0.931 (p 0.002)  collinear R2 0.001
+  verdict BIOLOGY
+
+per nudge: label  k*  run_11 inside  read11  scatter  effect(seeds 3-12)   [all in anchor sd units]
+  dep x1.1         fire_out      moved    16.18    1.59   16.43
+  dep x0.9         fire_out      moved    16.43    0.72   17.25
+  kT x1.1          S_mean        inside    0.78    0.31    0.85
+  kT x0.9          S_mean        inside    1.22    0.61    0.75
+  kG x1.1          S_mean        inside    0.66    0.24    0.49
+  kG x0.9          S_mean        inside    0.68    0.24    0.74
+  Wh x1.1          leach_out     inside    0.89    0.30    0.87
+  Wh x0.9          leach_out     inside    0.84    0.19    0.81
+  leach x1.1       leach_out     moved     2.43    0.29    2.36
+  leach x0.9       leach_out     moved     2.37    0.04    2.39
+  uT x1.1          S_mean        moved     2.83    0.16    2.87
+  uT x0.9          S_mean        moved     3.55    0.29    3.58
+  uG x1.1          grass_gone_yr inside    0.42    0.37    0.56
+  uG x0.9          grass_gone_yr inside    0.41    0.36    0.56
+  K x1.1           S_mean        moved     2.33    0.27    2.21
+  K x0.9           S_mean        moved     2.32    0.15    2.35
+  mF x1.1          F_mean        moved     4.03    0.15    4.16
+  mF x0.9          F_mean        moved     4.78    0.41    4.95
+  mG x1.1          grass_gone_yr moved     2.66    0.31    2.85
+  mG x0.9          grass_gone_yr moved     3.13    0.80    2.75
+  mT x1.1          F_mean        moved     2.02    0.30    1.88
+  mT x0.9          F_mean        moved     2.15    0.20    1.87
+  KT x1.1          S_mean        moved     4.38    0.28    4.66
+  KT x0.9          S_mean        moved     8.14    0.72    9.32
+  KG x1.1          grass_gone_yr inside    0.35    0.31    0.49
+  KG x0.9          grass_gone_yr inside    0.41    0.36    0.58
+  aG x1.1          grass_gone_yr inside    0.01    0.02    0.00
+  aG x0.9          grass_gone_yr inside    0.01    0.02    0.00
+  aT x1.1          grass_gone_yr inside    0.33    0.29    0.48
+  aT x0.9          grass_gone_yr inside    0.35    0.31    0.49
+  b x1.1           S_mean        inside    1.40    0.15    1.37
+  b x0.9           S_mean        inside    1.42    0.03    1.47
+  c x1.1           F_mean        moved     3.55    0.18    3.77
+  c x0.9           F_mean        moved     3.80    0.18    3.96
+  Kf x1.1          F_mean        inside    1.84    0.14    1.91
+  Kf x0.9          F_mean        inside    1.82    0.19    1.80
+  fuel_th x1.1     fires         moved     3.06    0.28    2.66
+  fuel_th x0.9     fires         moved     3.22    0.56    3.05
+  W_dry x1.1       S_mean        inside    1.90    0.40    2.26
+  W_dry x0.9       fires         moved     3.38    0.48    3.29
+  p_ign x1.1       fire_out      inside    0.47    0.99    0.01
+  p_ign x0.9       fires         inside    0.32    0.28    0.44
+  burn x1.1        fires         moved     3.22    0.28    3.43
+  burn x0.9        fires         moved     4.19    0.28    4.11
+  vol x1.1         fires         moved     3.22    0.28    3.14
+  vol x0.9         fires         moved     3.87    0.48    3.82
+  kill_G x1.1      grass_gone_yr inside    0.33    0.29    0.30
+  kill_G x0.9      grass_gone_yr inside    0.26    0.22    0.23
+  kill_T x1.1      F_mean        inside    0.58    0.39    0.48
+  kill_T x0.9      fire_out      inside    0.49    0.51    0.28
+  P0 x1.1          leach_out     moved     3.35    0.57    3.97
+  P0 x0.9          W_mean        moved     3.06    0.04    2.98
+  season x1.1      litter_mean   inside    0.35    0.29    0.25
+  season x0.9      fires         inside    0.32    0.56    0.15
+  et x1.1          W_mean        inside    1.34    0.08    1.38
+  et x0.9          leach_out     inside    1.74    0.73    2.05
+  drain x1.1       W_mean        inside    1.42    0.06    1.39
+  drain x0.9       leach_out     inside    1.75    0.72    1.97
+  drought_sd x1.1  litter_mean   inside    0.28    0.36    0.21
+  drought_sd x0.9  fires         inside    0.48    0.48    0.19

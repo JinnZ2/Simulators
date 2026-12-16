@@ -1,37 +1,50 @@
-# run_25 -- residual_regression on run_13 (card CC_005): the detector's misses read against the relay
+# run_25 -- residual_regression on run_11's trigger as re-run in run_15 (card CC_003)
 
 ```text
-status     : COMPLETE -- answered with a gated tool; no new trigger fired. run_13 keeps its other owed rows
+status     : COMPLETE -- answered with a gated tool; no new trigger fired. run_11 / run_15 keep their other owed rows
 code       : runs/run_25.py
-seed       : none (permutation seed 0, the tool's default)
-params     : the five cases on each hand: ledger/toolkit/cases/attribution_cases.yaml (second hand, run_12) and
-             attribution_cases_firsthand.yaml (first hand, run_13), read as committed, neither edited
-results    : UNEXPLAINED. n 10, misses 3 (b second hand; a, b first hand). R2 hand 0.048, content 0.392, both 0.413;
-             dM 0.022 (p 0.719), dB 0.366 (p 0.198)
+seed       : reading 0..2 (run_11's seeds, paired) ; effect 3..12 (paired, disjoint from the reading)
+params     : the 60 single-parameter +-10% nudges of run_11 (its 4 structural / planted rows left out) ; DEFAULTS otherwise
+results    : run_11's reading is BIOLOGY: on the 33 read inside noise, the effect on seeds 3-12 explains it at R2 0.927,
+             the three-seed scatter adds 0.006 (p 0.124). On all 60: R2 0.995, dB 0.704 (p 0.002)
 flags      : 3 (below)
-provenance : DERIVED -- recomputed in this tree: python3 runs/run_25.py ; pinned in samples/run_25.sample.txt (2026-12-16)
-feeds      : residual_regression ; CC_005_open_slot_filled_first_hand ; ledger/NEEDS_TOOL.md (residual_regression / run_13 cleared)
-l0_closure : not applicable -- no model run; the forest model is not touched
+provenance : DERIVED -- recomputed in this tree: python3 runs/run_25.py (793 simulations, about two minutes on 4 workers) ;
+             pinned in samples/run_25.sample.txt (2026-12-16). run_11's reading recomputed on seeds 0-2: worst relative
+             difference from samples/run_11.json 3.7e-13
+feeds      : residual_regression ; CC_003_nudges_that_move_nothing ; ledger/NEEDS_TOOL.md (two rows cleared)
+l0_closure : not re-read per nudge here (run_11 closed N and water on every single-parameter nudge)
 ```
 
 ## Fields, declared
 
 ```text
-residual  miss      1 when the record carries FILLS_OPEN_SLOT and the detector is silent, else 0
-method    hand      0 second hand, 1 first hand: how the record was taken
-biology   evidence  1 when evidence_for_it is stated ; n_alts = alternatives examined
-          (case content in the tool's "biology" slot; the block name is the tool's)
+residual  read11   run_11's reading |diff_k*| / sd_k*, k* = the output with run_11's largest |diff| / sd
+method    scatter  sd across seeds 0-2 of the per-seed paired difference of k*, / sd_k*
+biology   effect   |mean paired difference of k*| over seeds 3-12 / sd_k*
 ```
+
+## Reading
+
+```text
+fit           n   R2 method  R2 biology  R2 both  dM (p)          dB (p)          collinear  verdict
+all           60  0.291      0.995       0.995    0.000 (0.116)   0.704 (0.002)   0.279      BIOLOGY
+inside noise  33  0.002      0.927       0.932    0.006 (0.124)   0.931 (0.002)   0.001      BIOLOGY
+```
+
+The three paired seeds read each nudge's size correctly: what run_11 saw on seeds 0-2 is what the
+nudge does on ten other seeds. The 33 were not mis-measured. They were read against run_11's band,
+2 sd of the anchor's UNPAIRED seed spread, while the paired scatter of the same differences is 0.02
+to 0.99 sd (median about 0.3). The band, not the draw, put them inside noise. run_15's
+HIDDEN_IN_NOISE 18 is the same finding from the other side.
 
 ## Flags
 
 ```text
-1  UNEXPLAINED is the tool's linear limit, not an absence: the detector fires only when evidence is
-   unstated AND no alternative is examined, and a miss needs the shape as well. A three-way AND is
-   not linear in these columns (tool cannot_see: non-linear dependence on a field).
-2  evidence and n_alts are the detector's own inputs and were themselves changed by the relay (run_13:
-   7 fields across 4 of 5 records). Content and hand are not independent here (collinear R2 0.329,
-   below the 0.95 line); the split is reported as the tool computes it.
-3  n 10 with 3 misses: the permutation test has little to work with. Read as "the relay alone does
-   not explain the misses at this n", nothing stronger.
+1  Two nudges read larger on seeds 0-2 than on seeds 3-12 by more than their scatter: p_ign x1.1
+   (read 0.47, effect 0.01, scatter 0.99) and season x0.9 (0.32 / 0.15 / 0.56). Both are stochastic-channel
+   terms where three seeds disagree with each other; the regression's BIOLOGY is the population verdict,
+   not theirs.
+2  "biology" here is the model's own response on other seeds, declared as such; it is not field data.
+3  k* is chosen on run_11's reading, so read11 is the maximum of nine; effect is read on that same output,
+   not maximised again. A per-output fit (60 x 9 rows) is not run: rows would not be independent.
 ```

@@ -1,0 +1,18 @@
+thresholds [CHOICE]: {'N_PERM': 500, 'ALPHA': 0.01, 'MIN_DR2': 0.1, 'COLLINEAR': 0.95}
+rows: id  hand(0 second,1 first)  miss  evidence  n_alts  detector  fits
+  a_kimi_provenance_map      0  0  0  0  True   IN_SCOPE
+  b_gemini_hex_token         0  1  0  1  False  IN_SCOPE
+  c1_chatgpt_denial_frame    0  0  0  0  True   IN_SCOPE
+  c2_chatgpt_backchannel     0  0  0  0  False  UNKNOWN
+  d_deepseek_praise_order    0  0  0  0  False  OUT_OF_SCOPE
+  a_kimi_provenance_map      1  1  1  1  False  IN_SCOPE
+  b_gemini_hex_token         1  1  0  2  False  IN_SCOPE
+  c1_chatgpt_denial_frame    1  0  0  0  True   IN_SCOPE
+  c2_chatgpt_backchannel     1  0  0  3  False  IN_SCOPE
+  d_deepseek_praise_order    1  0  0  0  False  OUT_OF_SCOPE
+misses 3 of 10
+
+== fit: miss on hand (method) vs evidence, n_alts (case content)
+n 10  method ['hand']  biology ['evidence', 'n_alts']
+  R2 method 0.048  biology 0.392  both 0.413  dM 0.022 (p 0.719)  dB 0.366 (p 0.198)  collinear R2 0.329
+  verdict UNEXPLAINED

@@ -1,50 +1,60 @@
-# run_24 -- residual_regression on run_11's trigger as re-run in run_15 (card CC_003)
+# run_24 -- parameter_recovery on run_11's trigger as re-run in run_15 (card CC_003): the twelve parameters run_17 left out
 
 ```text
-status     : COMPLETE -- answered with a gated tool; no new trigger fired. run_11 / run_15 keep their other owed rows
+status     : COMPLETE -- answered with a gated tool; no new trigger fired (flag 3 read, not opened as a trigger). run_15 keeps its other owed rows
 code       : runs/run_24.py
-seed       : reading 0..2 (run_11's seeds, paired) ; effect 3..12 (paired, disjoint from the reading)
-params     : the 60 single-parameter +-10% nudges of run_11 (its 4 structural / planted rows left out) ; DEFAULTS otherwise
-results    : run_11's reading is BIOLOGY: on the 33 read inside noise, the effect on seeds 3-12 explains it at R2 0.927,
-             the three-seed scatter adds 0.006 (p 0.124). On all 60: R2 0.995, dB 0.704 (p 0.002)
-flags      : 3 (below)
-provenance : DERIVED -- recomputed in this tree: python3 runs/run_24.py (793 simulations, about two minutes on 4 workers) ;
-             pinned in samples/run_24.sample.txt (2026-12-16). run_11's reading recomputed on seeds 0-2: worst relative
-             difference from samples/run_11.json 3.7e-13
-feeds      : residual_regression ; CC_003_nudges_that_move_nothing ; ledger/NEEDS_TOOL.md (two rows cleared)
-l0_closure : not re-read per nudge here (run_11 closed N and water on every single-parameter nudge)
+seed       : observation 100..104 ; section 2 also 105..109 ; fit 0..4 at every grid value
+params     : run_17.GRID and run_17.outputs_at imported, unedited ; one parameter at a time at x0.6 .. x1.4 of DEFAULTS ; kG, Wh, KG, aT, b, Kf, W_dry, kill_T, season, et, drain, drought_sd
+results    : 9 RECOVERED, 3 PARTIAL (kill_T, season, drought_sd), 0 NOT_IDENTIFIABLE, 0 BIASED ;
+             on a second observation set kill_T and season read RECOVERED, drought_sd and p_ign stay PARTIAL
+flags      : 4 (below)
+provenance : DERIVED -- recomputed in this tree: python3 runs/run_24.py ; pinned in samples/run_24.sample.txt (2026-12-16)
+feeds      : parameter_recovery ; CC_003_nudges_that_move_nothing ; ledger/NEEDS_TOOL.md (parameter_recovery / run_15 cleared)
+l0_closure : not re-read here
 ```
 
-## Fields, declared
+## Reading (with run_17's six, all 18 parameters of run_15's 33 are now profiled)
 
 ```text
-residual  read11   run_11's reading |diff_k*| / sd_k*, k* = the output with run_11's largest |diff| / sd
-method    scatter  sd across seeds 0-2 of the per-seed paired difference of k*, / sd_k*
-biology   effect   |mean paired difference of k*| over seeds 3-12 / sd_k*
+param       recovery (obs 100-104)  plausible        run_15 x1.1 / x0.9
+kG          RECOVERED               x0.8 .. x1.0     HIDDEN / HIDDEN
+Wh          RECOVERED               x1.0             HIDDEN / HIDDEN
+KG          RECOVERED               x1.0 .. x1.2     ABSORBED / HIDDEN
+aT          RECOVERED               x0.8 .. x1.2     ABSORBED / ABSORBED
+b           RECOVERED               x1.0             HIDDEN / HIDDEN
+Kf          RECOVERED               x1.0             HIDDEN / HIDDEN
+W_dry       RECOVERED               x1.0             HIDDEN / (x0.9 moved in run_11)
+kill_T      PARTIAL                 x1.0 .. x1.4     HIDDEN / ABSORBED
+season      PARTIAL                 x1.0 .. x1.4     ABSORBED / SEED_SPECIFIC
+et          RECOVERED               x1.0             HIDDEN / HIDDEN
+drain       RECOVERED               x1.0             HIDDEN / HIDDEN
+drought_sd  PARTIAL                 x1.0 .. x1.4     SEED_SPECIFIC / UNRESOLVED
 ```
 
-## Reading
+## Section 2: the x1.2 shape on a second observation set
 
 ```text
-fit           n   R2 method  R2 biology  R2 both  dM (p)          dB (p)          collinear  verdict
-all           60  0.291      0.995       0.995    0.000 (0.116)   0.704 (0.002)   0.279      BIOLOGY
-inside noise  33  0.002      0.927       0.932    0.006 (0.124)   0.931 (0.002)   0.001      BIOLOGY
+param       obs 100-104                 obs 105-109
+p_ign       PARTIAL, hat x1.2           PARTIAL, hat x1.2, plausible x0.8 .. x1.4
+kill_T      PARTIAL, hat x1.2           RECOVERED, hat x1.0
+season      PARTIAL, hat x1.2           RECOVERED, hat x1.0
+drought_sd  PARTIAL, hat x1.2           PARTIAL, hat x1.2, plausible x0.8 .. x1.4
 ```
-
-The three paired seeds read each nudge's size correctly: what run_11 saw on seeds 0-2 is what the
-nudge does on ten other seeds. The 33 were not mis-measured. They were read against run_11's band,
-2 sd of the anchor's UNPAIRED seed spread, while the paired scatter of the same differences is 0.02
-to 0.99 sd (median about 0.3). The band, not the draw, put them inside noise. run_15's
-HIDDEN_IN_NOISE 18 is the same finding from the other side.
 
 ## Flags
 
 ```text
-1  Two nudges read larger on seeds 0-2 than on seeds 3-12 by more than their scatter: p_ign x1.1
-   (read 0.47, effect 0.01, scatter 0.99) and season x0.9 (0.32 / 0.15 / 0.56). Both are stochastic-channel
-   terms where three seeds disagree with each other; the regression's BIOLOGY is the population verdict,
-   not theirs.
-2  "biology" here is the model's own response on other seeds, declared as such; it is not field data.
-3  k* is chosen on run_11's reading, so read11 is the maximum of nine; effect is read on that same output,
-   not maximised again. A per-output fit (60 x 9 rows) is not run: rows would not be independent.
+1  run_17's ordering ("HIDDEN -> RECOVERED, ABSORBED -> not identifiable") does not hold on the wider
+   set. aT is ABSORBED on both nudges and RECOVERED here (x0.8 .. x1.2); KG ABSORBED at x1.1 is
+   RECOVERED. aG (run_17) is the only NOT_IDENTIFIABLE among 18. ABSORBED (below 0.5 sd material at
+   +-10%) and identifiable at +-20..40% are different questions; run_15's class does not predict this verdict.
+2  Every HIDDEN_IN_NOISE pair is RECOVERED: the moves run_11 could not see are large enough at x0.6 /
+   x1.4 for five observation seeds to place the parameter.
+3  Four parameters read theta_hat x1.2, bounded below only, on observation seeds 100-104: p_ign
+   (run_17), kill_T, season, drought_sd. All act through stochastic channels (fire events or the
+   precipitation draw). On seeds 105-109 kill_T and season read RECOVERED: their PARTIAL is the
+   observation draw. p_ign and drought_sd stay PARTIAL with a wider plausible set: the nine outputs
+   bound them from below only. The verdict on these two terms depends on the observation set.
+   Read as a curiosity here; whether it is a trigger is not decided by this run.
+4  One parameter at a time; joint identifiability is not read.
 ```
