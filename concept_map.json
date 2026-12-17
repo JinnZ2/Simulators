@@ -845,6 +845,42 @@
      "home_ref": "thermodynamic-accountability-framework:calibration/unified_audit.py@51083ca4e447"
     }
    ]
+  },
+  {
+   "concept": "gap_instruments (evidence notation: MEASURED/ESTIMATED/UNKNOWN/GAP per field)",
+   "home": "CANONICAL",
+   "status": "one working copy plus two byte-identical mirrors; the same limit_basis/CalibrationRecord/ConfoundRecord change is open twice (Simulators #248, method-layer #28), sha256 9c20e7fbea1a... on both branches",
+   "decided_by": "evidence (WO-R3 B, 2026-12-03): Simulators CLAUDE.md states gap-instruments/ is the working copy 'mirrored byte-identical in tools/ here and in method-layer'; only Simulators holds the supplied files in gap-instruments/source/",
+   "added": "2026-12-03, WO-R3 B; source: CLAUDE.md gap-instruments entry; sha256 of gap_instruments.py read on main and on both PR branches",
+   "locations": [
+    {
+     "role": "canonical",
+     "repo": "Simulators",
+     "ref": null,
+     "path": "gap-instruments/gap_instruments.py",
+     "builder": "Claude Code (commit trailers on #243 / #248)",
+     "note": "working copy; source/ holds the two supplied files verbatim",
+     "home_ref": "Simulators:gap-instruments/gap_instruments.py@b2b5512e7e2e (sha256 prefix on main)"
+    },
+    {
+     "role": "copy",
+     "repo": "Simulators",
+     "ref": null,
+     "path": "tools/gap_instruments.py",
+     "builder": "Claude Code",
+     "note": "mirror; byte-identical to the working copy on main",
+     "home_ref": "Simulators:tools/gap_instruments.py@b2b5512e7e2e (sha256 prefix on main)"
+    },
+    {
+     "role": "copy",
+     "repo": "method-layer",
+     "ref": "origin/main",
+     "path": "tools/gap_instruments.py",
+     "builder": "Claude Code",
+     "note": "mirror; method-layer #28 is the pointer PR for Simulators #248",
+     "home_ref": "method-layer:tools/gap_instruments.py@b2b5512e7e2e (sha256 prefix on main)"
+    }
+   ]
   }
  ]
 }

@@ -331,3 +331,15 @@ home: CANONICAL (decided), CANDIDATE (two or more homes, undecided), SINGLE (one
 |---|---|---|---|
 | candidate | `Simulators:earth_economics/earth_economic_sim.py` | not recorded (add commit 7632c2a has no trailer; git author JinnZ2) | stand-in auditor inside the sim |
 | nearest | `thermodynamic-accountability-framework@origin/main:calibration/unified_audit.py` | not recorded (add commit c81a758 has no trailer; git author Claude) | nearest auditor module read; not a declared counterpart, not shown to be the same concept |
+
+## gap_instruments (evidence notation: MEASURED/ESTIMATED/UNKNOWN/GAP per field)
+
+- home: CANONICAL
+- status: one working copy plus two byte-identical mirrors; the same limit_basis/CalibrationRecord/ConfoundRecord change is open twice (Simulators #248, method-layer #28), sha256 9c20e7fbea1a... on both branches
+- decided by: evidence (WO-R3 B, 2026-12-03): Simulators CLAUDE.md states gap-instruments/ is the working copy 'mirrored byte-identical in tools/ here and in method-layer'; only Simulators holds the supplied files in gap-instruments/source/
+
+| role | where | builder | note |
+|---|---|---|---|
+| canonical | `Simulators:gap-instruments/gap_instruments.py` | Claude Code (commit trailers on #243 / #248) | working copy; source/ holds the two supplied files verbatim |
+| copy | `Simulators:tools/gap_instruments.py` | Claude Code | mirror; byte-identical to the working copy on main |
+| copy | `method-layer@origin/main:tools/gap_instruments.py` | Claude Code | mirror; method-layer #28 is the pointer PR for Simulators #248 |
