@@ -1,0 +1,7 @@
+# 8e0ebdb64f1d88584e516583398e47d690b0ae39 shallow=false Python 3.14.8
+$ python3 tools/known_red_check.py --suite
+suite.failing        test_the_one_known_violation_is_pinned                        UNINTENDED FAILING    MATCH       9262516 (REACHABLE)
+
+pins: 22   MATCH 19   MISMATCH 3   NOT_CHECKED 0
+VERDICT: FAIL -- KNOWN_RED.md does not match the run; update the block AND its @commit, or the tree moved and that is the finding   checks=22 match=19 mismatch=3 not_checked=0
+exit 1

@@ -1,0 +1,37 @@
+/tmp/sim/automation-gap/register_audit.py:66: SyntaxWarning: invalid escape sequence '\s'
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/sim/automation-gap/register_audit.py:66: SyntaxWarning: invalid escape sequence '\s'
+  description -- and a `\s{2,}` rule silently drops exactly the longest
+/tmp/sim/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: invalid escape sequence '\s'
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/sim/columbia-chain-cascade/selftest_ccc_v2.py:261: SyntaxWarning: invalid escape sequence '\s'
+  "S1 \subseteq S2" in MF.render() or "S1 <= S2" in MF.render())
+/tmp/sim/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: invalid escape sequence '\_'
+  \_____________/     \___________/
+/tmp/sim/energy/exploration_layers/reaction_diffusion_lens.py:9: SyntaxWarning: invalid escape sequence '\_'
+  \_____________/     \___________/
+/tmp/sim/revision-survival/test_revision.py:66: SyntaxWarning: invalid escape sequence '\{'
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+/tmp/sim/revision-survival/test_revision.py:66: SyntaxWarning: invalid escape sequence '\{'
+  m = re.search("mechanism \u2208 \{([^}]*)\}", ORDER)
+compile gate under python 3.12.15
+compiled 1549 files, 0 red, 12 skipped, 5 duplicate top-level names
+  DUP  earth_economics/asteroid_mining_audit.py  main defined at lines 157, 476
+  DUP  earth_economics/asteroid_mining_audit.py  run_asteroid_fermi defined at lines 124, 437
+  DUP  grounding-layers/cultural_lens.py  CulturalLens defined at lines 14, 149
+  DUP  grounding-layers/run_grounding_pipeline.py  run_pipeline defined at lines 57, 261
+  DUP  play-sims/atmospheric-heating/meteor_heating_bins.py  density defined at lines 30, 281
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+  SKIP blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py  (registered reading-packet excerpt (numbered text, sha256 matches), not Python)
+excerpt skips: 12, red: 0, EXCERPT_CHANGED: 0
+exit 0

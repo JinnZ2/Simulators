@@ -61,8 +61,21 @@ class MergesNothing(unittest.TestCase):
                 "workflow contains %r outside a comment; no model is a "
                 "standing approver." % pat)
 
-    def test_opens_a_pull_request(self):
-        self.assertIn("gh pr create", _uncommented(WORKFLOW))
+    # Was test_opens_a_pull_request: assertIn("gh pr create", ...). #340
+    # (36518a70, 2026-11-24) replaced the PR step with a branch push plus an
+    # issue linking it, because the repo does not let Actions create pull
+    # requests; the test was not updated and failed from that commit on.
+    # The contract it guards is unchanged: a human opens the PR, nothing merges.
+    def test_pushes_a_branch_and_opens_an_issue_linking_it(self):
+        body = _uncommented(WORKFLOW)
+        self.assertIn('git push -u origin "$branch"', body)
+        self.assertIn("gh issue create", body)
+        self.assertIn("compare", body)
+
+    def test_does_not_create_a_pull_request_itself(self):
+        # The repo refuses Actions-created PRs (#340); a PR step would fail
+        # after the push, which is the 2026-11-01 failure #340 repaired.
+        self.assertNotIn("gh pr create", _uncommented(WORKFLOW))
 
     def test_null_test_runs_before_retrieval(self):
         body = _uncommented(WORKFLOW)

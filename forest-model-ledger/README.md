@@ -6,7 +6,7 @@ admitted it. It does not hold answers.
 
 Read `CLAUDE.md` first: it carries the METHOD BRIEF, which governs before the work order.
 Work order: `WORK_ORDER.md` (verbatim, co-authored, Kavik + Claude, 2026-11-10).
-Claims: `CLAIM_TABLE.md`, `FML_001..023`; constants in `LOG.md`. CC0. *(non-stdlib: numpy)*
+Claims: `CLAIM_TABLE.md`, `FML_001..024`; constants in `LOG.md`. CC0. *(non-stdlib: numpy)*
 
 ```text
 ledger/components/*.yaml        one equation each: layer L0..L5, assumes, if_assumption_fails,
@@ -38,19 +38,22 @@ tools/check_ledger.py           schema, cross-references, admission <=> passing 
 void, never dropped      every field always present; unfilled = void
 rejected entries stay    2 rejected components are in the tree
 admission needs a test   status admitted <=> admitted_by names a test that passes when run
-reported != recomputed   runs 1-8 are logged as reported (code not in this tree); only run_9 runs here
+reported != recomputed   runs 1-5 are logged as reported (code not in this tree); runs 6-8 are the original chat-side code, filed 2026-11-11
 a void budget is VOID    never CLOSED, never 0; listed beside every overall verdict
 ```
 
 ## State
 
 ```text
-components   3 admitted / 15 candidate / 4 placeholder / 2 rejected
-branches     5 candidate / 10 placeholder
+components   3 admitted / 15 candidate / 7 placeholder / 2 rejected   (2026-12-16, from check_ledger)
+branches     5 candidate / 11 placeholder   (2026-12-16, from check_ledger)
 L0 budgets   N CLOSED, water CLOSED  |  C, P, energy VOID
 boundary     deposition, leaching, fire volatilisation live  |  fixation, dust, groundwater, animal transport void
-OBSERVED     0 entries. Everything is model output or a proposed form.
-toolkit      3 tools; 1 of the brief's 7  |  cards: 1 RESOLVED, 2 OPEN
+OBSERVED     0 field observations. Everything is model output or a proposed form.
+             runs 6-8 carry provenance OBSERVED in the sense: original code and log, as executed chat-side.
+toolkit      11 tools, 1 placeholder (assumption_block_trace)  |  cards: 1 PROVISIONAL, 4 OPEN   (2026-12-16, from check_ledger)
+runs         5 REPORTED, 13 COMPLETE, 7 INCOMPLETE (tools owed: ledger/NEEDS_TOOL.md; 18 owed rows FAIL under owed-mode original)   (2026-12-16)
+statuses     what each run / card status allows: ledger/STATUS_MAP.md
 anchor       run_9 CANDIDATE: seeds PASS; budgets, nudges, independent budgets PARTIAL
 ```
 

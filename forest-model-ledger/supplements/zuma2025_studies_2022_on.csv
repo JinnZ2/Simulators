@@ -1,0 +1,48 @@
+# Source: Zuma M (2025), Supplementary Information 2.xlsx, Mendeley Data, doi:10.17632/s8n5w724mf.1. Licence CC BY 4.0, so this file is CC BY 4.0 and not CC0
+# Changed: only rows with Year 2022 or later; 7 of 22 columns; titles shortened; retyped from a rendered copy. Undefined = the source's own word; blank = blank there. The result direction in the source is held back on purpose, see SUPPLEMENT_NOTES.md. marker_by_title is ours, a guess from the title [DERIVED]
+zuma_no,year,first_author,short_title,sterilisation,temp_C_or_dose_kGy,minutes,live_to_sterile,reports_sterile_vs_live,marker_by_title
+14,2022,Dudenhöffer,Precipitation patterns and coexistence,Autoclave,121,60,Undefined,,1 2
+15,2024,Hou,Herbicide imazethapyr and nitrogen metabolism,Autoclave,121,30,Undefined,,
+29,2022,Xue,Daughter and mother ramets in two clonal plants,Autoclave,121,120,1:9,yes,
+31,2022,Xiao,Crop rotation and wheat-maize soil legacy,Gamma,Undefined,Undefined,Undefined,yes,
+40,2022,Lozano,Drought legacy on root traits via soil biota,Autoclave,120,20,1:2,,1 2
+45,2023,Huang,Scale and contrast of spatial heterogeneity,Autoclave,121,120,1:3,,
+48,2023,Zettlemoyer,Extant and locally extinct species under warming,Autoclave,121,960,Undefined,,
+50,2023,Liu,Females and males in Populus cathayana,Gamma,Undefined,Undefined,1:16,,5
+51,2024,Hopkins,Fire: Schizachyrium and Rudbeckia,Autoclave,120,120,1:5,,
+52,2023,Warneke,Fire modifies plant-soil feedbacks,Autoclave,121,60,1:5.33,,
+66,2022,Van Nuland (as printed),Legacy effect of microplastics,Autoclave,120,20,Undefined,,
+68,2023,Collins,Removal of a range-expanding shrub,Autoclave,120,90,Undefined,yes,5
+69,2022,Bolin,Genetic and species diversity linked,Autoclave,128,45,1:9,,
+73,2023,Liu,Fungal community sequencing in a feedback experiment,Gamma,25,,1:5.67,,
+74,2024,Idbella,Arabidopsis: chemistry microbiome self-DNA,Autoclave,121,30,Undefined,yes,
+80,2022,Oduor,Older populations of Solidago canadensis in China,Autoclave,121,240,1:3,,6
+82,2022,Jiang,Phylogenetic dependence in a subtropical forest,Gamma,25,,1:13.3,,5
+99,2022,Bennion,Eastern redcedar and grasses,Autoclave,121,60,13:7 (sterile sand),,5
+104,2024,Pan,Tree mycorrhizal type and tree richness,Gamma,25,,Undefined,,5
+108,2023,Ma,Phosphorus pathways in Pinus elliottii,Autoclave,120,60,1:4,,5
+115,2022,Forero,Feedbacks and community productivity,Steam,Undefined,180,1:9,yes,4
+117,2023,Begum,Genotypes of Hydrocotyle vulgaris,Autoclave,120,160,1:9,,
+132,2023,Duell,Relatedness of sympatric Asclepias,Steam,Undefined,Undefined,1:1:4,,
+134,2023,Steinauer,Root exudates and temporal shifts,Gamma,25,,1:9,,3
+138,2024,Gfeller,Root-exuded benzoxazinoids,Gamma,60,,1:19,,
+141,2023,Bennett S,Simulated herbivory: native and invasive woodland plants,Autoclave,120,160,Undefined,,6
+145,2022,Li,Aggregate microbiomes in grazed grassland,Autoclave,121,120,Undefined,yes,
+146,2022,Awodele,Soil biota legacies of alfalfa,Autoclave,121,45,Undefined,,
+168,2022,Koyama,Feedbacks and crop rotation sequences,Autoclave,121,90,1:35,yes,
+169,2022,Huangfu,Density dependence of two species,Autoclave,120,20,1:1,yes,
+170,2022,Bickford,Native and non-native Phragmites australis,Autoclave,122,30,Undefined,yes,6
+171,2022,Xi,Landscape abundance and drought effects,Gamma,35,,1:9,,1 2
+172,2022,Bennett J,Tree death and Populus tremuloides seedlings,Autoclave,121,90,1:8,,5
+173,2022,Li,Microbial legacy and grazing tolerance,Autoclave,121,120,1:13.3,yes,
+174,2022,Huberty,Temporal changes: networks metabolomics insects,Gamma,25,,1:8.2,yes,3
+175,2022,Baruzzi,Aristida beyrichiana outside its home soil,Autoclave,121,60,1:2,,
+176,2023,Gao,Herbivory and exotic plant invasion,Gamma,25,,1:3,yes,6
+177,2023,Chung,Coexistence in a sagebrush steppe,Autoclave,121,60,Undefined,yes,5
+178,2023,Rallo,Inter- and intraspecific feedbacks of grasses,Gamma,25,,1:9,,
+179,2023,Wang,Soil microbes and diversity-invasibility,Steam,90,60,1:9,yes,6
+180,2023,Štraus,Feedbacks among boreal forest species,Gamma,35,,1:15.7,yes,5
+181,2023,Qu,Soil legacy in secondary succession,Autoclave,121,30,Undefined,yes,
+182,2023,Li,Temporal dynamics in a subtropical invader,Steam,121,60,1:1,yes,3 6
+183,2023,Wood,Tree seedling traits across light,Gamma,70,,1:1,,5
+184,2024,Zhu,Early succession on mine tailings,Gamma,30,,1:4,,

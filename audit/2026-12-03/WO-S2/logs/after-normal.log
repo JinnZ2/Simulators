@@ -1,0 +1,21 @@
+test_merge_that_is_not_a_conflict_raises (tests.test_merge_silent_loss.TestMergeSilentLoss.test_merge_that_is_not_a_conflict_raises)
+The conflict step requires exit 1 with a CONFLICT line; any other ... ok
+test_planted_failed_commit_raises (tests.test_merge_silent_loss.TestMergeSilentLoss.test_planted_failed_commit_raises)
+A commit the fixture depends on that fails (a pre-commit hook that ... ok
+test_render_marks_refusal_not_zero (tests.test_merge_silent_loss.TestMergeSilentLoss.test_render_marks_refusal_not_zero) ... ok
+test_selftest_green (tests.test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green) ... /tmp/sim2/tools/merge_silent_loss.py:311: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpebsfmsws/repo/a.txt' mode='r' encoding='utf-8'>
+  cur = open(os.path.join(repo, "a.txt")).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/sim2/tools/merge_silent_loss.py:395: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpebsfmsws/repo/a.txt' mode='r' encoding='utf-8'>
+  cur = open(os.path.join(repo, "a.txt")).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_selftest_green_with_no_git_identity (tests.test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green_with_no_git_identity)
+WO-S2: HOME emptied and every identity variable removed, the ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 42.126s
+
+OK
+merge_silent_loss selftest: 12 checks, 0 failed
+exit 0
