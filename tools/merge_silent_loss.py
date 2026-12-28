@@ -236,15 +236,51 @@ def render(records, cwd=None, verbose=False):
 
 # --- selftest: a constructed history, every state reached ------------------------
 
+# 2026-12-03 (WO-S2): with no git identity (HOME emptied, no GIT_AUTHOR_*),
+# the three `merge --no-commit` calls below exited 128 before merging; the
+# fixture's "expected a conflict" check accepted any nonzero code, the next
+# commit then failed with nothing to commit, unchecked, and the selftest died
+# later on KeyError 'two.py'. Now the temp repo carries its own identity
+# (repo-local config, set at init), every fixture step that must succeed goes
+# through _must(), which raises on failure, and the conflict checks require
+# exit 1 with a CONFLICT line.
+
+class FixtureGitError(RuntimeError):
+    """A git step the selftest fixture depends on failed."""
+
+
 def _run(cwd, *args):
     r = subprocess.run(["git"] + list(args), cwd=cwd, capture_output=True, text=True)
     return r
 
 
+def _must(cwd, *args):
+    r = _run(cwd, *args)
+    if r.returncode != 0:
+        raise FixtureGitError("fixture git step failed (exit %d): git %s\n%s"
+                              % (r.returncode, " ".join(args),
+                                 (r.stderr or r.stdout).strip()))
+    return r
+
+
+def _init(repo):
+    _must(repo, "init", "-q", "-b", "main")
+    _must(repo, "config", "user.name", "t")
+    _must(repo, "config", "user.email", "t@t")
+
+
+def _conflict(repo, branch):
+    r = _run(repo, "merge", "--no-commit", branch)
+    if r.returncode != 1 or "CONFLICT" not in r.stdout:
+        raise FixtureGitError("fixture: expected a merge conflict from %s, got exit %d\n%s"
+                              % (branch, r.returncode, (r.stderr or r.stdout).strip()))
+    return r
+
+
 def _commit(cwd, msg):
-    _run(cwd, "add", "-A")
-    _run(cwd, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q",
-         "--allow-empty", "-m", msg)
+    _must(cwd, "add", "-A")
+    _must(cwd, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q",
+          "--allow-empty", "-m", msg)
 
 
 def _write(cwd, name, lines):
@@ -257,67 +293,64 @@ def build_fixture(root):
     one-side loss by `-s ours`, both-added-with-both-kept. Returns (repo, {name: sha})."""
     repo = os.path.join(root, "repo")
     os.makedirs(repo)
-    _run(repo, "init", "-q", "-b", "main")
+    _init(repo)
     _write(repo, "a.txt", ["line one", "line two", "line three", "line four"])
     _commit(repo, "base")
     shas = {}
     # 1. clean: A edits top, B edits bottom
-    _run(repo, "checkout", "-q", "-b", "cleanA")
+    _must(repo, "checkout", "-q", "-b", "cleanA")
     _write(repo, "a.txt", ["line one CHANGED BY A", "line two", "line three", "line four"])
     _commit(repo, "A top")
-    _run(repo, "checkout", "-q", "main")
+    _must(repo, "checkout", "-q", "main")
     _write(repo, "a.txt", ["line one", "line two", "line three", "line four CHANGED BY B"])
     _commit(repo, "B bottom")
-    _run(repo, "-c", "user.name=t", "-c", "user.email=t@t", "merge", "-q", "--no-edit", "cleanA")
+    _must(repo, "-c", "user.name=t", "-c", "user.email=t@t", "merge", "-q", "--no-edit", "cleanA")
     shas["clean"] = _run(repo, "rev-parse", "HEAD").stdout.strip()
     # 2. conflict: both add a different block after line two; resolve to main's
-    _run(repo, "checkout", "-q", "-b", "confA")
+    _must(repo, "checkout", "-q", "-b", "confA")
     cur = open(os.path.join(repo, "a.txt")).read().splitlines()
     _write(repo, "a.txt", cur[:2] + ["ADDED BY A: a registration that seeds nothing else"] + cur[2:])
     _commit(repo, "A adds block")
-    _run(repo, "checkout", "-q", "main")
+    _must(repo, "checkout", "-q", "main")
     _write(repo, "a.txt", cur[:2] + ["ADDED BY MAIN: a different block in the same place"] + cur[2:])
     _commit(repo, "main adds block")
-    r = _run(repo, "merge", "--no-commit", "confA")
-    assert r.returncode != 0, "fixture: expected a conflict"
-    _run(repo, "checkout", "--ours", "a.txt")
-    _run(repo, "add", "a.txt")
-    _run(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "merge confA, ours")
+    _conflict(repo, "confA")
+    _must(repo, "checkout", "--ours", "a.txt")
+    _must(repo, "add", "a.txt")
+    _must(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "merge confA, ours")
     shas["conflict"] = _run(repo, "rev-parse", "HEAD").stdout.strip()
     # 3. both added: a new file on each side, resolved to main's
-    _run(repo, "checkout", "-q", "-b", "addA")
+    _must(repo, "checkout", "-q", "-b", "addA")
     _write(repo, "new.py", ["def build_one():", "    return 'branch build with its own selftest'"])
     _commit(repo, "A adds new.py")
-    _run(repo, "checkout", "-q", "main")
+    _must(repo, "checkout", "-q", "main")
     _write(repo, "new.py", ["def build_two():", "    return 'main build with a different test file'"])
     _commit(repo, "main adds new.py")
-    r = _run(repo, "merge", "--no-commit", "addA")
-    assert r.returncode != 0, "fixture: expected an add/add conflict"
-    _run(repo, "checkout", "--ours", "new.py")
-    _run(repo, "add", "new.py")
-    _run(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "merge addA, ours")
+    _conflict(repo, "addA")
+    _must(repo, "checkout", "--ours", "new.py")
+    _must(repo, "add", "new.py")
+    _must(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "merge addA, ours")
     shas["both_added"] = _run(repo, "rev-parse", "HEAD").stdout.strip()
     # 4. one side: only the branch touches z.txt, merged with -s ours
-    _run(repo, "checkout", "-q", "-b", "oneB")
+    _must(repo, "checkout", "-q", "-b", "oneB")
     _write(repo, "z.txt", ["only the branch wrote this, and only git would have kept it"])
     _commit(repo, "B adds z.txt")
-    _run(repo, "checkout", "-q", "main")
-    _run(repo, "-c", "user.name=t", "-c", "user.email=t@t", "merge", "-q", "-s", "ours", "--no-edit", "oneB")
+    _must(repo, "checkout", "-q", "main")
+    _must(repo, "-c", "user.name=t", "-c", "user.email=t@t", "merge", "-q", "-s", "ours", "--no-edit", "oneB")
     shas["one_side"] = _run(repo, "rev-parse", "HEAD").stdout.strip()
     # 5. both kept: a new file on each side, resolved by keeping both wholes
     a_lines = ["# build A", "def build_a():", "    return 'A'"]
     m_lines = ["# build MAIN", "def build_main():", "    return 'MAIN'"]
-    _run(repo, "checkout", "-q", "-b", "keepA")
+    _must(repo, "checkout", "-q", "-b", "keepA")
     _write(repo, "two.py", a_lines)
     _commit(repo, "A adds two.py")
-    _run(repo, "checkout", "-q", "main")
+    _must(repo, "checkout", "-q", "main")
     _write(repo, "two.py", m_lines)
     _commit(repo, "main adds two.py")
-    r = _run(repo, "merge", "--no-commit", "keepA")
-    assert r.returncode != 0, "fixture: expected an add/add conflict"
+    _conflict(repo, "keepA")
     _write(repo, "two.py", m_lines[:1] + a_lines + m_lines[1:])
-    _run(repo, "add", "two.py")
-    _run(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "merge keepA, both kept")
+    _must(repo, "add", "two.py")
+    _must(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "merge keepA, both kept")
     shas["both_kept"] = _run(repo, "rev-parse", "HEAD").stdout.strip()
     return repo, shas
 
@@ -358,14 +391,14 @@ def selftest(verbose=True):
         ck(d is not None and d["category"] == "ONE_SIDE" and d["side"] == "p2" and not d["in_head_tree"],
            "a -s ours merge reads ONE_SIDE loss with the file absent at HEAD")
         # a moved line is not a loss: move a line and merge cleanly
-        _run(repo, "checkout", "-q", "-b", "mover")
+        _must(repo, "checkout", "-q", "-b", "mover")
         cur = open(os.path.join(repo, "a.txt")).read().splitlines()
         _write(repo, "a.txt", cur[1:] + cur[:1])
         _commit(repo, "move first line to the end")
-        _run(repo, "checkout", "-q", "main")
+        _must(repo, "checkout", "-q", "main")
         _write(repo, "z2.txt", ["unrelated"])
         _commit(repo, "main unrelated")
-        _run(repo, "-c", "user.name=t", "-c", "user.email=t@t", "merge", "-q", "--no-edit", "mover")
+        _must(repo, "-c", "user.name=t", "-c", "user.email=t@t", "merge", "-q", "--no-edit", "mover")
         mv = audit_merge(_run(repo, "rev-parse", "HEAD").stdout.strip(), repo)
         ck(mv["status"] == "OK" and mv["files"] == {},
            "a line moved within a file is not a loss (multiset test)")

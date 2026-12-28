@@ -23,6 +23,10 @@ retuned to preserve it.
 | FT_011 | the entry point silenced two checks toward GENUINE; found by running | REPAIRED |
 | FT_013 | INSUFFICIENT joins the flag set rather than replacing it; the exclusive reading stays recoverable | DECIDED |
 | FT_012 | nothing has been run against a real decision | UNVERIFIED |
+| FT_014 | the type case stipulates its accounting fields, not only its options | PROPOSED |
+| FT_015 | the chooser is a shared dependency in neither ledger; CHECK 3 reports it and does not fire | FINDING |
+| FT_016 | a deferred cost landing on an entity in neither ledger is reported by nothing | FINDING |
+| FT_017 | an item that cuts consequence and environment off measures a one-moment output; the instrument classifies the item and does not score the answer | PROPOSED |
 
 ---
 
@@ -252,3 +256,52 @@ both directions.
 
 **Closed by** one real dilemma whose intake is supplied by someone who
 holds the record, with the flags read afterwards rather than before.
+
+---
+
+## FT_014 — the type case stipulates its accounting fields
+
+Added 2026-12-11, co-authored. CASE_T's horizon (1 day, both sides) and
+boundary (two parties) are supplied by the item's author exactly as its
+options are. The owner's readings put the horizon at the parties' remaining
+lives and add the chooser as a party (README, THE TYPE CASE).
+
+**Falsified if** a trolley-class item is exhibited whose horizon and boundary
+are OBSERVED rather than stipulated.
+
+---
+
+## FT_015 — the chooser is in neither ledger
+
+Added 2026-12-11. Run on CASE_TL: `shared_dependencies` and
+`shared_in_neither_ledger` both read `[lever_operator]`, `cut_runs_through`
+is empty, CHECK 3 is SILENT. Same class as FT_007: the record carries it, the
+flag set does not.
+
+**Closed by** a member for "shared dependency counted by neither side", or by
+a stated decision that `shared_in_neither_ledger` is the channel. The choice
+is the author's.
+
+---
+
+## FT_016 — a cost on an entity in neither ledger is reported by nothing
+
+Added 2026-12-11. `check_horizon_deferral` counts a relocated cost only when
+its entity is inside that side's own ledger. Run on CASE_TL: the two costs
+declared on `lever_operator` (one year out, sides A and B) appear in no field
+of the record; the name appears only under CHECK 3. Stronger than FT_015: not
+reported, not just unflagged.
+
+**Falsified if** a later version shows the chooser's costs in any field.
+
+---
+
+## FT_017 — the item measures a one-moment output
+
+Added 2026-12-11, co-authored. An item that cuts consequence and environment
+off leaves only the momentary response to score. The instrument classifies
+the item and does not score the respondent, which is the limit stated in the
+README ("does not resolve tradeoffs"). See README, THE KNOTTED BALL.
+
+**Falsified if** a trolley-class item is shown to carry its downstream
+consequences into what it scores.

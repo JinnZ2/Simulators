@@ -1,0 +1,10 @@
+probe  registered  old(#342 e5b4fca)  new(WO-S1)  expected
+P01    True        RED                RED         RED
+P02    True        RED                RED         RED
+P03    True        RED                RED         RED
+P04    False       SKIP               RED         RED
+P08    True        SKIP               RED         RED
+P10    True        SKIP               COMPILED_OK COMPILED_OK
+P10u   False       SKIP               COMPILED_OK COMPILED_OK
+mismatches vs expected (new gate): 0
+exit 0

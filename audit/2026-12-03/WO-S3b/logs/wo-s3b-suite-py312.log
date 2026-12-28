@@ -1,0 +1,6 @@
+# 8e0ebdb64f1d88584e516583398e47d690b0ae39 shallow=false Python 3.12
+$ python3.12 tools/known_red_check.py --suite
+
+pins: 19   MATCH 19   MISMATCH 0   NOT_CHECKED 0
+VERDICT: PASS   checks=19 match=19 mismatch=0 not_checked=0
+exit 0

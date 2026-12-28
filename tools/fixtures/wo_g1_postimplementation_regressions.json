@@ -1,0 +1,49 @@
+{
+  "scope": "Four postimplementation regressions, not preregistered frozen cases",
+  "module_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+  "results": [
+    {
+      "id": "unchanged-cardinality",
+      "expected": {
+        "gate_disposition": "HOLD",
+        "finding": "CARDINALITY_VIOLATION"
+      },
+      "pass": true,
+      "observed_gate": "HOLD",
+      "observed_configuration": "CONFIGURED"
+    },
+    {
+      "id": "inherited-cardinality",
+      "expected": {
+        "gate_disposition": "HOLD",
+        "finding": "CARDINALITY_VIOLATION"
+      },
+      "pass": true,
+      "observed_gate": "HOLD",
+      "observed_configuration": "CONFIGURED"
+    },
+    {
+      "id": "unchanged-near-duplicate",
+      "expected": {
+        "gate_disposition": "HOLD",
+        "finding": "NEAR_DUPLICATE"
+      },
+      "pass": true,
+      "observed_gate": "HOLD",
+      "observed_configuration": "CONFIGURED"
+    },
+    {
+      "id": "partial-configuration-visible",
+      "expected": {
+        "configuration_status": "PARTIAL",
+        "blocking": false,
+        "gates_G4": "PARTIAL(NOT_CONFIGURED)"
+      },
+      "pass": true,
+      "observed_gate": "PASS",
+      "observed_configuration": "PARTIAL"
+    }
+  ],
+  "passed": 4,
+  "failed": 0
+}
