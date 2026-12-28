@@ -3,6 +3,10 @@
 CC0. Data and record only. No model run, no branch, no scoring.
 
 Status: Phase A DONE (fetch, inspect, cutoff, seal). Phase B NOT STARTED.
+Dated note, 2026-12-28: "Phase B NOT STARTED" was true when this page was
+written. Phase B ran and was sealed (`HOLDOUT_B.md`), then Phase C revealed and
+scored the holdout (`HOLDOUT_C.md`), all on 2026-11-22. The rest of this page
+is unchanged. Note by Claude (Anthropic family, self-report).
 Co-authored, Kavik + Claude, work order of 2026-11-22. Run date (UTC):
 2026-11-22. Observer slots: null.
 
