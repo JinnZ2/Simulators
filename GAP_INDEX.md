@@ -15,9 +15,9 @@ statement from a gap having no discipline or needing no data.
 Nothing here is inferred from wording.
 
 ```
-entries        259
-folders        25
-of type GAP    256
+entries        265
+folders        26
+of type GAP    262
 of type DECISION 3
 entries missing at least one of the five core fields   13
 ```
@@ -244,6 +244,12 @@ left empty.
 | `emergence-stability-simulator#9` | `emergence-stability-simulator` | GAP | EMPIRICAL | Resource economics | Agent._mark_exhausted() and Agent.regenerate() in sim_engine.py | `NOT_STUDIED` |
 | `emergence-stability-simulator#10` | `emergence-stability-simulator` | GAP | EMPIRICAL | Computational modelling | sensitivity_analysis.py implementation | `UNDEFINED` |
 | `emergence-stability-simulator#11` | `emergence-stability-simulator` | GAP | USER GUIDE | Science communication | The framework itself | `NOT_STUDIED` |
+| `forest-model-ledger#1` | `forest-model-ledger` | GAP | EMPIRICAL | Soil ecology | EXISTING RECORD: same data record | `UNKNOWN_ATM (measured, undecided: the two sides disagree)` |
+| `forest-model-ledger#2` | `forest-model-ledger` | GAP | EMPIRICAL | Soil ecology | EXISTING RECORD: marker 1 sources | `UNKNOWN_ATM (measured, undecided: the two sides disagree and too few studies)` |
+| `forest-model-ledger#3` | `forest-model-ledger` | GAP | METHODOLOGICAL | Soil ecology | EXISTING RECORD: holdout/anchor_studies.csv | `UNKNOWN_ATM (measured, undecided: wrong comparison for the size of the change)` |
+| `forest-model-ledger#4` | `forest-model-ledger` | GAP | EMPIRICAL | Plant ecology | EXISTING RECORD: Forero et al. 2019 | `UNKNOWN_ATM (measured, undecided: too few paired studies, one column missing)` |
+| `forest-model-ledger#5` | `forest-model-ledger` | GAP | EMPIRICAL | Mycorrhizal ecology | EXISTING RECORD: FungalRoot (doi:10.15468/a7ujmj) | `UNKNOWN_ATM (measured, undecided: near the line, stand-in label)` |
+| `forest-model-ledger#6` | `forest-model-ledger` | GAP | EMPIRICAL | Invasion ecology | EXISTING RECORD: First Records database | `UNKNOWN_ATM (measured, undecided: the two sides disagree, no mechanism in the model)` |
 | `held-gaps#1` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (Kavik, co-authored)` |
 | `held-gaps#2` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `DERIVED` |
 | `held-gaps#3` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (her culture)` |
@@ -321,17 +327,17 @@ sums past the entry count.
 | organizational theory | 11 |
 | philosophy of science | 11 |
 | statistics | 11 |
+| experimental design | 10 |
 | machine learning | 10 |
 | risk analysis | 10 |
 | computational modelling | 9 |
 | ecology | 9 |
 | epistemology | 9 |
-| experimental design | 8 |
+| climatology | 8 |
 | measurement theory | 8 |
 | public administration | 8 |
 | software engineering | 8 |
 | ai safety | 7 |
-| climatology | 7 |
 | complex systems | 7 |
 | computational modeling | 7 |
 | moral psychology | 7 |
@@ -355,9 +361,11 @@ sums past the entry count.
 | computational linguistics | 4 |
 | evolutionary biology | 4 |
 | gis | 4 |
+| meta-analysis | 4 |
 | mlops | 4 |
 | physical oceanography | 4 |
 | sediment transport | 4 |
+| soil ecology | 4 |
 | ai governance | 3 |
 | civil engineering | 3 |
 | clinical pharmacology | 3 |
@@ -375,6 +383,7 @@ sums past the entry count.
 | organizational design | 3 |
 | paleoclimatology | 3 |
 | philosophy of language | 3 |
+| plant ecology | 3 |
 | psychometrics | 3 |
 | quaternary geology | 3 |
 | research methods | 3 |
@@ -419,7 +428,7 @@ sums past the entry count.
 | structural engineering | 2 |
 | systems theory | 2 |
 
-279 distinct strings in all, of which **166 appear once**. The field is
+286 distinct strings in all, of which **170 appear once**. The field is
 free text, so it groups weakly; a discipline named two ways is two
 rows here. Only the repeated ones are listed above.
 
@@ -430,7 +439,7 @@ rows here. Only the repeated ones are listed above.
 Grouped on the first declared data source, verbatim and lowercased.
 This is a string grouping and not a taxonomy: `RESEARCH_RENDER.md`
 §3 specifies three source kinds — EXISTING RECORD, YOUR OWN DATA,
-SOMEONE'S HANDS — and **7 of 259 entries declare one**; the rest
+SOMEONE'S HANDS — and **13 of 265 entries declare one**; the rest
 declare sources with no kind, so above the raw line there is
 nothing to group them on.
 
@@ -448,7 +457,7 @@ nothing to group them on.
 | the scorer's arithmetic | 2 |
 | the textfree.py codebase | 2 |
 
-215 distinct strings in all, of which **204 appear once**. Only the
+221 distinct strings in all, of which **210 appear once**. Only the
 repeated ones are listed above.
 
 ---
@@ -491,13 +500,19 @@ vocabulary is reported as written rather than mapped into it.
 | `unknown_atm (file missing)` | 1 |
 | `unknown_atm (generator missing)` | 1 |
 | `unknown_atm (literature-dependent)` | 1 |
+| `unknown_atm (measured, undecided: near the line, stand-in label)` | 1 |
+| `unknown_atm (measured, undecided: the two sides disagree and too few studies)` | 1 |
+| `unknown_atm (measured, undecided: the two sides disagree)` | 1 |
+| `unknown_atm (measured, undecided: the two sides disagree, no mechanism in the model)` | 1 |
+| `unknown_atm (measured, undecided: too few paired studies, one column missing)` | 1 |
+| `unknown_atm (measured, undecided: wrong comparison for the size of the change)` | 1 |
 | `unknown_atm (the prose is incomplete by design, but no complete prose exists)` | 1 |
 | `unrecorded` | 1 |
 | `user's position. resolves the originating question.` | 1 |
 | `verified (analytic)` | 1 |
 | `yes, and it runs against the assumption.` | 1 |
 
-**240 of 259** entries state one of the six §5 values, alone or with a
+**246 of 265** entries state one of the six §5 values, alone or with a
 parenthetical. The remaining 19 carry something else — a sentence, a
 verdict, `no slot (DECISION)` (a fork has no knowledge-state field),
 or nothing. They are listed as written above rather than sorted into
