@@ -1,0 +1,4 @@
+VERDICT: PASS   checks=137 failed=0
+Scope: byte preservation, additive integration, unchanged canonical CLAUDE.md, no deletions, scoped Python compilation.
+Not checked: independent review, external citations, physical measurements, full repository correctness.
+exit=0

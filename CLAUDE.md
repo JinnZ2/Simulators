@@ -388,6 +388,7 @@ last three; read in order:
 - `reasoning-toolkit/` — reasoning cards, markdown only (measures / fits / method / breaks / warning / link, provenance and status per card); two drafted chat-side landed verbatim, nine drafted 2026-11-13; 3 OBSERVED with a worked instance in this repo, 8 PROPOSED; indexed in TOOL_FINDER
 - `legacy/` — archived drops; `Organize.md` is the
 - `tools/` — gate-drift and term-collision checks; `narrative_check.py` (12 structural markers, structure never a verdict; moved 2026-11-02 from AI-Consciousness-Sensors, mirrored in method-layer); `TOOL_CARDS.json` / `TOOL_CARDS.md` + `check_cards.py` (one row per tool or reasoning card, a map: code stays where it was built, each row pinned to a merged commit + sha256 or PENDING_MERGE with a PR number; a mismatch voids the card, an unreachable commit reads NOT_CHECKED)
+- `model-relay/` — one row per model drop (GPT, Kimi, Perplexity, DeepSeek, Claude): built on or rebuilt, outside claims traced; a map, no ranking
 
 ## Reconciliation and conventions
 
@@ -11841,7 +11842,14 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   rather than exiting 0 on an invocation that runs nothing, and every
   `[CHOICE n]` is printed where it is taken. Check count printed by
   `python3 test_tradeoff.py` rather than stored. Stdlib only, no pytest, no
-  network, parses under 3.9, phone-buildable, CC0.
+  network, parses under 3.9, phone-buildable, CC0. **2026-12-11, co-authored:**
+  CASE_T gains three named UNSTATED constraints (lockout/tagout, sensing
+  channels, who placed the parties on a live line; defect pin 2 → 5) and
+  CASE_TL adds the chooser as a shared dependency with costs past the
+  horizon — **`FT_015`/`FT_016`, found by running: the chooser sits in
+  neither ledger and its costs appear in no field of the record**; README
+  gains the owner's readings of the type case and the knotted-ball
+  reader-side chain (K0–K8); `FT_014`/`FT_017` PROPOSED.
 - `return-path/` — A work order delivered verbatim and built to it: score a
   correction channel against four requirements and return the **SET** of
   requirements failed. It does not rank, recommend or resolve, and it does not
@@ -14124,6 +14132,8 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   read. Check count printed by `python3 grounded-work-stack/test_check.py`.
   Stdlib only, parses under 3.9, CC0.
 - `habitat-lag-dependency/` — delivered record (CC0, verbatim) chaining the 2026 ESA "harm" rescission and Moffett et al. 2026 (no redundancy plateau) through extinction-debt lag to AI's physical and knowledge dependencies; `check.py` finds tags on 18 of 44 claim lines (none in section 6), two verify-marked figures tagged two ways, and the "more than two-thirds" private-land figure fitting neither GAO 1994 row (91.2% some / 66.1% >60%, nonfederal not private); both 2026 anchors exist at search depth. Claims `HLD_001..008`. Stdlib only, CC0.
+- `optical-switching-constraint-chain/` — Kimi (OKComputer) deep-research report on all-optical magnetic recording (Khalid et al. 2026), landed verbatim; `check.py` reproduces its stripe-period table and Delta=60 crossings exactly, finds the energy ledger implies an unstated absorbed fraction (0.35/0.35/0.60), the UCSD row's 7.6 uJ/cm2 sits 250-2,237x below the report's own Co/Pt threshold, and the model crosses the spot band at N=11 against the claimed N=9-10. Claims `OSC_001..014`. Work orders done: citation sweep (`citations.py`, states derived by `check_citations`: 7 VERIFIED, 1 NOT_FOUND, 6 UNREACHABLE; arxiv.org unresolvable here), `barrier_per_bit.py` (every term declared, absorbed rows refused), `decision.py` (single-bit and population lines kept apart, UNMEASURED first-class), and `PROTOCOL_CARD.md` + `sharrock.py` (Delta = (a/b)^2, f0 declared); three metrics in `tools/known_answer.py`. Stdlib only, CC0.
+- `scope-audit-lab/` — two Kimi (OKComputer) drops, landed verbatim: continuation reports V1/V2 and Scope Audit Lab 0.2/0.3 (31 and 56 tests, both pass). `check.py`: the ESA row links the April 2025 proposed rule as the July 2026 final rule; the null baseline equals its analytic 8.91 (generator, not instrument); the demo plants three steps and two paragraphs name different "planted" pairs; the demo stream is doubled; the Anthropic-attributed preprint is NOT_LOCATED and not adjudicated. Claims `SAL_001..014`. Work orders done: closed-form null (`null_expectation.py`, matches the lab's own generator, registered), `confound_record.py` (native and lab-encoded; the lab's closed type list needs an edit to extend), a pre-registered first real-data scan of this repo's daily commits (`real_scan/`; `coupling_scan` cannot separate factors), a live claim registry with two clocks (`claims/`), and a fold assessment where `null-harness` grades the lab engine CONSTANT_FIRES in its demo regime (`FOLD_ASSESSMENT.md`, decision open). Stdlib only except `fold_probe.py` (numpy), CC0.
 - `reg-uncertainty-registry/` — WO-REG-1, the consolidated bundle run as
   delivered (`bundle/WORK_ORDER.md` verbatim; the swap from the earlier
   inputs logged as `CHG-INPUT-01`). A machine-readable registry of
@@ -15308,6 +15318,16 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   in their place; the gated schema is ABSENT. KNOWN_RED §11/§12 carry the
   tree-level failures the landing found. Stdlib only, parses under 3.9,
   phone-buildable, CC0.
+- `benchmark-query-provenance/` — Study-method rule, PROPOSED: before
+  comparing two benchmark numbers, check how each benchmark's queries were
+  elicited (read-the-document, real users, translated, generated). Sourced
+  to two runs of the Indus review agent on low-resource Indic retrieval,
+  landed verbatim in `SOURCE_DROP.md` with the grader's fixes left out on
+  the owner's word. `CLAIM_TABLE.md` carries `BQP_001..BQP_016`, every row
+  SAME_FAMILY: six grader-CHECKED MIRACL / INDIC-MARCO numbers, two
+  competing explanations UNRESOLVED, three OWED gaps, one OUT_OF_ENVELOPE
+  specimen. The Mr. TyDi average conflict is an arXiv v1/v2 split, read
+  through a fetch summary; a hand read is owed. No code.
 - `SYNTHESIS.md` — Top-level synthesis describing how the three folders
   fit together, how claims flow between them, and how to read the
   artifacts in order.

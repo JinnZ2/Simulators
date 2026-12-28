@@ -3033,6 +3033,41 @@
    "need": "floor",
    "gap": "four-arm paired design instrument: arms 1-4, arm 4 = infeasibility record (the design that could not be run is filed as an arm, not dropped)",
    "why": "named in Amendment A2; no tool located that holds the four arms or files infeasibility as an arm"
+  },
+  {
+   "need": "fill-source",
+   "gap": "RI-01 open op: derive shared origin FROM provenance/citation records (not from a coder's boolean)",
+   "why": "PROPOSED. effective-redundancy collapses sources only after someone declares the shared node; candidate Simulators/loop-weight (independence classes from shared hop ids) found by review, not routed -- routing held outside the PR #50 corrective round"
+  },
+  {
+   "need": "scope",
+   "gap": "RI-03 open op: a quantity split across a reclassified boundary (e.g. a code reassignment between series)",
+   "why": "PROPOSED. declared-frame and register_map catch differing boundaries and measurands; candidate labor-instrument/decompose separates ambiguous splits, NOT_TESTED against this op; routing held outside PR #50"
+  },
+  {
+   "need": "frame",
+   "gap": "RI-04 open op: DETECT two distinct concepts merged under one term when nobody declared the merge",
+   "why": "PROPOSED. category-weld scores welds an author already declared; it cannot find an undeclared one (PR #50 review gap 4)"
+  },
+  {
+   "need": "scope",
+   "gap": "RI-07 open op: refuse a PROPOSED / exploratory item used as a premise, for any row type",
+   "why": "PROPOSED. register_map and sourced refuse unsourced joins and values; candidate route-independence/tax_step.py refuses promoting a PROPOSED row for one row type only; routing held outside PR #50"
+  },
+  {
+   "need": "channel",
+   "gap": "backtrace: follow any claim, value or file back along its chain to the last verified point, generalised past files",
+   "why": "PROPOSED. first instance is method-layer experimental/instrument-dispatch/trace_baseline.py, which back-traces FILES only (git -> fetch -> hash-matched archive, tethered to a manifest; UNRESOLVED exits 3)"
+  },
+  {
+   "need": "channel",
+   "gap": "pathfinder: route forward from where you stand when no anchor exists behind you -- build a provisional anchor by triangulation and mark everything after it provisional",
+   "why": "PROPOSED. card-missing-wand (#18) stops at 'no anchor: UNRESOLVED, don't extend'; nothing builds the replacement anchor or carries its provisional status forward"
+  },
+  {
+   "need": "scope",
+   "gap": "root / base common denominator: follow a claim down its dependency stack (culture -> biology -> ecology -> physics) to the lowest layer where its branches meet",
+   "why": "PROPOSED. register_map holds layers and refuses bad joins between them; no tool walks a claim downward to find the shared base layer of several branches"
   }
  ]
 }

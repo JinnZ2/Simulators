@@ -24,8 +24,8 @@ Non-stdlib: numpy, matplotlib, scipy.signal.
 # =============================================================================
 
 import numpy as np
-import matplotlib.pyplot as plt
-from scipy.signal import savgol_filter, find_peaks
+# matplotlib and scipy are imported where they are used (requirements.txt states
+# both are lazy so the tests run without them; they were module-level here).
 
 # -----------------------------------------------------------------------------
 # 1. DEFINE THE TRUE PHYSICAL SYSTEM (L0-L4 Simplified)
@@ -139,6 +139,7 @@ class AI_NaiveEstimator:
         # AI looks for "obvious" patterns: peaks, troughs, and oscillations
         # But because it ignores noise, it finds phantom cycles.
         # Let's find "significant" peaks in the raw measurement.
+        from scipy.signal import find_peaks
         peaks, _ = find_peaks(measured, distance=int(2 / (time[1] - time[0])))
         # It claims these are real physical events.
         # Also, it fits a high-order polynomial to the noise.
@@ -162,6 +163,7 @@ class AI_ScientistEstimator:
         # For simplicity, we smooth and also compute a rolling uncertainty.
         window = 31  # must be odd
         if len(measured) > window:
+            from scipy.signal import savgol_filter
             smoothed = savgol_filter(measured, window, 3)
         else:
             smoothed = measured
@@ -185,6 +187,7 @@ class AI_ScientistEstimator:
 # Guarded so importing this module for tests / integration doesn't run the
 # demo (and doesn't hit the plotting bug at line ~277). Same pattern as L0.
 if __name__ == "__main__":
+    import matplotlib.pyplot as plt
     # True physical reality
     true_system = TruePhysicalSystem(dt=0.02, total_time=60.0)
     true_temp = true_system.true_temp

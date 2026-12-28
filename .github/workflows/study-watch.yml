@@ -22,9 +22,11 @@ name: study-watch
 
 on:
   schedule:
-    # Monthly. The interval carries no meaning; it is not a sampling rate
-    # and nothing downstream reads it as one.
-    - cron: "17 4 1 * *"
+    # Weekly (owner, voice 2026-12-08 19:06 CST: weekly, to fit the weekly
+    # cycle of new things to find and gaps to fill). Was monthly. The interval
+    # carries no meaning; it is not a sampling rate and nothing downstream
+    # reads it as one.
+    - cron: "17 4 * * 1"
   workflow_dispatch:
 
 permissions:

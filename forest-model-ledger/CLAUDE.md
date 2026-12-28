@@ -163,7 +163,9 @@ RETURN closes C, N, P, water, energy    N and water close; C, P, energy print VO
 RETURN diffs against the anchor         no diff tool
 BRANCH changes ONE component            no branch has been run from run_9 yet
 "run the FULL toolbox" on a trigger     run_14..18 re-ran the triggers with the built tools; rows cleared
-                                        into NEEDS_TOOL.md's Cleared table. run_10..15 stay INCOMPLETE:
+                                        into NEEDS_TOOL.md's Cleared table. 2026-12-16: run_23..26 ran
+                                        parameter_recovery and residual_regression on run_10/11/13/14/15's
+                                        triggers; 6 more rows cleared, check_ledger 24 FAIL -> 18. run_10..15 stay INCOMPLETE:
                                         equation_family_swap (engine found, no ledger component under a
                                         second family) and assumption_block_trace (no real data) are still
                                         owed, and CC_004/CC_005 rows are unrun. CC_001 back to PROVISIONAL:
@@ -199,6 +201,10 @@ python3 tests/test_heldout.py             # held-out gate; refuses if a frozen t
 python3 runs/run_19.py                    # support_match on a blind coder's records and labels
 python3 runs/run_20.py                    # run_15's near-threshold classes over delta 0.40-0.60 sd (about 30 s)
 RELATIONAL_PLAYGROUND_PATH=<checkout>/relational-playground python3 runs/run_21.py   # swap on the engine (about 6 min)
+python3 runs/run_23.py                    # parameter_recovery on CC_001: dep, dt, p_ign with and without N_mis (about 30 s)
+python3 runs/run_24.py                    # parameter_recovery, the twelve run_15 parameters run_17 left out (about 2 min)
+python3 runs/run_25.py                    # residual_regression on run_11's reading of 60 nudges (about 2 min)
+python3 runs/run_26.py                    # residual_regression on the detector's misses, run_13's records (seconds)
 python3 tools/check_ledger.py --owed-mode original|owed|proposed   # original is the default; Kavik picks
 ```
 
