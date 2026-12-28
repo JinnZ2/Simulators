@@ -335,11 +335,11 @@ home: CANONICAL (decided), CANDIDATE (two or more homes, undecided), SINGLE (one
 ## gap_instruments (evidence notation: MEASURED/ESTIMATED/UNKNOWN/GAP per field)
 
 - home: CANONICAL
-- status: one working copy plus two byte-identical mirrors; the same limit_basis/CalibrationRecord/ConfoundRecord change is open twice (Simulators #248, method-layer #28), sha256 9c20e7fbea1a... on both branches
+- status: one working copy plus two byte-identical mirrors; the limit_basis/CalibrationRecord/ConfoundRecord change is on both mains (method-layer #28 on 2026-12-03, Simulators #248 on 2026-12-28), sha256 9c20e7fbea1a... in all three places
 - decided by: evidence (WO-R3 B, 2026-12-03): Simulators CLAUDE.md states gap-instruments/ is the working copy 'mirrored byte-identical in tools/ here and in method-layer'; only Simulators holds the supplied files in gap-instruments/source/
 
 | role | where | builder | note |
 |---|---|---|---|
 | canonical | `Simulators:gap-instruments/gap_instruments.py` | Claude Code (commit trailers on #243 / #248) | working copy; source/ holds the two supplied files verbatim |
 | copy | `Simulators:tools/gap_instruments.py` | Claude Code | mirror; byte-identical to the working copy on main |
-| copy | `method-layer@origin/main:tools/gap_instruments.py` | Claude Code | mirror; method-layer #28 is the pointer PR for Simulators #248 |
+| copy | `method-layer@origin/main:tools/gap_instruments.py` | Claude Code | mirror; method-layer #28 was the pointer PR for Simulators #248 |
