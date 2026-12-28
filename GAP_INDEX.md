@@ -249,7 +249,7 @@ left empty.
 | `forest-model-ledger#3` | `forest-model-ledger` | GAP | METHODOLOGICAL | Soil ecology | EXISTING RECORD: holdout/anchor_studies.csv | `UNKNOWN_ATM (measured, undecided: wrong comparison for the size of the change)` |
 | `forest-model-ledger#4` | `forest-model-ledger` | GAP | EMPIRICAL | Plant ecology | EXISTING RECORD: Forero et al. 2019 | `UNKNOWN_ATM (measured, undecided: too few paired studies, one column missing)` |
 | `forest-model-ledger#5` | `forest-model-ledger` | GAP | EMPIRICAL | Mycorrhizal ecology | EXISTING RECORD: FungalRoot (doi:10.15468/a7ujmj) | `UNKNOWN_ATM (measured, undecided: near the line, stand-in label)` |
-| `forest-model-ledger#6` | `forest-model-ledger` | GAP | EMPIRICAL | Invasion ecology | EXISTING RECORD: First Records database | `UNKNOWN_ATM (measured, undecided: the two sides disagree, no mechanism in the model)` |
+| `forest-model-ledger#6` | `forest-model-ledger` | GAP | EMPIRICAL | Invasion ecology | EXISTING RECORD: First Records v4.0 | `UNKNOWN_ATM (measured, undecided: the two sides disagree, no mechanism in the model)` |
 | `held-gaps#1` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (Kavik, co-authored)` |
 | `held-gaps#2` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `DERIVED` |
 | `held-gaps#3` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (her culture)` |
