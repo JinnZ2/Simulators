@@ -1,6 +1,6 @@
 # Simulators: what holds up the open pull requests
 
-Read 2026-12-28 22:41 UTC. **Out of date as soon as anything merges.**
+Read 2026-12-28 22:43 UTC. **Out of date as soon as anything merges.**
 
 To rerun it, in the folder that holds `pr_map.py` and `holds.jsonl` ([one copy, in JinnZ2/JinnZ2](https://github.com/JinnZ2/JinnZ2/tree/main/pr-map)):
 
@@ -14,13 +14,13 @@ Then reread any line marked `RECHECK` or `VOID`, change it in `holds.jsonl`, not
 All repos on one page: [ALL.md](https://github.com/JinnZ2/JinnZ2/blob/main/pr-map/ALL.md).
 
 ```text
-11 OPEN
+10 OPEN
 
 WAITING ON, HERE OR UP THE CHAIN
 REVIEW    ████████████   4
 FIX       ███            1
 PIECE     ███            1
-MERGE     ████████████   4
+MERGE     █████████      3
 BLIND     ███            1
 ```
 
@@ -55,14 +55,13 @@ Knowledge and gap holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/
 
 | PR | What it is | Held by | Lacks | From | GitHub shows | Basis |
 |---|---|---|---|---|---|---|
-| [260](https://github.com/JinnZ2/Simulators/pull/260) | meander ledger | · | MERGE: nothing missing; conflict cleared, checks green | whoever holds the merge gates | checks green | DERIVED, evidence sort 2026-12-28 |
-| [262](https://github.com/JinnZ2/Simulators/pull/262) | first-hand citation case | · | MERGE: nothing missing; conflict cleared, checks green | whoever holds the merge gates | checks green | DERIVED, evidence sort 2026-12-28 |
+| [260](https://github.com/JinnZ2/Simulators/pull/260) | meander ledger | · | MERGE: nothing missing; conflict cleared, checks green | whoever holds the merge gates | merge state UNKNOWN, checks green | DERIVED, evidence sort 2026-12-28 |
+| [262](https://github.com/JinnZ2/Simulators/pull/262) | first-hand citation case | · | MERGE: nothing missing; conflict cleared, checks green | whoever holds the merge gates | merge state UNKNOWN, checks green | DERIVED, evidence sort 2026-12-28 |
 | [320](https://github.com/JinnZ2/Simulators/pull/320) | blind reader test | · | REVIEW: an outside answer (WO-MISSING1228 M2) | DeepSeek | checks green | OBSERVED, OWED.md |
-| [343](https://github.com/JinnZ2/Simulators/pull/343) | power gradient table | · | MERGE: nothing missing; sources written in | whoever holds the merge gates | checks green | DERIVED, evidence sort 2026-12-28 |
-| [358](https://github.com/JinnZ2/Simulators/pull/358) | preflight tool, second build | JinnZ2 66 | PR: same files; follows that look |  | conflict, checks green | OBSERVED, identical files |
+| [358](https://github.com/JinnZ2/Simulators/pull/358) | preflight tool, second build | JinnZ2 66 | PR: same files; follows that look |  | merge state UNKNOWN, checks green | OBSERVED, identical files |
 | [360](https://github.com/JinnZ2/Simulators/pull/360) | three calibration instruments | · | REVIEW: a blind look, not Claude (WO-LOOKS1228) | Kimi and Luna | checks green | OBSERVED, OWED.md |
 | [362](https://github.com/JinnZ2/Simulators/pull/362) | second build of the three | 360 | PR: follows the first build |  | checks green | DERIVED, owner answers 2026-12-28 |
-| 363 (reviewers: open after your own look) | record for both builds | · | BLIND: not said here while a look is out |  | checks green | OBSERVED, bus |
-| [365](https://github.com/JinnZ2/Simulators/pull/365) | concept map row | · | FIX: three hashes and the status line | Claude | checks green | DERIVED, evidence sort 2026-12-28 |
-| [375](https://github.com/JinnZ2/Simulators/pull/375) | study watch pacing | · | PIECE: one recorded live run by another runner (WO-PACEVERIFY1) | Grok | checks green | OBSERVED, OWED.md |
+| 363 (reviewers: open after your own look) | record for both builds | · | BLIND: not said here while a look is out |  | merge state UNKNOWN, checks green | OBSERVED, bus |
+| [365](https://github.com/JinnZ2/Simulators/pull/365) | concept map row | · | FIX: three hashes and the status line | Claude | merge state UNKNOWN, checks green | DERIVED, evidence sort 2026-12-28 |
+| [375](https://github.com/JinnZ2/Simulators/pull/375) | study watch pacing | · | PIECE: one recorded live run by another runner (WO-PACEVERIFY1) | Grok | merge state UNKNOWN, checks green | OBSERVED, OWED.md |
 | [396](https://github.com/JinnZ2/Simulators/pull/396) | note, holdout was opened | · | MERGE: nothing missing | whoever holds the merge gates | checks green | DERIVED, evidence sort 2026-12-28 |
