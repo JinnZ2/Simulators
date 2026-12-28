@@ -17,7 +17,7 @@ running the metric against a case whose answer was fixed in advance:
 
 Both are real, both are in this tree, and both are registered below as
 cases. A registry seeded only with metrics that pass is a registry nobody
-has tested, so one of the seeds is a CURRENTLY FAILING case, pinned. If it
+has tested, so both seeds carry a CURRENTLY FAILING case, pinned. If one
 starts passing, the test goes red and the note here has to be updated.
 
 WHAT THE GATE REFUSES, so that it is not decorative:
@@ -751,6 +751,10 @@ def _tcr_expected_crossings(rate, rate_unit, horizon_value, horizon_unit):
 # counted. An expected set can. Adding a metric means adding a line here --
 # deliberately, so the addition is visible in a diff.
 EXPECTED_METRICS = (
+    "optical-switching-constraint-chain/sharrock.py::fit_delta",
+    "optical-switching-constraint-chain/barrier_per_bit.py::energy_per_bit",
+    "optical-switching-constraint-chain/barrier_per_bit.py::retention_line",
+    "scope-audit-lab/null_expectation.py::from_generator",
     "agent-lifecycle-energy/phase_energy.py::integrate",
     "anchor-measurand-crossing/amc.py::crossing_band",
     "automation-gap/driver_hours_evidence_register.py::p_uninterrupted",
@@ -784,6 +788,9 @@ EXPECTED_METRICS = (
     "measurand-partition/wo4_lumber.py::stiffness_ratio",
     "route-independence/route_independence.py::independence_ratio",
     "route-independence/lag_count.py::lag_years",
+    "relational-playground/playground/l0.py::misclosure",
+    "relational-playground/playground/harness.py::harness_class",
+    "relational-playground/playground/equations/branching_math.py::extinction_probability",
     "route-independence/enclosure_caveat_register.py::caveat_rate",
     "route-independence/settlement_split.py::net_positions",
     "revision-survival/revision_survival.py::delta",
@@ -980,7 +987,11 @@ def _dhr_p_uninterrupted(lam_per_h, minutes):
     return mod.p_uninterrupted(lam_per_h, minutes)
 
 
-def _rcl_composed_bias(a, c):
+# Kept, renamed 2026-11-30: an earlier copy of _rcl_composed_bias from a parallel
+# build. The later definition below always won (it rebinds the name) and is
+# the one seed() reaches, so no registered value moves. Renamed, not deleted,
+# so both copies stay on record (KNOWN_RED 19.7, 19.10).
+def _rcl_composed_bias__shadowed_first_copy(a, c):
     """reporting-chain-loss/hop_compose.py::composed_bias, imported.
     B = sum_k (prod_{j>k} a_j) * c_k, the incentive stack composed across
     the chain. All offsets zero returns an exact 0.0 -- a real zero, no
@@ -994,7 +1005,11 @@ def _rcl_composed_bias(a, c):
     return mod.composed_bias(a, c)
 
 
-def _cpd_stability_product(failure_probs):
+# Kept, renamed 2026-11-30: an earlier copy of _cpd_stability_product from a parallel
+# build. The later definition below always won (it rebinds the name) and is
+# the one seed() reaches, so no registered value moves. Renamed, not deleted,
+# so both copies stay on record (KNOWN_RED 19.7, 19.10).
+def _cpd_stability_product__shadowed_first_copy(failure_probs):
     """chain-position/load_class.py::stability_product, imported.
     P(all assumed stabilities hold) = product of (1 - p). Returns None if
     any factor is unassessed -- the work order's RULE, an unquantifiable
@@ -1008,7 +1023,11 @@ def _cpd_stability_product(failure_probs):
     return mod.stability_product(failure_probs)
 
 
-def _drc_count_relation(inner, outer, stated_total):
+# Kept, renamed 2026-11-30: an earlier copy of _drc_count_relation from a parallel
+# build. The later definition below always won (it rebinds the name) and is
+# the one seed() reaches, so no registered value moves. Renamed, not deleted,
+# so both copies stay on record (KNOWN_RED 19.7, 19.10).
+def _drc_count_relation__shadowed_first_copy(inner, outer, stated_total):
     """deep-research-correction/check.py::count_relation, imported.
     Names which arithmetic a separately stated total implies: DISJOINT
     when it equals inner + outer, NESTED when it equals the outer with the
@@ -1779,6 +1798,7 @@ def seed():
     _seed_potential()
     _seed_route_independence()
     _seed_lag_count()
+    _seed_relational_playground()
     _seed_enclosure_caveat()
     _seed_settlement_split()
     _seed_work_order_metrics()
@@ -1791,6 +1811,9 @@ def seed():
     _seed_floor_capability()
     _seed_extraction_chain()
     _seed_gap_instruments()
+    _seed_null_expectation()
+    _seed_barrier_per_bit()
+    _seed_sharrock()
 
 
 def _reg_mod(name):
@@ -2226,6 +2249,85 @@ def _seed_lag_count():
                  "the class carries no lag whatever dates are passed; None, never 1506"),
         ],
         note="FWO-11; the None cases pin absence against a zero lag.",
+    )
+
+
+def _rp_load(fname):
+    import importlib.util
+    path = os.path.join(ROOT, "relational-playground", "playground", fname)
+    spec = importlib.util.spec_from_file_location("_rp_" + os.path.basename(fname)[:-3], path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _rp_misclosure(start, end, b_in, b_out):
+    """relational-playground/playground/l0.py::misclosure, imported. Rounded to
+    12 places so a float tail does not decide a case."""
+    return round(_rp_load("l0.py").misclosure(start, end, b_in, b_out), 12)
+
+
+def _rp_harness_class(fp, tp):
+    """relational-playground/playground/harness.py::harness_class, imported."""
+    return _rp_load("harness.py").harness_class(fp, tp)
+
+
+def _rp_extinction(R):
+    """relational-playground/playground/equations/branching_math.py::extinction_probability,
+    imported; rounded to 9 places."""
+    return round(_rp_load(os.path.join("equations", "branching_math.py")).extinction_probability(R), 9)
+
+
+def _seed_relational_playground():
+    register(
+        "relational-playground/playground/equations/branching_math.py::extinction_probability",
+        _rp_extinction,
+        [
+            case("subcritical", (0.5,), 1.0, "R <= 1: every line dies out"),
+            case("critical", (1.0,), 1.0, "R = 1 still dies out with certainty"),
+            case("R = 2 ln 2", (1.3862943611198906,), 0.5,
+                 "q = 1/2 solves q = exp(R(q-1)) exactly when R = 2 ln 2: exp(-ln 2) = 1/2"),
+            case("R = 2", (2.0,), 0.20318787,
+                 "smallest root of q = exp(2(q-1)); 0.2031878699... is the standard value "
+                 "(-W(-2 e^-2)/2). A solver returning the trivial root q = 1 fails here"),
+        ],
+        note=("Relational playground ADDITION 7. q = 1 is always a root, so a solver "
+              "that finds the wrong root passes the first two cases and fails the last two."),
+    )
+    register(
+        "relational-playground/playground/l0.py::misclosure",
+        _rp_misclosure,
+        [
+            case("balanced", (10.0, 12.0, 5.0, 3.0), 0.0,
+                 "pools rose by 2 and 5 - 3 = 2 crossed inward; by hand"),
+            case("mass left with no ledger row", (10.0, 11.7, 5.0, 3.0), -0.3,
+                 "pools rose by 1.7 against a booked net inflow of 2: 0.3 is "
+                 "missing, and missing mass reads negative"),
+            case("mass appeared with no ledger row", (10.0, 12.5, 5.0, 3.0), 0.5,
+                 "pools rose by 2.5 against a booked 2: 0.5 unaccounted, positive"),
+            case("in and out swapped would flip this", (0.0, -4.0, 1.0, 5.0), 0.0,
+                 "pools fell by 4 and 1 - 5 = -4; a function that added "
+                 "outflow instead of subtracting it returns -10 here"),
+        ],
+        note="Relational playground ADDITION 1. The sign cases keep a leak apart from a source.",
+    )
+    register(
+        "relational-playground/playground/harness.py::harness_class",
+        _rp_harness_class,
+        [
+            case("silent on nulls, fires on every planted defect", (0.0, 1.0), "PASS",
+                 "the pass rule as written: FP = 0 and TP = 1"),
+            case("recovers half the planted defects", (0.0, 0.5), "MISSES_PLANTED_DEFECTS",
+                 "null-harness's _verdict reads this as OK (pinned above); "
+                 "this class must not"),
+            case("always fires", (1.0, 1.0), "CONSTANT_FIRES", "a constant detector, firing"),
+            case("never fires", (0.0, 0.0), "CONSTANT_SILENT", "a constant detector, silent"),
+            case("fires on nulls as often as on signal", (0.4, 0.4), "NO_DISCRIMINATION",
+                 "TP <= FP: the detector carries no information"),
+            case("some false alarms, all signals found", (0.1, 1.0), "FALSE_ALARMS",
+                 "FP > 0 fails the gate even with TP = 1"),
+        ],
+        note="Relational playground ADDITION 3.",
     )
 
 
@@ -3291,6 +3393,139 @@ def _seed_fitness_maze():
               "nothing below eight tenths"),
          case("60 percent at one", ([2.0, 1.0, 0.9], 0.6), 1,
               "one is below twelve tenths at index one")])
+
+
+def _ne_from_generator(distribution, parameters, threshold, n_cases, kind="absolute"):
+    """scope-audit-lab/null_expectation.py::from_generator, imported by path;
+    returns the value only (None for NOT_DERIVED and NO_DENOMINATOR)."""
+    import importlib.util
+    path = os.path.join(ROOT, "scope-audit-lab", "null_expectation.py")
+    spec = importlib.util.spec_from_file_location("_null_expectation", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.from_generator(distribution, parameters, threshold, n_cases, kind)[0]
+
+
+def _seed_null_expectation():
+    """SAL-WO1. The expected null flag count of a thresholded adjacent-delta
+    scan, (n-1) * P(|delta| > th). The None cases are the pins: a relative
+    threshold has no closed form here and one case has no pair, and reading
+    either as 0 would claim the scan flags nothing."""
+    u = {"low": 0.0, "high": 100.0}
+    register(
+        "scope-audit-lab/null_expectation.py::from_generator",
+        _ne_from_generator,
+        [case("shipped demo", ("uniform", u, 10.0, 12), 8.91,
+              "11 pairs x (1 - 10/100)^2 = 11 x 0.81", tol=1e-9),
+         case("threshold at width", ("uniform", u, 100.0, 12), 0.0,
+              "no uniform difference exceeds the full width"),
+         case("threshold zero", ("uniform", u, 0.0, 5), 4.0,
+              "every one of 4 pairs exceeds zero almost surely"),
+         case("normal at 2 sd", ("normal", {"mean": 0.0, "sd": 1.0}, 2.0, 3),
+              2 * 0.15729920705028513, "2 pairs x erfc(1), erfc by hand table",
+              tol=1e-12),
+         case("relative threshold", ("uniform", u, 0.1, 12, "relative"), None,
+              "ratio of noise values: no closed form derived, not 0"),
+         case("one case", ("uniform", u, 10.0, 1), None,
+              "no adjacent pair, no denominator, not 0")],
+        note="checked against the lab's own null_baseline_scan at 4000 "
+             "replications in scope-audit-lab/test_null_expectation.py")
+
+
+def _bpb_mod():
+    import importlib.util
+    path = os.path.join(ROOT, "optical-switching-constraint-chain", "barrier_per_bit.py")
+    spec = importlib.util.spec_from_file_location("_barrier_per_bit", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _bpb_energy_pj(fluence, d_um, shape, pulses, ledger, frac=None):
+    """optical-switching-constraint-chain/barrier_per_bit.py::energy_per_bit,
+    in pJ; an undeclared term returns None (refused), never a default."""
+    m = _bpb_mod()
+    try:
+        return round(m.energy_per_bit(fluence=fluence, spot_diameter=d_um, spot_shape=shape,
+                                      pulses=pulses, ledger=ledger, absorbed_fraction=frac) * 1e12, 6)
+    except m.UndeclaredTerm:
+        return None
+
+
+def _bpb_retention(criterion, years, tau0, value=None, basis=None):
+    m = _bpb_mod()
+    try:
+        return m.retention_line(criterion=criterion, years=years, tau0=tau0,
+                                population_value=value, basis=basis)
+    except m.UndeclaredTerm:
+        return None
+
+
+def _seed_barrier_per_bit():
+    """OSC-WO1. Energy per bit and the retention line with every term
+    declared. The None cases are the pins: an absorbed ledger with no
+    absorbed fraction, and a population line with no basis, are refused;
+    defaulting either reproduces the report's unstated term."""
+    register(
+        "optical-switching-constraint-chain/barrier_per_bit.py::energy_per_bit",
+        _bpb_energy_pj,
+        [case("square 1 um, 1 mJ/cm2, 1 pulse, incident", (1e-3, 1.0, "square", 1, "incident"),
+              10.0, "1e-3 J/cm2 x (1e-4 cm)^2 = 1e-11 J = 10 pJ"),
+         case("same, absorbed half", (1e-3, 1.0, "square", 1, "absorbed", 0.5), 5.0,
+              "half of 10 pJ"),
+         case("measured zero absorption", (1e-3, 1.0, "square", 1, "absorbed", 0.0), 0.0,
+              "a declared zero is a measurement, not a refusal"),
+         case("absorbed, fraction undeclared", (1e-3, 1.0, "square", 1, "absorbed"), None,
+              "the report's case: refused, not filled with any fraction"),
+         case("disc is pi/4 of square", (1e-3, 1.0, "disc", 4, "incident"), 31.415927,
+              "4 pulses x 10 pJ x pi/4", tol=1e-5)],
+        note="the report's rows imply fractions 0.35/0.35/0.60 it never states (OSC_004)")
+    register(
+        "optical-switching-constraint-chain/barrier_per_bit.py::retention_line",
+        _bpb_retention,
+        [case("single bit, t/tau0 = e^10", ("single_bit", 2.718281828459045 ** 10 / 3.15576e7, 1.0),
+              10.0, "tau0 = 1 s and t = e^10 s, so ln(t/tau0) = 10", tol=1e-9),
+         case("single bit, 10 years at 1 ns", ("single_bit", 10, 1e-9),
+              40.2931759, "ln(3.15576e17) = ln 3.15576 + 17 ln 10 = 1.1492293 + 39.1439466 "
+              "(Julian year)", tol=1e-6),
+         case("population with basis", ("population", 10, 1e-9, 60, "stated"), 60.0,
+              "declared value returned as declared"),
+         case("population without basis", ("population", 10, 1e-9, 60), None,
+              "a population line with no basis is refused")],
+        note="the report's 60 is a population line; one bit lasts ten years at ~40 (OSC_008)")
+
+
+def _sharrock_delta(delta, f0_true, f0_fit):
+    """optical-switching-constraint-chain/sharrock.py::fit_delta on data built
+    by hand from the Sharrock form with a planted Delta; None if f0 undeclared."""
+    import importlib.util
+    import math as _m
+    path = os.path.join(ROOT, "optical-switching-constraint-chain", "sharrock.py")
+    spec = importlib.util.spec_from_file_location("_sharrock", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    ts = [1.0, 10.0, 100.0, 1e3, 1e4]
+    hs = [1 - _m.sqrt(_m.log(f0_true * t / _m.log(2)) / delta) for t in ts]
+    try:
+        return mod.fit_delta(ts, hs, f0=f0_fit)
+    except mod.UndeclaredTerm:
+        return None
+
+
+def _seed_sharrock():
+    """OSC-WO3. The Sharrock line H_c = a + b sqrt(ln(f0 t/ln2)) gives
+    Delta = (a/b)^2 exactly when f0 is right. The pins: a planted Delta comes
+    back exactly, and an undeclared f0 is refused rather than assumed."""
+    register(
+        "optical-switching-constraint-chain/sharrock.py::fit_delta",
+        _sharrock_delta,
+        [case("planted 50, f0 right", (50.0, 1e9, 1e9), 50.0,
+              "data built from the form itself; the line is exact", tol=1e-9),
+         case("planted 80, f0 right", (80.0, 1e9, 1e9), 80.0,
+              "a different planted value, so a constant fit fails", tol=1e-9),
+         case("f0 undeclared", (50.0, 1e9, None), None,
+              "the attempt frequency is not fitted; refusing it is the point")],
+        note="a wrong f0 shifts Delta by about 2 per decade at Delta ~ 50 (test_sharrock.py)")
 
 
 def _seed_fitness_bin_self_test():

@@ -16,7 +16,7 @@ retro_sim_stack.py   second replay, declared differently. disagrees
                      with the first about SIM-B, on purpose.
 SIM_STACK_BACKTRACE.md  the audit these guards were back-traced from
 AUDIT_NOTES.md       what broke, what was fixed, what is a limit
-tests/               69 tests. run: python3 -m unittest discover tests
+tests/               70 tests. run: python3 -m unittest discover tests
 ```
 
 ```
@@ -84,3 +84,14 @@ check against the next audit, not established results.
 `strict=True` denies on post-stage violations too. `strict=False`
 logs them as findings and lets the run finish, which is what you
 want when the point is to observe the failure.
+
+## Finds-by (ALIAS_PROPOSED, 2026-11-09)
+Note 2026-11-09: added by WORK ORDER TOOL FINDER part 1; aliases derived from this
+tool's stated scope only. Index: Simulators `TOOL_FINDER/TOOL_FINDER.md`.
+
+- fail-closed gate on simulation claims
+- resolution vs feature size
+- default deny for conclusions
+- avoided term: AVOIDED_TERM_UNSTATED
+- measures: "Fail-closed harness for simulation and audit work."
+- breaks when: NO_STATED_LIMITS
