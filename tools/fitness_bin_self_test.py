@@ -751,7 +751,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--selftest", action="store_true")
     parser.add_argument("--wo8", action="store_true", help="fixed four-condition suite plus visited-set descriptor control")
-    parser.add_argument("--wo9", action="store_true", help="fixed selector-swap suite with 40/50/60% pairwise-distance readings")
+    parser.add_argument("--wo9", action="store_true", help="fixed selector-swap suite with 40/50/60%% pairwise-distance readings")
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--size", type=int, default=9)
     parser.add_argument("--length", type=int, default=24)

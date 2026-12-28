@@ -1,0 +1,4 @@
+# 8e0ebdb64f1d88584e516583398e47d690b0ae39 shallow=false Python 3.14.8
+$ python3 tools/known_red_check.py --selftest
+known_red_check selftest: checks: 39   failed: 0
+exit 0

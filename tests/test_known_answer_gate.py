@@ -73,6 +73,9 @@ MANIFEST = (
     "move-set/move_set_sim_v2.py::_halfwidth",
     "route-independence/route_independence.py::independence_ratio",
     "route-independence/lag_count.py::lag_years",
+    "relational-playground/playground/l0.py::misclosure",
+    "relational-playground/playground/harness.py::harness_class",
+    "relational-playground/playground/equations/branching_math.py::extinction_probability",
     "route-independence/enclosure_caveat_register.py::caveat_rate",
     "route-independence/settlement_split.py::net_positions",
     "revision-survival/revision_survival.py::delta",
@@ -121,6 +124,10 @@ MANIFEST = (
     "extraction-chain-join/chain_join.py::traced_fraction",
     "extraction-chain-join/chain_join.py::consumption_based",
     "extraction-chain-join/chain_join.py::reserve_share_band",
+    "scope-audit-lab/null_expectation.py::from_generator",
+    "optical-switching-constraint-chain/barrier_per_bit.py::energy_per_bit",
+    "optical-switching-constraint-chain/barrier_per_bit.py::retention_line",
+    "optical-switching-constraint-chain/sharrock.py::fit_delta",
 )
 
 # Cases known to fail today. A case that starts passing turns this red so
