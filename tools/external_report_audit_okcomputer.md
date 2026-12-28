@@ -1131,3 +1131,23 @@ web search at snippet depth. Every state in Part A is derived by
 `tools/check_citations.py` from the recorded observations; every ranking
 in Part C is computed by `tools/experiment_fruitfulness_triage.py`. The
 frame read in Part B is a reading, declared as one. CC0.
+
+## E. Re-check of the 27 UNREACHABLE rows (WO-SCITE1, 2026-12-08)
+
+Added after the audit; Parts A-D above are unchanged and still describe what this session could reach.
+Runner: GPT-6.2 (OpenAI, self-report) with scite, read-only, at Simulators main 45e260b. Return filed
+verbatim in JinnZ2 `dispatch/returns/WO-SCITE1-GPT/`. Its 27 re-filled rows are kept in a separate file,
+`tools/external_report_audit_okcomputer_scite_2026-12-08.ledger`, so the ledger above is not rewritten.
+
+    python3 tools/check_citations.py --ledger tools/external_report_audit_okcomputer_scite_2026-12-08.ledger
+    VERIFIED 16   CORRECTED 3   NOT_FOUND 0   UNREACHABLE 8   rows=27 refused=0
+    (reproduced by Claude, same counts; PASS means the rows conform to the checker, not that the claims hold)
+
+Corrections (DIFFERS, with what the source says):
+- A09 arXiv 2609.13478: first submission 11 Sep 2026; 30 Sep is a revision listing (secondary depth).
+- A25 arXiv 2609.06986: merged LoRA 13.0% / 13.4% and O-LoRA 26.8% / 28.8% are absolute four-benchmark
+  accuracies (App. E.9), not shares of base capability.
+- A82 arXiv 2603.06626: routing stability is same-expert fraction plus cosine similarity of routing scores;
+  no Jaccard or routing-score variance (Fig. 6).
+Still UNREACHABLE: A06 A08 A19 A34 A62 A96 A97 A98 (reasons per row in the ledger file).
+These rows were UNREACHABLE before, so no Part C change rested on them; Part C was not re-run. Not checked: GPT identity; whether any Part B/C reading changes with the 16 new VERIFIED rows.
