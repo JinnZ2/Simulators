@@ -150,7 +150,10 @@ side) to GET_BETTER (own precision / innovation), modelled on
 and counted. Seed rows: chip export controls vs DeepSeek and Huawei-SMIC; race
 framing shedding checks (Minab, operator-named, every slot VOID); Thermopylae
 and a guerrilla/Fabian class row; Arreguin-Toft (2001) and Lyall & Wilson
-(2009), both VERIFY (stated from memory, not opened). "Delay" carries two
+(2009), both checked 2026-12-14 against the full articles by a Gemini reader
+(JinnZ2 `dispatch/returns/WO-GRADSRC1/Gemini.md`; every slot matched). Scope
+holds as each study set it: 197 and 286 wars, outcomes not coded alike, so the
+two rows are not comparable to each other. "Delay" carries two
 senses (deny vs buy_time); buy_time rows are kept off the axis. The tally is
 axis x outcome over rows with both filled (n = 2, both CONTESTED); no rule is
 picked. `python3 historical_gradient_table.py --selftest` (6 checks).

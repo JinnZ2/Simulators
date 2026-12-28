@@ -15,10 +15,10 @@ guerrilla / Fabian cases (class)
   - weaker side, indirect strategy: axis VOID, sense buy_time, outcome VOID, filled 0 void 2  (PROPOSED (row is a class, not a case))
 
 Arreguin-Toft, 'How the Weak Win Wars' (International Security, 2001)
-  - dataset finding (asymmetric conflicts, c. 1800-1998): axis VOID, sense VOID, outcome VOID, filled 0 void 2  (VERIFY (stated from memory; not opened))
+  - dataset finding (asymmetric conflicts, c. 1800-1998): axis VOID, sense VOID, outcome VOID, filled 0 void 2  (OBSERVED (article read in full by a Gemini reader, 2026-12-14; N=197 wars listed, 170 with approach coded; its outcome 0 pools weak win, stalemate and ongoing))
 
 Lyall & Wilson, 'Rage Against the Machines' (International Organization, 2009)
-  - dataset finding (counterinsurgencies, c. 1800-2005): axis VOID, sense VOID, outcome VOID, filled 0 void 2  (VERIFY (stated from memory; not opened))
+  - dataset finding (counterinsurgencies, c. 1800-2005): axis VOID, sense VOID, outcome VOID, filled 0 void 2  (OBSERVED (article read in full by a Gemini reader, 2026-12-14; N=286 insurgencies 1800-2005, 167 after 1917 with the mechanization index; outcome has 3 levels))
 
 axis x outcome, both filled: n = 2; void (either slot VOID) = 7
   GET_BETTER  CONTESTED  1

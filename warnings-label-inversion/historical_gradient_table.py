@@ -131,8 +131,12 @@ CASES = [
                      outcome=VOID,
                      outcome_note="per-case outcomes in the dataset; reported "
                                   "trend that the weak win more often over time",
-                     source="International Security 26(1), 2001; book 2005 (VERIFY)",
-                     tag="VERIFY (stated from memory; not opened)"),
+                     source="International Security 26(1), 93-128, 2001, "
+                            "doi 10.1162/016228801753212868; book 2005, "
+                            "doi 10.1017/CBO9780511521645",
+                     tag="OBSERVED (article read in full by a Gemini reader, 2026-12-14; "
+                         "N=197 wars listed, 170 with approach coded; its outcome 0 pools "
+                         "weak win, stalemate and ongoing)"),
         ],
     },
     {
@@ -147,8 +151,10 @@ CASES = [
                      outcome_note="mechanization raises capability and lowers "
                                   "local information; which end of the axis that "
                                   "is, is not settled here",
-                     source="International Organization 63(1), 2009 (VERIFY)",
-                     tag="VERIFY (stated from memory; not opened)"),
+                     source="International Organization 63(1), 67-106, 2009, doi 10.1017/S0020818309090031",
+                     tag="OBSERVED (article read in full by a Gemini reader, 2026-12-14; "
+                         "N=286 insurgencies 1800-2005, 167 after 1917 with the "
+                         "mechanization index; outcome has 3 levels)"),
         ],
     },
 ]
@@ -203,9 +209,12 @@ def selftest():
        all(s["outcome"] in OUTCOME for c in CASES for s in c["strategies"]))
     ok("buy_time rows are not placed on the axis",
        all(s["axis"] is VOID for c in CASES for s in c["strategies"] if s["sense"] == "buy_time"))
-    ok("the two named studies are VERIFY",
-       all("VERIFY" in s["tag"] for c in CASES if c["case"].startswith(("Arreguin", "Lyall"))
-           for s in c["strategies"]))
+    named = [s for c in CASES if c["case"].startswith(("Arreguin", "Lyall"))
+             for s in c["strategies"]]
+    ok("the two named studies are OBSERVED, with a doi, a sample size and VOID outcomes",
+       len(named) == 2 and all(s["tag"].startswith("OBSERVED (article read in full")
+                               and "N=" in s["tag"] and "doi 10." in s["source"]
+                               and s["outcome"] is VOID and s["axis"] is VOID for s in named))
     ok("the Minab row has every slot VOID",
        all(s[k] is VOID for c in CASES if "Minab" in c["case"] for s in c["strategies"]
            for k in ("axis", "sense", "outcome", "source")))
