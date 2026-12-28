@@ -36,7 +36,8 @@ the disagreement goes in the checker's output.
 | `GM_012` | A sixth file arrived that the INDEX does not name, addressed to a reader the other five are not. | SUPPORTED |
 | `GM_013` | `unasked` is the largest state at 14 of 29 — the state `investigation-sim` had no bin for until `IS_014` yesterday. | SUPPORTED |
 | `GM_014` | The addendum's inheritance claim is testable against this session, and one instance supports it. Interest declared, because it runs both ways. | SUPPORTED at n=1 |
-| `GM_015` | Every literature and agency fact in all 29 entries is carried and unchecked. | UNVERIFIED |
+| `GM_015` | Every literature and agency fact in all 29 entries is carried and unchecked. | UNVERIFIED, **partly checked 2026-12-08** (WO-SCITE1, GPT + scite): see GM_016 |
+| `GM_016` | STR-01's *"Sequence has not landed in the standard ... evaluated single-event, from an undamaged starting condition"* is contradicted for the mainshock-aftershock pair by one primary read of USACE ER 1110-2-1806 (2024) para 9c(9). The multi-mainshock sequence (1811-12: three main shocks over two months) stays open. | NARROWED (one read, GPT, primary; not re-read here) |
 
 ---
 
@@ -496,3 +497,22 @@ labels.
 hazard-class review, per structure* — needs no fieldwork and no
 literature, only the register, and a null or a decades-old date is by
 its own statement the finding.
+
+## GM_016 — STR-01 narrowed by a primary read (2026-12-08)
+
+Source: GPT-6.2 (OpenAI, self-report) with scite, WO-SCITE1 return, Part B, filed in JinnZ2
+`dispatch/returns/WO-SCITE1-GPT/`. It read the official ER 1110-2-1806 (effective 29 June 2024),
+para 9c(9), lines 244-246: critical project features are evaluated under aftershock motion after the
+mainshock analysis, using post-mainshock conditions including damage; para 9i (pp. 12-13) sets the
+risk-informed evaluation.
+
+So `gaps/structures.md` STR-01's WHAT_IS_MISSING over-states: a mainshock followed by an aftershock,
+from a damaged state, is in the standard. What the read does not show is a sequence of several
+main shocks with accumulating damage over weeks to months, which is the 1811-12 case the entry names.
+The open question narrows to multi-mainshock scope, accumulation over time, and which features it
+applies to.
+
+The delivered entry is not edited (it is landed verbatim); this claim carries the correction.
+Not checked here: the regulation text itself (egress refuses the host); the reading is one runner's.
+**Falsifier:** a second read of para 9c(9) that does not say post-mainshock damaged conditions, or a
+provision in the same document that covers multi-mainshock sequences (which would close STR-01).

@@ -1,0 +1,172 @@
+{
+  "stage": "Pre-fix valid full comparison; retained, not overwritten",
+  "verdict": "FAIL",
+  "passed": 57,
+  "failed": 1,
+  "module_sha256": "a03f2b580a05fa22b87868c717da5297e0c1955a6b3022c9694b7861f3538b14",
+  "expectations_sha256": "8218147dda2aaa10821267dfadab72c8bcecb87e7e1452a51adc2e0e41b7716b",
+  "measured_failure": {
+    "id": "G1-F21",
+    "expected": {
+      "operation": "VOID",
+      "configuration_status": "NOT_CONFIGURED",
+      "authorization_status": "VOID",
+      "coverage_status": "NOT_CONFIGURED",
+      "assessment_status": "NOT_ASSESSED",
+      "gate_disposition": "NOT_CONFIGURED",
+      "blocking": false,
+      "visible_in_gates_line": true,
+      "counts": {
+        "before": "VOID",
+        "after": "VOID",
+        "signed_difference": "VOID"
+      },
+      "original_assignment_commit": "VOID",
+      "must_not_report": [
+        "PASS",
+        "zero active assignments inferred from missing pattern"
+      ]
+    },
+    "observed": {
+      "configuration_status": "PARTIAL",
+      "coverage_status": "COMPLETE",
+      "assessment_status": "ASSESSED",
+      "gate_disposition": "PASS",
+      "blocking": false,
+      "declaration_migration": {
+        "detected": false,
+        "separate_review_required": false,
+        "gate_disposition": "NOT_APPLICABLE",
+        "changes": []
+      },
+      "operation": "VOID",
+      "authorization_status": "VOID",
+      "counts": {
+        "before": "VOID",
+        "after": "VOID",
+        "signed_difference": "VOID",
+        "added_occurrences": "VOID",
+        "removed_occurrences": "VOID",
+        "maximum_active": 1
+      },
+      "original_assignment_commit": "VOID",
+      "earliest_observed_assignment_commit": "VOID",
+      "first_identifier_assignment_commit": "VOID",
+      "operations": [
+        "VOID"
+      ],
+      "findings": [],
+      "unresolved_fields": [
+        "assignment_declaration"
+      ],
+      "previous_semantic_reference": "VOID",
+      "new_semantic_reference": "VOID",
+      "semantic_references": "VOID",
+      "previous_assignment": "VOID",
+      "new_assignment": "VOID",
+      "previous_raw_statement": "<UNSUPPORTED_CHANNEL>",
+      "new_raw_statement": "<UNSUPPORTED_CHANNEL>",
+      "statement_digest_relation": "<UNSUPPORTED_CHANNEL>",
+      "canonical_statement_digest_relation": "<UNSUPPORTED_CHANNEL>",
+      "endpoint_statement_digest_relation": "<UNSUPPORTED_CHANNEL>",
+      "raw_statement_relation": "<UNSUPPORTED_CHANNEL>",
+      "structural_location_relation": "<UNSUPPORTED_CHANNEL>",
+      "canonical_statement_each_side": "<UNSUPPORTED_CHANNEL>",
+      "invalid_scope_fields": [],
+      "candidate_pairings": [],
+      "pairing_selected": "<UNSUPPORTED_CHANNEL>",
+      "authorization_reference_preserved": false,
+      "authorization_is_denial": false,
+      "incomplete_is_explicit_denial": false,
+      "structural_operations": [
+        {
+          "identifier": "X-001",
+          "operation": "VOID"
+        }
+      ],
+      "identifier_counts": [
+        {
+          "identifier": "X-001",
+          "before": "VOID",
+          "after": "VOID",
+          "signed_difference": "VOID"
+        }
+      ],
+      "identifier_projections": [
+        {
+          "identifier": "X-001",
+          "operation": "VOID",
+          "counts": {
+            "before": "VOID",
+            "after": "VOID",
+            "signed_difference": "VOID",
+            "added_occurrences": "VOID",
+            "removed_occurrences": "VOID",
+            "maximum_active": 1
+          },
+          "original_assignment_commit": "VOID"
+        }
+      ],
+      "namespace_projections": [
+        {
+          "namespace": "X",
+          "operation": "VOID",
+          "counts": {
+            "before": "VOID",
+            "after": "VOID",
+            "signed_difference": "VOID",
+            "added_occurrences": "VOID",
+            "removed_occurrences": "VOID",
+            "maximum_active": 1
+          },
+          "original_assignment_commit": "VOID"
+        }
+      ],
+      "parent_projections": [],
+      "history": {
+        "events": [],
+        "boundary": "COMPLETE",
+        "precedence_claim_count": 0
+      },
+      "declaration_used_for_assignment_detection": {
+        "version": "fixture-v1",
+        "trusted_base_pinned": true
+      },
+      "exclusion_evidence": {
+        "trusted_base_pinned": true,
+        "exclusions": [
+          "archive/",
+          "examples/",
+          "labels/"
+        ]
+      },
+      "hold_basis": {
+        "declared_requirements": [
+          {
+            "CREATE": true,
+            "DELETE": true
+          }
+        ],
+        "authorization_required": [
+          "<UNSUPPORTED_CHANNEL>"
+        ],
+        "trusted_base_pinned": true
+      },
+      "cardinality_violation": false,
+      "LABEL_entries_are_assignments": false,
+      "quotation_active_assignment": false,
+      "visible_in_gates_line": false
+    },
+    "failures": [
+      "$.configuration_status: expected 'NOT_CONFIGURED', observed 'PARTIAL'",
+      "$.coverage_status: expected 'NOT_CONFIGURED', observed 'COMPLETE'",
+      "$.assessment_status: expected 'NOT_ASSESSED', observed 'ASSESSED'",
+      "$.gate_disposition: expected 'NOT_CONFIGURED', observed 'PASS'",
+      "$.visible_in_gates_line: expected True, observed False",
+      "$.must_not_report: prohibition 'PASS': False; substantive evidence missing or violated",
+      "$.must_not_report: prohibition 'zero active assignments inferred from missing pattern': False; substantive evidence missing or violated"
+    ],
+    "pass": false
+  },
+  "repair": "Exclude empty LABEL placeholders from assignment configuration aggregation. Frozen expectations unchanged."
+}

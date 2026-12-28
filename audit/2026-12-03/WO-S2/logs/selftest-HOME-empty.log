@@ -1,0 +1,15 @@
+$ HOME=/tmp/empty (identity vars removed) python3 tools/merge_silent_loss.py --selftest
+  ok   a clean three-way merge reads zero loss (not CONSTANT_FIRES)
+  ok   a conflict resolved to p1 reports p2's added line as CONFLICT loss
+  ok   the lost line is still absent at HEAD and found nowhere else
+  ok   a file both sides added, resolved to one, reads BOTH_ADDED with the other build lost
+  ok   a file both sides added, resolved by keeping both, reads BOTH_KEPT with lost 0 (the loss test alone is silent here)
+  ok   HEAD still holds the splice, neither parent
+  ok   a -s ours merge reads ONE_SIDE loss with the file absent at HEAD
+  ok   a line moved within a file is not a loss (multiset test)
+  ok   a lost line present elsewhere at HEAD reads still_absent AND elsewhere (a move, for the reader)
+  ok   a merge whose base is not in the clone is refused, not read against an empty file
+  ok   audit_all walks every merge reachable from HEAD
+  ok   render carries every category and keeps the both-kept count apart from the loss count
+merge_silent_loss selftest: 12 checks, 0 failed
+exit 0

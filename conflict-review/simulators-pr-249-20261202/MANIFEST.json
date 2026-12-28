@@ -1,0 +1,854 @@
+{
+  "mode": "IMPLEMENT; preservation-only self-review, no independent semantic resolution",
+  "original_pr": "https://github.com/JinnZ2/Simulators/pull/249",
+  "main_sha": "aba60efa6931e9e4d44c759562e780ae2a97270c",
+  "original_head_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+  "merge_base_sha": "dd8beb28b248277183611a4144f6a9ed1fcb5818",
+  "conflicting_paths": [
+    "CLAUDE.md"
+  ],
+  "snapshots": [
+    {
+      "source_sha": "dd8beb28b248277183611a4144f6a9ed1fcb5818",
+      "source_path": "CLAUDE.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/dd8beb28b248277183611a4144f6a9ed1fcb5818/CLAUDE.md",
+      "git_blob": "bef4471eb4e13b8cc941af67c5a6c59afb5735d7",
+      "sha256": "d77ae3ba5ffed31b7c0546429854f26a60236ed775ce3417304ff2850b968231",
+      "bytes": 1103952,
+      "preserved_path": "snapshots/merge-base/CLAUDE.md.snapshot"
+    },
+    {
+      "source_sha": "dd8beb28b248277183611a4144f6a9ed1fcb5818",
+      "source_path": "tools/known_answer.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/dd8beb28b248277183611a4144f6a9ed1fcb5818/tools/known_answer.py",
+      "git_blob": "f8a38ae89fa7f6a1aaf85fdad0160349438300d8",
+      "sha256": "41f77570cc8bea61d85746b28f5a98334e91ab692799231e8c7c84796f942b7b",
+      "bytes": 172413,
+      "preserved_path": "snapshots/merge-base/tools/known_answer.py.snapshot"
+    },
+    {
+      "source_sha": "dd8beb28b248277183611a4144f6a9ed1fcb5818",
+      "source_path": "tests/test_known_answer_gate.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/dd8beb28b248277183611a4144f6a9ed1fcb5818/tests/test_known_answer_gate.py",
+      "git_blob": "5ff33f22d574f5c0c77d3d70f997a973caf492fa",
+      "sha256": "53ba8411e6cffb8de9f57cb9a683017320c2638116833812f01085e08ca46af2",
+      "bytes": 16477,
+      "preserved_path": "snapshots/merge-base/tests/test_known_answer_gate.py.snapshot"
+    },
+    {
+      "source_sha": "aba60efa6931e9e4d44c759562e780ae2a97270c",
+      "source_path": "CLAUDE.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/aba60efa6931e9e4d44c759562e780ae2a97270c/CLAUDE.md",
+      "git_blob": "9a674ae6d558345a8fd5abea9a9247324018859d",
+      "sha256": "829bc57dd04b5c0806b32fb01baa527ef1713724506e9ee06c8749b5eda71ea1",
+      "bytes": 1122327,
+      "preserved_path": "snapshots/main/CLAUDE.md.snapshot"
+    },
+    {
+      "source_sha": "aba60efa6931e9e4d44c759562e780ae2a97270c",
+      "source_path": "tools/known_answer.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/aba60efa6931e9e4d44c759562e780ae2a97270c/tools/known_answer.py",
+      "git_blob": "ac010374b960e1f21b438a5efc7ca8cc58250501",
+      "sha256": "7c7db5b1ae8af75b015c6bf5022bcf0298c99a4c004bf662a592e7ceac16d975",
+      "bytes": 176603,
+      "preserved_path": "snapshots/main/tools/known_answer.py.snapshot"
+    },
+    {
+      "source_sha": "aba60efa6931e9e4d44c759562e780ae2a97270c",
+      "source_path": "tests/test_known_answer_gate.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/aba60efa6931e9e4d44c759562e780ae2a97270c/tests/test_known_answer_gate.py",
+      "git_blob": "81eb3bc51ff402736f88b091ea6d663e84a9db9d",
+      "sha256": "d821d03e81dace1601c748009086a078863d1656ea6e533d0ba6fc7da8f2c3bc",
+      "bytes": 16693,
+      "preserved_path": "snapshots/main/tests/test_known_answer_gate.py.snapshot"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "CLAUDE.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/CLAUDE.md",
+      "git_blob": "b04e05988ff34b65a7c6d96943e9140eaf14e714",
+      "sha256": "8f2799794567ad58f35ba54f0097cbfe26a09f662ff32d97362e63c582e9940e",
+      "bytes": 1106113,
+      "preserved_path": "snapshots/original-head/CLAUDE.md.snapshot"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "tools/known_answer.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/tools/known_answer.py",
+      "git_blob": "12feb3b92673ae06c07d7c4ed73a592bafbd74b8",
+      "sha256": "1b83de8bb099f73f1b4bb98006f0580230c80bc32d60d56b2cac2411e179cd65",
+      "bytes": 179605,
+      "preserved_path": "snapshots/original-head/tools/known_answer.py.snapshot"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "tests/test_known_answer_gate.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/tests/test_known_answer_gate.py",
+      "git_blob": "41473cf0adf06808d0b49c6ce98d54a8e20084f6",
+      "sha256": "8bbd8045512167d075e5940b760b4b17e7c6a90d79daff7b4f53c2ab1d77d94c",
+      "bytes": 16755,
+      "preserved_path": "snapshots/original-head/tests/test_known_answer_gate.py.snapshot"
+    }
+  ],
+  "integrated_files": [
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "model-relay/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/model-relay/README.md",
+      "git_blob": "cead06ca50ef0f1358aeb024a7911331766972a2",
+      "sha256": "b65f069acd0cb7f8d16c8b1a451c40d449792ce69e25ff91dfd1859307fcb7e9",
+      "bytes": 2386,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "model-relay/RELAY_LOG.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/model-relay/RELAY_LOG.md",
+      "git_blob": "340325dd87486ac76bd1e1e0093e38731b708683",
+      "sha256": "005ec473955f2a9c0b18f59e1669c8703638e5f43964c799aca1afac76be7b3a",
+      "bytes": 2311,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "model-relay/relay.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/model-relay/relay.py",
+      "git_blob": "9617de2bbc83dc08bf22d9970e502b81bcf9dac1",
+      "sha256": "37890ba67d44dc0feb8e0f9b7103f07e60f0ab9e2f1b6c7d366af008617b9e5e",
+      "bytes": 4736,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "model-relay/samples/relay.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/model-relay/samples/relay.sample.txt",
+      "git_blob": "4a7e37c32b6ecb1ee632a360abe4bfb95052b920",
+      "sha256": "e9afbe410f1439e9382a010ea0a6bcf1a6e4d489b6fc0de3a09264242694e835",
+      "bytes": 322,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/CLAIM_TABLE.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/CLAIM_TABLE.md",
+      "git_blob": "17925adeda8277f15b17c1cfd4e16aeaee828213",
+      "sha256": "6423e9bcab29e4522a2d6623f0317d1997607c3cbbb068c84f6feda313359a4e",
+      "bytes": 5086,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/FIGURES.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/FIGURES.md",
+      "git_blob": "4abf5e80dc42918bb76b02d5da85fa4cfe59eed6",
+      "sha256": "363ed9b32bc2ad2f322ee3fc8c6a3ecc12f75720644386ee06ede61a7b6a2493",
+      "bytes": 1287,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/PROTOCOL_CARD.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/PROTOCOL_CARD.md",
+      "git_blob": "357290f14ee5c0de79eae0b9058bac0eafbdc974",
+      "sha256": "0effd802ac5617a2a9637c0ac1ee8509ce932cbc0c63ffaa7770558bcafd5c3f",
+      "bytes": 3082,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/README.md",
+      "git_blob": "3ff14de30c402d04d0a1289442c99f986d2b2952",
+      "sha256": "2d9783be51e644e3c25a8f258729d25bc1ca978f78045c0fcc0af430249be1ae",
+      "bytes": 5630,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/SOURCES.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/SOURCES.md",
+      "git_blob": "0092adf92d2ab2a1527be8468e0a261df97e70bc",
+      "sha256": "4b4af0f07f6ba27344ec19879bc1fcc7a6376b778da4c7e375cbf7152a5a13a6",
+      "bytes": 1188,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/SOURCE_DROP.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/SOURCE_DROP.md",
+      "git_blob": "18a5138a8775da3cb76faeed2310021eb64c80b6",
+      "sha256": "6f1b4c3ea468a320a11db202415ec72d5817335dba49f83656e3398db0b4887f",
+      "bytes": 67423,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/WORKORDER_ASSESSMENT.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/WORKORDER_ASSESSMENT.md",
+      "git_blob": "bab2a6012b526e9181444202cd92eb6b0ae417dc",
+      "sha256": "d437c61f7f3abaced74745150cdcfaf8f970e2da1b9a079b6b7961e218641835",
+      "bytes": 4687,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/barrier_per_bit.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/barrier_per_bit.py",
+      "git_blob": "59c731cc5fb8bda47b9842fd5304f249195dbf2f",
+      "sha256": "205c5f6187d6ce4602694708fe6b64d68be6e3b5cee046d069385b72bc21d980",
+      "bytes": 9441,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/check.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/check.py",
+      "git_blob": "587a051709aa9315ae212410e7642a4c3af93292",
+      "sha256": "2f82ffa8144e32d7741f4d301dc0eddd9865d1de8c1aef2361d990852d3a4c30",
+      "bytes": 10666,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/citations.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/citations.py",
+      "git_blob": "9df0ff41a1affae3beab2252b5d3b0aeae5e5e51",
+      "sha256": "b6c14c7b6034e664977457941f6e2b8bc790fa977f8f591ddeba40b59f7be632",
+      "bytes": 7072,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/decision.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/decision.py",
+      "git_blob": "53ddd322a63dcdb551a3a1aaa84139ebc7d7e1de",
+      "sha256": "66ea1f8ddc5282d23d9d8fa876da7964e6c6da60db043082521518ed0f7feb1c",
+      "bytes": 6399,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/samples/barrier_per_bit.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/samples/barrier_per_bit.sample.txt",
+      "git_blob": "575a4d013fa5e3e4bbb78f852367eb3801978698",
+      "sha256": "9a1fda336d9543ffb7124e0131967dc76e09d766abd6330e98f41d619b2b6adc",
+      "bytes": 1512,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/samples/check.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/samples/check.sample.txt",
+      "git_blob": "cb2af0f0918424fe890e9aa3e715fd0544ec4232",
+      "sha256": "cf7217d2ef3f0098a44060527381dd8983028fd570aa579e54979952dbfd08ea",
+      "bytes": 3227,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/samples/citations.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/samples/citations.sample.txt",
+      "git_blob": "c4951373a9b69e06d0b52258b22588456f94913e",
+      "sha256": "27dccd99b2fb6f8f4128c62633f5defcb9054547905ae01434ad037bc35d256d",
+      "bytes": 3717,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/samples/decision.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/samples/decision.sample.txt",
+      "git_blob": "580eefc21f365238668401ba4e8595c0e7e3dd80",
+      "sha256": "6b2a96d02d1708b6819a04ca244ffaac516de64ee696bcb1a03be8f11a8155bb",
+      "bytes": 1121,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/samples/sharrock.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/samples/sharrock.sample.txt",
+      "git_blob": "7bbe1fc445c9f0e6f574730f8cfceae4fef5759f",
+      "sha256": "cb5c6548a2d7d6e1413c38685f49009c935ae23792bdac1dd6fc61e8026c4d73",
+      "bytes": 515,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/sharrock.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/sharrock.py",
+      "git_blob": "42bb35dfc3d1c88888e5bd754bc3d81d81857a3a",
+      "sha256": "e8e63bb2540892f813969430ff651e736803b5d6261b9d61a3511e65cfabff3e",
+      "bytes": 3803,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/test_barrier_per_bit.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/test_barrier_per_bit.py",
+      "git_blob": "4e116540aeeefd5530976b6b4a8bc39d4b626fd2",
+      "sha256": "490f2450eb575813d73d73a38b2ad65e75f8171eae98ca4416d1618a8b43e8e5",
+      "bytes": 3782,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/test_citations.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/test_citations.py",
+      "git_blob": "27c51a59d1c5e6285f6d61f4058b222e2d4510ed",
+      "sha256": "b0548a01d5b48c0d8fbbd3f5730751c9ec1cda55f8b6ce58bc780316a65453a0",
+      "bytes": 1874,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/test_decision.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/test_decision.py",
+      "git_blob": "5b443c300b0dac6ca93763810f8b31fa5fddd55b",
+      "sha256": "12916781abd43363bc221134c93ee020a83c2136762f9b41f175f78e86665d88",
+      "bytes": 2843,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "optical-switching-constraint-chain/test_sharrock.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/optical-switching-constraint-chain/test_sharrock.py",
+      "git_blob": "6b6be019715d5bd8b347f59f3436ef1bf39aab4d",
+      "sha256": "2ab0c3d07b7896de7ee027dbb17f66428c25dd50ac3516cdcd304279b4a48717",
+      "bytes": 1473,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/CLAIM_TABLE.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/CLAIM_TABLE.md",
+      "git_blob": "4c374ec9c594d76f0c1b6b9314024452ee776177",
+      "sha256": "cc5499802c290bdce4635da4d0a2a7b01b6b79b5da8c3479bc0f7b1656cda695",
+      "bytes": 7845,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/CONTINUATION_REPORT_V1.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/CONTINUATION_REPORT_V1.md",
+      "git_blob": "f49e849e00383a89abc110410b3fa309b7344f8f",
+      "sha256": "4b9dd43d46d56d3384634a7f126f7dc9f7f2475afcb56bb5bb1bbdb5654b2ea1",
+      "bytes": 48289,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/CONTINUATION_REPORT_V2.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/CONTINUATION_REPORT_V2.md",
+      "git_blob": "61d614fa574b2ce37d18535fda5a948194f20f5c",
+      "sha256": "67e9a92c7192bf1849740d2886c052d4b15cffbb6c66ec3d70d24473c698e161",
+      "bytes": 60875,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/FIGURES.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/FIGURES.md",
+      "git_blob": "6311dda29c531d23baad6c3fdc850461814e23ff",
+      "sha256": "b65f21ae8c75a41ce27cafd42bf83846407388e0f92b350a08e8e2ec6d6e33cc",
+      "bytes": 1008,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/FOLD_ASSESSMENT.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/FOLD_ASSESSMENT.md",
+      "git_blob": "c7aa9e51b373e6ea5a1a38ca2621a94fdd049513",
+      "sha256": "d99d3564c43c0ada1c8c67397eacd1fba0543b11f08414e3eb234a073c3ea1c4",
+      "bytes": 3350,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/GPT_SPEC_0_2.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/GPT_SPEC_0_2.md",
+      "git_blob": "7dc987c387fceb6591446ad44eb3750ae6db0fcd",
+      "sha256": "5178eef79b758f908a127a83a54662d4997ffa2c508d9619ce85bc7964b0f848",
+      "bytes": 16066,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/README.md",
+      "git_blob": "ebe1c117f6eafe09ef94846051c275f419bdf188",
+      "sha256": "f390957519034a3a2d169564a9aca7ea77645bda582e482e2d8f1a91a027dc7d",
+      "bytes": 7448,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/SOURCES.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/SOURCES.md",
+      "git_blob": "a470eb74d506a3c22af8b28b693b40d35b160bd6",
+      "sha256": "e65ff4cbd5751fccc89f5ab7eb9b9cde87af1924e5d2b27688f1dafb7d392dc5",
+      "bytes": 995,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/WORKORDER_ASSESSMENT.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/WORKORDER_ASSESSMENT.md",
+      "git_blob": "a4af037e4673466a1db16fc22b309246302fc680",
+      "sha256": "7724e6a61ee924228909416654e379bb2b0e7fb5412e4110e46dcd2bf4b91043",
+      "bytes": 5556,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/check.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/check.py",
+      "git_blob": "2216fb23ec5ec2a73c14438b0f1985c48973b28e",
+      "sha256": "e317612539fa4e119e39db19e3c275dae87f3a495c663b4f6d9f51e13d44ab81",
+      "bytes": 11563,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/claims/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/claims/README.md",
+      "git_blob": "4da97962fa9839e2a49565a30579894bbf29820b",
+      "sha256": "4757cbd127f7caf850b48db437c0bc4127446ab9327c9ecda5fb3c46f3da124b",
+      "bytes": 1325,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/claims/claim_tracker.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/claims/claim_tracker.py",
+      "git_blob": "81cf83456d7bde9624d2d4e0f97321af7b2e71b4",
+      "sha256": "a57feee2c58d94bb8bd083141ae3e29d8a98312ba8e4b6e800b5e1ee38201412",
+      "bytes": 6220,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/claims/claims.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/claims/claims.jsonl",
+      "git_blob": "b82a21a256378a2dbdcdd3adf80c068e9fabca8d",
+      "sha256": "323613eae620ecdd77d2276ba2181e37c7087fe18053a8e591e1ff7739e7fe0e",
+      "bytes": 2393,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/claims/test_claim_tracker.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/claims/test_claim_tracker.py",
+      "git_blob": "6228dbac03ecd58482a8965c2b2c9e82184d8447",
+      "sha256": "64865478082f8cc8145ee3542244c5c9253aedc9ea035c27bc83b5645c97512c",
+      "bytes": 2687,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/confound_record.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/confound_record.py",
+      "git_blob": "669c98f7adda8499f3a11dfcc649181934183b65",
+      "sha256": "e88920ea686f8f4836fc5a562a694530fd2f8edeae6d674745787f7dc50acecd",
+      "bytes": 8642,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/fold_probe.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/fold_probe.py",
+      "git_blob": "fdf1e0bad89d66a3ed5d376edf07dcfbd0f819a5",
+      "sha256": "91224720968f111f1c6b857e0393341dfaa923931dcc6d3de22ec3c56b52003b",
+      "bytes": 2814,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_1/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_1/README.md",
+      "git_blob": "1bc904ec6100a2158719005c50dd30e20d365170",
+      "sha256": "1b90125374fbbc158d3ceb99a58661ab0bb265cec8753ebb6360c8bb606948db",
+      "bytes": 1894,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_1/demo_output.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_1/demo_output.jsonl",
+      "git_blob": "7cbbc72d516f1bb0c226215460aabdb7ce24a55c",
+      "sha256": "194c07a6bb7f31ef7302be267849140e3a70185372adeb0f228afa428b5aea74",
+      "bytes": 3320,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_1/scope_audit_lab/__init__.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_1/scope_audit_lab/__init__.py",
+      "git_blob": "d4113e86c38d98735a9b7faf7fa1d7a19df284e8",
+      "sha256": "e8a61bfcefd4f5719926b4afb8d6229fae5e571bc1300ceb586a5e21c01a818d",
+      "bytes": 110,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_1/scope_audit_lab/__main__.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_1/scope_audit_lab/__main__.py",
+      "git_blob": "b82cd9f67b73052821a6dd26e699d589ae479387",
+      "sha256": "12d182a91aedb88cfeb7f482d12ce11d53e26cfaacbdf7c7a2391525c98c2321",
+      "bytes": 4428,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_1/scope_audit_lab/core.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_1/scope_audit_lab/core.py",
+      "git_blob": "8b7e02932db92afe83a7faa3896fb6474f14a6a6",
+      "sha256": "e7b30e82e2ef68a72b35877db693306f426a3f8316c5ccb07c172911b5d3f940",
+      "bytes": 9458,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_1/tests/test_core.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_1/tests/test_core.py",
+      "git_blob": "4ed68983a7b68c87f306b4d65bf1b5a58db6820d",
+      "sha256": "faa89d3c1c12a4140f9c9bd4772c514ecfcab156d5ae132aff912098f902531b",
+      "bytes": 3418,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/README.md",
+      "git_blob": "4d6894ec87da2f567cab036a1f934769cb804a41",
+      "sha256": "0aa6859a7d209751310cbc0fde1e1a3e1244272bda15c15c1e29405077850640",
+      "bytes": 3948,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/demo_output.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/demo_output.jsonl",
+      "git_blob": "570af8418b3207a5cf2dce57ea7da7acbc6f1e38",
+      "sha256": "36d1c7c0e58e0e13b740fa8c05912946d0045c6896c71b5ea9614dfda598269f",
+      "bytes": 3320,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/scope_audit_lab/__init__.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/scope_audit_lab/__init__.py",
+      "git_blob": "931dfe9d611a4a8eb2c4b45b255562e9e2c61dde",
+      "sha256": "0761c31ebee7159e808df6ce53adfc230e8219ec7e003652a2291063a8493bc3",
+      "bytes": 110,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/scope_audit_lab/__main__.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/scope_audit_lab/__main__.py",
+      "git_blob": "8b4e62fa9a8da9d70aa48eef409a84631e8df7e9",
+      "sha256": "ef08dfc7a53c5cb1b178200d6dcc18ded3b4d2f1d1ca3c338ae01a3a03abb150",
+      "bytes": 8299,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/scope_audit_lab/core.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/scope_audit_lab/core.py",
+      "git_blob": "87195e9f55c58b052960b5e4115b3f23896380f2",
+      "sha256": "2b50185710382e1259013c952f3a4612e2fd0c57ebf33c3455d8ce539b196b21",
+      "bytes": 10405,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/scope_audit_lab/transitions.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/scope_audit_lab/transitions.py",
+      "git_blob": "c998f517beab1c8171ad5684d420686d1c4e4ea0",
+      "sha256": "8828dc431e5c4c5775b72d2025f3c5d301fd1a551c7889a49fe90036e66234d1",
+      "bytes": 8412,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/tests/test_core.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/tests/test_core.py",
+      "git_blob": "4ed68983a7b68c87f306b4d65bf1b5a58db6820d",
+      "sha256": "faa89d3c1c12a4140f9c9bd4772c514ecfcab156d5ae132aff912098f902531b",
+      "bytes": 3418,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/tests/test_transitions.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/tests/test_transitions.py",
+      "git_blob": "9b823e3b67dfbf56b2c8012fa3d06b6c66182945",
+      "sha256": "3fcb9c3034e708b94a10da891ea341258a1877b21ff0a5ac4b768025aedca646",
+      "bytes": 8950,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_2/transitions_demo.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_2/transitions_demo.jsonl",
+      "git_blob": "0c2c38ac17cf3d3a9a6cfe9a71a260841e61d933",
+      "sha256": "46cd48b2dd2cfd2d3dc91721d374866b9d51ac0664eeadc151ae3ac4cf9388db",
+      "bytes": 2899,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/README.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/README.md",
+      "git_blob": "cc0b7cb180fce1610dc6564f7afe185a80c743a2",
+      "sha256": "7101f5e24c204d5c7a72c654524ae48a7756864879a2f150aa03ce7ca56c4585",
+      "bytes": 6610,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/demo_output.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/demo_output.jsonl",
+      "git_blob": "d986a740430c77b0d1522e83ed7c43808b222c03",
+      "sha256": "61e6051860b01d5cb40e71ec1551772681e06106ca058a75ffd988093c204155",
+      "bytes": 3320,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/experiments_demo.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/experiments_demo.jsonl",
+      "git_blob": "6226dc793fddac0807d357b574c587750e287daa",
+      "sha256": "393fdf65f792971510041144aa5b8197b41754d84bb579f39626d0aa864d056d",
+      "bytes": 125770,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/scope_audit_lab/__init__.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/scope_audit_lab/__init__.py",
+      "git_blob": "8132b0fe3090b2766b8587bb2cd8318fda42757d",
+      "sha256": "fa74866d97a4390221834cb1809e6605c1d143d699e104d07404ece71f0586b3",
+      "bytes": 110,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/scope_audit_lab/__main__.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/scope_audit_lab/__main__.py",
+      "git_blob": "be84d232bdc80bac10255e13b606b46814813860",
+      "sha256": "66eb2507c7a0bd45f1972c98683c403ecd6ba012e7990345a5abaee4a815679e",
+      "bytes": 17253,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/scope_audit_lab/core.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/scope_audit_lab/core.py",
+      "git_blob": "87195e9f55c58b052960b5e4115b3f23896380f2",
+      "sha256": "2b50185710382e1259013c952f3a4612e2fd0c57ebf33c3455d8ce539b196b21",
+      "bytes": 10405,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/scope_audit_lab/experiments.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/scope_audit_lab/experiments.py",
+      "git_blob": "9c529cc3663e01c555973585a10d9fa3a790dc73",
+      "sha256": "8af7028c47c27fa7e95d330bdc52106c1c515cf51e9273cf8deeca9e446f3cf6",
+      "bytes": 18857,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/scope_audit_lab/transitions.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/scope_audit_lab/transitions.py",
+      "git_blob": "c998f517beab1c8171ad5684d420686d1c4e4ea0",
+      "sha256": "8828dc431e5c4c5775b72d2025f3c5d301fd1a551c7889a49fe90036e66234d1",
+      "bytes": 8412,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/tests/test_core.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/tests/test_core.py",
+      "git_blob": "4ed68983a7b68c87f306b4d65bf1b5a58db6820d",
+      "sha256": "faa89d3c1c12a4140f9c9bd4772c514ecfcab156d5ae132aff912098f902531b",
+      "bytes": 3418,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/tests/test_experiments.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/tests/test_experiments.py",
+      "git_blob": "1cf65f5b566304f9cbc0d1590d61fd8a24259fff",
+      "sha256": "03216fb10cbf5cfb114d62970d4494012216a0e9f56f6f9a6f8cf7110a40a9ca",
+      "bytes": 13574,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/tests/test_transitions.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/tests/test_transitions.py",
+      "git_blob": "9b823e3b67dfbf56b2c8012fa3d06b6c66182945",
+      "sha256": "3fcb9c3034e708b94a10da891ea341258a1877b21ff0a5ac4b768025aedca646",
+      "bytes": 8950,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/lab_0_3/transitions_demo.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/lab_0_3/transitions_demo.jsonl",
+      "git_blob": "8a6adf1472c4a3ef9cbe58d050d6fc684e898b19",
+      "sha256": "020587b1e5c967e7a81acd7b51bbc9f648c3730836f34d8e060a40546033e0d7",
+      "bytes": 2899,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/null_expectation.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/null_expectation.py",
+      "git_blob": "a66290bb3856c2efe21c5fadf38f93654316aa89",
+      "sha256": "246484e9cc2a0efb9796e4106fdf41ab7f2cbdf7da2d7c0ca040825762a6957f",
+      "bytes": 5704,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/real_scan/PREREGISTRATION.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/real_scan/PREREGISTRATION.md",
+      "git_blob": "c592646c06b005da40dbf595ade8ef9bd442ca82",
+      "sha256": "d81c006abeaaa6266ee0028eb77ae6d37beed944cb29db230ac8162e8204fcc6",
+      "bytes": 2570,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/real_scan/RESULTS.md",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/real_scan/RESULTS.md",
+      "git_blob": "431e59eb321e5aecc671e49a13e77a67d4c734f7",
+      "sha256": "35919ee7215d916972cf23cc63743b58d3984fce6385a98e6fefe26daab459fe",
+      "bytes": 2622,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/real_scan/run_scan.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/real_scan/run_scan.py",
+      "git_blob": "97a70168f7332d6d6d4cea31abc42be0d970cd75",
+      "sha256": "ed03ca4bab621bff7bbd26a447c8f933ac4eef1e4eef282888dacce3ab5e5296",
+      "bytes": 7875,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/real_scan/series.json",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/real_scan/series.json",
+      "git_blob": "9bac2a7e58bccfd36be795dd7b5e7c96ec7a664e",
+      "sha256": "455bbb1110f6235ff258483f90470632e93efe93d6939fd02afabb2b32c811d7",
+      "bytes": 10565,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/real_scan/stream.jsonl",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/real_scan/stream.jsonl",
+      "git_blob": "99c0d38fd22ab79858448fd48652885eaa7c2e31",
+      "sha256": "f7fe8b4c66bd282a1a07bb4d133f13a8019dc763f28ed4ef581c6cca60538e2b",
+      "bytes": 578898,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/samples/check.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/samples/check.sample.txt",
+      "git_blob": "39267505778827957f23ddacc56a072f800efe75",
+      "sha256": "02b58f83717c1b139351f3bb77dfe7d477fe0b52c2525b47a15f2cf5aa814dbf",
+      "bytes": 2732,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/samples/claim_tracker.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/samples/claim_tracker.sample.txt",
+      "git_blob": "d2cca769e916a149ecb8856b4f2fee77351d19bc",
+      "sha256": "013ff9e40930db4f341278daa456d23a1cc89ce077cdea31a0b2d43568a7e9e4",
+      "bytes": 633,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/samples/confound_record.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/samples/confound_record.sample.txt",
+      "git_blob": "2829cfcdac10441b3602523ef96b80ede3ddd3a1",
+      "sha256": "bec40315f79536126f42383ba9383020c5497a8fb13c12efe5c220a39a6a110e",
+      "bytes": 674,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/samples/fold_probe.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/samples/fold_probe.sample.txt",
+      "git_blob": "4d8ee94104a9422578c2d113233f5921fe829fd5",
+      "sha256": "3d98bcb90040ebf7a8324def0998a2b15eb5d481a1769d0c6252192d02348828",
+      "bytes": 603,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/samples/null_expectation.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/samples/null_expectation.sample.txt",
+      "git_blob": "035513e9388e98227aef29e1864fcb8abd8df78c",
+      "sha256": "dce0943760c82f067ab5b55e6d7577e50d4be88cd1813aa85195b5e8e6a9d79e",
+      "bytes": 593,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/samples/real_scan.sample.txt",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/samples/real_scan.sample.txt",
+      "git_blob": "9afb7c19b01644f7d25596d418fda183f53ea6c1",
+      "sha256": "79b7700ce3bb8e680512cbff9c0d1b72a778da70f7f069911136a6ea9bac3604",
+      "bytes": 1536,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/test_confound_record.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/test_confound_record.py",
+      "git_blob": "784d273a3d41b4f792ee144ee4003bbbe06c37fb",
+      "sha256": "2c6ab0ee142b515ec1b3439188f5258864017269bf38071e4cf07809093da923",
+      "bytes": 3759,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/test_fold_probe.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/test_fold_probe.py",
+      "git_blob": "b6301d42c75e5a1725ceb0521ca9c437dc8d4bd9",
+      "sha256": "c98fe7e40ab277152ea85856ce6a2060e0e201becf4fa12420d0fcdb3ffbd9f7",
+      "bytes": 877,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+      "source_path": "scope-audit-lab/test_null_expectation.py",
+      "source_url": "https://github.com/JinnZ2/Simulators/blob/0d5aa58a8423db254b3e6858d9e265d296d4cd55/scope-audit-lab/test_null_expectation.py",
+      "git_blob": "82563f510e3b904f0346b253dbafc2e5d274edb2",
+      "sha256": "e7a89ae6c5afa6303f9a88c3e8db313941892d2a038bb8a2a97cf24ad5b3389a",
+      "bytes": 3509,
+      "integration": "original bytes at canonical newly-added path; main path absent"
+    },
+    {
+      "source_path": "tools/known_answer.py",
+      "integration": "clean Git merge plus main-line and original-insert retention assertions",
+      "git_merged_blob": "24af5825bd0c8fc2cae856636584aee7eac9401e",
+      "sha256": "14d5c8e23a927a22fd2a6a16f659988309f21ed3e404a8707d18e97b425ae045"
+    },
+    {
+      "source_path": "tests/test_known_answer_gate.py",
+      "integration": "clean Git merge plus main-line and original-insert retention assertions",
+      "git_merged_blob": "eaa157b9b324658ae135f67701bc8fa6ac7935eb",
+      "sha256": "a5611e8c88c895ecbc48d0612b24bceed4ee8d399cccd48f59ea02c7cb1b45ad"
+    }
+  ]
+}

@@ -10,7 +10,6 @@ only because the brief says to run the full toolbox.
 | tool | trigger that needed it | run | date | needed for |
 |---|---|---|---|---|
 | equation_family_swap | 33 of 64 nudges move nothing detectable (card CC_003) | run_11 | 2026-11-10 | specific: the unlooked-at slot, fire cycle as a threshold reset |
-| residual_regression | 33 of 64 nudges move nothing detectable (card CC_003) | run_11 | 2026-11-10 | full toolbox |
 | assumption_block_trace | 33 of 64 nudges move nothing detectable (card CC_003) | run_11 | 2026-11-10 | full toolbox |
 | ablation | same shape across three families (card CC_004) | run_12 | 2026-11-11 | full toolbox |
 | multi_seed_ensemble | same shape across three families (card CC_004) | run_12 | 2026-11-11 | full toolbox |
@@ -19,7 +18,6 @@ only because the brief says to run the full toolbox.
 | residual_regression | same shape across three families (card CC_004) | run_12 | 2026-11-11 | full toolbox |
 | assumption_block_trace | same shape across three families (card CC_004) | run_12 | 2026-11-11 | full toolbox |
 | equation_family_swap | N misclosure near-identical across seeds (card CC_001) | run_10 | 2026-11-10 | full toolbox |
-| parameter_recovery | N misclosure near-identical across seeds (card CC_001) | run_10 | 2026-11-10 | full toolbox |
 | assumption_block_trace | N misclosure near-identical across seeds (card CC_001) | run_10 | 2026-11-10 | full toolbox |
 | multi_seed_ensemble | grid converges onto the ODE at spot 0.2, drought >= 0.5, read by eye (card CC_002) | run_8 | 2026-11-11 | specific: 10 reps on one seed; the spread of the grid-minus-ODE gap is not known |
 | equation_family_swap | grid converges onto the ODE at spot 0.2, drought >= 0.5, read by eye (card CC_002) | run_8 | 2026-11-11 | specific: the branching-process family named by the run is a placeholder branch |
@@ -34,15 +32,23 @@ backwards by the session that ran them, not an instruction from the rule's autho
 | multi_seed_ensemble | same shape across three families, first hand (card CC_005) | run_13 | 2026-11-11 | full toolbox |
 | equation_family_swap | same shape across three families, first hand (card CC_005) | run_13 | 2026-11-11 | full toolbox |
 | parameter_recovery | same shape across three families, first hand (card CC_005) | run_13 | 2026-11-11 | full toolbox |
-| residual_regression | same shape across three families, first hand (card CC_005) | run_13 | 2026-11-11 | full toolbox |
 | assumption_block_trace | same shape across three families, first hand (card CC_005) | run_13 | 2026-11-11 | full toolbox |
 | equation_family_swap | run_10 trigger re-run, N misclosure near-identical across seeds (card CC_001) | run_14 | 2026-11-11 | full toolbox |
-| parameter_recovery | run_10 trigger re-run, N misclosure near-identical across seeds (card CC_001) | run_14 | 2026-11-11 | full toolbox |
 | assumption_block_trace | run_10 trigger re-run, N misclosure near-identical across seeds (card CC_001) | run_14 | 2026-11-11 | full toolbox |
-| residual_regression | run_11 trigger re-run, 33 of 64 nudges move nothing detectable (card CC_003) | run_15 | 2026-11-11 | full toolbox |
 | equation_family_swap | run_11 trigger re-run, 33 of 64 nudges move nothing detectable (card CC_003) | run_15 | 2026-11-11 | full toolbox |
-| parameter_recovery | run_11 trigger re-run, 33 of 64 nudges move nothing detectable (card CC_003) | run_15 | 2026-11-11 | full toolbox |
 | assumption_block_trace | run_11 trigger re-run, 33 of 64 nudges move nothing detectable (card CC_003) | run_15 | 2026-11-11 | full toolbox |
+
+2026-12-16 (run_23..26 session), two rows on runs 13-15 not cleared, with the reason:
+
+```text
+parameter_recovery / run_13      not run. run_13's pipeline is a rule detector on text records with no
+                                 continuous parameter; outputs_at(theta, seed) cannot be built from run_13
+                                 without inventing one. Whether a tool whose inputs a run cannot supply
+                                 counts as run is the gate rule's call (JinnZ2), not this session's.
+equation_family_swap / run_8, 10-15   blocked_on unchanged: rp_engine.find() at c25886f finds the engine;
+                                 its only components are its own (forest_n under nonlinear only). No ledger
+                                 component runs under a second family.
+```
 
 ## Cleared
 
@@ -60,6 +66,12 @@ used_in lists that run). tools/check_ledger.py enforces all three. Rows are move
 | parameter_recovery | 33 of 64 nudges move nothing detectable (card CC_003) | run_11 | 2026-11-10 | run_17 | six parameters across run_15 classes: 3 RECOVERED, 2 PARTIAL, aG NOT_IDENTIFIABLE |
 | residual_regression | N misclosure near-identical across seeds (card CC_001) | run_10 | 2026-11-10 | run_18 | N misclosure on method vs biology over 36 configurations: METHOD_ARTIFACT once the counter error is declared, UNEXPLAINED without |
 | residual_regression | run_10 trigger re-run, N misclosure near-identical across seeds (card CC_001) | run_14 | 2026-11-11 | run_18 | N misclosure on method vs biology over 36 configurations: METHOD_ARTIFACT once the counter error is declared, UNEXPLAINED without |
+| residual_regression | 33 of 64 nudges move nothing detectable (card CC_003) | run_11 | 2026-11-10 | run_25 | run_11 reading on 60 nudges vs 3-seed scatter (method) and effect on seeds 3-12: BIOLOGY, R2 0.927 on the 33 |
+| parameter_recovery | N misclosure near-identical across seeds (card CC_001) | run_10 | 2026-11-10 | run_23 | dep, dt, p_ign with and without N_mis: dt NOT_IDENTIFIABLE from the outputs, RECOVERED through N_mis alone; p_ign PARTIAL -> BIASED with N_mis |
+| residual_regression | same shape across three families, first hand (card CC_005) | run_13 | 2026-11-11 | run_26 | detector misses on 10 records vs hand (method) and content: UNEXPLAINED at n 10 (a three-way AND is not linear) |
+| parameter_recovery | run_10 trigger re-run, N misclosure near-identical across seeds (card CC_001) | run_14 | 2026-11-11 | run_23 | dep, dt, p_ign with and without N_mis: dt NOT_IDENTIFIABLE from the outputs, RECOVERED through N_mis alone; p_ign PARTIAL -> BIASED with N_mis |
+| residual_regression | run_11 trigger re-run, 33 of 64 nudges move nothing detectable (card CC_003) | run_15 | 2026-11-11 | run_25 | run_11 reading on 60 nudges vs 3-seed scatter (method) and effect on seeds 3-12: BIOLOGY, R2 0.927 on the 33 |
+| parameter_recovery | run_11 trigger re-run, 33 of 64 nudges move nothing detectable (card CC_003) | run_15 | 2026-11-11 | run_24 | the twelve run_15 parameters run_17 left out: 9 RECOVERED, 3 PARTIAL; kill_T, season RECOVERED on a second observation set |
 
 run_8 was REPORTED until its original code arrived 2026-11-11; INCOMPLETE is PROPOSED by the filing session.
 
