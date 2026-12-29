@@ -64,7 +64,7 @@ REDACT = [
     (r"`?as_received/[^\s`)]*`?", "[an excluded file]", "excluded file"),
     (r"\(Manus's 12-record run\)", "(a 12-record run by another session)", "a session name"),
     (r"\bManus\b", "[another session]", "a session name"),
-    (r"\bKavik\b", "[a person]", "a person's name"),
+    (r"\bJinnZ2\b(?= \+ Claude)|(?<=decided by )the owner\b", "[a person]", "a person's name"),
     (r"chat-side Claude", "[another session]", "a session name"),
     (r"Claude Code session", "[the coding session]", "a session name"),
     (r"the GPT-6 reader's", "a reader's", "reader names"),
@@ -109,7 +109,7 @@ REDACT_V2 = [
     (r"\[readings folder\]", "the readings folder (not included)", "P5: pointer to a folder not included"),
 ]
 LATE = [(r"(the )?\[the pre-registration file, excluded\] status note on \[an excluded change\]", "a status note in an excluded file", "excluded file")]
-BANNED = [r"\bamendment\b", r"claude", r"kimi", r"\bgpt", r"manus", r"kavik", r"simulators", r"jinnz2", r"thermodynamic", r"formula-audit",
+BANNED = [r"\bamendment\b", r"claude", r"kimi", r"\bgpt", r"manus", r"jinnz\b", r"simulators", r"jinnz2", r"thermodynamic", r"formula-audit",
           r"\btaf\b", r"key_v2", r"key a1", r"key_a1", r"amendment_options", r"\b[0-9a-f]{7,64}\b",
           r"readings/", r"github", r"\bgrok\b"]
 ALLOW = {"CONFUSION_REQUEST.md": [r"\bgrok\b"]}     # the reader's own name, in its own Reader slot

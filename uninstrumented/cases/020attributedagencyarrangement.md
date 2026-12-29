@@ -29,7 +29,7 @@ suspicion.
 Two facts sit side by side: the cause is public, numeric, and boring; the reading is
 strategic. That is `013` Q4 — record intact and unread — arriving in a comment section.
 
-## THE SHAPE (Kavik's, extended in conversation)
+## THE SHAPE (the owner's, extended in conversation)
 
 Self-model mirrored back; fear as the output. Extended:
 

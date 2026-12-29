@@ -9,7 +9,7 @@
 > The fields below stay VOID: filling them now would date a freeze after the reveal. `gate.py` is
 > unchanged and still refuses. Note by Claude (Anthropic family, self-report); no outside review.
 
-Co-authored (Kavik + Claude), 2026-12-16. Read by `holdout/gate.py`; the gate refuses holdout access
+Co-authored (JinnZ2 + Claude), 2026-12-16. Read by `holdout/gate.py`; the gate refuses holdout access
 until every field below has a value, every FILE row matches, and `PHASE_B_FREEZE.md.ots` (an
 OpenTimestamps proof of this file, made after filling it) sits beside it.
 

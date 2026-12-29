@@ -6,7 +6,7 @@ Folder: route-independence/
 Additive to A-6. A-3.1 rules apply.
 
 ## 1. ORIGIN
-OBSERVED (Kavik): a person of mixed descent can be welcomed on several
+OBSERVED (the owner): a person of mixed descent can be welcomed on several
   reservations while not being part of those peoples, and so does not
   receive the same treatment. The reason given is that the resources
   there are limited and gated by state and other regulation. Many
@@ -123,7 +123,7 @@ E-A6-3 REVISED: residence_presuming_paths >= 1 (unit: evidence
           criterion's wording.
 
 ## 6. SCOPE LIMITS
-- No person's family history goes in this folder. Kavik's statement is
+- No person's family history goes in this folder. The owner's statement is
   carried in section 1 in general form only.
 - One consolidation chain proves nothing about all recognized units.
   Report per chain.

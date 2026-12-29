@@ -8,7 +8,7 @@ A-3.1 rules apply: counts carry units, falsifier == NOT prediction,
 NONE vs NOT_RECORDED, coverage printed with every hold.
 
 ## 1. ORIGIN
-OBSERVED (Kavik): on a reservation, among the Amish, or anywhere else,
+OBSERVED (the owner): on a reservation, among the Amish, or anywhere else,
   a person is still gated by the same things — by community, state,
   county, and other layers. Whatever the setting, the basic needs of life
   have no way out except through the money token. Her framing, carried

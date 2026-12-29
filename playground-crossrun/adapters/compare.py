@@ -213,7 +213,7 @@ def r_into_p_rows():
 
 # ------------------------------------------------------------------ coincidence cards
 SHARED_SOURCE = (
-    "Both playgrounds were built in sessions directed by one operator (Kavik) on 2026-11-11. #257 records its "
+    "Both playgrounds were built in sessions directed by one operator (the owner) on 2026-11-11. #257 records its "
     "input (SPEC_GPT.md, WORK_ORDER.md, verbatim); the study-aperture playground records none in its tree or "
     "its commit messages. ORIGIN_NOTE.md (operator statement relayed 2026-11-11, CARRIED, not found in either "
     "tree) states the study-aperture builder did NOT receive SPEC_GPT.md and received only chat-side work orders, "

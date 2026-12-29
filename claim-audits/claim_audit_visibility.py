@@ -6,7 +6,7 @@ CC0-1.0.  stdlib only.  single file.
 Same verdict shape as adversarial_corpus.py / claim_audit_spin.py.
 
 SEPARATION FIRST
-    Attribution is marked per claim. K = Kavik's move, M = model overlay.
+    Attribution is marked per claim. K = the owner's move, M = model overlay.
     Auditing the overlay as though it were the claim wastes both our time.
 
 VERDICT CODES
@@ -28,7 +28,7 @@ from collections import Counter
 @dataclass
 class Claim:
     cid: str
-    who: str          # K = Kavik | M = model overlay
+    who: str          # K = the owner | M = model overlay
     text: str
     verdict: str
     why: str
@@ -234,7 +234,7 @@ def report():
         print(f"{c.cid:<6}{c.who:<5}{c.verdict:<20}{c.text[:44]}")
 
     print(f"\n  {dict(tally)}")
-    print(f"  attribution: {dict(by_who)}  (K = Kavik, M = model overlay)")
+    print(f"  attribution: {dict(by_who)}  (K = the owner, M = model overlay)")
 
     k_broken = [c for c in CLAIMS if c.who == "K" and c.verdict not in
                 ("SOUND", "VERIFIED")]

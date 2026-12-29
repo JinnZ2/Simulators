@@ -17,8 +17,8 @@ Pin = namedtuple("Pin", "pin_id item repo commit path sha256 anchor note")
 PINS = (
     Pin("P1-taf-unknown-axis", 1, "thermodynamic-accountability-framework",
         "16285cccdd48d608067b9bca50bd6ac683fe860a", "calibration/unified_audit.py",
-        "fcccb9af8d8edb01940a09a639be2ff376c53781097b5562f8745a084c368a49",
-        "UNKNOWN is deliberately absent (2026-11-11, decided by Kavik)",
+        "99a9c378763c513e71f9239ea4501a70d4d0486de39f19be8ff43c2d8e1f0bbe",
+        "UNKNOWN is deliberately absent (2026-11-11, decided by the owner)",
         "no composite: UNKNOWN moved off the severity rank onto its own coverage axis"),
     Pin("P5-ladder-shared-ancestry", 5, "formula-audit",
         "4345de69c19429a876f5b16aaf32666a1b00db59", "infer/ladder.py",
@@ -47,7 +47,7 @@ PINS = (
         "expiry_condition register; keys differ from cplay ExpiryTrigger (kind, target, condition)"),
     Pin("P11-taf-expiry-field", 11, "thermodynamic-accountability-framework",
         "16285cccdd48d608067b9bca50bd6ac683fe860a", "calibration/unified_audit.py",
-        "fcccb9af8d8edb01940a09a639be2ff376c53781097b5562f8745a084c368a49",
+        "99a9c378763c513e71f9239ea4501a70d4d0486de39f19be8ff43c2d8e1f0bbe",
         "expiry_condition (VOID allowed). UNKNOWN is not a severity.",
         "the main 16285cc expiry_condition field on coverage entries"),
 )

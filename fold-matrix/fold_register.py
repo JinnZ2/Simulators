@@ -17,7 +17,7 @@ import re
 import sys
 
 UNFILLED = None          # refused, not zero
-KAVIK = "kavik"          # term she named
+OWNER = "owner"          # term she named
 CAND = "candidate"       # proposed for her to cut or keep
 
 # ---------------------------------------------------------------------
@@ -55,7 +55,7 @@ GRID_CELLS = {
 
 REGISTER = {
     "money": {
-        "source": KAVIK,
+        "source": OWNER,
         "substitutes_for": "skill + time + labor",
         "sign_storage": "signed",
         "residual_tell": "false cutoff -- 'we don't have the money' closes the "
@@ -64,7 +64,7 @@ REGISTER = {
                         "fabricated machines BEFORE backers. Money followed proof.",
     },
     "procedure": {
-        "source": KAVIK,
+        "source": OWNER,
         "substitutes_for": "doing",
         "sign_storage": "unsigned_positive",
         "residual_tell": "abstraction stacks on abstraction; compounds with money "
@@ -72,7 +72,7 @@ REGISTER = {
         "counter_case": UNFILLED,
     },
     "regulation": {
-        "source": KAVIK,
+        "source": OWNER,
         "substitutes_for": "enforcement of the procedure->money link",
         "sign_storage": "unsigned_positive",
         "residual_tell": "adds a folded term rather than a measurable one",
@@ -80,7 +80,7 @@ REGISTER = {
                         "self-builder has the consequence built in",
     },
     "optimization": {
-        "source": KAVIK,
+        "source": OWNER,
         "substitutes_for": "a chosen objective + a trajectory + a scope, all dropped",
         "sign_storage": "unsigned_positive",
         "residual_tell": "each folded term carries its own dependency tree; folding "
@@ -90,7 +90,7 @@ REGISTER = {
                         "set, not rare. Failure mode is a TRUNCATED optimizer.",
     },
     "efficiency": {
-        "source": KAVIK,
+        "source": OWNER,
         "substitutes_for": "output/input under an unstated boundary and horizon",
         "sign_storage": "unsigned_positive",
         "residual_tell": "quoted scope-free, so it reads as a property of the thing "
@@ -99,7 +99,7 @@ REGISTER = {
                         "-- comparison against a function set never enumerated",
     },
 
-    # ---- candidates: same signature, not yet cut by Kavik ----
+    # ---- candidates: same signature, not yet cut by the owner ----
     "merit": {
         "source": CAND,
         "substitutes_for": "a measurement chain that has lost its referent",

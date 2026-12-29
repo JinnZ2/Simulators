@@ -31,11 +31,11 @@ referent. That comparison is NOT_RUN, because no chunk was received.
 
 ```
   Name adopted:   NONE  (left unnamed rather than forcing one)
-  Source:         Kavik
+  Source:         the owner
   Domain:         ecology / systems / AI behaviour
 ```
 
-**Referent [Kavik]:**
+**Referent [the owner]:**
 
 ```
   multiple bodies jointly producing the local conditions each then
@@ -45,7 +45,7 @@ referent. That comparison is NOT_RUN, because no chunk was received.
      required
 ```
 
-**Why existing terms fail [Kavik]:**
+**Why existing terms fail [the owner]:**
 
 ```
   cooperation   imports intent
@@ -57,13 +57,13 @@ referent. That comparison is NOT_RUN, because no chunk was received.
                 easing another, not JOINT production
 ```
 
-**Candidates raised, none adopted [Kavik]:** `load-sharing`,
+**Candidates raised, none adopted [the owner]:** `load-sharing`,
 `phase-locking`.
 
-**Kavik's note:** the naming gap creates confusion about something
+**The owner's note:** the naming gap creates confusion about something
 that is a system process.
 
-**Left unnamed rather than forcing one [Kavik].** The log is testing
+**Left unnamed rather than forcing one [the owner].** The log is testing
 whether the absence of a word is itself the finding — and this is a
 clean instance, because the competition vocabulary is dense and the
 counterpart is empty.

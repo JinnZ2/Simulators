@@ -12,7 +12,7 @@ naming gap as the unasked question.
 ## Files
 
 - **`COINAGE_LOG.md`** — the log. Entry 001 is `UNNAMED`, source
-  Kavik: *multiple bodies jointly producing the local conditions each
+  The owner: *multiple bodies jointly producing the local conditions each
   then occupies — the aggregate IS the habitat, with no intent, no
   benefit ledger, and no coordination channel.* Five existing terms
   (cooperation / symbiosis / mutualism / aggregation / facilitation)
@@ -82,7 +82,7 @@ strongest support and the cheapest to run.
 
 ## Provenance
 
-Lines marked **[Kavik]** in the log are the operator's; the cross-links
+Lines marked **[the owner]** in the log are the operator's; the cross-links
 to repo shapes and the null caveat are the render's and add no claim
 about the referent. Per `../AUDIT_CONTRACT.md`'s co-production rule the
 two layers are kept apart rather than merged.

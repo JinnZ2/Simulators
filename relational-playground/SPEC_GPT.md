@@ -1,6 +1,6 @@
 # SPEC_GPT.md
 
-provenance: GPT, 2026-11-10. Pasted by Kavik into the work order of 2026-11-10 and
+provenance: GPT, 2026-11-10. Pasted by the owner into the work order of 2026-11-10 and
 filed here verbatim (recovered from the session transcript; nothing edited, the
 non-ASCII characters are the delivery's own). Everything below the line is the spec.
 

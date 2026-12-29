@@ -10,7 +10,7 @@ only when it earns adoption, and "none adopted" is a legitimate and
 common state.
 
 Provenance is separated per the ecosystem's co-production rule
-(`../AUDIT_CONTRACT.md`): lines marked **[Kavik]** are the operator's,
+(`../AUDIT_CONTRACT.md`): lines marked **[the owner]** are the operator's,
 verbatim or close; the cross-links and the null caveat are the render's
 and add no claim about the referent. `check_coinage.py` computes the
 structural facts and adjudicates nothing — it does not decide whether a
@@ -22,11 +22,11 @@ word is genuinely missing or merely unsearched.
 
 ```
   Name adopted:   NONE  (left unnamed rather than forcing one)
-  Source:         Kavik
+  Source:         the owner
   Domain:         ecology / systems / AI behaviour
 ```
 
-**Referent [Kavik]:**
+**Referent [the owner]:**
 
 ```
   multiple bodies jointly producing the local conditions each then
@@ -36,7 +36,7 @@ word is genuinely missing or merely unsearched.
      required
 ```
 
-**Why existing terms fail [Kavik]:**
+**Why existing terms fail [the owner]:**
 
 ```
   cooperation   imports intent
@@ -48,13 +48,13 @@ word is genuinely missing or merely unsearched.
                 easing another, not JOINT production
 ```
 
-**Candidates raised, none adopted [Kavik]:** `load-sharing`,
+**Candidates raised, none adopted [the owner]:** `load-sharing`,
 `phase-locking`.
 
-**Kavik's note:** the naming gap creates confusion about something
+**The owner's note:** the naming gap creates confusion about something
 that is a system process.
 
-**Left unnamed rather than forcing one [Kavik].** The log is testing
+**Left unnamed rather than forcing one [the owner].** The log is testing
 whether the absence of a word is itself the finding — and this is a
 clean instance, because the competition vocabulary is dense and the
 counterpart is empty.
@@ -63,7 +63,7 @@ counterpart is empty.
 
 ## THE REFERENT'S EVIDENCE — carried, not adjudicated
 
-**Insects aggregating on one face [Kavik]:**
+**Insects aggregating on one face [the owner]:**
 
 ```
   competition model  no explanation; a resource gradient has to be
@@ -75,18 +75,18 @@ counterpart is empty.
      jointly producing
 ```
 
-**The grading to keep [Kavik]:** "cooperation" here is a PATTERN
+**The grading to keep [the owner]:** "cooperation" here is a PATTERN
 CLASS, not an intent claim — the geometry is cooperative whether or
 not anything intends it, so the objection "but they do not MEAN to"
 does not reach it.
 
-**The woodpecker marker [Kavik]:** independent confirmation from a
+**The woodpecker marker [the owner]:** independent confirmation from a
 SECOND trophic level — a predator's search pattern reads the prey
 distribution, so face-specific foraging means the aggregation is real
 and stable, not an observer artifact. **Cheap to verify:** you do not
 need the insects, you need the woodpecker.
 
-**On the literature [Kavik]:** captivity effects and observer effects
+**On the literature [the owner]:** captivity effects and observer effects
 are both documented, but as NOISE to control (a methods problem to
 minimize), not as a variable carrying information about the setting —
 and there is no cross-taxon synthesis making the containment geometry
@@ -97,7 +97,7 @@ itself the independent variable.
 ## THE CONNECTING INSTRUMENT — the absence set, applied to behaviour
 
 The delivery names the instrument the behavioural side runs on
-[Kavik]: **repertoire minus what fires.** In the novel-container case
+[the owner]: **repertoire minus what fires.** In the novel-container case
 (a smooth vertical pile, no evolutionary history with it), the absent
 behaviour is the tell — digging is in the repertoire and does not
 fire, because the surface does not afford it; the collective structure

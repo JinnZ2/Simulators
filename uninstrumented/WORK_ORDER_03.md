@@ -71,7 +71,7 @@ state       NOT_STUDIED
 ```
 
 Attribution note for the renderer: the fine-as-threshold
-reading is Kavik's. It is not in the literature. Render it as
+reading is the owner's. It is not in the literature. Render it as
 a proposed instrument, not as a reported finding.
 
 Render with all of the following intact:
@@ -282,7 +282,7 @@ CROSS-DOMAIN INDEX (WORK ORDER 01 Task 4)
   M-C also indexes as a dependency of G-01's family:
   both are "absence read as fact" failures.
 
-OPEN, for Kavik
+OPEN, for the owner
   charter placement for the wider candidate list — she has
   a location in mind for it. Do not invent one.
 ```

@@ -251,7 +251,7 @@
   {
    "packet_file": "sources/P1/playground-crossrun/COMBINED_SPEC.lines_1-390.md",
    "source": "blind-reader-void12/reader_packet_v2/sources/Simulators/playground-crossrun/COMBINED_SPEC.lines_1-390.md@a3e204f768d04faa9ad7e7bf84cef12b8835ae4f",
-   "source_sha256": "72bbd97749918468a862ab72ec2af5211eb1c1c99e3f1b3e512a65b9f30160a8",
+   "source_sha256": "60151a9b6f1e5e2e6d2d799873d99f263add03f93367e77aea5da78ee3af5a1f",
    "lines": [
     [
      35,
@@ -306,7 +306,7 @@
   {
    "packet_file": "sources/P3/calibration/unified_audit.py",
    "source": "blind-reader-void12/reader_packet_v2/sources/thermodynamic-accountability-framework/calibration/unified_audit.py@a3e204f768d04faa9ad7e7bf84cef12b8835ae4f",
-   "source_sha256": "fcccb9af8d8edb01940a09a639be2ff376c53781097b5562f8745a084c368a49",
+   "source_sha256": "99a9c378763c513e71f9239ea4501a70d4d0486de39f19be8ff43c2d8e1f0bbe",
    "lines": [
     [
      93,
@@ -468,7 +468,7 @@
    "why": "a session name"
   },
   {
-   "pattern": "\\bKavik\\b",
+   "pattern": "\\bJinnZ2\\b(?= \\+ Claude)|(?<=decided by )the owner\\b",
    "replacement": "[a person]",
    "why": "a person's name"
   },
@@ -675,7 +675,7 @@
    "kimi",
    "\\bgpt",
    "manus",
-   "kavik",
+   "jinnz\\b",
    "simulators",
    "jinnz2",
    "thermodynamic",

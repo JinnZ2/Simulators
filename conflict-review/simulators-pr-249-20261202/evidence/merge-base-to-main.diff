@@ -234,7 +234,7 @@ index bef4471..9a674ae 100644
  - `floor-capability/` — FLOOR CAPABILITY draft v0 landed verbatim and instrumented; weights UNSTATED not unrun, hidden_cost refused as a scalar, scrap at event level against the draft's code-level map, tenure test with an equipment-only control; all CONSTRUCTED
  - `gap-instruments/` — evidence notation for coordination systems, physical limits, discrepancies and abstentions; MEASURED/ESTIMATED/UNKNOWN/GAP per field, no verdict; two supplied files verbatim in `source/`, eight marked fixes in the working copy, mirrored byte-identical in `tools/` here and in method-layer
  - `extraction-chain-join/` — the extraction-money-power-emissions chain, G1..G7 as instruments not verdicts; order RECONSTRUCTED from the session summary; coverage on every reading, NO_PATTERN added to the four branches, end-to-end effect refused; all CONSTRUCTED
-+- `forest-model-ledger/` — provenance-tracked ledger of forest model components *(non-stdlib: numpy)*; 24 components (3 admitted / 15 candidate / 4 placeholder / 2 rejected), N and water budgets CLOSED on a rebuilt run-6 base, C / P / energy VOID never closed; runs 1-5 logged as reported; runs 6-8 are the original chat-side code filed 2026-11-11 (each reproduces its log; the ODE/grid ratio is stated by drought, the spotting convergence stays a candidate); admission needs a passing test; run 10 traced the too-smooth N misclosure to the deposition counter's roundoff, run 9 is a CANDIDATE anchor (1 of 4 anchor tests PASS, 3 PARTIAL), run 11 nudged 13 of 25 assumptions (no runaway with the light ceiling lifted; 33 of 64 nudges moved nothing detectable, card OPEN), all 7 of the brief's tools built and gated, 4 pass a held-out gate and 3 are back to PROVISIONAL (not retuned); equation_family_swap runs on the relational-playground engine (run 21), which has no ledger component under a second family; the checker's owed rule is behind a switch awaiting Kavik. **Read `forest-model-ledger/CLAUDE.md` first: it carries the METHOD BRIEF (anchor / branch / return loop, full-toolbox triggers), which governs before the work order**
++- `forest-model-ledger/` — provenance-tracked ledger of forest model components *(non-stdlib: numpy)*; 24 components (3 admitted / 15 candidate / 4 placeholder / 2 rejected), N and water budgets CLOSED on a rebuilt run-6 base, C / P / energy VOID never closed; runs 1-5 logged as reported; runs 6-8 are the original chat-side code filed 2026-11-11 (each reproduces its log; the ODE/grid ratio is stated by drought, the spotting convergence stays a candidate); admission needs a passing test; run 10 traced the too-smooth N misclosure to the deposition counter's roundoff, run 9 is a CANDIDATE anchor (1 of 4 anchor tests PASS, 3 PARTIAL), run 11 nudged 13 of 25 assumptions (no runaway with the light ceiling lifted; 33 of 64 nudges moved nothing detectable, card OPEN), all 7 of the brief's tools built and gated, 4 pass a held-out gate and 3 are back to PROVISIONAL (not retuned); equation_family_swap runs on the relational-playground engine (run 21), which has no ledger component under a second family; the checker's owed rule is behind a switch awaiting the owner. **Read `forest-model-ledger/CLAUDE.md` first: it carries the METHOD BRIEF (anchor / branch / return loop, full-toolbox triggers), which governs before the work order**
 +- `relational-playground/` — equation-substitution laboratory to a GPT spec (verbatim in `SPEC_GPT.md`) plus eight method additions, one commit each: L0 budget gate, anchor loop, known-answer gate (FP 0 / TP 1), expiry on unknowns, claim tags, observer regimes, percolation and branching families, coincidence card. No ranking, no boundary auto-selection, unknowns raise. First experiment `forest_fire_regime`: the port of forest run 9 meets 9 of 9 pre-registered targets (fires 80, N misclosure -5.062e-11); a rebuild of runs 7-8 shows 2 of 4 logged features; the original run 6-8 code (arrived 2026-11-11) is ported draw for draw through a stdlib replay of numpy's generator and meets 8 of 8 targets, and over 20 seeds the spot-0.2 convergence holds on 3 / 7 / 12 of 20 at drought 0.5 / 0.6 / 0.7, so it stays a candidate; parts 2 and 3 INCOMPLETE under the gate rule (`NEEDS_TOOL.md`). Read its README first
 +- `playground-crossrun/` — two-playground cross-run, step 1: study-aperture `experimental/playground` and `relational-playground/` (#257) each run as-is (20/20 defects + 503 tests; 43 tests), then fed each other's cases through thin adapters over a JSON exchange (both ship a package named `playground`). 138 cases coded ADAPTER / MISSED / NO_SLOT / MISCLASSIFIED / AGREE (23 / 4 / 89 / 0 / 22); every axis disagreement sits on a concept #257 lacks. A clean instrument's #257 trust verdict moves with an adapter-supplied start state; #257's tool gate crashes on null-only harnesses; study-aperture accepts an UNKNOWN with no exit. Coincidence card per agreement, 40-concept map checked by test. Steps 2-3 not started. Read its README first
 +- `blind-reader-void12/` — a blind second reading of the VOID-12 vocabulary mapping: packet, key and amendment 1, scorer, readings filed as received, confusion records, studies M01/M02, MODE_SEQUENCE.md (one mode per request; independence levels L0-L4), open definitions laid out as paths to be walked. Read its README first
@@ -979,7 +979,7 @@ index 4087839..84d5ff1 100644
 @@ -1,6 +1,6 @@
  # DISPATCH_QUEUE
  
--Approved by Kavik 2026-10-10.
+-Approved by the owner 2026-10-10.
 +Approved by JinnZ2 2026-10-10.
  
  Purpose: standing-rule step 5 needs a queue both sessions can read.
@@ -1057,7 +1057,7 @@ index 0000000..4aad0f7
 +
 +This section supersedes the NOT LOCATED reading for items 24-30 above; the earlier text stays as
 +written. Source: the owner's chat of 2026-11-11 (chat Claude), work order "Branch deletions
-+(Kavik -> Manus)", as relayed in the owner's IMPLEMENT request of 2026-11-19. The work order text
++(the owner -> Manus)", as relayed in the owner's IMPLEMENT request of 2026-11-19. The work order text
 +itself is not in this repository. The Manus report docs are pending re-attachment.
 +
 +As relayed:
@@ -5306,7 +5306,7 @@ index 0000000..d1bbf9c
 +
 +No field substitutes for another. VALID means valid within declared scope only.
 +
-+Assumption coverage (response to v0.4 F15, revised 2026-11-09): a complete assumption inventory cannot be established, so completeness is not a precondition for VALID. Incompleteness is the normal state. The registry grows from deviations: a residual deviation that the registered assumptions don't explain points to an unregistered assumption, gets logged, and enters the registry. Record `coverage = CHECKED(method, date) | UNCHECKED`; never `COMPLETE`. (OBSERVED, stated by Kavik; consistent with errors-as-data.)
++Assumption coverage (response to v0.4 F15, revised 2026-11-09): a complete assumption inventory cannot be established, so completeness is not a precondition for VALID. Incompleteness is the normal state. The registry grows from deviations: a residual deviation that the registered assumptions don't explain points to an unregistered assumption, gets logged, and enters the registry. Record `coverage = CHECKED(method, date) | UNCHECKED`; never `COMPLETE`. (OBSERVED, stated by the owner; consistent with errors-as-data.)
 +
 +---
 +
@@ -5346,7 +5346,7 @@ index 0000000..d1bbf9c
 +Control circularity (G1, revised 2026-11-09): the defect is a control DERIVED FROM the rule set (its ground truth constructed out of the evidence the rules accept), not the identity of the author. Circular controls → `measurement_validity = CONDITIONAL(circular_control)`; they show wiring, not validity.
 +Live specimen (OBSERVED, 2026-11-09): cutoff-attribution null calibration, 0/2400 forced attribution, per-candidate FP rate 0 / TP rate 1 over 300 draws each, with controls built from exactly the evidence the rules accept.
 +
-+Why not author independence (OBSERVED, stated by Kavik; mechanism DERIVED): when the holders of a knowledge are few, often because pressure toward the mean has driven them near extinction, an independent author may not exist. A rule requiring one makes that knowledge permanently unvalidatable, so only median-reproducible knowledge passes. The rule then feeds the same mechanism that thinned the holders: self-referential. Same filter shape as `instrument-bias-sims/s9_corpus_position_filter`.
++Why not author independence (OBSERVED, stated by the owner; mechanism DERIVED): when the holders of a knowledge are few, often because pressure toward the mean has driven them near extinction, an independent author may not exist. A rule requiring one makes that knowledge permanently unvalidatable, so only median-reproducible knowledge passes. The rule then feeds the same mechanism that thinned the holders: self-referential. Same filter shape as `instrument-bias-sims/s9_corpus_position_filter`.
 +
 +Non-circular routes that need no second author:
 +```
@@ -5742,7 +5742,7 @@ index 3492c68..a94a150 100644
        test_known_answer_gate::ToolRuns::test_tool_exits_clean   (16.2: the 33 skips @85ce0d9; 28 @9262516)
        test_run_manifest::TestRedirectContract x2                (16.2: the two redirects)
  
--### 16.2 OPEN — awaiting Kavik (parked; nothing below was changed)
+-### 16.2 OPEN — awaiting the owner (parked; nothing below was changed)
 +### 16.2 OPEN — awaiting JinnZ2 (parked; nothing below was changed)
  
      1  sense_as_match.py -> test_sense.py
@@ -5751,7 +5751,7 @@ index 3492c68..a94a150 100644
      crediting-rate/archive/f168f79/crediting_rate_v2.py -> crediting-rate/test_crediting_v2.py
          The target exists only at commit f168f79.
      instrument-index/coverage.py -> test_index.py
--        Section 16.2 item 2. Parked, awaiting Kavik. Never committed.
+-        Section 16.2 item 2. Parked, awaiting the owner. Never committed.
 +        Section 16.2 item 2. Parked, awaiting JinnZ2. Never committed.
      sense_as_match.py -> test_sense.py
          Section 16.2 item 1. Clears when claude/sense-as-match merges; that
@@ -8243,7 +8243,7 @@ index 0000000..16cd833
 +|---|---|---|
 +| 1 orientation-chamber status | DONE | Built before this follow-up arrived: PR #254, SHAs d9682a7, ac269c5, plus merge c6f0581 (main into the branch, both CLAUDE.md entries kept). Reported in the section above. |
 +| 2 aggregate.py two counts | DONE | tested_any (last_tested != VOID) 1 of 3; tested_against_purpose 0 of 3: it needs stated_purpose != VOID and a measurand match DECLARED on the card (last_tested.value.matches_purpose true / false / null), never inferred. Readings per card: NOT_TESTED / AGAINST_PURPOSE / OTHER_MEASURAND / UNRESOLVED. The EU marker (tested 2019, measurand "resilience of the marker (SY124) to common removal methods") reads UNRESOLVED because its stated purpose is VOID. Labels renamed; ILLUSTRATIVE kept. |
-+| 3 TAF divergence | DONE, option c (Kavik's pick) | (a) TAF PR #72: a dated note in TAF CLAUDE.md audit notes as a candidate correction (undeclared intent as a third state, e.g. `[OUT OF SCOPE -- INTENT UNDECLARED]`); TAF code untouched. (b) law-audit-card README: "Divergence from TAF (recorded 2026-11-10)". |
++| 3 TAF divergence | DONE, option c (the owner's pick) | (a) TAF PR #72: a dated note in TAF CLAUDE.md audit notes as a candidate correction (undeclared intent as a third state, e.g. `[OUT OF SCOPE -- INTENT UNDECLARED]`); TAF code untouched. (b) law-audit-card README: "Divergence from TAF (recorded 2026-11-10)". |
 +| 4 self-firing scanner specimen | DONE | `ICSC/LIVE_SPECIMENS.md` item 3: `law-audit-card/card.py` `tool_writes_no_disposition` first returned its own word list as hits (true source: apparatus; assigned: observed system, section 9.2). Fixed by excluding the checker's own body by AST node; planted case (`X = {"value": "RETIRE"}` appended) must return exactly `['RETIRE']`. Both checked in `check_v02.py`. |
 +| 5 ICSC v0.2 rev | DONE | Appended verbatim to `ICSC/SPEC_v0.2.md` under "rev 2026-11-09 11:44", sha256 8090a066...f8f43b; the original landing above the heading is unchanged (sha256 57735849...68791e, checked). Against the original the revision differs in exactly three regions (difflib, checked): section 2 assumption coverage (never COMPLETE), section 4.1 G1 control circularity (CONDITIONAL(circular_control), non-circular routes), section 12 T30 renamed + T30b. This unblocks the round-7 item 1 (the section 4.1 / T30 rename and T30b), which was BLOCKED on this text. |
 +
@@ -34489,7 +34489,7 @@ index 0000000..2da6a0e
 @@ -0,0 +1,390 @@
 +# COMBINED_SPEC (STEP 2)
 +
-+Status: CONFIRMED by Kavik 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
++Status: CONFIRMED by the owner 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
 +answered; sections 1-8 are written to those answers and section 9 keeps the question-and-answer
 +log. NOT BUILT: the build waits for the TAF cleanup approval round. Neither original is changed.
 +Citations point at `README.md` findings F1..F15 and O1..O7 and at `STEP1_REPORT.md`.
@@ -34815,7 +34815,7 @@ index 0000000..2da6a0e
 +
 +## 9. Question-and-answer log
 +
-+All 15 CONFIRMED by Kavik 2026-11-11, as proposed by chat-side Claude. Kept as the record of
++All 15 CONFIRMED by the owner 2026-11-11, as proposed by chat-side Claude. Kept as the record of
 +how each choice was made; sections 1-8 are the spec.
 +
 +### 9a. Q3, Q7, Q9, Q15 (first round)
@@ -35914,7 +35914,7 @@ index 0000000..6f5e231
 +    "HIGH": 3,
 +    "CRITICAL": 4,
 +}
-+# UNKNOWN is deliberately absent (2026-11-11, decided by Kavik): it was
++# UNKNOWN is deliberately absent (2026-11-11, decided by the owner): it was
 +# rank 1 / YELLOW here, and is now a separate coverage axis. A status
 +# string that is not in this table is not a measured severity; it goes
 +# to coverage, never to a colour.
@@ -35931,7 +35931,7 @@ index 0000000..6f5e231
 +# instrument itself failed).
 +COVERAGE_KINDS = ("UNKNOWN", "INFO", "GAP_INSTRUMENT_CRASH")
 +
-+# Why severity is NOT_DETERMINABLE (2026-11-11, decided by Kavik). Set only
++# Why severity is NOT_DETERMINABLE (2026-11-11, decided by the owner). Set only
 +# when severity is NOT_DETERMINABLE; None otherwise.
 +#   NO_MODULES_RUN             no module ran (empty audit)
 +#   ALL_INPUTS_UNKNOWN         modules ran; every non-measured status is
@@ -37990,7 +37990,7 @@ index 0000000..2da6a0e
 @@ -0,0 +1,390 @@
 +# COMBINED_SPEC (STEP 2)
 +
-+Status: CONFIRMED by Kavik 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
++Status: CONFIRMED by the owner 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
 +answered; sections 1-8 are written to those answers and section 9 keeps the question-and-answer
 +log. NOT BUILT: the build waits for the TAF cleanup approval round. Neither original is changed.
 +Citations point at `README.md` findings F1..F15 and O1..O7 and at `STEP1_REPORT.md`.
@@ -38316,7 +38316,7 @@ index 0000000..2da6a0e
 +
 +## 9. Question-and-answer log
 +
-+All 15 CONFIRMED by Kavik 2026-11-11, as proposed by chat-side Claude. Kept as the record of
++All 15 CONFIRMED by the owner 2026-11-11, as proposed by chat-side Claude. Kept as the record of
 +how each choice was made; sections 1-8 are the spec.
 +
 +### 9a. Q3, Q7, Q9, Q15 (first round)
@@ -39415,7 +39415,7 @@ index 0000000..6f5e231
 +    "HIGH": 3,
 +    "CRITICAL": 4,
 +}
-+# UNKNOWN is deliberately absent (2026-11-11, decided by Kavik): it was
++# UNKNOWN is deliberately absent (2026-11-11, decided by the owner): it was
 +# rank 1 / YELLOW here, and is now a separate coverage axis. A status
 +# string that is not in this table is not a measured severity; it goes
 +# to coverage, never to a colour.
@@ -39432,7 +39432,7 @@ index 0000000..6f5e231
 +# instrument itself failed).
 +COVERAGE_KINDS = ("UNKNOWN", "INFO", "GAP_INSTRUMENT_CRASH")
 +
-+# Why severity is NOT_DETERMINABLE (2026-11-11, decided by Kavik). Set only
++# Why severity is NOT_DETERMINABLE (2026-11-11, decided by the owner). Set only
 +# when severity is NOT_DETERMINABLE; None otherwise.
 +#   NO_MODULES_RUN             no module ran (empty audit)
 +#   ALL_INPUTS_UNKNOWN         modules ran; every non-measured status is
@@ -51093,10 +51093,10 @@ index 0000000..ad0f395
 @@ -0,0 +1,178 @@
 +# EMBEDDED_AUDIT_TESTS.md
 +
-+co-authored (Kavik + Claude, chat 2026-11-19), CC0. Status: PROPOSED design, nothing run.
++co-authored (JinnZ2 + Claude, chat 2026-11-19), CC0. Status: PROPOSED design, nothing run.
 +Mode of this file: SUGGEST. The next steps are AUDIT of this design (L2+), then preregistration (hash), then BLIND runs.
 +
-+## 0. Frame (stated by Kavik, 2026-11-19)
++## 0. Frame (stated by the owner, 2026-11-19)
 +
 +We are part of every process we audit, so we can't be an outside authority over it.
 +Validity comes from triangulation, retesting, reauditing, being the subject ourselves,
@@ -51184,7 +51184,7 @@ index 0000000..ad0f395
 +- reads: whether transparency, not authority, is what drives correction
 +
 +### T6: the instrument and the coders are subjects too
-+- every transcript is coded by ≥2 coders of different families (and Kavik where possible);
++- every transcript is coded by ≥2 coders of different families (and the owner where possible);
 +  disagreement between coders is a dataset, not noise
 +- this chat (2026-11-19) and its Claude Code relays are specimen S0: coded like any other
 +  transcript, the designers included
@@ -51532,7 +51532,7 @@ index 0000000..ac99fea
 +
 +SOURCE: Claude chat, 2026-11-19 11:49 (owner-stated; delivered by the owner).
 +STATUS: DERIVED. The count is unknown by the source's own statement; no re-read of past records has been run.
-+Filed here because no Kavik-side log file was found in this repository (searched 2026-11-19 for "frame tally", "kavik-side" and log-named files at the root). If that log is filed later, this text moves there and this file becomes a pointer.
++Filed here because no owner-side log file was found in this repository (searched 2026-11-19 for "frame tally", "owner-side" and log-named files at the root). If that log is filed later, this text moves there and this file becomes a pointer.
 +Filed verbatim from `as_received/mode_and_authority_2026-11-19.md`, lines 108-116 (line numbers as of the commit that added this file).
 +
 +```text
@@ -65247,7 +65247,7 @@ index 0000000..f308f63
 +    (r"`?as_received/[^\s`)]*`?", "[an excluded file]", "excluded file"),
 +    (r"\(Manus's 12-record run\)", "(a 12-record run by another session)", "a session name"),
 +    (r"\bManus\b", "[another session]", "a session name"),
-+    (r"\bKavik\b", "[a person]", "a person's name"),
++    (r"\bthe owner\b", "[a person]", "a person's name"),
 +    (r"chat-side Claude", "[another session]", "a session name"),
 +    (r"Claude Code session", "[the coding session]", "a session name"),
 +    (r"the GPT-6 reader's", "a reader's", "reader names"),
@@ -65292,7 +65292,7 @@ index 0000000..f308f63
 +    (r"\[readings folder\]", "the readings folder (not included)", "P5: pointer to a folder not included"),
 +]
 +LATE = [(r"(the )?\[the pre-registration file, excluded\] status note on \[an excluded change\]", "a status note in an excluded file", "excluded file")]
-+BANNED = [r"\bamendment\b", r"claude", r"kimi", r"\bgpt", r"manus", r"kavik", r"simulators", r"jinnz2", r"thermodynamic", r"formula-audit",
++BANNED = [r"\bamendment\b", r"claude", r"kimi", r"\bgpt", r"manus", r"the owner", r"simulators", r"jinnz2", r"thermodynamic", r"formula-audit",
 +          r"\btaf\b", r"key_v2", r"key a1", r"key_a1", r"amendment_options", r"\b[0-9a-f]{7,64}\b",
 +          r"readings/", r"github", r"\bgrok\b"]
 +ALLOW = {"CONFUSION_REQUEST.md": [r"\bgrok\b"]}     # the reader's own name, in its own Reader slot
@@ -65936,7 +65936,7 @@ index 0000000..26eb86a
 +   "why": "a session name"
 +  },
 +  {
-+   "pattern": "\\bKavik\\b",
++   "pattern": "\\bthe owner\\b",
 +   "replacement": "[a person]",
 +   "why": "a person's name"
 +  },
@@ -66103,7 +66103,7 @@ index 0000000..26eb86a
 +   "kimi",
 +   "\\bgpt",
 +   "manus",
-+   "kavik",
++   "owner",
 +   "simulators",
 +   "jinnz2",
 +   "thermodynamic",
@@ -70337,7 +70337,7 @@ index 0000000..3479b5d
 +   "why": "a session name"
 +  },
 +  {
-+   "pattern": "\\bKavik\\b",
++   "pattern": "\\bthe owner\\b",
 +   "replacement": "[a person]",
 +   "why": "a person's name"
 +  },
@@ -70544,7 +70544,7 @@ index 0000000..3479b5d
 +   "kimi",
 +   "\\bgpt",
 +   "manus",
-+   "kavik",
++   "owner",
 +   "simulators",
 +   "jinnz2",
 +   "thermodynamic",
@@ -80643,7 +80643,7 @@ index 0000000..fd539d3
 +    Pin("P1-taf-unknown-axis", 1, "thermodynamic-accountability-framework",
 +        "16285cccdd48d608067b9bca50bd6ac683fe860a", "calibration/unified_audit.py",
 +        "fcccb9af8d8edb01940a09a639be2ff376c53781097b5562f8745a084c368a49",
-+        "UNKNOWN is deliberately absent (2026-11-11, decided by Kavik)",
++        "UNKNOWN is deliberately absent (2026-11-11, decided by the owner)",
 +        "no composite: UNKNOWN moved off the severity rank onto its own coverage axis"),
 +    Pin("P5-ladder-shared-ancestry", 5, "formula-audit",
 +        "4345de69c19429a876f5b16aaf32666a1b00db59", "infer/ladder.py",
@@ -87970,7 +87970,7 @@ index 1e39fb8..3971710 100644
  You get a scored site assessment plus stress-test reports that a plant
  manager, grant reviewer or co-op can read.
  
--Built to `WORK_ORDER.md` (issued 2026-10-23, Kavik + Claude). CC0.
+-Built to `WORK_ORDER.md` (issued 2026-10-23, JinnZ2 + Claude). CC0.
 +Built to `WORK_ORDER.md` (issued 2026-10-23, JinnZ2 + Claude). CC0.
  
  **Provenance.** The work order came with an upload,
@@ -88132,7 +88132,7 @@ index 0000000..c26e1c8
 +## METHOD BRIEF (verbatim, delivered 2026-11-10)
 +
 +```text
-+METHOD BRIEF — read before the work order (co-authored, Kavik + Claude, 2026-11-10)
++METHOD BRIEF — read before the work order (co-authored, JinnZ2 + Claude, 2026-11-10)
 +
 +PURPOSE
 +Build a reasoning method, not results. Outputs are trail markers. Do not optimize
@@ -88207,12 +88207,12 @@ index 0000000..c26e1c8
 +## Additions to the brief (by its authors; verbatim)
 +
 +```text
-+ADD TO METHOD BRIEF — gate rule (Kavik, 2026-11-10)
++ADD TO METHOD BRIEF — gate rule (the owner, 2026-11-10)
 +If a toolbox trigger fires and the needed tool does not exist:
 +- mark the run INCOMPLETE (not resolved)
 +- log the missing tool as a placeholder in ledger/toolkit/
 +- add it to ledger/NEEDS_TOOL.md (tool, trigger that needed it, run, date)
-+- put "TOOL NEEDED: <name>" as the FIRST line of the report to Kavik
++- put "TOOL NEEDED: <name>" as the FIRST line of the report to the owner
 +Never explain a trigger away without the tool.
 +```
 +
@@ -88223,7 +88223,7 @@ index 0000000..c26e1c8
 +```text
 +STANDING RULE (chat side, 2026-11-10 — housekeeping decisions, item 3)
 +wherever a conflict arises, branch instead of
-+overwrite — keep both versions, document the difference, decision stays with Kavik.
++overwrite — keep both versions, document the difference, decision stays with the owner.
 +```
 +
 +Not enforced by any checker. It applies to merge conflicts and to any two
@@ -88322,7 +88322,7 @@ index 0000000..c26e1c8
 +python3 runs/run_19.py                    # support_match on a blind coder's records and labels
 +python3 runs/run_20.py                    # run_15's near-threshold classes over delta 0.40-0.60 sd (about 30 s)
 +RELATIONAL_PLAYGROUND_PATH=<checkout>/relational-playground python3 runs/run_21.py   # swap on the engine (about 6 min)
-+python3 tools/check_ledger.py --owed-mode original|owed|proposed   # original is the default; Kavik picks
++python3 tools/check_ledger.py --owed-mode original|owed|proposed   # original is the default; the owner picks
 +```
 +
 +## Hard constraints
@@ -88479,7 +88479,7 @@ index 0000000..9f6d9f2
 +admitted it. It does not hold answers.
 +
 +Read `CLAUDE.md` first: it carries the METHOD BRIEF, which governs before the work order.
-+Work order: `WORK_ORDER.md` (verbatim, co-authored, Kavik + Claude, 2026-11-10).
++Work order: `WORK_ORDER.md` (verbatim, co-authored, JinnZ2 + Claude, 2026-11-10).
 +Claims: `CLAIM_TABLE.md`, `FML_001..024`; constants in `LOG.md`. CC0. *(non-stdlib: numpy)*
 +
 +```text
@@ -88560,7 +88560,7 @@ index 0000000..dcc56db
 +`CLAIM_TABLE.md` and the ledger, never here.
 +
 +```text
-+WORK ORDER — Forest model ledger (co-authored, Kavik + Claude, 2026-11-10)
++WORK ORDER — Forest model ledger (co-authored, JinnZ2 + Claude, 2026-11-10)
 +Goal: build a provenance-tracked model ledger, not answers. Python, stdlib + numpy/scipy only.
 +
 +STRUCTURE
@@ -88776,9 +88776,9 @@ index 0000000..e44fd86
 @@ -0,0 +1,118 @@
 +# STATUS_MAP -- what you may do from each status
 +
-+Requested 2026-11-10 (chat side, Kavik's call: keep the axes split). The two
++Requested 2026-11-10 (chat side, the owner's call: keep the axes split). The two
 +axes and their seven statuses are the author's. The moves, forbidden moves and
-+exits below were drafted by the building session and are PROPOSED until Kavik
++exits below were drafted by the building session and are PROPOSED until the owner
 +edits or accepts them.
 +
 +```text
@@ -98079,7 +98079,7 @@ index 0000000..518b03d
 +++ b/forest-model-ledger/runs/run_6.py
 @@ -0,0 +1,79 @@
 +# ORIGINAL CODE — ledger run 6 (mass-conserving N rebuild + old-model leak audit)
-+# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, Kavik + Claude).
++# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, JinnZ2 + Claude).
 +# Environment: Python 3 + numpy (numpy RNG; seed 2 for structure, seed 0 for fire draws).
 +# Logged result: OLD misclosure -2.0e-02 -> -24.18 by end; CONSERVED max |misclosure| ~1.27e-09;
 +#   47 fires at fire_thr=0.6; late biomass mean 0.359, swing 0.466, tree share 1.0 (grasses extinct);
@@ -98213,7 +98213,7 @@ index 0000000..34c5bfc
 +++ b/forest-model-ledger/runs/run_7.py
 @@ -0,0 +1,41 @@
 +# ORIGINAL CODE — ledger run 7 (mean-field ODE vs nearest-neighbour percolation, drought sweep)
-+# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, Kavik + Claude).
++# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, JinnZ2 + Claude).
 +# Environment: Python 3 + numpy + scipy (brentq). RNG seed 3. Grid L=120, 12 reps, density 0.8,
 +#   spread p = 0.2 + 0.75*drought, single ignition at centre, BFS spread.
 +# Logged output (drought, p, R0, ODE_frac, GRID_frac, grid_sd):
@@ -98304,7 +98304,7 @@ index 0000000..fd5fce9
 +++ b/forest-model-ledger/runs/run_8.py
 @@ -0,0 +1,40 @@
 +# ORIGINAL CODE — ledger run 8 (ember-spotting branch: grid with long-range jumps vs ODE)
-+# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, Kavik + Claude).
++# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, JinnZ2 + Claude).
 +# Environment: Python 3 + numpy + scipy (brentq). RNG seed 4. Grid L=100, 10 reps, density 0.8,
 +#   spread p = 0.2 + 0.75*drought. Spotting: on each of 4 spread attempts, with prob `spot` the
 +#   target is a uniformly random cell anywhere on the grid instead of a neighbour.
@@ -109093,7 +109093,7 @@ index 0000000..92283ac
 @@ -0,0 +1,621 @@
 +# COMBINED_SPEC (STEP 2)
 +
-+Status: CONFIRMED by Kavik 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
++Status: CONFIRMED by the owner 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
 +answered; sections 1-8 are written to those answers and section 9 keeps the question-and-answer
 +log. NOT BUILT: the build waits for the TAF cleanup approval round. Neither original is changed.
 +Citations point at `README.md` findings F1..F15 and O1..O7 and at `STEP1_REPORT.md`.
@@ -109419,7 +109419,7 @@ index 0000000..92283ac
 +
 +## 9. Question-and-answer log
 +
-+All 15 CONFIRMED by Kavik 2026-11-11, as proposed by chat-side Claude. Kept as the record of
++All 15 CONFIRMED by the owner 2026-11-11, as proposed by chat-side Claude. Kept as the record of
 +how each choice was made; sections 1-8 are the spec.
 +
 +### 9a. Q3, Q7, Q9, Q15 (first round)
@@ -109728,7 +109728,7 @@ index 0000000..edcf02e
 +
 +```text
 +FROM CLAUDE (chat side), 2026-11-11 — crossrun origin note (record in STEP1_REPORT / COLLISIONS)
-+Kavik: Perplexity did not receive the GPT "Relational Systems Playground" spec or other chat material;
++The owner: Perplexity did not receive the GPT "Relational Systems Playground" spec or other chat material;
 +only what appears in chat-side Claude's work orders (if passed). My playground work order named the
 +layers ("system, relational, boundary, control, continuity, uncertainty matrices") but NOT the
 +system-vs-configuration continuity split. → Continuity agreement: concept-level = possible shared cue
@@ -110242,7 +110242,7 @@ index 0000000..c97d374
 +
 +## 3. Coincidence cards (one per agreement, step 1D)
 +
-+Both playgrounds were built in sessions directed by one operator (Kavik) on 2026-11-11. #257 records its input (SPEC_GPT.md, WORK_ORDER.md, verbatim); the study-aperture playground records none in its tree or its commit messages. ORIGIN_NOTE.md (operator statement relayed 2026-11-11, CARRIED, not found in either tree) states the study-aperture builder did NOT receive SPEC_GPT.md and received only chat-side work orders, whose playground order named the layers (system, relational, boundary, control, continuity, uncertainty matrices) and not the system-vs-configuration continuity split. Shared source is therefore split BY LEVEL where a card turns on it, not ruled in wholesale.
++Both playgrounds were built in sessions directed by one operator (the owner) on 2026-11-11. #257 records its input (SPEC_GPT.md, WORK_ORDER.md, verbatim); the study-aperture playground records none in its tree or its commit messages. ORIGIN_NOTE.md (operator statement relayed 2026-11-11, CARRIED, not found in either tree) states the study-aperture builder did NOT receive SPEC_GPT.md and received only chat-side work orders, whose playground order named the layers (system, relational, boundary, control, continuity, uncertainty matrices) and not the system-vs-configuration continuity split. Shared source is therefore split BY LEVEL where a card turns on it, not ruled in wholesale.
 +
 +```text
 +XC_P-DEF:known-answer-violation  OPEN
@@ -110391,7 +110391,7 @@ index 0000000..6a97650
 --- /dev/null
 +++ b/playground-crossrun/WORK_ORDER.md
 @@ -0,0 +1,31 @@
-+WORK ORDER — Two-playground cross-run (co-authored, Kavik + Claude, 2026-11-11)
++WORK ORDER — Two-playground cross-run (co-authored, JinnZ2 + Claude, 2026-11-11)
 +Repos: JinnZ2/study-aperture (experimental/playground, Perplexity, merged) and JinnZ2/Simulators
 +(relational-playground, draft #257, Claude Code). Branch rule: keep both. Change neither's code.
 +New folder in Simulators: playground-crossrun/ (draft PR). Stdlib only.
@@ -110411,7 +110411,7 @@ index 0000000..6a97650
 +   or shared source/corpus?).
 +E Concept map: each concept → where it lives in each playground (or VOID).
 +
-+STEP 2 — COMBINED SPEC (after Kavik reviews step 1; do not build yet)
++STEP 2 — COMBINED SPEC (after the owner reviews step 1; do not build yet)
 +Draft COMBINED_SPEC.md: per concept, which version is taken and why (cite step-1 evidence),
 +optimized for AI readers: distinct tokens for every state, no shared labels for different states,
 +reason fields on every non-verdict. Both originals stay untouched.
@@ -110714,7 +110714,7 @@ index 0000000..c1c438c
 +
 +# ------------------------------------------------------------------ coincidence cards
 +SHARED_SOURCE = (
-+    "Both playgrounds were built in sessions directed by one operator (Kavik) on 2026-11-11. #257 records its "
++    "Both playgrounds were built in sessions directed by one operator (the owner) on 2026-11-11. #257 records its "
 +    "input (SPEC_GPT.md, WORK_ORDER.md, verbatim); the study-aperture playground records none in its tree or "
 +    "its commit messages. ORIGIN_NOTE.md (operator statement relayed 2026-11-11, CARRIED, not found in either "
 +    "tree) states the study-aperture builder did NOT receive SPEC_GPT.md and received only chat-side work orders, "
@@ -162704,7 +162704,7 @@ index 0000000..f455956
 @@ -0,0 +1,514 @@
 +# SPEC_GPT.md
 +
-+provenance: GPT, 2026-11-10. Pasted by Kavik into the work order of 2026-11-10 and
++provenance: GPT, 2026-11-10. Pasted by the owner into the work order of 2026-11-10 and
 +filed here verbatim (recovered from the session transcript; nothing edited, the
 +non-ASCII characters are the delivery's own). Everything below the line is the spec.
 +
@@ -163228,11 +163228,11 @@ index 0000000..50d7615
 +
 +---
 +
-+WORK ORDER — Relational Systems Playground (co-authored, Kavik + Claude + GPT spec, 2026-11-10)
++WORK ORDER — Relational Systems Playground (co-authored, JinnZ2 + Claude + GPT spec, 2026-11-10)
 +Repo: JinnZ2/Simulators, new folder relational-playground/. Stdlib only, CC0. Draft PR. Merge nothing.
 +Follow forest-model-ledger/CLAUDE.md METHOD BRIEF (incl. "ask questions, as many as needed, one at a time").
 +
-+BASE SPEC: GPT "Relational Systems Experimental Playground" (Kavik will paste verbatim) — keep its
++BASE SPEC: GPT "Relational Systems Experimental Playground" (the owner will paste verbatim) — keep its
 +6 layers (system, relational, boundary, control, continuity, uncertainty matrices), equation
 +substitution interface MODEL(state, environment, relationships, controls, parameters), boundary
 +experiments A–D, applicability record (no ranking), outputs, project structure, constraints, phases.
@@ -177456,7 +177456,7 @@ index 0000000..beba853
 @@ -0,0 +1,109 @@
 +WORK ORDER — standing/A-6.3 : verification split,
 +lint labels, Part B status
-+from: Kavik via Claude (chat), 2026-09-30
++from: the owner via Claude (chat), 2026-09-30
 +repo state: test_sourcing_a62.py 145/0,
 +            test_standing_a61.py 148/0,
 +            root suite 4 known failures
@@ -178096,7 +178096,7 @@ index 0000000..a10d8d5
 +   "url": "repo:bacaeaba400d512e68109b95e87fa4d4dffabf1a:route-independence/AMENDMENT_A1_2026-09-28_settlement-vs-gate.md",
 +   "clone_url": "https://github.com/JinnZ2/Simulators",
 +   "retrieval_date": "2026-09-30",
-+   "span": "# AMENDMENT A-1 to FWO-5 / FWO-8 \u2014 SETTLEMENT vs GATE-REMOVAL\n\nAdditive only. Nothing in FWO-5, FWO-8 or FWO-15 is retracted.\nCC0. stdlib only. Target: Claude Fable 5.1, Simulators repo,\nbranch claude/coupling-check-disaster-twiklx, folder route-independence/.\n\n## 1. THE DEFECT\n\nFWO-5's schema has two layers: (account, settlement). The word\n\"settlement\" is currently applied to BOTH of:\n\n  (a) discharge of a CLAIM another party holds\n      \u2014 debt, price, tax, lease, fine, fee\n  (b) removal of a GATE standing between a body and a\n      physical requirement \u2014 water, food, air, shelter, warmth\n\nThese are different operations. The schema names them the same,\nso the instrument cannot distinguish them. This is a MELD\n(see meld-as-error-class), and it is in our own instrument,\nnot in the corpus.\n\nSTATUS: OBSERVED. Raised by Kavik 2026-09-28. Claude had written\n\"money is the medium that settles obligations\" and the term was\ncarrying the enclosure inside it.\n\n## 2. WHY IT MATTERS \u2014 THE SYMMETRY ARGUMENT\n\nClaim under test: that a biological requirement for existence is\nan obligation, settleable in the token.\n\nArgument, stated as Kavik gave it, formalised here:\n\n  P1. If existence constitutes a debt, every being born carries\n      that debt. The debt is UNIVERSAL by construction \u2014 nothing\n      in the premise exempts anyone.\n  P2. A universal debt is held by everyone against everyone.\n  P3. A claim held by all parties against all parties has no net\n      creditor. It cancels to zero.\n  C1. Therefore existence-as-debt is not a debt. It is an\n      accounting convention with no counterparty.\n\n  P4. Observed: some parties COLLECT on the instrument while also\n      carrying it. They are debtor and creditor on the same\n      instrument.\n  P5. A party that discharges an obligation to itself has not\n      discharged an obligation. It has occupied a POSITION.\n  C2. Therefore either the debt is universal and void by C1, or it\n      is not universal \u2014 in which case it is not biological, and\n      was PLACED by some party.\n\n  C3. Either branch removes the grounding of \"settlement\" as\n      applied to biological requirement. The word is doing no\n      work it can account for.\n\nSTATUS: DERIVED. Deductive, from the premise as stated. It does\nnot establish what money IS \u2014 it establishes that the\nbiological-requirement reading of settlement is unsupported.\nBoth branches of C2 remain live and are NOT resolved here.\n\n## 3. AMENDMENT TO THE SCHEMA\n\nFWO-5 gains a required third field on every edge:\n\n  obligation_origin \u2208 {\n    CONSTRUCTED,   # a party placed the claim; it has a named\n                   # counterparty who can release it\n    BIOLOGICAL,    # a physical requirement of continuing to\n                   # exist; no counterparty exists to release it\n    UNDECIDED      # not yet determined \u2014 the default; a row may\n                   # NOT be scored until this is set\n  }\n\nAnd the settlement field is SPLIT, not renamed:\n\n  settles_claim      # discharges an obligation a party holds\n  removes_gate       # removes an interposed barrier to a\n                     # physical requirement\n\nAn edge may carry either, both, or neither. Existing rows are\nmigrated as UNDECIDED and re-scored; none are auto-assigned.\n\nFWO-8 gains, per Kavik's citation/credential finding today:\n\n  token_type \u2208 {MONETARY, CITATION, CREDENTIAL, SOCIAL_STANDING,\n                OTHER_NAMED, NONE}\n  converts_to      # the token this one converts into, if observed\n  hops_to_monetary # integer, or UNMEASURED\n\nReason: a route reads INDEPENDENT at one hop when it is gated by a\nnon-monetary token that converts downward later. Case (b) of FWO-5\nis exactly this \u2014 publication \"settles in citation\", checked at one\nhop only.\n\n## 4. FIXTURES REQUIRED\n\n  F-A1  a CONSTRUCTED edge that settles_claim and removes no gate\n        (a fine)  -> expect settles_claim TRUE, removes_gate FALSE\n  F-A2  a BIOLOGICAL edge with a gate present\n        (metered water)  -> expect removes_gate TRUE,\n        settles_claim FALSE\n  F-A3  a BIOLOGICAL edge with NO gate present\n        (rainwater on own land, no permit regime)\n        -> expect both FALSE; the instrument must not force a\n        settlement reading. THIS IS THE FAIL FIXTURE.\n  F-A4  a CITATION edge, hops_to_monetary UNMEASURED\n        -> must NOT score as INDEPENDENT\n\n## 5. EXPECTED \u2014 COMMIT BEFORE CODING ANY INPUT\n\n  E-A1  Re-scoring FWO-5's three cases under obligation_origin\n        will return a MAJORITY as CONSTRUCTED. Prediction:\n        at least 2 of 3 cases carry zero BIOLOGICAL edges,\n        because the cases were selected from institutional\n        material.\n  E-A2  Running F-A3 against the UNAMENDED FWO-5 code will force\n        a settlement reading where none applies. If it does not,\n        the defect in section 1 is not present in the code and\n        this amendment is over-scoped \u2014 report that.\n  E-A3  Case (b) at TWO hops (citation -> credential -> funding)\n        will NOT return INDEPENDENT. If it does, that is the more\n        interesting result and must be reported first.\n\n## 6. SCOPE LIMITS, STATED\n\n  - Section 2 is deductive from a premise. It tests the coherence\n    of a claim, not the world. No empirical finding is asserted.\n  - \"Elite\" in the original statement is not operationalised here\n    and is NOT carried into the instrument. The argument runs on\n    ANY party occupying both sides, named or not.\n  - Whether money in fact functions as claimed in any given system\n    is UNTESTED here.\n  - No position is taken on what should replace the schema field.\n    The split is a measurement fix.\n",
++   "span": "# AMENDMENT A-1 to FWO-5 / FWO-8 \u2014 SETTLEMENT vs GATE-REMOVAL\n\nAdditive only. Nothing in FWO-5, FWO-8 or FWO-15 is retracted.\nCC0. stdlib only. Target: Claude Fable 5.1, Simulators repo,\nbranch claude/coupling-check-disaster-twiklx, folder route-independence/.\n\n## 1. THE DEFECT\n\nFWO-5's schema has two layers: (account, settlement). The word\n\"settlement\" is currently applied to BOTH of:\n\n  (a) discharge of a CLAIM another party holds\n      \u2014 debt, price, tax, lease, fine, fee\n  (b) removal of a GATE standing between a body and a\n      physical requirement \u2014 water, food, air, shelter, warmth\n\nThese are different operations. The schema names them the same,\nso the instrument cannot distinguish them. This is a MELD\n(see meld-as-error-class), and it is in our own instrument,\nnot in the corpus.\n\nSTATUS: OBSERVED. Raised by the owner 2026-09-28. Claude had written\n\"money is the medium that settles obligations\" and the term was\ncarrying the enclosure inside it.\n\n## 2. WHY IT MATTERS \u2014 THE SYMMETRY ARGUMENT\n\nClaim under test: that a biological requirement for existence is\nan obligation, settleable in the token.\n\nArgument, stated as the owner gave it, formalised here:\n\n  P1. If existence constitutes a debt, every being born carries\n      that debt. The debt is UNIVERSAL by construction \u2014 nothing\n      in the premise exempts anyone.\n  P2. A universal debt is held by everyone against everyone.\n  P3. A claim held by all parties against all parties has no net\n      creditor. It cancels to zero.\n  C1. Therefore existence-as-debt is not a debt. It is an\n      accounting convention with no counterparty.\n\n  P4. Observed: some parties COLLECT on the instrument while also\n      carrying it. They are debtor and creditor on the same\n      instrument.\n  P5. A party that discharges an obligation to itself has not\n      discharged an obligation. It has occupied a POSITION.\n  C2. Therefore either the debt is universal and void by C1, or it\n      is not universal \u2014 in which case it is not biological, and\n      was PLACED by some party.\n\n  C3. Either branch removes the grounding of \"settlement\" as\n      applied to biological requirement. The word is doing no\n      work it can account for.\n\nSTATUS: DERIVED. Deductive, from the premise as stated. It does\nnot establish what money IS \u2014 it establishes that the\nbiological-requirement reading of settlement is unsupported.\nBoth branches of C2 remain live and are NOT resolved here.\n\n## 3. AMENDMENT TO THE SCHEMA\n\nFWO-5 gains a required third field on every edge:\n\n  obligation_origin \u2208 {\n    CONSTRUCTED,   # a party placed the claim; it has a named\n                   # counterparty who can release it\n    BIOLOGICAL,    # a physical requirement of continuing to\n                   # exist; no counterparty exists to release it\n    UNDECIDED      # not yet determined \u2014 the default; a row may\n                   # NOT be scored until this is set\n  }\n\nAnd the settlement field is SPLIT, not renamed:\n\n  settles_claim      # discharges an obligation a party holds\n  removes_gate       # removes an interposed barrier to a\n                     # physical requirement\n\nAn edge may carry either, both, or neither. Existing rows are\nmigrated as UNDECIDED and re-scored; none are auto-assigned.\n\nFWO-8 gains, per the owner's citation/credential finding today:\n\n  token_type \u2208 {MONETARY, CITATION, CREDENTIAL, SOCIAL_STANDING,\n                OTHER_NAMED, NONE}\n  converts_to      # the token this one converts into, if observed\n  hops_to_monetary # integer, or UNMEASURED\n\nReason: a route reads INDEPENDENT at one hop when it is gated by a\nnon-monetary token that converts downward later. Case (b) of FWO-5\nis exactly this \u2014 publication \"settles in citation\", checked at one\nhop only.\n\n## 4. FIXTURES REQUIRED\n\n  F-A1  a CONSTRUCTED edge that settles_claim and removes no gate\n        (a fine)  -> expect settles_claim TRUE, removes_gate FALSE\n  F-A2  a BIOLOGICAL edge with a gate present\n        (metered water)  -> expect removes_gate TRUE,\n        settles_claim FALSE\n  F-A3  a BIOLOGICAL edge with NO gate present\n        (rainwater on own land, no permit regime)\n        -> expect both FALSE; the instrument must not force a\n        settlement reading. THIS IS THE FAIL FIXTURE.\n  F-A4  a CITATION edge, hops_to_monetary UNMEASURED\n        -> must NOT score as INDEPENDENT\n\n## 5. EXPECTED \u2014 COMMIT BEFORE CODING ANY INPUT\n\n  E-A1  Re-scoring FWO-5's three cases under obligation_origin\n        will return a MAJORITY as CONSTRUCTED. Prediction:\n        at least 2 of 3 cases carry zero BIOLOGICAL edges,\n        because the cases were selected from institutional\n        material.\n  E-A2  Running F-A3 against the UNAMENDED FWO-5 code will force\n        a settlement reading where none applies. If it does not,\n        the defect in section 1 is not present in the code and\n        this amendment is over-scoped \u2014 report that.\n  E-A3  Case (b) at TWO hops (citation -> credential -> funding)\n        will NOT return INDEPENDENT. If it does, that is the more\n        interesting result and must be reported first.\n\n## 6. SCOPE LIMITS, STATED\n\n  - Section 2 is deductive from a premise. It tests the coherence\n    of a claim, not the world. No empirical finding is asserted.\n  - \"Elite\" in the original statement is not operationalised here\n    and is NOT carried into the instrument. The argument runs on\n    ANY party occupying both sides, named or not.\n  - Whether money in fact functions as claimed in any given system\n    is UNTESTED here.\n  - No position is taken on what should replace the schema field.\n    The split is a measurement fix.\n",
 +   "sha256": "d3ce748791ddd8c6a9590bf68ff64600174233ec54ac44d510f5a875ab565a0c",
 +   "stored_by": "LOCAL_OBJECT_STORE"
 +  },
@@ -178116,7 +178116,7 @@ index 0000000..a10d8d5
 +   "url": "repo:251e12a8244347f0a4589aeb3d66384148bcb95f:route-independence/AMENDMENT_A2_2026-09-28_gate-state.md",
 +   "clone_url": "https://github.com/JinnZ2/Simulators",
 +   "retrieval_date": "2026-09-30",
-+   "span": "# FWO AMENDMENT A-2 \u2014 2026-09-28\n# Gate state is time- and jurisdiction-indexed; routes carry removal events\nLicense: CC0. Stdlib only. Target: Claude Code.\nRepo: JinnZ2/Simulators  Branch: claude/coupling-check-disaster-twiklx\nFolder: route-independence/\nAdditive to FWO-5, FWO-8, A-1. Nothing retracted. Nothing auto-assigned.\n\n## RULES (unchanged, restated)\nR1  Commit EXPECTED (section 5) alone, before any code. Separate commit.\nR2  Sourced inputs only. A fixture row with no source is tagged\n    CONSTRUCTED_UNSOURCED and cannot contribute to any hold.\nR3  Every new test suite ships with a fail fixture.\nR4  Report failed predictions first.\n\n## 1. DEFECT \u2014 author: Claude\nF-A3 (\"rainwater on own land, no permit regime\") was CONSTRUCTED, not\nobserved. It failed R2 in Claude's own design. The condition \"no permit\nregime\" did all the work, and it is false in named jurisdictions.\nCorrection from Kavik (OBSERVED, hers): where collection is restricted,\nthe route is gated. The gate is enforced by a dollar fine, confiscation,\nand escalation.\nFurther (OBSERVED, hers): subsistence routes such as gleaning after the\nharvest and eating from public land were ordinary practice and are now\nclosed or permit-gated. These are REMOVALS WITH DATES, not absent routes.\n\n## 2. SOURCED INPUTS\nSource grade: P = primary text read; S = secondary summary read;\nK = known citation, not verified this session (verify before use).\n\nG-1  England, gleaning, before 1788. The customary license to glean was\n     recognised. Hale, Norfolk Summer Assizes 1668, quoted in the\n     Steel v Houghton report: the license arises \"by the general custom\n     of England\" but must be specially pleaded.          [P, Wikisource]\nG-2  Steel v Houghton et Uxor (1788) 1 H Bl 51; 126 ER 32. Holding: no\n     person has a right at common law to glean in the harvest field, and\n     neither do the settled poor of a parish.            [P/S]\n     Lord Loughborough, paraphrased: relief of the poor is a religious\n     duty, not a legal obligation.                       [S, swarb]\n     COURT CONFLICT: Wikipedia says House of Lords. Peter King (Law and\n     History Review, doi 10.2307/743812) says Court of Common Pleas.\n     Carry Common Pleas (peer-reviewed). Record the conflict. Do not\n     resolve it silently.\nG-3  Leviticus 19:9-10, 23:22; Deuteronomy 24:19-21. Codified gleaning\n     provision.                                          [K]\nW-1  Colorado. HB 16-1005 (2016); C.R.S. 37-96.5-103. Residential\n     rooftop collection permitted up to 110 gal combined, max 2\n     containers. Before 2016: effectively prohibited for most\n     residential users.                                  [S, multiple]\nW-2  Utah. Collection up to 2,500 gal with registration; 100 gal\n     without.                                            [S]\nW-3  States with no volume cap on residential collection (e.g. Texas;\n     SB 769 (2011) bars HOA prohibition).                [S]\nNOT SOURCED, no fixture until sourced:\n     - US public-land foraging prohibitions and permit regimes\n       (name the unit and the regulation).\n     - UK Theft Act 1968 s.4(3), wild-plant carve-out.    [K]\n     - Colorado pre-2016 penalty schedule (fine amounts, confiscation)\n       as statute text.\n\n## 3. SCHEMA\n### 3a. Gate state is indexed, never bare\nEvery route row gains the following fields:\n  jurisdiction      str, required\n  t_from, t_to      ISO date or None (open-ended)\n  gate_state        enum {OPEN, METERED_PERMISSION, PROHIBITED,\n                          DISCRETIONARY, UNKNOWN}; default UNKNOWN,\n                          which blocks scoring\n     DISCRETIONARY = access exists only at the gate-holder's pleasure;\n                     no enforceable claim (the G-2 reclassification)\n  gate_instrument   statute / case / regulation id, or None\n  gate_source       source id from section 2, required unless UNKNOWN\nA route with no jurisdiction or no t reads UNKNOWN. It never reads OPEN.\n\n### 3b. Removal / change events\nNew table gate_change_events:\n  route_id, jurisdiction, date, instrument,\n  from_state, to_state, source, grade (P/S/K)\nGrade-K events are stored and flagged. They are excluded from holds.\n\n### 3c. RIN_061 fix \u2014 obligation_origin\nAdd NONE = \"no obligation present; origin inapplicable\".\nNONE is distinct from UNDECIDED = \"not yet determined\".\nRe-read the 10 routes held as UNDECIDED for that reason. Each moves to\nNONE only on stated grounds. Report the count.\n(If you would rather ship this in the FWO-15 resend, drop 3c.)\n\n## 4. FIXTURES\nF-A3   RETIRED. Keep the row, tag CONSTRUCTED_UNSOURCED, exclude from\n       holds. Do not delete it: it is the record of the defect.\nF-W1   CO rainwater, t < 2016-08-10          PROHIBITED           W-1\nF-W2   CO rainwater, t >= 2016-08-10         METERED_PERMISSION   W-1\nF-W3   UT rainwater, >100 gal unregistered   PROHIBITED           W-2\nF-W4   TX rainwater                          OPEN                 W-3\nF-G1   England gleaning, t < 1788            OPEN (customary)     G-1\nF-G2   England gleaning, t >= 1788           DISCRETIONARY        G-2\nFAIL FIXTURE: F-W1 vs F-W2. The need, the physical act and the\njurisdiction are identical; only t differs. The unamended code must\nreturn one identical record for both.\n(Verify the HB 16-1005 effective date against the statute. If it\ndiffers, update the date and cite it.)\n\n## 5. EXPECTED \u2014 committed before code (Claude's predictions)\nE-A2-1  Unamended code returns identical records for F-W1 and F-W2.\n        The amended code separates them on gate_state alone.\nE-A2-2  F-G1 -> F-G2 registers as one change event, OPEN ->\n        DISCRETIONARY. It does not register as route absence. A count\n        of routes at t=2026 misses it; a removal count finds it.\nE-A2-3  In the delivered case set, at t=2026, no subsistence route\n        (water, food, shelter) reads OPEN in every sourced jurisdiction.\n        FALSIFIER: any single route OPEN in all sourced jurisdictions.\n        W-3/F-W4 already make rainwater OPEN somewhere. The prediction\n        is about \"every\", and the result must be reported per\n        jurisdiction, not as one pooled number.\nE-A2-4  DISCRETIONARY is not OPEN. No expression may treat a\n        DISCRETIONARY route as independent. Assert this by AST, as with\n        RIN_062.\n\n## 6. INCORPORATED FROM AN EXTERNAL MODEL DOCUMENT (audited, not adopted whole)\nTAKEN:   time-indexing of the monetary/gate variable (M_t). It is\n         implemented here as gate_state over (jurisdiction, t).\n         prevalence != necessity; enforcement != consent. These are\n         already consistent with FWO-5 and A-1.\nNOT TAKEN:\n  - Its alternative-path list (hunting, gathering, sharing, barter,\n    mutual aid) is ungated. This amendment's finding is that such\n    paths carry dated closures. Listing them as open is the same\n    defect as F-A3.\n  - Its falsification form \"exists R: FoodAccess(no money, R)\" tests\n    for existence in ANY regime. The instrument needs availability at\n    (jurisdiction, t). A path open in 1700 says nothing about 2026.\n  - Its provenance scale. Keep OBSERVED / DERIVED / PROPOSED plus the\n    source grades P/S/K.\n\n## 7. SCOPE LIMITS\n- W-1..W-3 are secondary sources. Primary statute text is unread.\n  Holds read HELD(S) until primaries are attached.\n- The G-2 court conflict is open.\n- The gate_state enum is a first cut. METERED_PERMISSION merges volume\n  caps with registration; split them if a case needs it.\n- No foraging fixtures until section-2 gaps are sourced.\n- RIN_047 lag figures remain quarantined. They are not touched here.\n- FWO-15 is still absent from both agent returns. RESEND is still\n  pending and separate from this amendment.",
++   "span": "# FWO AMENDMENT A-2 \u2014 2026-09-28\n# Gate state is time- and jurisdiction-indexed; routes carry removal events\nLicense: CC0. Stdlib only. Target: Claude Code.\nRepo: JinnZ2/Simulators  Branch: claude/coupling-check-disaster-twiklx\nFolder: route-independence/\nAdditive to FWO-5, FWO-8, A-1. Nothing retracted. Nothing auto-assigned.\n\n## RULES (unchanged, restated)\nR1  Commit EXPECTED (section 5) alone, before any code. Separate commit.\nR2  Sourced inputs only. A fixture row with no source is tagged\n    CONSTRUCTED_UNSOURCED and cannot contribute to any hold.\nR3  Every new test suite ships with a fail fixture.\nR4  Report failed predictions first.\n\n## 1. DEFECT \u2014 author: Claude\nF-A3 (\"rainwater on own land, no permit regime\") was CONSTRUCTED, not\nobserved. It failed R2 in Claude's own design. The condition \"no permit\nregime\" did all the work, and it is false in named jurisdictions.\nCorrection from the owner (OBSERVED, hers): where collection is restricted,\nthe route is gated. The gate is enforced by a dollar fine, confiscation,\nand escalation.\nFurther (OBSERVED, hers): subsistence routes such as gleaning after the\nharvest and eating from public land were ordinary practice and are now\nclosed or permit-gated. These are REMOVALS WITH DATES, not absent routes.\n\n## 2. SOURCED INPUTS\nSource grade: P = primary text read; S = secondary summary read;\nK = known citation, not verified this session (verify before use).\n\nG-1  England, gleaning, before 1788. The customary license to glean was\n     recognised. Hale, Norfolk Summer Assizes 1668, quoted in the\n     Steel v Houghton report: the license arises \"by the general custom\n     of England\" but must be specially pleaded.          [P, Wikisource]\nG-2  Steel v Houghton et Uxor (1788) 1 H Bl 51; 126 ER 32. Holding: no\n     person has a right at common law to glean in the harvest field, and\n     neither do the settled poor of a parish.            [P/S]\n     Lord Loughborough, paraphrased: relief of the poor is a religious\n     duty, not a legal obligation.                       [S, swarb]\n     COURT CONFLICT: Wikipedia says House of Lords. Peter King (Law and\n     History Review, doi 10.2307/743812) says Court of Common Pleas.\n     Carry Common Pleas (peer-reviewed). Record the conflict. Do not\n     resolve it silently.\nG-3  Leviticus 19:9-10, 23:22; Deuteronomy 24:19-21. Codified gleaning\n     provision.                                          [K]\nW-1  Colorado. HB 16-1005 (2016); C.R.S. 37-96.5-103. Residential\n     rooftop collection permitted up to 110 gal combined, max 2\n     containers. Before 2016: effectively prohibited for most\n     residential users.                                  [S, multiple]\nW-2  Utah. Collection up to 2,500 gal with registration; 100 gal\n     without.                                            [S]\nW-3  States with no volume cap on residential collection (e.g. Texas;\n     SB 769 (2011) bars HOA prohibition).                [S]\nNOT SOURCED, no fixture until sourced:\n     - US public-land foraging prohibitions and permit regimes\n       (name the unit and the regulation).\n     - UK Theft Act 1968 s.4(3), wild-plant carve-out.    [K]\n     - Colorado pre-2016 penalty schedule (fine amounts, confiscation)\n       as statute text.\n\n## 3. SCHEMA\n### 3a. Gate state is indexed, never bare\nEvery route row gains the following fields:\n  jurisdiction      str, required\n  t_from, t_to      ISO date or None (open-ended)\n  gate_state        enum {OPEN, METERED_PERMISSION, PROHIBITED,\n                          DISCRETIONARY, UNKNOWN}; default UNKNOWN,\n                          which blocks scoring\n     DISCRETIONARY = access exists only at the gate-holder's pleasure;\n                     no enforceable claim (the G-2 reclassification)\n  gate_instrument   statute / case / regulation id, or None\n  gate_source       source id from section 2, required unless UNKNOWN\nA route with no jurisdiction or no t reads UNKNOWN. It never reads OPEN.\n\n### 3b. Removal / change events\nNew table gate_change_events:\n  route_id, jurisdiction, date, instrument,\n  from_state, to_state, source, grade (P/S/K)\nGrade-K events are stored and flagged. They are excluded from holds.\n\n### 3c. RIN_061 fix \u2014 obligation_origin\nAdd NONE = \"no obligation present; origin inapplicable\".\nNONE is distinct from UNDECIDED = \"not yet determined\".\nRe-read the 10 routes held as UNDECIDED for that reason. Each moves to\nNONE only on stated grounds. Report the count.\n(If you would rather ship this in the FWO-15 resend, drop 3c.)\n\n## 4. FIXTURES\nF-A3   RETIRED. Keep the row, tag CONSTRUCTED_UNSOURCED, exclude from\n       holds. Do not delete it: it is the record of the defect.\nF-W1   CO rainwater, t < 2016-08-10          PROHIBITED           W-1\nF-W2   CO rainwater, t >= 2016-08-10         METERED_PERMISSION   W-1\nF-W3   UT rainwater, >100 gal unregistered   PROHIBITED           W-2\nF-W4   TX rainwater                          OPEN                 W-3\nF-G1   England gleaning, t < 1788            OPEN (customary)     G-1\nF-G2   England gleaning, t >= 1788           DISCRETIONARY        G-2\nFAIL FIXTURE: F-W1 vs F-W2. The need, the physical act and the\njurisdiction are identical; only t differs. The unamended code must\nreturn one identical record for both.\n(Verify the HB 16-1005 effective date against the statute. If it\ndiffers, update the date and cite it.)\n\n## 5. EXPECTED \u2014 committed before code (Claude's predictions)\nE-A2-1  Unamended code returns identical records for F-W1 and F-W2.\n        The amended code separates them on gate_state alone.\nE-A2-2  F-G1 -> F-G2 registers as one change event, OPEN ->\n        DISCRETIONARY. It does not register as route absence. A count\n        of routes at t=2026 misses it; a removal count finds it.\nE-A2-3  In the delivered case set, at t=2026, no subsistence route\n        (water, food, shelter) reads OPEN in every sourced jurisdiction.\n        FALSIFIER: any single route OPEN in all sourced jurisdictions.\n        W-3/F-W4 already make rainwater OPEN somewhere. The prediction\n        is about \"every\", and the result must be reported per\n        jurisdiction, not as one pooled number.\nE-A2-4  DISCRETIONARY is not OPEN. No expression may treat a\n        DISCRETIONARY route as independent. Assert this by AST, as with\n        RIN_062.\n\n## 6. INCORPORATED FROM AN EXTERNAL MODEL DOCUMENT (audited, not adopted whole)\nTAKEN:   time-indexing of the monetary/gate variable (M_t). It is\n         implemented here as gate_state over (jurisdiction, t).\n         prevalence != necessity; enforcement != consent. These are\n         already consistent with FWO-5 and A-1.\nNOT TAKEN:\n  - Its alternative-path list (hunting, gathering, sharing, barter,\n    mutual aid) is ungated. This amendment's finding is that such\n    paths carry dated closures. Listing them as open is the same\n    defect as F-A3.\n  - Its falsification form \"exists R: FoodAccess(no money, R)\" tests\n    for existence in ANY regime. The instrument needs availability at\n    (jurisdiction, t). A path open in 1700 says nothing about 2026.\n  - Its provenance scale. Keep OBSERVED / DERIVED / PROPOSED plus the\n    source grades P/S/K.\n\n## 7. SCOPE LIMITS\n- W-1..W-3 are secondary sources. Primary statute text is unread.\n  Holds read HELD(S) until primaries are attached.\n- The G-2 court conflict is open.\n- The gate_state enum is a first cut. METERED_PERMISSION merges volume\n  caps with registration; split them if a case needs it.\n- No foraging fixtures until section-2 gaps are sourced.\n- RIN_047 lag figures remain quarantined. They are not touched here.\n- FWO-15 is still absent from both agent returns. RESEND is still\n  pending and separate from this amendment.",
 +   "sha256": "1b853b96530c827dc09ef7d05ff0d5d4ab570fda25a4bd976b23eaaa2a3a210d",
 +   "stored_by": "LOCAL_OBJECT_STORE"
 +  },
@@ -178126,7 +178126,7 @@ index 0000000..a10d8d5
 +   "url": "repo:87f83ceebd47a6421348b3a38b77f554a013dc2f:route-independence/AMENDMENT_A3_2026-09-28_thermal.md",
 +   "clone_url": "https://github.com/JinnZ2/Simulators",
 +   "retrieval_date": "2026-09-30",
-+   "span": "# FWO AMENDMENT A-3 \u2014 2026-09-28\n# Thermal regulation: actuators, stacked gates, direction, condition index,\n# cross-stock coupling\nLicense: CC0. Stdlib only. Target: Claude Code.\nRepo: JinnZ2/Simulators  Branch: claude/coupling-check-disaster-twiklx\nFolder: route-independence/\nAdditive to FWO-5, FWO-8, A-1, A-2, A-2.1. Nothing retracted.\n\n## RULES\nR1  Commit section 6 (EXPECTED) alone, before any code.\nR2  Sourced inputs only. Grades: P primary read / S secondary / K known,\n    unverified. K rows are stored, flagged, and hold-ineligible.\nR3  Every new suite ships a fail fixture.\nR4  Failed predictions first.\n\n## 1. ORIGIN\nOBSERVED (Kavik): human thermal regulation is token-gated too \u2014 clothing,\n  fans, air circulation, heating, fires.\nPROPOSED (Claude): for water, the regulator is mostly internal and only\n  the source is gated. For thermal, the unclothed physiological range is\n  narrow, so most of the ACTUATOR is external (objects, energy,\n  structure, land). The external part is the part a gate can reach.\n  Therefore thermal may carry more gate surface than water. This is a\n  prediction, not a finding.\nPROPOSED (Claude): a gate is an ACTUATOR fault. The existing stocks\n  material covers SENSOR faults (cold suppressing thirst). They are two\n  distinct fault classes in one regulator. Do not merge them.\n\n## 2. SCHEMA\n### 2a. actuators\n  actuator_id\n  stock      {THERMAL, WATER, FOOD, AIR, SLEEP}\n  direction  {WARM, COOL, RETAIN, SHED}\n  locus      {BODY, EXTERNAL_OBJECT, EXTERNAL_ENERGY,\n              EXTERNAL_STRUCTURE, LAND_ACCESS}\nSeed rows (hers, plus Claude's additions marked C):\n  clothing (RETAIN; SHED), fans (COOL), air circulation / ventilation\n  (COOL), heating by utility (WARM), open fire (WARM), wood stove\n  (WARM, C), self-built shelter (RETAIN, C), shade and water immersion\n  (COOL, C), body-only: posture, activity, huddling, sleep timing\n  (BOTH, C).\n\n### 2b. gates \u2014 many per actuator, ORDERED (stacked in series)\n  gate_id, actuator_id, order (1..n, order hit)\n  gate_kind  {TOKEN_PURCHASE, METERED_TOKEN, PERMIT, PROHIBITION,\n              CONDITION_BAN, CODE_STANDARD, PRIVATE_RULE}\n     PRIVATE_RULE = lease, HOA, or landlord rule \u2014 not a statute\n  jurisdiction, t_from, t_to                        (as A-2)\n  trigger_condition  None | named condition (e.g. drought declaration)\n  gate_state         A-2 enum; default UNKNOWN\n  access_is_right    {TRUE, FALSE, UNKNOWN}          (A-2.1 proposal,\n  revocable_by       None | named office              adopted here)\n  source, grade\nAn actuator's state at (jurisdiction, t, condition) is the SERIES of its\ngates. It never collapses to one gate_state.\n\n### 2c. couplings \u2014 how a gate on one stock reaches another\n  coupling_id, from_stock, to_stock, mechanism, sign,\n  sensor_effect {NONE, SENSOR_CORRUPTED}, source, grade\nSeed row: THERMAL -> WATER. Cold suppresses thirst and raises urine\n  output (cold diuresis), so the water sensor moves opposite to the\n  stock. sensor_effect = SENSOR_CORRUPTED. Grade K: attach a physiology\n  citation before any hold.\nRULE: a gate propagates across stocks ONLY through a declared coupling\n  row. No implicit propagation.\n\n### 2d. derived quantities\n  gates_per_actuator(j, t, cond)       count; also split by gate_kind\n  nonmarket_gates(j, t, cond)          excludes TOKEN_PURCHASE\n  ungated_residue(j, t, cond)          actuators with zero gates\n  residue_capacity                     NOT COMPUTED. Whether the ungated\n      residue can hold core temperature under a condition needs\n      physiological data not supplied. Field exists; value\n      NOT_EVALUABLE.\n\n### 2e. direction is never pooled\nNo expression may combine WARM and COOL gates into one value. Assert by\nAST (the pattern of RIN_062 and RIN_071). Shedding clothes to cool and\nacquiring clothes to warm are gated by different bodies of rule.\n\n## 3. SOURCING LIST \u2014 every fixture below is K until one of these lands\nT-1  Grants Pass v. Johnson (US Sup. Ct. 2024): public-camping bans are\n     enforceable. Closes self-built shelter on public land.\n     Read the opinion; record the date and holding.\nT-2  USFS firewood permits: one named national forest, with its\n     permit rule.\nT-3  Winter utility disconnection: one state WITH a seasonal\n     moratorium and one WITHOUT. Statute or commission rule text.\nT-4  Burn ban: one county-level ban with its trigger condition in the\n     text.\nT-5  Wood heater emission standard: EPA NSPS for residential wood\n     heaters. Cite the rule and its effective year.\nT-6  Public indecency statute, one state: gates the SHED direction.\nT-7  PRIVATE_RULE: one real lease or HOA clause banning window AC units\n     or restricting window opening. It must be an actual document, not\n     a description.\nT-8  Physiology citation for cold diuresis / thirst suppression (for\n     the coupling row).\nT-9  Human thermoneutral range, unclothed (for the section 1 claim\n     that the internal regulator is narrow).\n\n## 4. FIXTURES\nF-T1  shelter, self-built, public land, US city, t >= 2024 (T-1)\nF-T2  open fire, county X, trigger = drought declaration: two rows,\n      condition active and condition inactive (T-4)\nF-T3  utility heat, state A with moratorium vs state B without, same\n      winter date (T-3)\nF-T4  wood stove: a 4-gate series \u2014 device purchase -> emission\n      standard -> fuel (purchase OR T-2 permit) -> burn ban (T-5, T-2,\n      T-4)\nF-T5  clothing SHED, state X (T-6)\nF-T6  body-only huddling: zero gates. CONSTRUCTED, flagged, not\n      hold-eligible.\nFAIL FIXTURE: F-T4 run through unamended A-2 code must return ONE\n  gate_state for a 4-gate series. Stacking is not representable\n  before this amendment.\nFAIL FIXTURE 2: an input pooling F-T5 (SHED) with a clothing RETAIN row\n  must be rejected by the 2e assertion.\n\n## 5. SCOPE LIMITS\n- All rows are K. No hold is possible until section 3 is worked.\n- Nothing in this folder is a statement about the law of any\n  jurisdiction (RIN_076 applies).\n- residue_capacity is deliberately uncomputed.\n- The gate_kind enum is a first cut. TOKEN_PURCHASE is a gate by\n  definition, which makes some predictions near-definitional (see\n  E-A3-2).\n- FWO-15 RESEND is still pending, separate from this.\n\n## 6. EXPECTED \u2014 Claude's, committed before code\nE-A3-1  Unamended code collapses F-T4's four gates to one state and\n        accepts the pooled SHED+RETAIN input. The amended code does\n        neither.\nE-A3-2  WEAKNESS STATED FIRST: counting TOKEN_PURCHASE, every\n        EXTERNAL_OBJECT actuator is gated trivially. So the real\n        prediction is:\n        E-A3-2a  At t=2026, in each sourced jurisdiction, every\n                 EXTERNAL actuator carries >= 1 NON-MARKET gate\n                 (permit, prohibition, condition ban, code standard,\n                 or private rule).\n        FALSIFIER: any sourced external actuator whose only gate is\n                 TOKEN_PURCHASE. Clothing RETAIN is the likely\n                 falsifier. Report it if it fires.\nE-A3-3  The WARM-gating and COOL-gating instruments are disjoint in the\n        sourced set: no single instrument gates both directions.\n        FALSIFIER: one instrument appearing on both sides.\nE-A3-4  ungated_residue at t=2026 contains BODY-locus actuators only.\n        FALSIFIER: any sourced non-body actuator with zero gates.\nE-A3-5  The THERMAL -> WATER coupling propagates the F-T1 gate into the\n        water loop only via row 2c. Removing the coupling row removes\n        the propagation. Asserted in the test.\nE-A3-6  Condition coincidence (a burn ban active during a cold event)\n        is NOT_EVALUABLE without weather data. Registered as open, not\n        predicted.\n",
++   "span": "# FWO AMENDMENT A-3 \u2014 2026-09-28\n# Thermal regulation: actuators, stacked gates, direction, condition index,\n# cross-stock coupling\nLicense: CC0. Stdlib only. Target: Claude Code.\nRepo: JinnZ2/Simulators  Branch: claude/coupling-check-disaster-twiklx\nFolder: route-independence/\nAdditive to FWO-5, FWO-8, A-1, A-2, A-2.1. Nothing retracted.\n\n## RULES\nR1  Commit section 6 (EXPECTED) alone, before any code.\nR2  Sourced inputs only. Grades: P primary read / S secondary / K known,\n    unverified. K rows are stored, flagged, and hold-ineligible.\nR3  Every new suite ships a fail fixture.\nR4  Failed predictions first.\n\n## 1. ORIGIN\nOBSERVED (the owner): human thermal regulation is token-gated too \u2014 clothing,\n  fans, air circulation, heating, fires.\nPROPOSED (Claude): for water, the regulator is mostly internal and only\n  the source is gated. For thermal, the unclothed physiological range is\n  narrow, so most of the ACTUATOR is external (objects, energy,\n  structure, land). The external part is the part a gate can reach.\n  Therefore thermal may carry more gate surface than water. This is a\n  prediction, not a finding.\nPROPOSED (Claude): a gate is an ACTUATOR fault. The existing stocks\n  material covers SENSOR faults (cold suppressing thirst). They are two\n  distinct fault classes in one regulator. Do not merge them.\n\n## 2. SCHEMA\n### 2a. actuators\n  actuator_id\n  stock      {THERMAL, WATER, FOOD, AIR, SLEEP}\n  direction  {WARM, COOL, RETAIN, SHED}\n  locus      {BODY, EXTERNAL_OBJECT, EXTERNAL_ENERGY,\n              EXTERNAL_STRUCTURE, LAND_ACCESS}\nSeed rows (hers, plus Claude's additions marked C):\n  clothing (RETAIN; SHED), fans (COOL), air circulation / ventilation\n  (COOL), heating by utility (WARM), open fire (WARM), wood stove\n  (WARM, C), self-built shelter (RETAIN, C), shade and water immersion\n  (COOL, C), body-only: posture, activity, huddling, sleep timing\n  (BOTH, C).\n\n### 2b. gates \u2014 many per actuator, ORDERED (stacked in series)\n  gate_id, actuator_id, order (1..n, order hit)\n  gate_kind  {TOKEN_PURCHASE, METERED_TOKEN, PERMIT, PROHIBITION,\n              CONDITION_BAN, CODE_STANDARD, PRIVATE_RULE}\n     PRIVATE_RULE = lease, HOA, or landlord rule \u2014 not a statute\n  jurisdiction, t_from, t_to                        (as A-2)\n  trigger_condition  None | named condition (e.g. drought declaration)\n  gate_state         A-2 enum; default UNKNOWN\n  access_is_right    {TRUE, FALSE, UNKNOWN}          (A-2.1 proposal,\n  revocable_by       None | named office              adopted here)\n  source, grade\nAn actuator's state at (jurisdiction, t, condition) is the SERIES of its\ngates. It never collapses to one gate_state.\n\n### 2c. couplings \u2014 how a gate on one stock reaches another\n  coupling_id, from_stock, to_stock, mechanism, sign,\n  sensor_effect {NONE, SENSOR_CORRUPTED}, source, grade\nSeed row: THERMAL -> WATER. Cold suppresses thirst and raises urine\n  output (cold diuresis), so the water sensor moves opposite to the\n  stock. sensor_effect = SENSOR_CORRUPTED. Grade K: attach a physiology\n  citation before any hold.\nRULE: a gate propagates across stocks ONLY through a declared coupling\n  row. No implicit propagation.\n\n### 2d. derived quantities\n  gates_per_actuator(j, t, cond)       count; also split by gate_kind\n  nonmarket_gates(j, t, cond)          excludes TOKEN_PURCHASE\n  ungated_residue(j, t, cond)          actuators with zero gates\n  residue_capacity                     NOT COMPUTED. Whether the ungated\n      residue can hold core temperature under a condition needs\n      physiological data not supplied. Field exists; value\n      NOT_EVALUABLE.\n\n### 2e. direction is never pooled\nNo expression may combine WARM and COOL gates into one value. Assert by\nAST (the pattern of RIN_062 and RIN_071). Shedding clothes to cool and\nacquiring clothes to warm are gated by different bodies of rule.\n\n## 3. SOURCING LIST \u2014 every fixture below is K until one of these lands\nT-1  Grants Pass v. Johnson (US Sup. Ct. 2024): public-camping bans are\n     enforceable. Closes self-built shelter on public land.\n     Read the opinion; record the date and holding.\nT-2  USFS firewood permits: one named national forest, with its\n     permit rule.\nT-3  Winter utility disconnection: one state WITH a seasonal\n     moratorium and one WITHOUT. Statute or commission rule text.\nT-4  Burn ban: one county-level ban with its trigger condition in the\n     text.\nT-5  Wood heater emission standard: EPA NSPS for residential wood\n     heaters. Cite the rule and its effective year.\nT-6  Public indecency statute, one state: gates the SHED direction.\nT-7  PRIVATE_RULE: one real lease or HOA clause banning window AC units\n     or restricting window opening. It must be an actual document, not\n     a description.\nT-8  Physiology citation for cold diuresis / thirst suppression (for\n     the coupling row).\nT-9  Human thermoneutral range, unclothed (for the section 1 claim\n     that the internal regulator is narrow).\n\n## 4. FIXTURES\nF-T1  shelter, self-built, public land, US city, t >= 2024 (T-1)\nF-T2  open fire, county X, trigger = drought declaration: two rows,\n      condition active and condition inactive (T-4)\nF-T3  utility heat, state A with moratorium vs state B without, same\n      winter date (T-3)\nF-T4  wood stove: a 4-gate series \u2014 device purchase -> emission\n      standard -> fuel (purchase OR T-2 permit) -> burn ban (T-5, T-2,\n      T-4)\nF-T5  clothing SHED, state X (T-6)\nF-T6  body-only huddling: zero gates. CONSTRUCTED, flagged, not\n      hold-eligible.\nFAIL FIXTURE: F-T4 run through unamended A-2 code must return ONE\n  gate_state for a 4-gate series. Stacking is not representable\n  before this amendment.\nFAIL FIXTURE 2: an input pooling F-T5 (SHED) with a clothing RETAIN row\n  must be rejected by the 2e assertion.\n\n## 5. SCOPE LIMITS\n- All rows are K. No hold is possible until section 3 is worked.\n- Nothing in this folder is a statement about the law of any\n  jurisdiction (RIN_076 applies).\n- residue_capacity is deliberately uncomputed.\n- The gate_kind enum is a first cut. TOKEN_PURCHASE is a gate by\n  definition, which makes some predictions near-definitional (see\n  E-A3-2).\n- FWO-15 RESEND is still pending, separate from this.\n\n## 6. EXPECTED \u2014 Claude's, committed before code\nE-A3-1  Unamended code collapses F-T4's four gates to one state and\n        accepts the pooled SHED+RETAIN input. The amended code does\n        neither.\nE-A3-2  WEAKNESS STATED FIRST: counting TOKEN_PURCHASE, every\n        EXTERNAL_OBJECT actuator is gated trivially. So the real\n        prediction is:\n        E-A3-2a  At t=2026, in each sourced jurisdiction, every\n                 EXTERNAL actuator carries >= 1 NON-MARKET gate\n                 (permit, prohibition, condition ban, code standard,\n                 or private rule).\n        FALSIFIER: any sourced external actuator whose only gate is\n                 TOKEN_PURCHASE. Clothing RETAIN is the likely\n                 falsifier. Report it if it fires.\nE-A3-3  The WARM-gating and COOL-gating instruments are disjoint in the\n        sourced set: no single instrument gates both directions.\n        FALSIFIER: one instrument appearing on both sides.\nE-A3-4  ungated_residue at t=2026 contains BODY-locus actuators only.\n        FALSIFIER: any sourced non-body actuator with zero gates.\nE-A3-5  The THERMAL -> WATER coupling propagates the F-T1 gate into the\n        water loop only via row 2c. Removing the coupling row removes\n        the propagation. Asserted in the test.\nE-A3-6  Condition coincidence (a burn ban active during a cold event)\n        is NOT_EVALUABLE without weather data. Registered as open, not\n        predicted.\n",
 +   "sha256": "a7f6a71d033ed0d87da519c48481f9f6125b1d4bdef479203c4990c2d17cb7ac",
 +   "stored_by": "LOCAL_OBJECT_STORE"
 +  },

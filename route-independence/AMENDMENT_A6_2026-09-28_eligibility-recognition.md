@@ -7,7 +7,7 @@ Additive to A-1..A-5. A-3.1 rules apply (units on counts, falsifier ==
 NOT prediction, NONE vs NOT_RECORDED, coverage printed with holds).
 
 ## 1. ORIGIN
-OBSERVED (Kavik): entry to the reservation and Amish case sets is
+OBSERVED (the owner): entry to the reservation and Amish case sets is
   itself gated. A non-native person is not welcome on a reservation, and
   a non-Amish person is not welcome into Amish community; neither way of
   life can be adopted from outside. A person of mixed descent whose

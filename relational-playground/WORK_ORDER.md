@@ -4,11 +4,11 @@ Delivered 2026-11-10, verbatim (the spec it carried is in SPEC_GPT.md).
 
 ---
 
-WORK ORDER — Relational Systems Playground (co-authored, Kavik + Claude + GPT spec, 2026-11-10)
+WORK ORDER — Relational Systems Playground (co-authored, JinnZ2 + Claude + GPT spec, 2026-11-10)
 Repo: JinnZ2/Simulators, new folder relational-playground/. Stdlib only, CC0. Draft PR. Merge nothing.
 Follow forest-model-ledger/CLAUDE.md METHOD BRIEF (incl. "ask questions, as many as needed, one at a time").
 
-BASE SPEC: GPT "Relational Systems Experimental Playground" (Kavik will paste verbatim) — keep its
+BASE SPEC: GPT "Relational Systems Experimental Playground" (the owner will paste verbatim) — keep its
 6 layers (system, relational, boundary, control, continuity, uncertainty matrices), equation
 substitution interface MODEL(state, environment, relationships, controls, parameters), boundary
 experiments A–D, applicability record (no ranking), outputs, project structure, constraints, phases.

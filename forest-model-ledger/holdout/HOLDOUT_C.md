@@ -5,7 +5,7 @@ branch, no rescue.
 
 Status: REVEALED and SCORED. Every holdout direction read INDETERMINATE,
 so no model direction was scored as hit or miss.
-Co-authored, Kavik + Claude, work order of 2026-11-22. Run date (UTC):
+Co-authored, JinnZ2 + Claude, work order of 2026-11-22. Run date (UTC):
 2026-11-22. Observer slots: null.
 
 Tags: OBSERVED = seen in this run (hashes checked, numbers printed by
@@ -259,7 +259,7 @@ run_9 mechanism.
 
 ## Provenance
 
-Co-authored, Kavik + Claude, Phase C work order of 2026-11-22 (order
+Co-authored, JinnZ2 + Claude, Phase C work order of 2026-11-22 (order
 text sha256 93f486d4b898fea66ddc1e1c9769ac3dc1bd46596c1436966366ccc7cbc56055,
 END marker present). Base branch: claude/forest-holdout-phase-b (PR
 #331). Code: `holdout/phase_c.py`, which imports `fit` and `dummy` from

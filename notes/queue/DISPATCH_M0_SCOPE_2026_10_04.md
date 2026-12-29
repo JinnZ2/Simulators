@@ -13,7 +13,7 @@ gap               nothing checks whether the stated box
 failure it causes moves reason correctly inside a box
                   that isn't there — clean output, wrong scope
 source            2026-10-03 session, scope-finding practice
-                  (named instrument, Kavik's standing practice)
+                  (named instrument, the owner's standing practice)
 ```
 
 ## BUILD

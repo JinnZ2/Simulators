@@ -1,4 +1,4 @@
-WORK ORDER — Meander branch + question harvest (co-authored, Kavik + Claude, 2026-11-10)
+WORK ORDER — Meander branch + question harvest (co-authored, JinnZ2 + Claude, 2026-11-10)
 Follow forest-model-ledger/CLAUDE.md METHOD BRIEF. New folder: meander-ledger/ (same schema).
 
 PART A — MEANDER SCALING

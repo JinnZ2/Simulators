@@ -119,7 +119,7 @@ has no epoch over which it held without amendment, and the vocabulary is already
 
 ---
 
-## THE AMPLIFICATION ARM (Kavik's, held as a marker)
+## THE AMPLIFICATION ARM (the owner's, held as a marker)
 
 Historical cases spread through people repeating the term.
 

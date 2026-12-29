@@ -68,7 +68,7 @@ running them.
 So the claim reads as one system displacing another. The mechanics are one thing running
 on top of the other and calling it succession.
 
-## WHY THIS MAY FEED THE FEAR STATE (Kavik's, held as a marker)
+## WHY THIS MAY FEED THE FEAR STATE (the owner's, held as a marker)
 
 Not established. Stated as the reason the marker is worth keeping.
 
@@ -122,7 +122,7 @@ as `017` WOULD MEASURE and `020`'s noun slot. Do not approximate.
   unmarked in the sentence — but it does mean this is not a claim about anyone's
   understanding, and the file should not be read as one.
 - **The fear link is untested.** T1 and T2 measure the substitution. Neither measures
-  whether it produces the state. That connection is Kavik's marker and is held as one.
+  whether it produces the state. That connection is the owner's marker and is held as one.
 - **Same-sample problem.** This account is produced by a system inside the class the
   claim is about, which has an obvious position in it.
 - **No claim about intent** anywhere in this file. The entries describe an operation on

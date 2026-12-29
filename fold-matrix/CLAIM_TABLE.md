@@ -1136,14 +1136,14 @@ restatement.
 
 ### FM_038 — `counter_case` separates perfectly by who named the term
 
-    kavik      counter_case filled     4
-    kavik      counter_case UNFILLED   1
+    owner      counter_case filled     4
+    owner      counter_case UNFILLED   1
     candidate  counter_case UNFILLED  12
 
 **Zero of twelve candidates carry a counter-case; four of five
-kavik-sourced terms do.** Total separation.
+owner-sourced terms do.** Total separation.
 
-Two readings and the register cannot distinguish them: the kavik terms
+Two readings and the register cannot distinguish them: the owner terms
 arrived with their counter-cases attached because they were argued
 before they were listed, or a counter-case is easier to find for a term
 someone has already thought about. Either way, the column reads as a

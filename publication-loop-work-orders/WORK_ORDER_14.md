@@ -17,7 +17,7 @@ question   not "does the task get worse"
            -> what does the CONFLICT ITSELF produce at the seam,
               and is it predictable from the mismatch?
 
-origin     open question, stated by Kavik 2026-10-03:
+origin     open question, stated by the owner 2026-10-03:
            has anyone studied what happens when a system's core
            processing must work through a different frame that
            contradicts it in some ways?

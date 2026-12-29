@@ -1,6 +1,6 @@
 # COMBINED_SPEC (STEP 2)
 
-Status: CONFIRMED by Kavik 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
+Status: CONFIRMED by the owner 2026-11-11 (relayed by chat-side Claude). All 15 design questions are
 answered; sections 1-8 are written to those answers and section 9 keeps the question-and-answer
 log. NOT BUILT: the build waits for the TAF cleanup approval round. Neither original is changed.
 Citations point at `README.md` findings F1..F15 and O1..O7 and at `STEP1_REPORT.md`.
@@ -326,7 +326,7 @@ misread it.
 
 ## 9. Question-and-answer log
 
-All 15 CONFIRMED by Kavik 2026-11-11, as proposed by chat-side Claude. Kept as the record of
+All 15 CONFIRMED by the owner 2026-11-11, as proposed by chat-side Claude. Kept as the record of
 how each choice was made; sections 1-8 are the spec.
 
 ### 9a. Q3, Q7, Q9, Q15 (first round)

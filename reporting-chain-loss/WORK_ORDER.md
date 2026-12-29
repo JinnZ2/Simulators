@@ -173,7 +173,7 @@ Carry the delegation limitation above into the sample description.
 **TEST C — transparency intervention (PREDICTION STATED IN ADVANCE)**
 Show manager-side disposition of each report back to the reporter — where it
 went, what was decided, why.
-PREDICTED DIRECTION (Kavik, stated before the run): reporting rate changes.
+PREDICTED DIRECTION (the owner, stated before the run): reporting rate changes.
 Not merely "hearing nothing" replaced by a receipt — the disposition itself.
 FALSIFIER: if reporting rate does not move, the prior is not the binding
 constraint and the L0' account above is wrong.

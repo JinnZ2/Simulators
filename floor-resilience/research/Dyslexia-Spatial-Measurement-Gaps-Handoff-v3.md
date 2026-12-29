@@ -1,7 +1,7 @@
 # GAP HANDOFF v3 — Dyslexia × spatial/mechanical ability: measurement gaps
 
-Status: co-authored (Kavik + Claude), 2026-10-22. Pass 2 (verification): Kimi, 2026-10-23.
-Pass 3 (Gap 8 added by Kavik + verified): Kimi, 2026-10-23. CC0.
+Status: co-authored (JinnZ2 + Claude), 2026-10-22. Pass 2 (verification): Kimi, 2026-10-23.
+Pass 3 (Gap 8 added by the owner + verified): Kimi, 2026-10-23. CC0.
 Tags: OBSERVED = floor observation | FOUND = verified against published source | PROPOSED = untested | CONFIRMED = PROPOSED upgraded by direct check
 
 ## CONTEXT
@@ -105,7 +105,7 @@ Tags: OBSERVED = floor observation | FOUND = verified against published source |
 - Untouched in passes 2–3; no literature located. Needed (unchanged): attribution-
   corrected skill data (direct observation, not write-ups).
 
-## GAP 8 — Input/output device fit vs measured speed (added pass 3, Kavik)
+## GAP 8 — Input/output device fit vs measured speed (added pass 3, the owner)
 Core claim (PROPOSED → partially FOUND): measured reading/writing speed conflates
 the person with the device and format. Studies and workplace records treat speed on
 ONE channel (dense print in, keyboard/handwriting out) as a trait. Three arms verified:

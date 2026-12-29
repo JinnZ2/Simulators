@@ -1,7 +1,7 @@
 # GAP HANDOFF v4 — Dyslexia × spatial/mechanical ability: measurement gaps
 
-Status: co-authored (Kavik + Claude), 2026-10-22. Passes 2–4 (verification): Kimi, 2026-10-23.
-Pass 3: Gap 8 added by Kavik. Pass 4: mechanical-proficiency evidence ring (prompt: Kavik). CC0.
+Status: co-authored (JinnZ2 + Claude), 2026-10-22. Passes 2–4 (verification): Kimi, 2026-10-23.
+Pass 3: Gap 8 added by the owner. Pass 4: mechanical-proficiency evidence ring (prompt: the owner). CC0.
 Tags: OBSERVED = floor observation | FOUND = verified against published source | PROPOSED = untested | CONFIRMED = PROPOSED upgraded by direct check
 
 ## CONTEXT
@@ -12,7 +12,7 @@ Tags: OBSERVED = floor observation | FOUND = verified against published source |
   dyslexic children impaired in mental rotation for letters, pictures, and "3D objects."
 - OBSERVED: floor workers with dyslexia carry strong mechanical/spatial skill;
   hiring screens on read/write ability filter them out.
-- OBSERVED (pass 4, Kavik): significant mechanical proficiency enhancement vs
+- OBSERVED (pass 4, the owner): significant mechanical proficiency enhancement vs
   average population in the floor orbit. Question: real effect, or skewed orbit?
 
 ## GAP 1 — Stimulus confound: letters
@@ -108,7 +108,7 @@ Tags: OBSERVED = floor observation | FOUND = verified against published source |
 - Untouched in passes 2–4; no literature located. Needed (unchanged): attribution-
   corrected skill data (direct observation, not write-ups).
 
-## GAP 8 — Input/output device fit vs measured speed (added pass 3, Kavik)
+## GAP 8 — Input/output device fit vs measured speed (added pass 3, the owner)
 Core claim (PROPOSED → partially FOUND): measured reading/writing speed conflates
 the person with the device and format. Studies and workplace records treat speed on
 ONE channel (dense print in, keyboard/handwriting out) as a trait. Three arms verified:
@@ -159,7 +159,7 @@ ONE channel (dense print in, keyboard/handwriting out) as a trait. Three arms ve
   sizes are LD-group figures.
 
 ## MECHANICAL PROFICIENCY — EVIDENCE RING (pass 4)
-Question (Kavik): are there studies on mechanical proficiency in dyslexia?
+Question (the owner): are there studies on mechanical proficiency in dyslexia?
 - FOUND (absence): no study has administered a mechanical-aptitude instrument
   (Bennett Mechanical Comprehension, Wiesen, Barron's, Stenquist) to a dyslexic
   sample. One pass. The construct that matters on the floor — force paths, causal

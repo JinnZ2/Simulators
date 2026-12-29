@@ -88,7 +88,7 @@ merely noisy.
 
 ## Q4 — The unread solution
 
-[stated by Kavik] Solutions to this exact problem already exist and are
+[stated by the owner] Solutions to this exact problem already exist and are
 running. The calculations have solved for it. Whether anyone looks for
 them is a separate question from whether they exist.
 

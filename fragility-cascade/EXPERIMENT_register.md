@@ -8,7 +8,7 @@ what result KILLS it, and who can run it.
 RUNNER TAGS
     [I]  internal    — runnable in code, no field data. I can run these.
     [S]  synthetic   — runnable on constructed data; tests logic, not reality.
-    [F]  field       — needs Kavik's measurements on ice/rig/dock. My blind_to.
+    [F]  field       — needs the owner's measurements on ice/rig/dock. My blind_to.
     [T]  time        — cannot resolve until real calendar time passes.
 
 Falsification discipline: an [I] or [S] test that cannot fail is mis-specified.
@@ -91,7 +91,7 @@ Rewrite it until a specific wrong output exists.
         kills it: mesh returns no syndrome. If it can't detect the exact defect
                   that motivated it, it is theater.
 
-## C. SEAMS ONLY THE FIELD CAN TEST  (Kavik / partner — my blind_to)
+## C. SEAMS ONLY THE FIELD CAN TEST  (the owner / partner — my blind_to)
 
     E11 [F]  does the band match what the ice actually does
         seam: the empirical channel I cannot see
@@ -100,7 +100,7 @@ Rewrite it until a specific wrong output exists.
         kills it: EXPIRED readings that still hold in practice (framework too
                   fast), or FRESH readings that have quietly stopped holding
                   (too slow). Either is a volatility-class miscalibration.
-        only Kavik can score this. I can only record the prediction.
+        only the owner can score this. I can only record the prediction.
 
     E12 [F]  criterion direction is right for high-stakes reads
         seam: modes.py criterion (SDT bias)
@@ -148,7 +148,7 @@ Rewrite it until a specific wrong output exists.
 
     now, by me:        E1 E2 E3 E4 E5 E6 E7   (internal, cheap, standing)
     now, synthetic:    E8 first, then E10, then E9
-    hand to field:     E11 E12 E13 E14         (Kavik / partner)
+    hand to field:     E11 E12 E13 E14         (the owner / partner)
     standing over time: E15 E16                 (revisit at intervals)
 
 ## STATUS AS OF 2026-07-24
@@ -254,7 +254,7 @@ Rewrite it until a specific wrong output exists.
             Surfaced accidentally, while repairing the invalid E8 injection.
 
     NOT STARTED
-        E11 E12 E13 E14   field, Kavik/partner only
+        E11 E12 E13 E14   field, the owner/partner only
         E15 E16           need calendar time
 
     Note on the passes: E1, E4, E7 test code that already survived prior

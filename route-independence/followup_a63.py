@@ -163,6 +163,10 @@ DECLARED_EDITS = (   # module, blob after the edit, commit, reason
      "A-6.3 item 8: W-1a / W-2a address moved from the text into a url field"),
     ("standing_a61.py", "8c7c05c5215e9cef25ee149f399a95f6e3519c7a", "b10392f",
      "A-6.3 item 3: CE-4e status note (coding rule GEOGRAPHIC, undeclared when delivered)"),
+    ("thermal_gates.py", "27e349bafd3526014fe21fc42ea9b35ee5d19581", "bf5b2b1",
+     "owner, voice, 2026-12-29: a personal name in a text field taken out, nothing else"),
+    ("chains_a4.py", "477dcd785b5524b937aab69d96dc902d88c25465", "bf5b2b1",
+     "owner, voice, 2026-12-29: a personal name in a text field taken out, nothing else"),
 )
 PINNED, DECLARED_EDIT, UNDECLARED_EDIT, MISSING = "PINNED", "DECLARED_EDIT", "UNDECLARED_EDIT", "MISSING"
 NOT_TESTABLE = "NOT_TESTABLE"

@@ -1,6 +1,6 @@
 # WORK ORDER — Floor Resilience Toolkit
 
-Issued: 2026-10-23 · Authors: Kavik + Claude · License: CC0
+Issued: 2026-10-23 · Authors: JinnZ2 + Claude · License: CC0
 Tags used throughout: OBSERVED = floor observation · FOUND = verified source ·
 PROPOSED = untested design choice · ASSUMED = placeholder number, must be overridable
 

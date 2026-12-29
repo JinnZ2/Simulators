@@ -2,7 +2,7 @@
 
 CC0. Exploratory. Nothing here is a test and nothing here is scored.
 
-Status: EXPLORATORY. Co-authored, Kavik + Claude, work order of
+Status: EXPLORATORY. Co-authored, JinnZ2 + Claude, work order of
 2026-11-22. Run date (UTC): 2026-11-22. Observer slots: null.
 
 "Holdout spent at Phase C; this is exploratory and scores nothing."
@@ -264,7 +264,7 @@ reach, so "not flagged" there is weak. [DERIVED]
 
 ## Provenance
 
-Co-authored, Kavik + Claude, work order of 2026-11-22 (END marker
+Co-authored, JinnZ2 + Claude, work order of 2026-11-22 (END marker
 present). Base branch: claude/forest-holdout-phase-c (PR #332). Code:
 `ledger/toolkit/missing_column_finder.py`, which imports `_wls` and
 `dummy` from `holdout/phase_b.py` unchanged; the intercept-only

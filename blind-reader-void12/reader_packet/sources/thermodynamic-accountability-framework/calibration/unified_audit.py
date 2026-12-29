@@ -83,7 +83,7 @@ _STATUS_RANK = {
     "HIGH": 3,
     "CRITICAL": 4,
 }
-# UNKNOWN is deliberately absent (2026-11-11, decided by Kavik): it was
+# UNKNOWN is deliberately absent (2026-11-11, decided by the owner): it was
 # rank 1 / YELLOW here, and is now a separate coverage axis. A status
 # string that is not in this table is not a measured severity; it goes
 # to coverage, never to a colour.
@@ -100,7 +100,7 @@ GAP_INSTRUMENT_CRASH = "GAP_INSTRUMENT_CRASH"
 # instrument itself failed).
 COVERAGE_KINDS = ("UNKNOWN", "INFO", "GAP_INSTRUMENT_CRASH")
 
-# Why severity is NOT_DETERMINABLE (2026-11-11, decided by Kavik). Set only
+# Why severity is NOT_DETERMINABLE (2026-11-11, decided by the owner). Set only
 # when severity is NOT_DETERMINABLE; None otherwise.
 #   NO_MODULES_RUN             no module ran (empty audit)
 #   ALL_INPUTS_UNKNOWN         modules ran; every non-measured status is

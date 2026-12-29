@@ -51,7 +51,7 @@ inferred prior overriding measurement that does not exist yet.
     criterion pushed the other way (E9 acceptance requires both curves).
 
     FIELD arm: only real inter-module divergence histories fix the noise scale.
-    Kavik's operational logs over months (register E16) supply it. Until then
+    The owner's operational logs over months (register E16) supply it. Until then
     the synthetic arm bounds the rule; the field arm calibrates it.
 
 ## Invariant reminder for whoever closes this

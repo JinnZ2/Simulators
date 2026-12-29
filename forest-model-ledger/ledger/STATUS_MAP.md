@@ -1,8 +1,8 @@
 # STATUS_MAP -- what you may do from each status
 
-Requested 2026-11-10 (chat side, Kavik's call: keep the axes split). The two
+Requested 2026-11-10 (chat side, the owner's call: keep the axes split). The two
 axes and their seven statuses are the author's. The moves, forbidden moves and
-exits below were drafted by the building session and are PROPOSED until Kavik
+exits below were drafted by the building session and are PROPOSED until the owner
 edits or accepts them.
 
 ```text

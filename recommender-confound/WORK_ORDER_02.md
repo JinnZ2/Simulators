@@ -87,7 +87,7 @@ result, not a defect.
 
 NOT IN THIS ORDER
 -----------------
-F repo creation — Kavik's call
+F repo creation — the owner's call
 G) preference_free_rank.py — specced,
    own repo, not started
 protocol-over-information survey —

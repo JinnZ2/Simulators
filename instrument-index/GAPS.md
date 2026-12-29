@@ -1,6 +1,6 @@
 # instrument-index — gaps
 
-Status: label only, co-authored (Claude Opus 5.5 with Kavik), 2026-11-30. Nothing here is repaired.
+Status: label only, co-authored (Claude Opus 5.5 with JinnZ2), 2026-11-30. Nothing here is repaired.
 
     GAP_ID          INX-01-COVERAGE-SELFTEST-ABSENT
     DOMAIN          instrument-index / test coverage

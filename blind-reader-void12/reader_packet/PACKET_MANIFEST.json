@@ -33,7 +33,7 @@
   },
   "sources/Simulators/playground-crossrun/COMBINED_SPEC.lines_1-390.md": {
    "bytes": 24327,
-   "sha256": "72bbd97749918468a862ab72ec2af5211eb1c1c99e3f1b3e512a65b9f30160a8"
+   "sha256": "60151a9b6f1e5e2e6d2d799873d99f263add03f93367e77aea5da78ee3af5a1f"
   },
   "sources/formula-audit/numcheck/check.py": {
    "bytes": 30102,
@@ -45,7 +45,7 @@
   },
   "sources/thermodynamic-accountability-framework/calibration/unified_audit.py": {
    "bytes": 27122,
-   "sha256": "fcccb9af8d8edb01940a09a639be2ff376c53781097b5562f8745a084c368a49"
+   "sha256": "99a9c378763c513e71f9239ea4501a70d4d0486de39f19be8ff43c2d8e1f0bbe"
   },
   "sources/thermodynamic-accountability-framework/docs/glossary.md": {
    "bytes": 9629,
@@ -112,7 +112,7 @@
    "repo": "thermodynamic-accountability-framework",
    "commit": "16285cccdd48d608067b9bca50bd6ac683fe860a",
    "path": "calibration/unified_audit.py",
-   "sha256_of_full_file_at_commit": "fcccb9af8d8edb01940a09a639be2ff376c53781097b5562f8745a084c368a49",
+   "sha256_of_full_file_at_commit": "99a9c378763c513e71f9239ea4501a70d4d0486de39f19be8ff43c2d8e1f0bbe",
    "bytes_served": 27122,
    "note": "complete file"
   },

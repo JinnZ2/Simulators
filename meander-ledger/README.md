@@ -3,7 +3,7 @@
 Why does meander shape repeat from creek to large river? This folder applies the
 forest ledger's METHOD BRIEF (`../forest-model-ledger/CLAUDE.md`) to that question.
 It uses the same SCHEMA and checker. Work order verbatim in `WORK_ORDER.md`
-(co-authored, Kavik + Claude, 2026-11-10).
+(co-authored, JinnZ2 + Claude, 2026-11-10).
 
 **The main output is `QUESTIONS.md`.** It holds 20 mapped questions, none answered.
 Each carries its layer, what raised it, the instrument that would answer it,

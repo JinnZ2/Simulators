@@ -140,7 +140,7 @@ def t_actuators():
     check(all(a["provenance"] == T.PROVENANCE["C"] for a in acts if a["locus"] == T.BODY), "body rows are marked C")
     kav = sorted(a["actuator_id"] for a in acts if a["provenance"] == T.PROVENANCE["K"])
     check(kav == sorted(["clothing.retain", "clothing.shed", "fans", "ventilation", "heating.utility", "open_fire"]),
-          "the six rows the order attributes to Kavik")
+          "the six rows the order attributes to the owner")
     for name in T._BODY_ONLY:
         dirs = sorted(a["direction"] for a in acts if a["actuator_id"].startswith(name + "."))
         check(dirs == ["COOL", "WARM"], "%s enters once per side" % name)

@@ -1,9 +1,9 @@
 WORK ORDER — standing/A-6.2 : physical sourcing rule
-from: Kavik via Claude (chat), 2026-09-29
+from: the owner via Claude (chat), 2026-09-29
 repo state: erratum a2f6ec2, build 37c8e58,
             test_standing_a61.py 148/0
 
-0. RULE (decided by Kavik)
+0. RULE (decided by the owner)
    SOURCED iff the span is physically reproducible:
      url + retrieval_date + verbatim span stored
      + sha256 of span

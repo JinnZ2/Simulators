@@ -1,6 +1,6 @@
 # ledger/toolkit/gate: gate runs for the finder and the sorter
 
-CC0. Work order TK-G1, 2026-11-23, co-authored (Kavik + Claude).
+CC0. Work order TK-G1, 2026-11-23, co-authored (JinnZ2 + Claude).
 
 Status: gate run; threshold rules declared (DECLARED.json) for the gated
 design only. Nothing here is validated.

@@ -16,7 +16,7 @@ R4  Report failed predictions first.
 F-A3 ("rainwater on own land, no permit regime") was CONSTRUCTED, not
 observed. It failed R2 in Claude's own design. The condition "no permit
 regime" did all the work, and it is false in named jurisdictions.
-Correction from Kavik (OBSERVED, hers): where collection is restricted,
+Correction from the owner (OBSERVED, hers): where collection is restricted,
 the route is gated. The gate is enforced by a dollar fine, confiscation,
 and escalation.
 Further (OBSERVED, hers): subsistence routes such as gleaning after the

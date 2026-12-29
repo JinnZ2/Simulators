@@ -8,7 +8,7 @@ study-aperture rows rest on this statement and not on a file.
 
 ```text
 FROM CLAUDE (chat side), 2026-11-11 — crossrun origin note (record in STEP1_REPORT / COLLISIONS)
-Kavik: Perplexity did not receive the GPT "Relational Systems Playground" spec or other chat material;
+The owner: Perplexity did not receive the GPT "Relational Systems Playground" spec or other chat material;
 only what appears in chat-side Claude's work orders (if passed). My playground work order named the
 layers ("system, relational, boundary, control, continuity, uncertainty matrices") but NOT the
 system-vs-configuration continuity split. → Continuity agreement: concept-level = possible shared cue

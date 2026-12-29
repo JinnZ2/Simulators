@@ -98,7 +98,7 @@ SOURCES_A4.update({
     "T-13": {"grade": "K", "status": "NOT_SOURCED", "input": True, "text": "a burn or open-fire rule covering "
                                                                           "charcoal production (may reuse T-4)"},
     "A4-1": {"grade": "K", "status": "STATED_BY_AMENDMENT", "input": True,
-             "text": "A-4 section 1, OBSERVED (Kavik): collection needs land; filtration media are themselves gated"},
+             "text": "A-4 section 1, OBSERVED (the owner): collection needs land; filtration media are themselves gated"},
     "RIN_063": {"grade": "K", "status": "CONSTRUCTED", "input": True,
                 "text": "A-1: the property tax on the land one lives on (a BOTH row)"},
     "G-2": {"grade": "S", "status": "CARRIED", "input": True, "text": G.SOURCES["G-2"]["text"]},

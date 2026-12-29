@@ -1,5 +1,5 @@
 # ORIGINAL CODE — ledger run 6 (mass-conserving N rebuild + old-model leak audit)
-# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, Kavik + Claude).
+# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, JinnZ2 + Claude).
 # Environment: Python 3 + numpy (numpy RNG; seed 2 for structure, seed 0 for fire draws).
 # Logged result: OLD misclosure -2.0e-02 -> -24.18 by end; CONSERVED max |misclosure| ~1.27e-09;
 #   47 fires at fire_thr=0.6; late biomass mean 0.359, swing 0.466, tree share 1.0 (grasses extinct);

@@ -65,7 +65,7 @@ Checked with full clones of TAF (origin/main 16285cccdd48) and study-aperture (o
 
 This section supersedes the NOT LOCATED reading for items 24-30 above; the earlier text stays as
 written. Source: the owner's chat of 2026-11-11 (chat Claude), work order "Branch deletions
-(Kavik -> Manus)", as relayed in the owner's IMPLEMENT request of 2026-11-19. The work order text
+(the owner -> Manus)", as relayed in the owner's IMPLEMENT request of 2026-11-19. The work order text
 itself is not in this repository. The Manus report docs are pending re-attachment.
 
 As relayed:

@@ -5,7 +5,7 @@ CC0-1.0.  stdlib only.  single file.
 Same verdict shape as adversarial_corpus.py / claim_audit_spin.py.
 
 SEPARATION FIRST
-    Attribution is marked per claim. K = Kavik's move, M = model overlay.
+    Attribution is marked per claim. K = the owner's move, M = model overlay.
     Auditing the overlay as though it were the claim wastes both our time.
 
 VERDICT CODES
@@ -35,7 +35,7 @@ V12   K    SOUND               assumption audit + claim tables + audit-the-
 V13   M    SOUND               consistency vs exploration as a coupled osci
 
   {'UNGROUNDED_NUMBER': 2, 'SIGN_BACKWARDS': 3, 'GAMEABLE': 3, 'DIMENSIONALLY_VOID': 1, 'IDENTITY': 1, 'VERIFIED': 1, 'UNVERIFIED': 1, 'SOUND': 2}
-  attribution: {'M': 10, 'K': 4}  (K = Kavik, M = model overlay)
+  attribution: {'M': 10, 'K': 4}  (K = the owner, M = model overlay)
 
   YOUR moves that break: ['V2', 'V7', 'V9']
   everything else on the failure list is the model's.

@@ -181,7 +181,7 @@ def render():
     for (src, filled), n in sorted(t.items()):
         out.append("   %-10s counter_case %-8s %d"
                    % (src, "filled" if filled else "UNFILLED", n))
-    out.append("   Separation is total: every filled one is kavik-sourced,")
+    out.append("   Separation is total: every filled one is owner-sourced,")
     out.append("   every candidate is UNFILLED. The evidence column reads")
     out.append("   as who named the term.")
     out.append("")
@@ -284,8 +284,8 @@ def selftest():
     t = counter_case_by_source()
     chk("no candidate term carries a counter_case",
         t[("candidate", True)] == 0)
-    chk("most kavik terms do", t[("kavik", True)] >= 4)
-    chk("exactly one kavik term does not", t[("kavik", False)] == 1)
+    chk("most owner terms do", t[("owner", True)] >= 4)
+    chk("exactly one owner term does not", t[("owner", False)] == 1)
 
     # -- 4. alias share, on a text with a known answer
     d, a, sh = alias_share("efficiency cost\n")
@@ -329,7 +329,7 @@ def selftest():
     chk("a missing file raises rather than reporting",
         rc != 0 and "FileNotFoundError" in o)
     rc, o = cli([])
-    chk("no argument falls through to --list", rc == 0 and "kavik" in o)
+    chk("no argument falls through to --list", rc == 0 and "owner" in o)
 
     # -- 8. the corpus this folder already holds
     for p in CORPUS:

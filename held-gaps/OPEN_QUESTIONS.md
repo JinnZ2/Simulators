@@ -11,7 +11,7 @@ has been run for any of the four, so every one is UNSEARCHED.
 
 ### 1. Blind spot from success
 **Gap:** a measure of default drift: how long a constant regime takes to turn an active check into an assumption.
-**Knowledge state:** OBSERVED (Kavik, co-authored)
+**Knowledge state:** OBSERVED (JinnZ2, co-authored)
 **Shape:** instrument intact; the reasoning through it defaulted a slot because its calibration history never varied. This is E3 in `tools/glyph_reasoning.md`.
 **Carries to:** elders, experts, models, safety programs ("never had an incident").
 **Search:** UNSEARCHED
@@ -37,7 +37,7 @@ has been run for any of the four, so every one is UNSEARCHED.
 ## Delivered text (verbatim)
 
 ```text
-GAP 1  BLIND SPOT FROM SUCCESS                         [OBSERVED: Kavik / co-authored]
+GAP 1  BLIND SPOT FROM SUCCESS                         [OBSERVED: JinnZ2 / co-authored]
   shape:   instrument intact; reasoning-through-it defaulted a slot
            because its calibration history never varied (all neighbors coupled)
   failure: a claim of coupling passed unchecked; behavior never tested against it

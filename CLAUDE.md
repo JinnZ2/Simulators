@@ -377,7 +377,7 @@ last three; read in order:
 - `floor-capability/` — FLOOR CAPABILITY draft v0 landed verbatim and instrumented; weights UNSTATED not unrun, hidden_cost refused as a scalar, scrap at event level against the draft's code-level map, tenure test with an equipment-only control; all CONSTRUCTED
 - `gap-instruments/` — evidence notation for coordination systems, physical limits, discrepancies and abstentions; MEASURED/ESTIMATED/UNKNOWN/GAP per field, no verdict; two supplied files verbatim in `source/`, eight marked fixes in the working copy, mirrored byte-identical in `tools/` here and in method-layer; A1-A3 added 2026-10-27: `limit_basis` (unknown counts as GAP), `CalibrationRecord` scored only after a target match (mismatch logged, not an error; outcome and method kept apart; MAE per quantity as a band), `ConfoundRecord` with meaning deferred until a control
 - `extraction-chain-join/` — the extraction-money-power-emissions chain, G1..G7 as instruments not verdicts; order RECONSTRUCTED from the session summary; coverage on every reading, NO_PATTERN added to the four branches, end-to-end effect refused; all CONSTRUCTED
-- `forest-model-ledger/` — provenance-tracked ledger of forest model components *(non-stdlib: numpy)*; 24 components (3 admitted / 15 candidate / 4 placeholder / 2 rejected), N and water budgets CLOSED on a rebuilt run-6 base, C / P / energy VOID never closed; runs 1-5 logged as reported; runs 6-8 are the original chat-side code filed 2026-11-11 (each reproduces its log; the ODE/grid ratio is stated by drought, the spotting convergence stays a candidate); admission needs a passing test; run 10 traced the too-smooth N misclosure to the deposition counter's roundoff, run 9 is a CANDIDATE anchor (1 of 4 anchor tests PASS, 3 PARTIAL), run 11 nudged 13 of 25 assumptions (no runaway with the light ceiling lifted; 33 of 64 nudges moved nothing detectable, card OPEN), all 7 of the brief's tools built and gated, 4 pass a held-out gate and 3 are back to PROVISIONAL (not retuned); equation_family_swap runs on the relational-playground engine (run 21), which has no ledger component under a second family; the checker's owed rule is behind a switch awaiting Kavik. **Read `forest-model-ledger/CLAUDE.md` first: it carries the METHOD BRIEF (anchor / branch / return loop, full-toolbox triggers), which governs before the work order**
+- `forest-model-ledger/` — provenance-tracked ledger of forest model components *(non-stdlib: numpy)*; 24 components (3 admitted / 15 candidate / 4 placeholder / 2 rejected), N and water budgets CLOSED on a rebuilt run-6 base, C / P / energy VOID never closed; runs 1-5 logged as reported; runs 6-8 are the original chat-side code filed 2026-11-11 (each reproduces its log; the ODE/grid ratio is stated by drought, the spotting convergence stays a candidate); admission needs a passing test; run 10 traced the too-smooth N misclosure to the deposition counter's roundoff, run 9 is a CANDIDATE anchor (1 of 4 anchor tests PASS, 3 PARTIAL), run 11 nudged 13 of 25 assumptions (no runaway with the light ceiling lifted; 33 of 64 nudges moved nothing detectable, card OPEN), all 7 of the brief's tools built and gated, 4 pass a held-out gate and 3 are back to PROVISIONAL (not retuned); equation_family_swap runs on the relational-playground engine (run 21), which has no ledger component under a second family; the checker's owed rule is behind a switch awaiting the owner. **Read `forest-model-ledger/CLAUDE.md` first: it carries the METHOD BRIEF (anchor / branch / return loop, full-toolbox triggers), which governs before the work order**
 - `meander-ledger/` — the forest METHOD BRIEF applied to meander scaling, same SCHEMA and checker; **QUESTIONS.md (20 mapped questions, none answered) is the output**; a bend-growth + cutoff toy (sediment CLOSED, water/energy IDENTITY, momentum VOID, not grid-converged) and a scatter of 16,951 meanders from an open dataset where lambda is nearly flat and lam/W tracks 1/W; no anchor yet
 - `relational-playground/` — equation-substitution laboratory to a GPT spec (verbatim in `SPEC_GPT.md`) plus eight method additions, one commit each: L0 budget gate, anchor loop, known-answer gate (FP 0 / TP 1), expiry on unknowns, claim tags, observer regimes, percolation and branching families, coincidence card. No ranking, no boundary auto-selection, unknowns raise. First experiment `forest_fire_regime`: the port of forest run 9 meets 9 of 9 pre-registered targets (fires 80, N misclosure -5.062e-11); a rebuild of runs 7-8 shows 2 of 4 logged features; the original run 6-8 code (arrived 2026-11-11) is ported draw for draw through a stdlib replay of numpy's generator and meets 8 of 8 targets, and over 20 seeds the spot-0.2 convergence holds on 3 / 7 / 12 of 20 at drought 0.5 / 0.6 / 0.7, so it stays a candidate; parts 2 and 3 INCOMPLETE under the gate rule (`NEEDS_TOOL.md`). Read its README first
 - `playground-crossrun/` — two-playground cross-run, step 1: study-aperture `experimental/playground` and `relational-playground/` (#257) each run as-is (20/20 defects + 503 tests; 43 tests), then fed each other's cases through thin adapters over a JSON exchange (both ship a package named `playground`). 138 cases coded ADAPTER / MISSED / NO_SLOT / MISCLASSIFIED / AGREE (23 / 4 / 89 / 0 / 22); every axis disagreement sits on a concept #257 lacks. A clean instrument's #257 trust verdict moves with an adapter-supplied start state; #257's tool gate crashes on null-only harnesses; study-aperture accepts an UNKNOWN with no exit. Coincidence card per agreement, 40-concept map checked by test. Steps 2-3 not started. Read its README first
@@ -2624,7 +2624,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   statable version is that capacity scales with the object rather than
   being fixed by a register, and the middle term (the compositional COSPAR
   designator, open-ended in its year field) was already in the anchor's own
-  records. **`UNI_035`:** `[stated by Kavik]` is the first provenance tag
+  records. **`UNI_035`:** `[stated by the owner]` is the first provenance tag
   inside an entry, at sub-question granularity, on the half that would
   leave if the split happens. **`UNI_041`:** first drop in the sequence
   with no dangling cross-link, and a fifth state of the confidence field —
@@ -2662,7 +2662,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   one falsifier; the half the entry leans on (the error has no name in the
   literature) has none, and the decolonial-paleoanthropology literature
   where it might exist under another name was not searched. **`UNI_048`:**
-  three `[stated by Kavik]` tags, and the distribution is the finding —
+  three `[stated by the owner]` tags, and the distribution is the finding —
   the single UNTAGGED question is the one with an independent runnable
   instrument, and instrumentability falls off across the tagged ones.
   **`UNI_049`:** "do not fill this in with an approximation" reaches a
@@ -3479,7 +3479,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   `OPEN_QUESTIONS.md` carries the instances pointing up at it: the
   fine ledger as a threshold-exceedance record (M-B, no G-id — the
   author assigned none and none is invented; provenance line renders
-  it as a proposed instrument stated by Kavik, not a reported finding;
+  it as a proposed instrument stated by the owner, not a reported finding;
   the RG28 register-gap verification is method step 0, both
   complications — two thresholds, enforcement covariate — are numbered
   method steps, not caveats), homestead proving-up files as an unread
@@ -8644,7 +8644,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   **`fold_register.py`** is a delivered module landed verbatim: a
   **folded-term register plus a document scanner**, where a folded term
   is *"a compact matrix wearing the costume of a scalar"*. Seventeen
-  terms -- five kavik-named (`money`, `procedure`, `regulation`,
+  terms -- five owner-named (`money`, `procedure`, `regulation`,
   `optimization`, `efficiency`) and twelve candidates -- each with a
   `substitutes_for` component list, a `sign_storage` ordinal and a
   `residual_tell`; ten grid cells per term across four axes (**D1-D3**
@@ -8660,7 +8660,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   discipline one level up, on a scanner, designed in rather than found.
   **`FM_038`, the strongest structural finding:** `counter_case`
   separates **perfectly by provenance** -- 0 of 12 candidates carry one,
-  4 of 5 kavik terms do -- so the evidence column reads as who named the
+  4 of 5 owner terms do -- so the evidence column reads as who named the
   term rather than as a property of it, and two readings (argued before
   listing / easier to find for a term already thought about) are not
   distinguishable from the register. **`FM_039`:** **73% of hits on this
@@ -10980,7 +10980,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   is `uninstrumented/`'s thesis (a quantity the apparatus cannot hold)
   run one level over on a referent the vocabulary cannot hold, and
   `question-availability`'s Q1 with the naming gap as the unasked
-  question. Entry 001 is `UNNAMED`, source Kavik: *multiple bodies
+  question. Entry 001 is `UNNAMED`, source the owner: *multiple bodies
   jointly producing the local conditions each then occupies — the
   aggregate IS the habitat, with no intent, no benefit ledger, no
   coordination channel* (the insects-on-one-face case, where the
@@ -11011,7 +11011,7 @@ ship a `requirements.txt`. Each folder ships `samples/`.
   where digging is in the repertoire and does not fire because the
   surface does not afford it — the `uninstrumented/` absence set one
   substrate over, the omission the honest side. Provenance separated
-  per `AUDIT_CONTRACT.md` (Kavik's lines marked, the cross-links the
+  per `AUDIT_CONTRACT.md` (the owner's lines marked, the cross-links the
   render's). **The STATUS split of the operator's memory file** then
   landed as a rebuild with the source absent:
   - `/topics/coinage-log.md` is ~46.9k chars and the export truncates

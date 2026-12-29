@@ -1,6 +1,6 @@
 WORK ORDER — standing/A-6.3 : verification split,
 lint labels, Part B status
-from: Kavik via Claude (chat), 2026-09-30
+from: the owner via Claude (chat), 2026-09-30
 repo state: test_sourcing_a62.py 145/0,
             test_standing_a61.py 148/0,
             root suite 4 known failures
