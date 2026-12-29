@@ -9,7 +9,7 @@ NONE vs NOT_RECORDED, coverage printed with every hold.
 
 ## 1. DEFECT — author: Claude
 The rainwater fixtures (F-W1..F-W4) measured ONE gate on ONE step and
-called it the route. Correction from Kavik (OBSERVED, hers):
+called it the route. Correction from the owner (OBSERVED, hers):
 - Collection needs LAND. You cannot collect in a park or on a sidewalk.
 - Raw rainwater is not drinkable. Drinking it straight invites illness.
   Filtration is required.

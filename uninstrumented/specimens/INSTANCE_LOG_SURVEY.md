@@ -446,7 +446,7 @@ A21: `timestamp · type · id · name · logged_by[] · status · detector{trigg
 fires, guard_on, ...}`.
 
 `participants[]` is a flat list mixing human and model — it does not say which
-is which. A20's list is malformed as written (`[Kavik", "Claude", ...` — the
+is which. A20's list is malformed as written (`[JinnZ2", "Claude", ...` — the
 opening quote on the first element is missing), so it will not parse; recorded
 here, not repaired.
 

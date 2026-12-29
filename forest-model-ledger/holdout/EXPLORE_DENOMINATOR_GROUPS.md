@@ -2,7 +2,7 @@
 
 CC0. Exploratory. Nothing here is a test and nothing here is scored.
 
-Status: EXPLORATORY. Co-authored, Kavik + Claude, work order of
+Status: EXPLORATORY. Co-authored, JinnZ2 + Claude, work order of
 2026-11-22. Run date (UTC): 2026-11-22. Observer slots: null.
 
 "Holdout spent at Phase C; this is exploratory and scores nothing."
@@ -1179,7 +1179,7 @@ point estimates; it ignores the intervals, most of which include zero.
 
 ## Provenance
 
-Co-authored, Kavik + Claude, work order of 2026-11-22 (END marker
+Co-authored, JinnZ2 + Claude, work order of 2026-11-22 (END marker
 present). Base branch: claude/forest-holdout-phase-c (PR #332); separate
 from the missing_column_finder branch, which this work does not touch.
 Code: `ledger/toolkit/denominator_sorter.py`; `run` and `--gate` use the

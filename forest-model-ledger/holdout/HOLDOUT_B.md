@@ -5,7 +5,7 @@
 
 ```text
 status      : SEALED, not revealed. Predictions PROPOSED; model runs and fits DERIVED.
-authorship  : co-authored (Kavik + Claude); work order dated 2026-11-22
+authorship  : co-authored (JinnZ2 + Claude); work order dated 2026-11-22
 date (UTC)  : 2026-11-22
 code        : holdout/phase_b.py   (python3 holdout/phase_b.py reprints every number below)
 sealed file : holdout/predictions.json ; holdout/predictions_commitment.json

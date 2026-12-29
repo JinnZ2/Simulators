@@ -1,6 +1,6 @@
 # GAP HANDOFF v2 — Dyslexia × spatial/mechanical ability: measurement gaps
 
-Status: co-authored (Kavik + Claude), 2026-10-22. Pass 2 (verification): Kimi, 2026-10-23. CC0.
+Status: co-authored (JinnZ2 + Claude), 2026-10-22. Pass 2 (verification): Kimi, 2026-10-23. CC0.
 Tags: OBSERVED = floor observation | FOUND = verified against published source | PROPOSED = untested | CONFIRMED = PROPOSED upgraded by direct check
 
 ## CONTEXT

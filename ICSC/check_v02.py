@@ -19,7 +19,7 @@ def check(c, lab):
     if not c: print("FAIL:", lab)
 spec_all = open(os.path.join(HERE, "SPEC_v0.2.md"), "rb").read()
 REV_MARK = b"\n---\n\n## rev 2026-11-09 11:44\n"
-REV_SHA = "8090a066c5a4fda84fe6d29ebaa232afeac60b332c67a8b8fc076b716fa8f43b"
+REV_SHA = "ca24c6768e81c3d5d9be787b11908a87cfb0bfb7b7ffdac3bb434e275ac4d3f5"
 cut = spec_all.find(REV_MARK)
 spec = spec_all[:cut] if cut >= 0 else spec_all
 check(hashlib.sha256(spec).hexdigest() == SHA, "SPEC_v0.2.md original landing (above the rev heading) matches its sha256")

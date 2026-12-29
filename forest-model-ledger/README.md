@@ -5,7 +5,7 @@ what each assumes, what should be seen if an assumption fails, and which test
 admitted it. It does not hold answers.
 
 Read `CLAUDE.md` first: it carries the METHOD BRIEF, which governs before the work order.
-Work order: `WORK_ORDER.md` (verbatim, co-authored, Kavik + Claude, 2026-11-10).
+Work order: `WORK_ORDER.md` (verbatim, co-authored, JinnZ2 + Claude, 2026-11-10).
 Claims: `CLAIM_TABLE.md`, `FML_001..024`; constants in `LOG.md`. CC0. *(non-stdlib: numpy)*
 
 ```text

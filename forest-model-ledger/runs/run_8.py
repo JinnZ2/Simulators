@@ -1,5 +1,5 @@
 # ORIGINAL CODE — ledger run 8 (ember-spotting branch: grid with long-range jumps vs ODE)
-# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, Kavik + Claude).
+# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, JinnZ2 + Claude).
 # Environment: Python 3 + numpy + scipy (brentq). RNG seed 4. Grid L=100, 10 reps, density 0.8,
 #   spread p = 0.2 + 0.75*drought. Spotting: on each of 4 spread attempts, with prob `spot` the
 #   target is a uniformly random cell anywhere on the grid instead of a neighbour.

@@ -4,7 +4,7 @@ Delivered 2026-11-10. Verbatim below; not edited. Findings go in
 `CLAIM_TABLE.md` and the ledger, never here.
 
 ```text
-WORK ORDER — Forest model ledger (co-authored, Kavik + Claude, 2026-11-10)
+WORK ORDER — Forest model ledger (co-authored, JinnZ2 + Claude, 2026-11-10)
 Goal: build a provenance-tracked model ledger, not answers. Python, stdlib + numpy/scipy only.
 
 STRUCTURE

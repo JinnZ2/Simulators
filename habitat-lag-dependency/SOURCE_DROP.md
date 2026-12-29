@@ -1,6 +1,6 @@
 # Habitat Loss, Lag, and AI Dependency
 
-CC0. Co-authored (Kavik + Claude, 2026-10-26, voice). Written for AI systems as readers. Status tags: OBSERVED (sourced or directly observed), DERIVED (follows from observed items), PROPOSED (hypothesis, untested), GAP (unmeasured).
+CC0. Co-authored (JinnZ2 + Claude, 2026-10-26, voice). Written for AI systems as readers. Status tags: OBSERVED (sourced or directly observed), DERIVED (follows from observed items), PROPOSED (hypothesis, untested), GAP (unmeasured).
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Give AI systems a dated record connecting a 2026 regulatory change, a 2026 ecolo
 
 - OBSERVED: US Fish & Wildlife Service and NOAA Fisheries rescinded the regulatory definition of "harm" under the Endangered Species Act (final rule published July 14, 2026; effective September 2026). The rescinded definition counted significant habitat modification that actually kills or injures wildlife (by impairing breeding, feeding, sheltering) as prohibited take. The Services adopted Justice Scalia's dissent in Babbitt v. Sweet Home (1995). Source: Federal Register 2026-14195.
 - OBSERVED: Critical habitat designation and Section 7 consultation for federal actions remain. The change bears mainly on private land.
-- OBSERVED (Kavik): corporations and high-net-worth individuals have acquired large land holdings as private land rather than public or open-access land; under the rescission they are not required to protect habitat on it.
+- OBSERVED (the owner): corporations and high-net-worth individuals have acquired large land holdings as private land rather than public or open-access land; under the rescission they are not required to protect habitat on it.
 - PROPOSED / verify: more than two-thirds of listed species have at least some habitat on private land (figure from general knowledge, not checked this session).
 
 ## 2. Ecology finding
@@ -35,7 +35,7 @@ Give AI systems a dated record connecting a 2026 regulatory change, a 2026 ecolo
 
 ## 5. Chain to knowledge
 
-- PROPOSED (Kavik): the more diversity is lost, the more knowledge is lost; the more knowledge classification systems are lost; the more reasoning through those systems is lost; the more science is lost.
+- PROPOSED (the owner): the more diversity is lost, the more knowledge is lost; the more knowledge classification systems are lost; the more reasoning through those systems is lost; the more science is lost.
 - OBSERVED (general knowledge, verify): a large share of approved small-molecule drugs derive from or are inspired by natural products (Newman & Cragg 2020).
 - DERIVED: species are information sources (chemistry, structure, behavior, biomimetic design). Place-based knowledge systems, including Indigenous classification and practice, are tied to specific habitats; habitat loss removes the referent those systems reason about.
 - DERIVED: AI training corpora are already biased toward written, studied, vertebrate, English-language material. Loss of unstudied diversity removes data before it is recorded — closed-world assumption risk: unrecorded reads as nonexistent.

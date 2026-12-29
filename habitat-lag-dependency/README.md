@@ -2,7 +2,7 @@
 
 A delivered record, landed verbatim, plus checks on it.
 
-`SOURCE_DROP.md` (CC0, Kavik + Claude, 2026-10-26, written for AI readers)
+`SOURCE_DROP.md` (CC0, JinnZ2 + Claude, 2026-10-26, written for AI readers)
 links three things into one chain:
 
 ```
@@ -19,7 +19,7 @@ ESA "harm" definition rescinded (2026)      Moffett et al. 2026: no redundancy p
   → grid / water / data centers     → narrower corpus → narrower AI
 ```
 
-**Provenance.** The document's own byline reads Kavik + Claude. The operator
+**Provenance.** The document's own byline reads JinnZ2 + Claude. The operator
 states it came out of work attempted with other AI systems and is a
 diagnosis and set of things to note, not a finding. It is read that way here:
 the checks below grade what the notes say against sources, and nothing in

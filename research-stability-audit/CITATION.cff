@@ -2,8 +2,7 @@ cff-version: 1.2.0
 title: research-stability-audit
 abstract: Framework for testing claims about research stability and AI model degradation through falsifiable, measurable hypotheses with bifurcation and cascade-risk scoring.
 authors:
-  - family-names: JinnZ
-    given-names: Kavik
+  - family-names: JinnZ2
     affiliation: "JinnZ2 CC0 Foundation"
   - name: "The Mighty Atom"
     affiliation: "JinnZ2 CC0 Foundation"

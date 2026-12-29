@@ -49,7 +49,7 @@ of its own.
 2  UNI_035  per-item attribution inside an entry, with no field for it
 ========================================================================
 
-  found in Q4: [stated by Kavik]
+  found in Q4: [stated by the owner]
   entry() provenance fields: none
   entries in the register carrying an attribution: 0 of 8
 First provenance tag inside a register entry, and it is attached to one

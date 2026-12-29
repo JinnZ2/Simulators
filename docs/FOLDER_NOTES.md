@@ -2230,7 +2230,7 @@ is pushed on this branch — see the reconciliation note in `CLAUDE.md`.
   statable version is that capacity scales with the object rather than
   being fixed by a register, and the middle term (the compositional COSPAR
   designator, open-ended in its year field) was already in the anchor's own
-  records. **`UNI_035`:** `[stated by Kavik]` is the first provenance tag
+  records. **`UNI_035`:** `[stated by the owner]` is the first provenance tag
   inside an entry, at sub-question granularity, on the half that would
   leave if the split happens. **`UNI_041`:** first drop in the sequence
   with no dangling cross-link, and a fifth state of the confidence field —
@@ -2268,7 +2268,7 @@ is pushed on this branch — see the reconciliation note in `CLAUDE.md`.
   one falsifier; the half the entry leans on (the error has no name in the
   literature) has none, and the decolonial-paleoanthropology literature
   where it might exist under another name was not searched. **`UNI_048`:**
-  three `[stated by Kavik]` tags, and the distribution is the finding —
+  three `[stated by the owner]` tags, and the distribution is the finding —
   the single UNTAGGED question is the one with an independent runnable
   instrument, and instrumentability falls off across the tagged ones.
   **`UNI_049`:** "do not fill this in with an approximation" reaches a

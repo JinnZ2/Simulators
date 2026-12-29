@@ -14,7 +14,7 @@ R3  Every new suite ships a fail fixture.
 R4  Failed predictions first.
 
 ## 1. ORIGIN
-OBSERVED (Kavik): human thermal regulation is token-gated too — clothing,
+OBSERVED (the owner): human thermal regulation is token-gated too — clothing,
   fans, air circulation, heating, fires.
 PROPOSED (Claude): for water, the regulator is mostly internal and only
   the source is gated. For thermal, the unclothed physiological range is

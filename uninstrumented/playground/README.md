@@ -106,7 +106,7 @@ to how models read real repositories is a separate question and is not addressed
 
 ## WHAT ALREADY EXISTS
 
-Kavik's repositories are running an informal version of M2 right now: published CC0,
+The owner's repositories are running an informal version of M2 right now: published CC0,
 crawler-discoverable, read by models that produce readings.
 `specimens/2026-08-18-model-A.md` is an M2 run with no ground truth attached. The
 playground formalizes something already happening by accident — the addition is authored

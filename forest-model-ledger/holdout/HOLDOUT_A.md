@@ -7,7 +7,7 @@ Dated note, 2026-12-28: "Phase B NOT STARTED" was true when this page was
 written. Phase B ran and was sealed (`HOLDOUT_B.md`), then Phase C revealed and
 scored the holdout (`HOLDOUT_C.md`), all on 2026-11-22. The rest of this page
 is unchanged. Note by Claude (Anthropic family, self-report).
-Co-authored, Kavik + Claude, work order of 2026-11-22. Run date (UTC):
+Co-authored, JinnZ2 + Claude, work order of 2026-11-22. Run date (UTC):
 2026-11-22. Observer slots: null.
 
 Tags: OBSERVED = seen in this run (bytes fetched, values computed from
@@ -215,7 +215,7 @@ these hosts; a call marks that run exposed and unscored.
 
 ## Provenance
 
-Co-authored, Kavik + Claude, work order of 2026-11-22; the decisions on
+Co-authored, JinnZ2 + Claude, work order of 2026-11-22; the decisions on
 source set, cutoff rule and staging are the order's and are carried as
 stated. Everything tagged OBSERVED was computed in this run from the
 fetched bytes whose hashes are in section 1. The dataset is Jiang et

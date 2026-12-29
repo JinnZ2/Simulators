@@ -250,7 +250,7 @@ left empty.
 | `forest-model-ledger#4` | `forest-model-ledger` | GAP | EMPIRICAL | Plant ecology | EXISTING RECORD: Forero et al. 2019 | `UNKNOWN_ATM (measured, undecided: too few paired studies, one column missing)` |
 | `forest-model-ledger#5` | `forest-model-ledger` | GAP | EMPIRICAL | Mycorrhizal ecology | EXISTING RECORD: FungalRoot (doi:10.15468/a7ujmj) | `UNKNOWN_ATM (measured, undecided: near the line, stand-in label)` |
 | `forest-model-ledger#6` | `forest-model-ledger` | GAP | EMPIRICAL | Invasion ecology | EXISTING RECORD: First Records v4.0 | `UNKNOWN_ATM (measured, undecided: the two sides disagree, no mechanism in the model)` |
-| `held-gaps#1` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (Kavik, co-authored)` |
+| `held-gaps#1` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (JinnZ2, co-authored)` |
 | `held-gaps#2` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `DERIVED` |
 | `held-gaps#3` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (her culture)` |
 | `held-gaps#4` | `held-gaps` | GAP | unrecorded | unrecorded | unrecorded | `OBSERVED (one instance)` |
@@ -489,7 +489,7 @@ vocabulary is reported as written rather than mapped into it.
 | `not_studied (zero located climate or` | 1 |
 | `not_studied — and held at one program: the lag` | 1 |
 | `observed (her culture)` | 1 |
-| `observed (kavik, co-authored)` | 1 |
+| `observed (owner, co-authored)` | 1 |
 | `observed (one instance)` | 1 |
 | `open` | 1 |
 | `undefined (no agreed threshold)` | 1 |

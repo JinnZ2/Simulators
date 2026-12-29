@@ -463,7 +463,7 @@ DETECTED               relationship detected above floor
 
 No field substitutes for another. VALID means valid within declared scope only.
 
-Assumption coverage (response to v0.4 F15, revised 2026-11-09): a complete assumption inventory cannot be established, so completeness is not a precondition for VALID. Incompleteness is the normal state. The registry grows from deviations: a residual deviation that the registered assumptions don't explain points to an unregistered assumption, gets logged, and enters the registry. Record `coverage = CHECKED(method, date) | UNCHECKED`; never `COMPLETE`. (OBSERVED, stated by Kavik; consistent with errors-as-data.)
+Assumption coverage (response to v0.4 F15, revised 2026-11-09): a complete assumption inventory cannot be established, so completeness is not a precondition for VALID. Incompleteness is the normal state. The registry grows from deviations: a residual deviation that the registered assumptions don't explain points to an unregistered assumption, gets logged, and enters the registry. Record `coverage = CHECKED(method, date) | UNCHECKED`; never `COMPLETE`. (OBSERVED, stated by the owner; consistent with errors-as-data.)
 
 ---
 
@@ -503,7 +503,7 @@ A floor based on sensitivity alone is incomplete.
 Control circularity (G1, revised 2026-11-09): the defect is a control DERIVED FROM the rule set (its ground truth constructed out of the evidence the rules accept), not the identity of the author. Circular controls → `measurement_validity = CONDITIONAL(circular_control)`; they show wiring, not validity.
 Live specimen (OBSERVED, 2026-11-09): cutoff-attribution null calibration, 0/2400 forced attribution, per-candidate FP rate 0 / TP rate 1 over 300 draws each, with controls built from exactly the evidence the rules accept.
 
-Why not author independence (OBSERVED, stated by Kavik; mechanism DERIVED): when the holders of a knowledge are few, often because pressure toward the mean has driven them near extinction, an independent author may not exist. A rule requiring one makes that knowledge permanently unvalidatable, so only median-reproducible knowledge passes. The rule then feeds the same mechanism that thinned the holders: self-referential. Same filter shape as `instrument-bias-sims/s9_corpus_position_filter`.
+Why not author independence (OBSERVED, stated by the owner; mechanism DERIVED): when the holders of a knowledge are few, often because pressure toward the mean has driven them near extinction, an independent author may not exist. A rule requiring one makes that knowledge permanently unvalidatable, so only median-reproducible knowledge passes. The rule then feeds the same mechanism that thinned the holders: self-referential. Same filter shape as `instrument-bias-sims/s9_corpus_position_filter`.
 
 Non-circular routes that need no second author:
 ```

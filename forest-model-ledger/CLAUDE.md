@@ -9,7 +9,7 @@ under it, not smoothed over.
 ## METHOD BRIEF (verbatim, delivered 2026-11-10)
 
 ```text
-METHOD BRIEF — read before the work order (co-authored, Kavik + Claude, 2026-11-10)
+METHOD BRIEF — read before the work order (co-authored, JinnZ2 + Claude, 2026-11-10)
 
 PURPOSE
 Build a reasoning method, not results. Outputs are trail markers. Do not optimize
@@ -84,12 +84,12 @@ Ask one question rather than filling the gap from typical practice.
 ## Additions to the brief (by its authors; verbatim)
 
 ```text
-ADD TO METHOD BRIEF — gate rule (Kavik, 2026-11-10)
+ADD TO METHOD BRIEF — gate rule (the owner, 2026-11-10)
 If a toolbox trigger fires and the needed tool does not exist:
 - mark the run INCOMPLETE (not resolved)
 - log the missing tool as a placeholder in ledger/toolkit/
 - add it to ledger/NEEDS_TOOL.md (tool, trigger that needed it, run, date)
-- put "TOOL NEEDED: <name>" as the FIRST line of the report to Kavik
+- put "TOOL NEEDED: <name>" as the FIRST line of the report to the owner
 Never explain a trigger away without the tool.
 ```
 
@@ -100,7 +100,7 @@ entry in `ledger/toolkit/`. The first-line rule is for whoever writes the report
 ```text
 STANDING RULE (chat side, 2026-11-10 — housekeeping decisions, item 3)
 wherever a conflict arises, branch instead of
-overwrite — keep both versions, document the difference, decision stays with Kavik.
+overwrite — keep both versions, document the difference, decision stays with the owner.
 ```
 
 Not enforced by any checker. It applies to merge conflicts and to any two
@@ -206,7 +206,7 @@ python3 runs/run_23.py                    # parameter_recovery on CC_001: dep, d
 python3 runs/run_24.py                    # parameter_recovery, the twelve run_15 parameters run_17 left out (about 2 min)
 python3 runs/run_25.py                    # residual_regression on run_11's reading of 60 nudges (about 2 min)
 python3 runs/run_26.py                    # residual_regression on the detector's misses, run_13's records (seconds)
-python3 tools/check_ledger.py --owed-mode original|owed|proposed   # original is the default; Kavik picks
+python3 tools/check_ledger.py --owed-mode original|owed|proposed   # original is the default; the owner picks
 ```
 
 ## Hard constraints

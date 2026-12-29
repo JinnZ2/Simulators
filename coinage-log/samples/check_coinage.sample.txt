@@ -9,7 +9,7 @@ COINAGE LOG -- STRUCTURAL CHECK
    referent_stated                    True
    aggregate_is_the_habitat           True
    no_intent_no_ledger_no_channel     True
-   source_kavik                       True
+   source_owner                       True
    left_unnamed_declared              True
 
 2  EACH REJECTED TERM CARRIES A REASON (5 terms)

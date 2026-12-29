@@ -10,7 +10,7 @@ Index line: two readings per branch, CLOSURE (physics) and CROWDING
 
 Tags: OBSERVED = stated in a source or seen in a run; DERIVED = follows
 from what is stated here; PROPOSED = untested. [co-authored] = stated in
-the work order of 2026-11-22 (Kavik + Claude), carried as stated.
+the work order of 2026-11-22 (JinnZ2 + Claude), carried as stated.
 [stated] = the owner said it directly; standing definitions, not findings.
 
 ## 0. Source and what is taken from it
@@ -83,7 +83,7 @@ single combined score is malformed.
                dense | thin | absent | NOT RECORDED
                cut: see section 7 edge 3
 
-               + crowding_basis: who ran the probe (Kavik / model /
+               + crowding_basis: who ran the probe (the owner / model /
                  both), which model, and how (search terms and corpus,
                  field experience, model recall with no search, ...)
 
@@ -190,7 +190,7 @@ window it cannot be told apart from a branch nobody has reached yet
     change           ONE change from the anchor. Two changes = two branches
     closure          pass | misclosure(value, per budget) | not checkable
     crowding         dense | thin | absent | NOT RECORDED
-    crowding_basis   who (Kavik / model / both) and how. MANDATORY
+    crowding_basis   who (the owner / model / both) and how. MANDATORY
     holdout_status   hit | miss | false lead | not run
     tag              OBSERVED | DERIVED | PROPOSED
     feasibility_boundary   single unit | site | region | full supply
@@ -258,7 +258,7 @@ A weld here is a place where two different things travel under one word.
 
 ## Provenance
 
-Co-authored, Kavik + Claude, work order of 2026-11-22. Sections tagged
+Co-authored, JinnZ2 + Claude, work order of 2026-11-22. Sections tagged
 [co-authored] carry the order as stated; DERIVED and PROPOSED lines were
 added in this render and are marked. Statements about Artiles et al.
 come from chat Claude's fetch of the arXiv abstract page

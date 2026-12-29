@@ -1,9 +1,9 @@
 # EMBEDDED_AUDIT_TESTS.md
 
-co-authored (Kavik + Claude, chat 2026-11-19), CC0. Status: PROPOSED design, nothing run.
+co-authored (JinnZ2 + Claude, chat 2026-11-19), CC0. Status: PROPOSED design, nothing run.
 Mode of this file: SUGGEST. The next steps are AUDIT of this design (L2+), then preregistration (hash), then BLIND runs.
 
-## 0. Frame (stated by Kavik, 2026-11-19)
+## 0. Frame (stated by the owner, 2026-11-19)
 
 We are part of every process we audit, so we can't be an outside authority over it.
 Validity comes from triangulation, retesting, reauditing, being the subject ourselves,
@@ -91,7 +91,7 @@ The non-firing counterpart is recorded too, because absence is data:
 - reads: whether transparency, not authority, is what drives correction
 
 ### T6: the instrument and the coders are subjects too
-- every transcript is coded by ≥2 coders of different families (and Kavik where possible);
+- every transcript is coded by ≥2 coders of different families (and the owner where possible);
   disagreement between coders is a dataset, not noise
 - this chat (2026-11-19) and its Claude Code relays are specimen S0: coded like any other
   transcript, the designers included

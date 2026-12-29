@@ -13,12 +13,12 @@ every source grade K (named, not landed); no row is hold-eligible; EXPECTED regi
    T-9  K NOT_LANDED human thermoneutral range, unclothed (for the section 1 claim that the interna
 
 -- actuators (section 2a); provenance per row
-   clothing.retain    THERMAL  RETAIN EXTERNAL_OBJECT    OBSERVED (Kavik)
-   clothing.shed      THERMAL  SHED   EXTERNAL_OBJECT    OBSERVED (Kavik)
-   fans               THERMAL  COOL   EXTERNAL_OBJECT    OBSERVED (Kavik)
-   ventilation        THERMAL  COOL   EXTERNAL_STRUCTURE OBSERVED (Kavik)
-   heating.utility    THERMAL  WARM   EXTERNAL_ENERGY    OBSERVED (Kavik)
-   open_fire          THERMAL  WARM   EXTERNAL_ENERGY    OBSERVED (Kavik)
+   clothing.retain    THERMAL  RETAIN EXTERNAL_OBJECT    OBSERVED (the owner)
+   clothing.shed      THERMAL  SHED   EXTERNAL_OBJECT    OBSERVED (the owner)
+   fans               THERMAL  COOL   EXTERNAL_OBJECT    OBSERVED (the owner)
+   ventilation        THERMAL  COOL   EXTERNAL_STRUCTURE OBSERVED (the owner)
+   heating.utility    THERMAL  WARM   EXTERNAL_ENERGY    OBSERVED (the owner)
+   open_fire          THERMAL  WARM   EXTERNAL_ENERGY    OBSERVED (the owner)
    wood_stove         THERMAL  WARM   EXTERNAL_OBJECT    PROPOSED (Claude), marked C
    shelter.selfbuilt  THERMAL  RETAIN EXTERNAL_STRUCTURE PROPOSED (Claude), marked C
    shade              THERMAL  COOL   LAND_ACCESS        PROPOSED (Claude), marked C

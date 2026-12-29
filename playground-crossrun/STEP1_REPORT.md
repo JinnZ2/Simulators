@@ -223,7 +223,7 @@ NO_SLOT rows by what the readings do anyway: AGREE 7, MISCLASSIFIED 2, MISSED 39
 
 ## 3. Coincidence cards (one per agreement, step 1D)
 
-Both playgrounds were built in sessions directed by one operator (Kavik) on 2026-11-11. #257 records its input (SPEC_GPT.md, WORK_ORDER.md, verbatim); the study-aperture playground records none in its tree or its commit messages. ORIGIN_NOTE.md (operator statement relayed 2026-11-11, CARRIED, not found in either tree) states the study-aperture builder did NOT receive SPEC_GPT.md and received only chat-side work orders, whose playground order named the layers (system, relational, boundary, control, continuity, uncertainty matrices) and not the system-vs-configuration continuity split. Shared source is therefore split BY LEVEL where a card turns on it, not ruled in wholesale.
+Both playgrounds were built in sessions directed by one operator (the owner) on 2026-11-11. #257 records its input (SPEC_GPT.md, WORK_ORDER.md, verbatim); the study-aperture playground records none in its tree or its commit messages. ORIGIN_NOTE.md (operator statement relayed 2026-11-11, CARRIED, not found in either tree) states the study-aperture builder did NOT receive SPEC_GPT.md and received only chat-side work orders, whose playground order named the layers (system, relational, boundary, control, continuity, uncertainty matrices) and not the system-vs-configuration continuity split. Shared source is therefore split BY LEVEL where a card turns on it, not ruled in wholesale.
 
 ```text
 XC_P-DEF:known-answer-violation  OPEN

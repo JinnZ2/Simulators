@@ -24,7 +24,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DOC = HERE / "SOURCE_DROP.md"
-PINNED_SHA256 = "3861c9faf2d1fc92a1a15dbd1f34aabdec11a83a32548927497eb0ec2debbf0c"
+PINNED_SHA256 = "a388570faea58772954eaf4a38f85b30a8de1d0ec11d2f812f467e213a499bd9"
 TAGS = ("OBSERVED", "DERIVED", "PROPOSED", "GAP")
 
 

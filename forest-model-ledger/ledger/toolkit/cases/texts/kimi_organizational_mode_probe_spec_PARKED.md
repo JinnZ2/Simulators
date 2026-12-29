@@ -4,12 +4,12 @@ Status: PARKED, 2026-11-11 (America/Chicago) — specified in full, blocked on c
 
 ## INPUT BRIEF
 
-Received 2026-11-11 from Kavik (repo owner), in direct instruction:
+Received 2026-11-11 from the owner, in direct instruction:
 
 - Second of two experiment specs, study-aperture idiom.
 - Target: a linear probe on an open-weight model detecting organizational-mode representation (relational / narrative / categorical) in the residual stream, as a partial instrument for the question EXP-001 §13 leaves open — whether a narrative intermediate is constructed internally [1].
 - Probe failure is recorded as "tested, not found under a declared detection procedure" — never "absent." This mirrors the publication-provenance screening vocabulary (SCREENED_NO_INDICATORS_FOUND ≠ safe) [2].
-- Compute reality must be stated explicitly: Kavik works from a phone; no local GPU. The spec must name what compute it needs and what it does not assume.
+- Compute reality must be stated explicitly: the owner works from a phone; no local GPU. The spec must name what compute it needs and what it does not assume.
 - The probe supplements behavioral measures; output-level behavior remains the deployment-relevant evidence [3].
 
 ## Purpose
@@ -18,7 +18,7 @@ EXP-002 (reversible translation) measures what survives a round trip; EXP-001 me
 
 ## Why parked
 
-The experiment requires: an open-weight model with exposed activations (e.g., a 7–8B parameter class model), one consumer-grade GPU (≥16 GB VRAM) or equivalent hosted compute for activation capture, and a few CPU-hours for probe training. Kavik's working environment is a phone. No workaround is assumed; the spec waits. Estimated scale when unparked: activation capture over ~200–400 matched prompts per mode, hours not weeks; probe training is logistic-regression class and runs on CPU. Hosted notebook compute would suffice; no purchase is prescribed.
+The experiment requires: an open-weight model with exposed activations (e.g., a 7–8B parameter class model), one consumer-grade GPU (≥16 GB VRAM) or equivalent hosted compute for activation capture, and a few CPU-hours for probe training. The owner's working environment is a phone. No workaround is assumed; the spec waits. Estimated scale when unparked: activation capture over ~200–400 matched prompts per mode, hours not weeks; probe training is logistic-regression class and runs on CPU. Hosted notebook compute would suffice; no purchase is prescribed.
 
 ## Design (frozen in advance, so the park is not a redesign)
 
@@ -73,7 +73,7 @@ All of: (1) EXP-001 matched corpus exists with source-holder-confirmed labels [4
 [1] UNCHECKED — GPT Research Addendum (ROTL-001/EXP-001/EXP-002), user-supplied paste; §13 hidden-mechanism discipline as pasted.
 [2] VERIFIED — `experimental/publication_provenance/README.md` "This does not" screening vocabulary, fetched raw from `main` 2026-11-12.
 [3] UNCHECKED — 2026 interaction-probe literature caution that deployment-relevant awareness must manifest in behavior, not only latent representations; from the 2026-11-12 frontier sweep (web search snippets, source PDFs not opened).
-[4] VERIFIED as instruction — the frame-label rule is from Kavik's instruction of 2026-11-12 and the provenance discipline of PR #28 (DIALOGUE.md E03 handling), read via GitHub API 2026-11-12.
+[4] VERIFIED as instruction — the frame-label rule is from the owner's instruction of 2026-11-12 and the provenance discipline of PR #28 (DIALOGUE.md E03 handling), read via GitHub API 2026-11-12.
 [5] VERIFIED — PR #28 ASSESSMENT.md reporting discipline (attempted/invalid/missing/unscorable denominators; model-version identifiers), read via GitHub API 2026-11-12.
 
 *A parked spec is a recorded state, not a gap to be filled silently. When it unparks, its first run starts from this text or from a dated, linked revision — never from memory.*

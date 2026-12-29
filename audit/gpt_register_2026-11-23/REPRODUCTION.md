@@ -20,7 +20,7 @@ Observer slots: null.
   is in this repository and none was attached. What the executor had of it is
   the four counts for R01 (0 / 33 / 47 / 52), the words "GPT risk D", and the
   finding ids F01-F10 by number only.
-- Work order: owner's order of 2026-11-23 (co-authored, Kavik + Claude),
+- Work order: owner's order of 2026-11-23 (co-authored, JinnZ2 + Claude),
   items R01-R04.
 - Executor: Claude Code session. Family: Claude (declared, not verified).
   Model: not written in this file (standing rule of this repository's filing
@@ -690,6 +690,6 @@ Source: E4 of this file.
 
 ## Provenance (section 4)
 
-Co-authored, Kavik + Claude, 2026-11-24 UTC. G1 and G3 quote the owner's
+Co-authored, JinnZ2 + Claude, 2026-11-24 UTC. G1 and G3 quote the owner's
 order 336-F4. G2 was run in this session on branch
 `claude/gpt-register-reproduction`. License CC0-1.0. Observer slots: null.

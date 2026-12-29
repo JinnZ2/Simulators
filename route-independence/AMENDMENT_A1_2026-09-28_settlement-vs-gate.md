@@ -19,7 +19,7 @@ so the instrument cannot distinguish them. This is a MELD
 (see meld-as-error-class), and it is in our own instrument,
 not in the corpus.
 
-STATUS: OBSERVED. Raised by Kavik 2026-09-28. Claude had written
+STATUS: OBSERVED. Raised by the owner 2026-09-28. Claude had written
 "money is the medium that settles obligations" and the term was
 carrying the enclosure inside it.
 
@@ -28,7 +28,7 @@ carrying the enclosure inside it.
 Claim under test: that a biological requirement for existence is
 an obligation, settleable in the token.
 
-Argument, stated as Kavik gave it, formalised here:
+Argument, stated as the owner gave it, formalised here:
 
   P1. If existence constitutes a debt, every being born carries
       that debt. The debt is UNIVERSAL by construction — nothing
@@ -79,7 +79,7 @@ And the settlement field is SPLIT, not renamed:
 An edge may carry either, both, or neither. Existing rows are
 migrated as UNDECIDED and re-scored; none are auto-assigned.
 
-FWO-8 gains, per Kavik's citation/credential finding today:
+FWO-8 gains, per the owner's citation/credential finding today:
 
   token_type ∈ {MONETARY, CITATION, CREDENTIAL, SOCIAL_STANDING,
                 OTHER_NAMED, NONE}

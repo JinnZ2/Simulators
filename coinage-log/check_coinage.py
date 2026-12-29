@@ -82,7 +82,7 @@ def entry_wellformed():
         "no_intent_no_ledger_no_channel":
             "no intent" in t.lower()
             and "no coordination channel" in t.lower(),
-        "source_kavik": bool(re.search(r"(?mi)^\s*Source:\s*Kavik", t)),
+        "source_owner": bool(re.search(r"(?mi)^\s*Source:\s*the owner", t)),
         "left_unnamed_declared":
             "left unnamed rather than forcing one" in t.lower(),
     }
@@ -152,7 +152,7 @@ def null_discipline():
             "not yet separated from" in tl
             and "was not searched" in tl,
         "provenance_separated":
-            "[Kavik]" in t and "the render's" in t,
+            "[the owner]" in t and "the render's" in t,
     }
 
 
@@ -268,7 +268,7 @@ def render():
     w("1  ENTRY WELL-FORMED (referent + source + NO adopted name)")
     for k in ("has_entry_heading", "name_adopted_none",
               "referent_stated", "aggregate_is_the_habitat",
-              "no_intent_no_ledger_no_channel", "source_kavik",
+              "no_intent_no_ledger_no_channel", "source_owner",
               "left_unnamed_declared"):
         w("   %-34s %s" % (k, e[k]))
     w("")

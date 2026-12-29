@@ -1,5 +1,5 @@
 # ORIGINAL CODE — ledger run 7 (mean-field ODE vs nearest-neighbour percolation, drought sweep)
-# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, Kavik + Claude).
+# Provenance: chat-side Claude sandbox, 2026-11-10, verbatim as executed (co-authored, JinnZ2 + Claude).
 # Environment: Python 3 + numpy + scipy (brentq). RNG seed 3. Grid L=120, 12 reps, density 0.8,
 #   spread p = 0.2 + 0.75*drought, single ignition at centre, BFS spread.
 # Logged output (drought, p, R0, ODE_frac, GRID_frac, grid_sd):

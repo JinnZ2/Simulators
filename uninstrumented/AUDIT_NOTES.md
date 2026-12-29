@@ -725,7 +725,7 @@ Q4, and if the split happens Q4 leaves without a name of its own.
 
 ### UNI_035 — provenance inside an entry
 
-`[stated by Kavik]`, attached to Q4. First provenance tag inside a
+`[stated by the owner]`, attached to Q4. First provenance tag inside a
 register entry, and it is at sub-question granularity rather than entry
 granularity — which is the right level here, because Q4 is the half the
 SPLIT IS OPEN section says may leave as its own case, and it would leave

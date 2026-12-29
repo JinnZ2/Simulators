@@ -15,9 +15,9 @@ the module is imported and not modified
 
 3. counter_case TRACKS THE SOURCE, NOT THE TERM
    candidate  counter_case UNFILLED 12
-   kavik      counter_case UNFILLED 1
-   kavik      counter_case filled   4
-   Separation is total: every filled one is kavik-sourced,
+   owner      counter_case UNFILLED 1
+   owner      counter_case filled   4
+   Separation is total: every filled one is owner-sourced,
    every candidate is UNFILLED. The evidence column reads
    as who named the term.
 

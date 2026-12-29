@@ -69,7 +69,7 @@ SIDE = {WARM: HEAT_IN, RETAIN: HEAT_IN, COOL: HEAT_OUT, SHED: HEAT_OUT}         
 ANY_JURISDICTION = "ANY"
 MARKET_INSTRUMENT = "market purchase"
 NOT_EVALUABLE = "NOT_EVALUABLE"
-PROVENANCE = {"K": "OBSERVED (Kavik)", "C": "PROPOSED (Claude), marked C"}
+PROVENANCE = {"K": "OBSERVED (the owner)", "C": "PROPOSED (Claude), marked C"}
 T_QUERY = "2026"
 T_WINTER = "2026-01-15"      # [CHOICE 18]
 

@@ -42,7 +42,7 @@ passable. A rain gauge records magnitude on a fixed external scale;
 the fine records a locally-calibrated threshold crossing. Nobody has
 read the fine ledger as a weather series.
 
-*Provenance: the fine-as-threshold reading is stated by Kavik and is
+*Provenance: the fine-as-threshold reading is stated by the owner and is
 not in the literature. It is rendered here as a proposed instrument,
 not a reported finding.*
 

@@ -1,4 +1,4 @@
-WORK ORDER — Two-playground cross-run (co-authored, Kavik + Claude, 2026-11-11)
+WORK ORDER — Two-playground cross-run (co-authored, JinnZ2 + Claude, 2026-11-11)
 Repos: JinnZ2/study-aperture (experimental/playground, Perplexity, merged) and JinnZ2/Simulators
 (relational-playground, draft #257, Claude Code). Branch rule: keep both. Change neither's code.
 New folder in Simulators: playground-crossrun/ (draft PR). Stdlib only.
@@ -18,7 +18,7 @@ D Coincidence card on every agreement (independent builders converging: real sha
    or shared source/corpus?).
 E Concept map: each concept → where it lives in each playground (or VOID).
 
-STEP 2 — COMBINED SPEC (after Kavik reviews step 1; do not build yet)
+STEP 2 — COMBINED SPEC (after the owner reviews step 1; do not build yet)
 Draft COMBINED_SPEC.md: per concept, which version is taken and why (cite step-1 evidence),
 optimized for AI readers: distinct tokens for every state, no shared labels for different states,
 reason fields on every non-verdict. Both originals stay untouched.

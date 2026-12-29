@@ -8,7 +8,7 @@ ledger) and the efficient / deficient specimen in
 
 Tags: OBSERVED = stated in a source; DERIVED = follows from what is
 stated here; PROPOSED = a reading not yet backed by a cited instance.
-[stated, Kavik] = stated in the worked session, carried as stated.
+[stated, the owner] = stated in the worked session, carried as stated.
 
 ## 1. Principle
 
@@ -81,7 +81,7 @@ reports that distance as a property OF the thing.
 
 ## 6. The coupling check
 
-[stated, Kavik] THE COUPLING CHECK catches sense-2 fraud dressed as
+[stated, the owner] THE COUPLING CHECK catches sense-2 fraud dressed as
 sense 1. Any trait called "natural" (especially "natural human") is a
 CONTINUITY claim: natural in WHAT lineage? Make it trace.
 
@@ -103,7 +103,7 @@ arising from the same processes as everything else, so an uncoupled
 "natural" contradicts its own terms. Nature IS the coupling; strip it
 and the word means its opposite.
 
-[stated, Kavik] "I want that proven." The burden of proof is on the
+[stated, the owner] "I want that proven." The burden of proof is on the
 word. The claimant must SHOW the cross-species thread (comparative data
 across hominids, apes, mammals), not assert "natural" and sit down. It
 is checkable, not philosophical: the continuity is there or it is not.
@@ -119,13 +119,13 @@ is checkable, not philosophical: the continuity is there or it is not.
 
 ## 8. What the check is: a provenance demand on a word
 
-[stated, Kavik] The check is a PROVENANCE DEMAND ON A WORD. "Natural"
+[stated, the owner] The check is a PROVENANCE DEMAND ON A WORD. "Natural"
 ships with a claim baked in; show the chain of provenance or do not
 invoke it. It is the same demand made of any claim (whose / scope /
 coupling), applied to the WORD. To use the word a particular way, CLAIM
 that way; do not let the unstated sense ride.
 
-[stated, Kavik] Why it matters beyond one argument: a welded word enters
+[stated, the owner] Why it matters beyond one argument: a welded word enters
 the corpus welded, and an AI inherits it FUSED. It cannot separate
 sense 1 from sense 2 because the training text never did. It then
 reasons on "natural = of-nature = authoritative" stapled to "natural =

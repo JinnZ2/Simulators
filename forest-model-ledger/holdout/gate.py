@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 """gate.py: the only sanctioned way to read the holdout. It refuses until the Phase B freeze is complete.
 
-Co-authored (Kavik + Claude), 2026-12-16. Stdlib only. PROPOSED.
+Co-authored (JinnZ2 + Claude), 2026-12-16. Stdlib only. PROPOSED.
 
 Before this file, holdout secrecy rested on Phase B "not reading" (HOLDOUT_A.md section 5). This gate
 moves that into code: nothing here opens the source file until PHASE_B_FREEZE.md is complete.

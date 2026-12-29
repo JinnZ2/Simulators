@@ -66,7 +66,7 @@ currently unmeasured. No gradient on what it returns.
 
 ## Q2 — The reference population
 
-[stated by Kavik] "Human evolution led to this point" resolves in
+[stated by the owner] "Human evolution led to this point" resolves in
 practice to one population's recent environment. Other populations'
 adaptations then get read as earlier stages of the same line rather
 than as different niches. The framing is preset before any evidence is
@@ -89,7 +89,7 @@ unstated rather than misstated — the smuggle runs through omission.
 
 ## Q3 — Are the channels separable?
 
-[stated by Kavik] The channels co-vary and feed the same outcome.
+[stated by the owner] The channels co-vary and feed the same outcome.
 Offloading arrives with a time crunch; time crunch selects convenience
 food; nutritional environment during development is a transmission
 channel. Attention directed at social-likability signals changes
@@ -114,7 +114,7 @@ DO NOT fill this in with an approximation.
 
 ## Q4 — Coupling value as a function of difference
 
-[stated by Kavik] The value in human-AI coupling lies in the
+[stated by the owner] The value in human-AI coupling lies in the
 differences between the two — that is where the interesting things come
 from. And: species do not attempt to become other species. They mimic,
 they camouflage, but they occupy different niches.

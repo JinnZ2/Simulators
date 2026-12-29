@@ -2,7 +2,7 @@
 
 SOURCE: Claude chat, 2026-11-19 11:49 (owner-stated; delivered by the owner).
 STATUS: DERIVED. The count is unknown by the source's own statement; no re-read of past records has been run.
-Filed here because no Kavik-side log file was found in this repository (searched 2026-11-19 for "frame tally", "kavik-side" and log-named files at the root). If that log is filed later, this text moves there and this file becomes a pointer.
+Filed here because no owner-side log file was found in this repository (searched 2026-11-19 for "frame tally", "owner-side" and log-named files at the root). If that log is filed later, this text moves there and this file becomes a pointer.
 Filed verbatim from `as_received/mode_and_authority_2026-11-19.md`, lines 108-116 (line numbers as of the commit that added this file).
 
 ```text

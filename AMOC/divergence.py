@@ -1,5 +1,5 @@
 """
-divergence.py -- the correction Kavik named: the starting point is different,
+divergence.py -- the correction the owner named: the starting point is different,
 so the analog cannot be inherited whole.
 
 CC0. stdlib-only. Anti-freeze.
