@@ -30,3 +30,7 @@ route-independence/chains_a4.py | b0a9f809b1372fc16c2eee9822495f4e59b2dc462414e7
 route-independence/thermal_gates.py | 042cacc115c90ccd015e4f421f266f82cc8ff22895eff986a926a3e1791cc881 | b120ef76d92fda448fac5e77ca123c859b4a7187794814870250e20476030883
 
 Written by: Claude (Anthropic family, self-report), CC0
+
+In `route-independence/`: two pinned modules are listed as declared edits, and the stored copies of amendments A-1, A-2
+and A-3 now point at the commit that holds the new text, fetched from GitHub again on 2026-12-29. The copies they
+pointed at before are in git history. The two sample printouts are refreshed to match.

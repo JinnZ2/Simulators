@@ -3,10 +3,10 @@
  "records": [
   {
    "source_id": "AMENDMENT_A1_2026-09-28_settlement-vs-gate.md",
-   "location": "repo:bacaeaba400d512e68109b95e87fa4d4dffabf1a:route-independence/AMENDMENT_A1_2026-09-28_settlement-vs-gate.md",
+   "location": "repo:bf5b2b187866cfd2a76c830a5ff355deb6451b09:route-independence/AMENDMENT_A1_2026-09-28_settlement-vs-gate.md",
    "method": "REMOTE_FETCH",
    "fetched_by": "git fetch --depth 1 of the commit from the repository remote into a fresh repository, checkout, bytes read from the checkout (this session)",
-   "date": "2026-09-30",
+   "date": "2026-12-29",
    "hash_obtained": "985091348973d255a39bfc70b75f12f758f1c32f938bb84ad4805716a42e1a6c",
    "matches_stored": true
   },
@@ -21,19 +21,19 @@
   },
   {
    "source_id": "AMENDMENT_A2_2026-09-28_gate-state.md",
-   "location": "repo:251e12a8244347f0a4589aeb3d66384148bcb95f:route-independence/AMENDMENT_A2_2026-09-28_gate-state.md",
+   "location": "repo:bf5b2b187866cfd2a76c830a5ff355deb6451b09:route-independence/AMENDMENT_A2_2026-09-28_gate-state.md",
    "method": "REMOTE_FETCH",
    "fetched_by": "git fetch --depth 1 of the commit from the repository remote into a fresh repository, checkout, bytes read from the checkout (this session)",
-   "date": "2026-09-30",
+   "date": "2026-12-29",
    "hash_obtained": "596ab897f0ef63151443e473510eb014ebfc0721b10597b21211dace2789e77f",
    "matches_stored": true
   },
   {
    "source_id": "AMENDMENT_A3_2026-09-28_thermal.md",
-   "location": "repo:87f83ceebd47a6421348b3a38b77f554a013dc2f:route-independence/AMENDMENT_A3_2026-09-28_thermal.md",
+   "location": "repo:bf5b2b187866cfd2a76c830a5ff355deb6451b09:route-independence/AMENDMENT_A3_2026-09-28_thermal.md",
    "method": "REMOTE_FETCH",
    "fetched_by": "git fetch --depth 1 of the commit from the repository remote into a fresh repository, checkout, bytes read from the checkout (this session)",
-   "date": "2026-09-30",
+   "date": "2026-12-29",
    "hash_obtained": "9430a6185c79a0489cdd5bc9f9946419c57944e404caf0834a279684fd84a849",
    "matches_stored": true
   },

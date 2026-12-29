@@ -33,15 +33,15 @@ what did not hold
    E-A3-1 (reading)             raw MATCH  a62 CONSTRUCTED_PASS       -> CONSTRUCTED_PASS      
    E-A3-5                       raw MATCH  a62 CONSTRUCTED_PASS       -> CONSTRUCTED_PASS      
    E-A3.1-1 (LITERAL_ALL)       raw MATCH  a62 UNSOURCED_PASS         -> MATCH                 
-      AMENDMENT_A1_2026-09-28_settlement-vs-gate.md      IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
-      AMENDMENT_A2_2026-09-28_gate-state.md              IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
+      AMENDMENT_A1_2026-09-28_settlement-vs-gate.md      IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-12-29
+      AMENDMENT_A2_2026-09-28_gate-state.md              IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-12-29
       AMENDMENT_A2.1_2026-09-28_source-upgrades.md       IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
-      AMENDMENT_A3_2026-09-28_thermal.md                 IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
+      AMENDMENT_A3_2026-09-28_thermal.md                 IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-12-29
    E-A3.1-1 (DECLARED_LITERAL)  raw MATCH  a62 UNSOURCED_PASS         -> MATCH                 
-      AMENDMENT_A1_2026-09-28_settlement-vs-gate.md      IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
-      AMENDMENT_A2_2026-09-28_gate-state.md              IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
+      AMENDMENT_A1_2026-09-28_settlement-vs-gate.md      IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-12-29
+      AMENDMENT_A2_2026-09-28_gate-state.md              IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-12-29
       AMENDMENT_A2.1_2026-09-28_source-upgrades.md       IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
-      AMENDMENT_A3_2026-09-28_thermal.md                 IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-09-30
+      AMENDMENT_A3_2026-09-28_thermal.md                 IN_REPO   VERIFIED           form REPO      via REMOTE_FETCH 2026-12-29
    E-A3.1-2 (EVIDENCE)          raw MATCH  a62 CONSTRUCTED_PASS       -> CONSTRUCTED_PASS      
    E-A3.1-2 (SCHEMA_DEFAULT)    raw MATCH  a62 CONSTRUCTED_PASS       -> CONSTRUCTED_PASS      
    E-A4-1 (transitive steps)    raw MATCH  a62 CONSTRUCTED_PASS       -> CONSTRUCTED_PASS      

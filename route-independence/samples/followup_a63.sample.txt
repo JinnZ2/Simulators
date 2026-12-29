@@ -14,9 +14,9 @@ Operator follow-up 2026-09-30 after A-6.3; order landed at d2f35e7; nothing edit
    settlement_split.py  PINNED           
    gate_state.py        PINNED           
    gate_state_a21.py    DECLARED_EDIT    edit at b10392f: A-6.3 item 8: W-1a / W-2a address moved from the text into a url field
-   thermal_gates.py     PINNED           
+   thermal_gates.py     DECLARED_EDIT    edit at bf5b2b1: owner, voice, 2026-12-29: a personal name in a text field taken out, nothing else
    repairs_a31.py       PINNED           
-   chains_a4.py         PINNED           
+   chains_a4.py         DECLARED_EDIT    edit at bf5b2b1: owner, voice, 2026-12-29: a personal name in a text field taken out, nothing else
    termini_a5.py        PINNED           
    eligibility_a6.py    PINNED           
    standing_a61.py      DECLARED_EDIT    edit at b10392f: A-6.3 item 3: CE-4e status note (coding rule GEOGRAPHIC, undeclared when delivered)
@@ -26,11 +26,11 @@ Operator follow-up 2026-09-30 after A-6.3; order landed at d2f35e7; nothing edit
 
 4  caller constants [CHOICE 108] [CHOICE 109]
    flags: 19 in modules, 9 in tests, 0 undisposed
-   FLAG followup_a63.py:336 consequence -> gate_core(enumerated=False)
+   FLAG followup_a63.py:340 consequence -> gate_core(enumerated=False)
         this module: the flipped constant is the measurement
-   FLAG followup_a63.py:342 consequence -> gate_a62(enumerated=False)
+   FLAG followup_a63.py:346 consequence -> gate_a62(enumerated=False)
         this module: the flipped constant is the measurement
-   FLAG followup_a63.py:346 consequence -> gate_status(falsifier_cases_enumerated=False)
+   FLAG followup_a63.py:350 consequence -> gate_status(falsifier_cases_enumerated=False)
         this module: the flipped constant is the measurement
    FLAG sourcing_a62.py:568 fail_fixture -> gate_status(falsifier_cases_enumerated=True)
         fail fixture: holds the gate's other inputs fixed

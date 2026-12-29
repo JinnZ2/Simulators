@@ -78,13 +78,14 @@ def t_pins():
     check(all(r["state"] in (F.PINNED, F.DECLARED_EDIT) for r in rows),
           "every module pinned or declared %s" % [(r["module"], r["state"]) for r in rows])
     ed = sorted(r["module"] for r in rows if r["state"] == F.DECLARED_EDIT)
-    check(ed == ["gate_state_a21.py", "standing_a61.py"], "the two A-6.3 edits read as declared edits %s" % ed)
+    check(ed == ["chains_a4.py", "gate_state_a21.py", "standing_a61.py", "thermal_gates.py"],
+          "the two A-6.3 edits and the two name edits of 2026-12-29 read as declared edits %s" % ed)
     check(F.blob_sha1(b"") == "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391", "blob sha1 of empty = git's")
     h = F.history_check()
     if h["status"] == F.NOT_TESTABLE:
         sys.stderr.write("NOT_TESTABLE: %s\n" % h["reason"])
     else:
-        check(h["all_match"] and len(h["rows"]) == 12, "pins and declared blobs match git at their commits")
+        check(h["all_match"] and len(h["rows"]) == 14, "pins and declared blobs match git at their commits")
     planted = F.pin_check(read=lambda m: open(os.path.join(HERE, m), "rb").read() + (b"#\n" if m == "chains_a4.py" else b""))
     check([r["state"] for r in planted if r["module"] == "chains_a4.py"] == [F.UNDECLARED_EDIT], "a planted edit fires")
     gone = F.pin_check(read=lambda m: None if m == "termini_a5.py" else open(os.path.join(HERE, m), "rb").read())
