@@ -1,0 +1,1141 @@
+{
+  "calibration_test_status": "PASS",
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "evidence_classification": "OBSERVED",
+  "execution_status_counts": {
+    "BLOCKED": 3,
+    "EXECUTED": 119,
+    "NOT_EXECUTED": 2,
+    "PARTIALLY_EXECUTED": 0
+  },
+  "failed_checks": [],
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "independent_blind_review": "NOT_EXECUTED",
+  "literal_assertion_count": 3686,
+  "record_count": 124,
+  "records": [
+    {
+      "assertion_count": 8,
+      "case_identifier": "MG001-F01-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F01",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F01-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG001-F01-missing-boundary",
+      "execution_status": "BLOCKED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F01",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F01-missing-boundary-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 8,
+      "case_identifier": "MG001-F02-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F02",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F02-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG001-F02-evidence-removed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F02",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F02-evidence-removed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 9,
+      "case_identifier": "MG001-F03-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F03",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F03-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG001-F04-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F04",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F04-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG001-F05-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F05",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F05-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG001-F05-resolution-boundary",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F05",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F05-resolution-boundary-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG001-F05-fine-measurement",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F05",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F05-fine-measurement-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG001-F05-widened-uncertainty",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F05",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F05-widened-uncertainty-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG001-F06-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F06",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F06-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG001-F06-independent-origin-control",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F06",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F06-independent-origin-control-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 7,
+      "case_identifier": "MG001-F07-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F07",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F07-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 14,
+      "case_identifier": "MG001-F07-EMPIRICAL-base",
+      "execution_status": "NOT_EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F07-EMPIRICAL",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F07-EMPIRICAL-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG001-F08-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F08",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F08-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 7,
+      "case_identifier": "MG001-F09-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F09",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F09-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 9,
+      "case_identifier": "MG001-F10-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F10",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F10-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 9,
+      "case_identifier": "MG001-F10-noisy-measurements",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F10",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F10-noisy-measurements-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 9,
+      "case_identifier": "MG001-F11-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-F11",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-F11-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F01-P1",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F01-P1-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 75,
+      "case_identifier": "MG002-F01-P2",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F01-P2-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F01-P3",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F01-P3-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 72,
+      "case_identifier": "MG002-F01-P4",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F01-P4-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F01-P1-EXTENDED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F01-P1-EXTENDED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F02-BASE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F02",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F02-BASE-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F02-DUPLICATED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F02",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F02-DUPLICATED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F02-REORDERED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F02",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F02-REORDERED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F03-BASE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F03",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F03-BASE-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F03-RENAMED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F03",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F03-RENAMED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 67,
+      "case_identifier": "MG002-F04-UNKNOWN",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F04",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F04-UNKNOWN-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 67,
+      "case_identifier": "MG002-F04-WITHDRAWN-INDEPENDENCE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F04",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F04-WITHDRAWN-INDEPENDENCE-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 88,
+      "case_identifier": "MG002-F05-BROWNIAN",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F05",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F05-BROWNIAN-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 70,
+      "case_identifier": "MG002-F05-MISSING_LENGTHS-CASE",
+      "execution_status": "BLOCKED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F05-MISSING_LENGTHS",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F05-MISSING_LENGTHS-CASE-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 70,
+      "case_identifier": "MG002-F05-INCOMPATIBLE_MODEL-CASE",
+      "execution_status": "BLOCKED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F05-INCOMPATIBLE_MODEL",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F05-INCOMPATIBLE_MODEL-CASE-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F06-MAAS",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F06",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F06-MAAS-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 70,
+      "case_identifier": "MG002-F07-INHERITED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F07",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F07-INHERITED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 72,
+      "case_identifier": "MG002-F07-NEW-OBSERVATION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F07",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F07-NEW-OBSERVATION-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 70,
+      "case_identifier": "MG002-F08-REPEATED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F08",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F08-REPEATED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F08-SERIAL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F08",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F08-SERIAL-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 73,
+      "case_identifier": "MG002-F09-CORRECTED-SERIAL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F09",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F09-CORRECTED-SERIAL-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 70,
+      "case_identifier": "MG002-F09-DISTORTING-REPEATED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F09",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F09-DISTORTING-REPEATED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 67,
+      "case_identifier": "MG002-F10-COMPLETE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F10",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F10-COMPLETE-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 67,
+      "case_identifier": "MG002-F10-HALF",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F10",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F10-HALF-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 68,
+      "case_identifier": "MG002-F10-HALF-SECONDS",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F10",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F10-HALF-SECONDS-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F10-OPERATIONAL-GAP",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F10",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F10-OPERATIONAL-GAP-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F11-A",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F11",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F11-A-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F11-B",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F11",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F11-B-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F11-C",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F11",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F11-C-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 76,
+      "case_identifier": "MG002-F11-PH_MODEL-NOT_EXECUTED",
+      "execution_status": "NOT_EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F11-PH_MODEL",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F11-PH_MODEL-NOT_EXECUTED-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F12-A",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F12",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F12-A-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 69,
+      "case_identifier": "MG002-F12-B",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F12",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F12-B-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 66,
+      "case_identifier": "MG002-F12-MIXED-OUTCOMES",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F12",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F12-MIXED-OUTCOMES-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F13-ORAL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F13",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F13-ORAL-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F13-WRITTEN",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F13",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F13-WRITTEN-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F13-DIGITAL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F13",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F13-DIGITAL-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 71,
+      "case_identifier": "MG002-F13-INSTRUMENT_LOG",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F13",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F13-INSTRUMENT_LOG-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 74,
+      "case_identifier": "MG002-F14-LOW",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F14",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F14-LOW-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 74,
+      "case_identifier": "MG002-F14-HIGH",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F14",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F14-HIGH-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 70,
+      "case_identifier": "MG002-F14-SEGMENTATION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-F14",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-F14-SEGMENTATION-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 24,
+      "case_identifier": "MG003-F01-AB",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F01",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F01-AB-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 27,
+      "case_identifier": "MG003-F01-AC",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F01",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F01-AC-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 27,
+      "case_identifier": "MG003-F01-BC",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F01",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F01-BC-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F02-INVERTIBLE_WITH_OPERATION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F02-INVERTIBLE_WITH_OPERATION-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 21,
+      "case_identifier": "MG003-F02-INVERTIBLE_NO_OPERATION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F02-INVERTIBLE_NO_OPERATION-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 18,
+      "case_identifier": "MG003-F02-MISSING_DYNAMICS",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F02-MISSING_DYNAMICS-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F03-EXPLICIT_TRANSLATION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F03",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F03-EXPLICIT_TRANSLATION-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 21,
+      "case_identifier": "MG003-F03-NO_TRANSLATION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F03",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F03-NO_TRANSLATION-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 34,
+      "case_identifier": "MG003-F04-MULTI_INITIAL_BASIN",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F04",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F04-MULTI_INITIAL_BASIN-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 24,
+      "case_identifier": "MG003-F05-CONSTANT_WITH_EXCHANGE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F05",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F05-CONSTANT_WITH_EXCHANGE-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 25,
+      "case_identifier": "MG003-F06-REMOVE_INPUT_CONTROL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F06",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F06-REMOVE_INPUT_CONTROL-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 23,
+      "case_identifier": "MG003-F07-REMOVE_REDUNDANT_RATE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F07",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F07-REMOVE_REDUNDANT_RATE-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F08-SUBSTITUTION_RESPONSE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F08",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F08-SUBSTITUTION_RESPONSE-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F09-BOUNDARY_2_VS_5",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F09",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F09-BOUNDARY_2_VS_5-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 23,
+      "case_identifier": "MG003-F10-COARSE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F10",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F10-COARSE-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 23,
+      "case_identifier": "MG003-F10-FINE",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F10",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F10-FINE-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 31,
+      "case_identifier": "MG003-F11-ENDPOINT_ONLY",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F11",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F11-ENDPOINT_ONLY-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 31,
+      "case_identifier": "MG003-F11-WITH_TRANSIENT",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F11",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F11-WITH_TRANSIENT-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 26,
+      "case_identifier": "MG003-F12-PULSE_VS_SUSTAINED",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F12",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F12-PULSE_VS_SUSTAINED-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 26,
+      "case_identifier": "MG003-F13-SYNTHETIC_REMOVAL_CONTROL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F13",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F13-SYNTHETIC_REMOVAL_CONTROL-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F14-SHAM_CONTROL",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F14",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F14-SHAM_CONTROL-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F15-POSITIVE_TARGET",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F15",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F15-POSITIVE_TARGET-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F15-NEGATIVE_TARGET",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F15",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F15-NEGATIVE_TARGET-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 22,
+      "case_identifier": "MG003-F15-ZERO_TARGET",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F15",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F15-ZERO_TARGET-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 24,
+      "case_identifier": "MG003-F16-HIDDEN_INTERNAL_PROJECTION",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-F16",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-F16-HIDDEN_INTERNAL_PROJECTION-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X01-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X01",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X01-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X01-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X01-base-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X01-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X01",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X01-context_changed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X01-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X01-context_changed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X02-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X02",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X02-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X02-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X02-base-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X02-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X02",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X02-context_changed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X02-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X02-context_changed-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X03-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X03",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X03-base-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X03-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X03",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X03-base-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X03-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X03",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X03-context_changed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X03-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X03",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X03-context_changed-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X04-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X04",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X04-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 7,
+      "case_identifier": "MG-X04-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X04",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X04-base-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X04-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X04",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X04-base-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X04-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X04",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X04-context_changed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 7,
+      "case_identifier": "MG-X04-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X04",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X04-context_changed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X04-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X04",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X04-context_changed-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X05-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X05",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X05-base-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X05-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X05",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X05-base-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG-X05-base",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X05",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X05-base-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 4,
+      "case_identifier": "MG-X05-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X05",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG-X05-context_changed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 6,
+      "case_identifier": "MG-X05-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X05",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG-X05-context_changed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 5,
+      "case_identifier": "MG-X05-context_changed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG-X05",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG-X05-context_changed-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG001-META01-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-META01",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-META01-original-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG001-META01-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-META01",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-META01-transformed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG001-META02-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-META02",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-META02-original-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG001-META02-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-META02",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-META02-transformed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG001-META03-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-META03",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-META03-original-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG001-META03-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG001-META03",
+      "instrument_identifier": "SIM-MG-001",
+      "path": "raw/MG001-META03-transformed-SIM-MG-001.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG002-META01-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-META01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-META01-original-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG002-META01-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-META01",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-META01-transformed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG002-META02-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-META02",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-META02-original-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG002-META02-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-META02",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-META02-transformed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG002-META03-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-META03",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-META03-original-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG002-META03-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG002-META03",
+      "instrument_identifier": "SIM-MG-002",
+      "path": "raw/MG002-META03-transformed-SIM-MG-002.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG003-META01-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-META01",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-META01-original-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG003-META01-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-META01",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-META01-transformed-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG003-META02-original",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-META02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-META02-original-SIM-MG-003.json"
+    },
+    {
+      "assertion_count": 0,
+      "case_identifier": "MG003-META02-transformed",
+      "execution_status": "EXECUTED",
+      "failed_assertions": 0,
+      "fixture_identifier": "MG003-META02",
+      "instrument_identifier": "SIM-MG-003",
+      "path": "raw/MG003-META02-transformed-SIM-MG-003.json"
+    }
+  ]
+}

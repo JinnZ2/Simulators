@@ -1,0 +1,134 @@
+{
+  "assumptions": [
+    "All supplied measurements, relations, independence certificates and model parameters are SYNTHETIC/PROPOSED.",
+    "Conditions apply only within the declared observation and claim scope.",
+    "No robustness ranking or transmission-medium weight is authorized."
+  ],
+  "claim_scope": "declared synthetic operational persistence and signal claim",
+  "data_origin": "SYNTHETIC",
+  "evidence_classification": "PROPOSED",
+  "expiry_condition": "Superseded input, changed claim scope, revised coverage or withdrawn independence/model evidence.",
+  "exposure": {
+    "category_taxonomy": [
+      "pressure"
+    ],
+    "dependence_evidence": {
+      "basis": "Empty event inventory under complete declared monitoring.",
+      "evidence_references": [
+        "SYNTHETIC:coverage-certificate"
+      ],
+      "status": "ESTABLISHED"
+    },
+    "event_overlap_rule": "Positive-duration intersection of half-open event intervals; union of periods with at least two active events.",
+    "event_segmentation_rule": "Each supplied episode identifier is one distinct physical perturbation under the declared synthetic segmentation.",
+    "events": [],
+    "generator_inventory": [],
+    "novel_categories": [],
+    "risk_intervals": [
+      {
+        "end": 1000,
+        "start": 0
+      }
+    ],
+    "spatial_dependence_assumptions": "Declared common site; spatial dependence not estimated without a model."
+  },
+  "failure_boundary": null,
+  "instrument_identifier": "SIM-MG-002",
+  "monitoring": {
+    "categories_monitored": [
+      "pressure"
+    ],
+    "coverage_intervals": [
+      {
+        "end": 1000,
+        "start": 0
+      }
+    ],
+    "detection_thresholds": [
+      {
+        "category": "pressure",
+        "units": "kPa",
+        "value": 0.1
+      }
+    ],
+    "event_inventory_completeness": "COMPLETE_WITHIN_DECLARED_SENSITIVITY",
+    "gap_intervals": [],
+    "sensitivity_status": "ESTABLISHED_WITHIN_DECLARED_SCOPE",
+    "temporal_resolution": {
+      "units": "day",
+      "value": 1
+    }
+  },
+  "persistence": {
+    "criterion": "System remains in its declared operating region or records explicit termination.",
+    "failure_definition": "Observed loss of declared operation, not right censoring or missing monitoring.",
+    "known_interruptions": [],
+    "left_truncation": {
+      "entry_time": 0,
+      "present": false,
+      "prior_history_known": true
+    },
+    "measurement_resolution": {
+      "units": "day",
+      "value": 1
+    },
+    "observation_gaps": [],
+    "operational_monitoring_coverage": [
+      {
+        "end": 1000,
+        "start": 0
+      }
+    ],
+    "right_censoring": {
+      "present": false,
+      "reason": null,
+      "time": null
+    },
+    "termination_observed": false,
+    "uncertainty": {
+      "kind": "synthetic exact endpoints",
+      "units": "day",
+      "value": 0
+    },
+    "window": {
+      "end": 1000,
+      "start": 0,
+      "time_units": "day"
+    }
+  },
+  "provenance": {
+    "completeness": "COMPLETE",
+    "content_metric": {
+      "measurement_resolution": 1,
+      "name": "retained verified signal items",
+      "uncertainty": 0,
+      "units": "item"
+    },
+    "edges": [],
+    "independence_evidence": {
+      "basis": "Complete empty recorded observation inventory.",
+      "evidence_references": [
+        "SYNTHETIC:empty-inventory"
+      ],
+      "independent_group_sets": [
+        []
+      ],
+      "status": "ESTABLISHED"
+    },
+    "medium_independence_rule": "Medium has no automatic weight.",
+    "nodes": [],
+    "origin_group_assignments": [],
+    "originating_events": [],
+    "unknown_origin_bounds_assumptions": {
+      "maximum_one_origin_per_artifact": true,
+      "minimum_one_origin_per_nonempty_inventory": true,
+      "scope": "Only ordinary single-origin unknown artifact fixtures; not unrestricted composites."
+    }
+  },
+  "requested_analysis": "DESCRIPTIVE",
+  "schema_version": 1,
+  "source_ledger": [],
+  "source_references": [],
+  "statistical_model": null,
+  "system_identifier": "P1"
+}

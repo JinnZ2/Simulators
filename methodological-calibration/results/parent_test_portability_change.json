@@ -1,0 +1,7 @@
+{
+  "classification": "OBSERVED",
+  "change": "Portable default temporary storage in test only; production unchanged",
+  "before_sha256": "31079fbe5fdd87280c4e6ce2cf96eb54d42ce9f22fb2a0488c1934ad2e99a657",
+  "after_sha256": "7ba859be0475af94d0cca4e88bad798d02ef3cad987bf1809c36681378e4d962",
+  "initial_integration_tests": "101 passed; portability issue found by static inspection"
+}

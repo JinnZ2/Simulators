@@ -1,0 +1,11 @@
+{
+  "evidence_classification": "OBSERVED",
+  "archive_filename": "WO-M4-blind-review.zip",
+  "archive_sha256": "77f139d837319536f494b496baec129739c1b5aa9a4c79223c7d83cc0c7422b5",
+  "bytes": 4751189,
+  "member_count": 293,
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "review_execution_status": "NOT_EXECUTED",
+  "delivery": "Separate ordered ZIP supplied with the final report; manifest is committed for integrity verification."
+}

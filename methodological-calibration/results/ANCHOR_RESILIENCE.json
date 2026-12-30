@@ -1,0 +1,829 @@
+{
+  "evidence_classification": "OBSERVED",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "scope": "Local content recovery, not remote retrievability or source truth",
+  "scenarios": [
+    {
+      "scenario": "CHANGED_PATH",
+      "git_directory_present": false,
+      "expected_missing_artifact_identifiers": [],
+      "observed": {
+        "evidence_classification": "OBSERVED",
+        "network_used": false,
+        "branch_names_required": false,
+        "repository_navigation_required": false,
+        "records": [
+          {
+            "artifact_identifier": "SIM-AUD-02",
+            "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+            "expected_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquired_path": "provenance/SIM-AUD-02.txt",
+            "actual_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "K1",
+            "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+            "expected_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquired_path": "provenance/K1_RETURN_Kimi-K3.txt",
+            "actual_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-G2",
+            "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+            "expected_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquired_path": "renamed_specification.txt",
+            "actual_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "LOCAL_SHA256_RECOVERY",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquired_path": "EXPECTED_RESULTS.json",
+            "actual_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquired_path": "FIXTURE_MANIFEST.json",
+            "actual_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/cross.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquired_path": "fixtures/cross.json",
+            "actual_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquired_path": "fixtures/metamorphic.json",
+            "actual_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquired_path": "fixtures/mg001.json",
+            "actual_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquired_path": "fixtures/mg002.json",
+            "actual_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquired_path": "fixtures/mg003.json",
+            "actual_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          }
+        ],
+        "missing_artifact_identifiers": []
+      },
+      "passed": true
+    },
+    {
+      "scenario": "MISSING_BRANCH_NAMES",
+      "git_directory_present": false,
+      "expected_missing_artifact_identifiers": [],
+      "observed": {
+        "evidence_classification": "OBSERVED",
+        "network_used": false,
+        "branch_names_required": false,
+        "repository_navigation_required": false,
+        "records": [
+          {
+            "artifact_identifier": "SIM-AUD-02",
+            "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+            "expected_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquired_path": "provenance/SIM-AUD-02.txt",
+            "actual_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "K1",
+            "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+            "expected_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquired_path": "provenance/K1_RETURN_Kimi-K3.txt",
+            "actual_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-G2",
+            "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+            "expected_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquired_path": "provenance/WO-G2_DESIGN_GPT-6.2.txt",
+            "actual_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquired_path": "EXPECTED_RESULTS.json",
+            "actual_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquired_path": "FIXTURE_MANIFEST.json",
+            "actual_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/cross.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquired_path": "fixtures/cross.json",
+            "actual_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquired_path": "fixtures/metamorphic.json",
+            "actual_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquired_path": "fixtures/mg001.json",
+            "actual_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquired_path": "fixtures/mg002.json",
+            "actual_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquired_path": "fixtures/mg003.json",
+            "actual_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          }
+        ],
+        "missing_artifact_identifiers": []
+      },
+      "passed": true
+    },
+    {
+      "scenario": "UNAVAILABLE_NAVIGATION",
+      "git_directory_present": false,
+      "expected_missing_artifact_identifiers": [],
+      "observed": {
+        "evidence_classification": "OBSERVED",
+        "network_used": false,
+        "branch_names_required": false,
+        "repository_navigation_required": false,
+        "records": [
+          {
+            "artifact_identifier": "SIM-AUD-02",
+            "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+            "expected_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquired_path": "provenance/SIM-AUD-02.txt",
+            "actual_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "K1",
+            "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+            "expected_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquired_path": "provenance/K1_RETURN_Kimi-K3.txt",
+            "actual_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-G2",
+            "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+            "expected_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquired_path": "provenance/WO-G2_DESIGN_GPT-6.2.txt",
+            "actual_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquired_path": "EXPECTED_RESULTS.json",
+            "actual_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquired_path": "FIXTURE_MANIFEST.json",
+            "actual_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/cross.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquired_path": "fixtures/cross.json",
+            "actual_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquired_path": "fixtures/metamorphic.json",
+            "actual_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquired_path": "fixtures/mg001.json",
+            "actual_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquired_path": "fixtures/mg002.json",
+            "actual_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquired_path": "fixtures/mg003.json",
+            "actual_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          }
+        ],
+        "missing_artifact_identifiers": []
+      },
+      "passed": true
+    },
+    {
+      "scenario": "PARTIAL_ACQUISITION",
+      "git_directory_present": false,
+      "expected_missing_artifact_identifiers": [
+        "K1"
+      ],
+      "observed": {
+        "evidence_classification": "OBSERVED",
+        "network_used": false,
+        "branch_names_required": false,
+        "repository_navigation_required": false,
+        "records": [
+          {
+            "artifact_identifier": "SIM-AUD-02",
+            "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+            "expected_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquired_path": "provenance/SIM-AUD-02.txt",
+            "actual_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "K1",
+            "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+            "expected_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquired_path": null,
+            "actual_sha256": null,
+            "acquisition_status": "VOID",
+            "acquisition_method": null,
+            "validity_status": "NOT_ASSESSED",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-G2",
+            "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+            "expected_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquired_path": "provenance/WO-G2_DESIGN_GPT-6.2.txt",
+            "actual_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquired_path": "EXPECTED_RESULTS.json",
+            "actual_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquired_path": "FIXTURE_MANIFEST.json",
+            "actual_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/cross.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquired_path": "fixtures/cross.json",
+            "actual_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquired_path": "fixtures/metamorphic.json",
+            "actual_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquired_path": "fixtures/mg001.json",
+            "actual_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquired_path": "fixtures/mg002.json",
+            "actual_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquired_path": "fixtures/mg003.json",
+            "actual_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          }
+        ],
+        "missing_artifact_identifiers": [
+          "K1"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "scenario": "MISSING_UPSTREAM_SOURCE",
+      "git_directory_present": false,
+      "expected_missing_artifact_identifiers": [
+        "SIM-AUD-02"
+      ],
+      "observed": {
+        "evidence_classification": "OBSERVED",
+        "network_used": false,
+        "branch_names_required": false,
+        "repository_navigation_required": false,
+        "records": [
+          {
+            "artifact_identifier": "SIM-AUD-02",
+            "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+            "expected_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquired_path": null,
+            "actual_sha256": null,
+            "acquisition_status": "VOID",
+            "acquisition_method": null,
+            "validity_status": "NOT_ASSESSED",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "K1",
+            "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+            "expected_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquired_path": "provenance/K1_RETURN_Kimi-K3.txt",
+            "actual_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-G2",
+            "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+            "expected_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquired_path": "provenance/WO-G2_DESIGN_GPT-6.2.txt",
+            "actual_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquired_path": "EXPECTED_RESULTS.json",
+            "actual_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquired_path": "FIXTURE_MANIFEST.json",
+            "actual_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/cross.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquired_path": "fixtures/cross.json",
+            "actual_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquired_path": "fixtures/metamorphic.json",
+            "actual_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquired_path": "fixtures/mg001.json",
+            "actual_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquired_path": "fixtures/mg002.json",
+            "actual_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquired_path": "fixtures/mg003.json",
+            "actual_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          }
+        ],
+        "missing_artifact_identifiers": [
+          "SIM-AUD-02"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "scenario": "MISSING_MANIFEST",
+      "git_directory_present": false,
+      "expected_missing_artifact_identifiers": [
+        "WO-M4-FROZEN:FIXTURE_MANIFEST.json"
+      ],
+      "observed": {
+        "evidence_classification": "OBSERVED",
+        "network_used": false,
+        "branch_names_required": false,
+        "repository_navigation_required": false,
+        "records": [
+          {
+            "artifact_identifier": "SIM-AUD-02",
+            "revision": "7f8ce9a06010616c630f11164b8ced1e80dbc691",
+            "expected_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquired_path": "provenance/SIM-AUD-02.txt",
+            "actual_sha256": "cdb5f56e3fff8ca2401eb70457b860cbeaed10201132dcea1c8120be436b4b08",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "K1",
+            "revision": "5e232e5b108e7fe8b586e1715d182694f1385ccc",
+            "expected_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquired_path": "provenance/K1_RETURN_Kimi-K3.txt",
+            "actual_sha256": "dd0807c8ebda855e9415687aeea008329b82ef0cf2d4ca2b388281223c34a5fd",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-G2",
+            "revision": "12e28aab15a0bd37f105e90553fc3e500182b946",
+            "expected_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquired_path": "provenance/WO-G2_DESIGN_GPT-6.2.txt",
+            "actual_sha256": "885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:EXPECTED_RESULTS.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquired_path": "EXPECTED_RESULTS.json",
+            "actual_sha256": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:FIXTURE_MANIFEST.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "447ac32d5eb46a4f49519540c70c33337c07a5e0d4a4fc1784e17c95223bebd9",
+            "acquired_path": null,
+            "actual_sha256": null,
+            "acquisition_status": "VOID",
+            "acquisition_method": null,
+            "validity_status": "NOT_ASSESSED",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/cross.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquired_path": "fixtures/cross.json",
+            "actual_sha256": "a36e9e3da7a076f4b264874110b49fa2e8ad5e6ae708edcd66b522f9891611ad",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/metamorphic.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquired_path": "fixtures/metamorphic.json",
+            "actual_sha256": "58b6033d042205cafb60240637ae9d0dd14de9c03a47801656bdf4e5fd193005",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg001.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquired_path": "fixtures/mg001.json",
+            "actual_sha256": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg002.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquired_path": "fixtures/mg002.json",
+            "actual_sha256": "657a99670f58136ba5329531db96f3b451818be0c21e282fb85c9771aeb80320",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          },
+          {
+            "artifact_identifier": "WO-M4-FROZEN:fixtures/mg003.json",
+            "revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+            "expected_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquired_path": "fixtures/mg003.json",
+            "actual_sha256": "51b44ec1aaa8b3dc29a530ca45b9968315d3e7d31c33ff3322aed9461e894c17",
+            "acquisition_status": "ACQUIRED",
+            "acquisition_method": "DECLARED_LOCAL_PATH",
+            "validity_status": "VALID_WITHIN_SCOPE",
+            "scope": "Pinned-content identity only; source truth not assessed",
+            "content_reconstructed_from_summary": false
+          }
+        ],
+        "missing_artifact_identifiers": [
+          "WO-M4-FROZEN:FIXTURE_MANIFEST.json"
+        ]
+      },
+      "passed": true
+    }
+  ]
+}

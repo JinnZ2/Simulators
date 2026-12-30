@@ -1,0 +1,107 @@
+{
+  "evidence_classification": "OBSERVED",
+  "initial_staged_whitespace_check": "Exit 2: byte-preserved baseline census includes trailing whitespace; full output retained externally",
+  "resolution": "Lossless gzip for copied raw text logs, preserving all original trailing whitespace and output bytes",
+  "census_uncompressed_sha256": "a55996bb4b04385a8898a9f5aa7c3c1c3dcc088d10ed21256b2ab32a36458d38",
+  "census_compressed_sha256": "2ebcfcdf4ff77c8a58cf4b9cf91f8c5ec8b0da450854060eba30d4070c7f8632",
+  "source_log_unchanged": true,
+  "frozen_files_unchanged": true,
+  "compressed_logs": [
+    {
+      "original_path": "formal_run_01_console.txt",
+      "published_path": "formal_run_01_console.txt.gz",
+      "uncompressed_sha256": "0a77908115f88bbcb0ce17d22a0873f4ad80bbb0091abf32e0c3d08073c67d47",
+      "compressed_sha256": "d5e0c71bb2ebe73acedf2c880c31a06d74b724ba0df17a9a66139d92f972b568"
+    },
+    {
+      "original_path": "formal_run_02_console.txt",
+      "published_path": "formal_run_02_console.txt.gz",
+      "uncompressed_sha256": "0a77908115f88bbcb0ce17d22a0873f4ad80bbb0091abf32e0c3d08073c67d47",
+      "compressed_sha256": "d5e0c71bb2ebe73acedf2c880c31a06d74b724ba0df17a9a66139d92f972b568"
+    },
+    {
+      "original_path": "baseline_known_answer.txt",
+      "published_path": "baseline_known_answer.txt.gz",
+      "uncompressed_sha256": "5a55267126b7e08f8061857e26a1fb8a4cfbf86c4f5a48d73496922db2449076",
+      "compressed_sha256": "99c2ccee5448ee86d768a42685f3922892e7bde6a0099ec913adb09f1e3299c2"
+    },
+    {
+      "original_path": "baseline_repo_unittest.txt",
+      "published_path": "baseline_repo_unittest.txt.gz",
+      "uncompressed_sha256": "494ad1592eb53d15e528eb5fc7860309fb8e839aa5e37ea531e481b1acd4493e",
+      "compressed_sha256": "bbb3a46e6980a40cc7fd767fd4edff52e3602184c1ab37c268ef503350ab104f"
+    },
+    {
+      "original_path": "baseline_gate_check.txt",
+      "published_path": "baseline_gate_check.txt.gz",
+      "uncompressed_sha256": "06096effd48a113e6ddb667820737d3a0cc3ce40fc36f3d4dd6b37c5a0b29113",
+      "compressed_sha256": "3bdf84e8e69ab1ea1d44c55e6e971be066680aa66392271d02531bc829d9cce9"
+    },
+    {
+      "original_path": "run_manifest_stdout.txt",
+      "published_path": "run_manifest_stdout.txt.gz",
+      "uncompressed_sha256": "39228154f1947bdbfbbade13a3b96be41ffd655c3df03295e9f256f86d24fb93",
+      "compressed_sha256": "63f7e3d56ee3557a7eb47bbd41aaa1a7d25a3860e47be48762e0a10099353c50"
+    },
+    {
+      "original_path": "integration_unittest_01.txt",
+      "published_path": "integration_unittest_01.txt.gz",
+      "uncompressed_sha256": "2a8a93ccd61aedbddce2eac2ef6be556aa86d361cc27c764214b1586b145e258",
+      "compressed_sha256": "5a54560d40c5230aa2c9824c22d84628d5fedef55faa3e1180da9f3678b0d57a"
+    },
+    {
+      "original_path": "integration_unittest_02.txt",
+      "published_path": "integration_unittest_02.txt.gz",
+      "uncompressed_sha256": "f6faebe33f16dbeb94b3cdc13ca1d533de3c7d2434ae8ac9b5943c39f86fa9f5",
+      "compressed_sha256": "20ec9e142160f4c0f75eb87a3ca10da6d2a4849a4936414a8445f18745b7e3d0"
+    },
+    {
+      "original_path": "parent_contract_initial.txt",
+      "published_path": "parent_contract_initial.txt.gz",
+      "uncompressed_sha256": "f4bd54d5188b6927911106df081875f0f972f4e070f2ac6a8dac9317640011eb",
+      "compressed_sha256": "7cbde0150a96ca32a9197611c7368eccd2287432efcbd530b566ef5d687d3b99"
+    },
+    {
+      "original_path": "preflight_selftest.txt",
+      "published_path": "preflight_selftest.txt.gz",
+      "uncompressed_sha256": "2a7d432fe185883647de12a0aa81811b0ac3b2277f6195a0299788da30639fdd",
+      "compressed_sha256": "fe00c7833827a282377db05614842aaf9bfc147dbbd3ac137d1487a0a86f55d4"
+    },
+    {
+      "original_path": "code_preflight.txt",
+      "published_path": "code_preflight.txt.gz",
+      "uncompressed_sha256": "c0e9f1745d930dd20b885946516d01c9d4ee68058520fffa452cf8bb82c09b2c",
+      "compressed_sha256": "e8f2f863b2a3545e8862c391bfc757ee750d0fc27267d30a46071fccf2f2288f"
+    },
+    {
+      "original_path": "postimplementation_repo_unittest.txt",
+      "published_path": "postimplementation_repo_unittest.txt.gz",
+      "uncompressed_sha256": "a9bae1995b3641f794e37681cb8b5518f1a5a2e66ff2d92d79773c13b4b159a5",
+      "compressed_sha256": "0668115dac9f161cb15c860dfd4ba0ca52abf10e0ed8d517bc8953f735fe619b"
+    },
+    {
+      "original_path": "code_ci_tests.log",
+      "published_path": "code_ci_tests.log.gz",
+      "uncompressed_sha256": "cfd7045e096659a9b9601ad6fd8cc46168c56f9ba88555b970661f72d2dfe283",
+      "compressed_sha256": "8547debda761a1ae567fb89eff271e6dfb7cfc3530601a1ad5a6c705f01a9401"
+    },
+    {
+      "original_path": "code_ci_preflight.log",
+      "published_path": "code_ci_preflight.log.gz",
+      "uncompressed_sha256": "80ad413b580f03fd15173cc6037950f2d09e3294acb3ee6218920675200e629d",
+      "compressed_sha256": "a56e9c791fec5bdcd5e205f21051cfb16d39bcbf998fb3a8774c9c78f02bd07b"
+    },
+    {
+      "original_path": "base_mg_identifier_references.txt",
+      "published_path": "base_mg_identifier_references.txt.gz",
+      "uncompressed_sha256": "6bf60137cfceb6cd340cba764c35369de0eae71c63584d2fc047d1198541dc88",
+      "compressed_sha256": "eb539f992795e38de392e79224351921edb4dd5261c490bb7aa6308f62ab7599"
+    },
+    {
+      "original_path": "root_failure_diagnostic_comparison.txt",
+      "published_path": "root_failure_diagnostic_comparison.txt.gz",
+      "uncompressed_sha256": "2840cd38f8a1c4345774f494d9a8bb1e8cc5ff4cbc0ec3d7b05f644391b70d65",
+      "compressed_sha256": "cc9bec7ae60956f852c73a5d0c52e9f7ef050530f0c9fcdd639ed147fba04a75"
+    }
+  ]
+}

@@ -1,0 +1,1271 @@
+{
+  "case_identifier": "MG001-F07-EMPIRICAL-base",
+  "channel_specific_comparison": [
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A01",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "NOT_EXECUTED",
+      "observed": "NOT_EXECUTED",
+      "operator": "equal",
+      "passed": true,
+      "path": "execution_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A02",
+      "channel_identifier": "MG001-C01",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C01.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A03",
+      "channel_identifier": "MG001-C02",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C02.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A04",
+      "channel_identifier": "MG001-C03",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C03.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A05",
+      "channel_identifier": "MG001-C04",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C04.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A06",
+      "channel_identifier": "MG001-C05",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C05.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A07",
+      "channel_identifier": "MG001-C06",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C06.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A08",
+      "channel_identifier": "MG001-C07",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C07.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A09",
+      "channel_identifier": "MG001-C08",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C08.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A10",
+      "channel_identifier": "MG001-C09",
+      "error": null,
+      "expected": null,
+      "observed": null,
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C09.measured_value",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A11",
+      "channel_identifier": "MG001-C01",
+      "error": null,
+      "expected": "VOID",
+      "observed": "VOID",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C01.evidence_classification",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A12",
+      "channel_identifier": "MG001-C05",
+      "error": null,
+      "expected": "NOT_ASSESSED",
+      "observed": "NOT_ASSESSED",
+      "operator": "equal",
+      "passed": true,
+      "path": "channels.MG001-C05.validity_status",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A13",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": "SOURCE_NOT_ACQUIRED",
+      "observed": "SOURCE_NOT_ACQUIRED",
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.blockers.0.reason_code",
+      "tolerance": null
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A14",
+      "channel_identifier": "execution_status",
+      "error": null,
+      "expected": [
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        }
+      ],
+      "observed": [
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        }
+      ],
+      "operator": "equal",
+      "passed": true,
+      "path": "raw.unexecuted_assertions",
+      "tolerance": null
+    }
+  ],
+  "duration_seconds": 0.07366514205932617,
+  "environment_manifest": {
+    "common_source_digest": "ff1d3d06159f0071c6360809f9e1bd6909b0b836e7bbc50ca48e21f531c5a95b",
+    "dependency_policy": "Python standard library only",
+    "network_policy": "audit hook denies socket connect/bind/name-resolution",
+    "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "execution_command": [
+    "/usr/bin/python3",
+    "-B",
+    "-c",
+    "import sys, runpy\nfrom pathlib import Path\ndef deny(event, args):\n    if event in ('socket.connect', 'socket.connect_ex', 'socket.bind', 'socket.getaddrinfo'):\n        raise RuntimeError('runtime network denied by calibration harness')\nsys.addaudithook(deny)\nmodule = sys.argv.pop(1)\nsys.path.insert(0, str(Path(module).resolve().parent))\nsys.argv[0] = module\nrunpy.run_path(module, run_name='__main__')\n",
+    "/home/ubuntu/wo-m4/reproduction_checkout/methodological-calibration/mg001.py",
+    "--input",
+    "/tmp/mg-offline-6mphw3hw/input.json",
+    "--output",
+    "/tmp/mg-offline-6mphw3hw/output.json"
+  ],
+  "execution_status": "NOT_EXECUTED",
+  "exit_code": 3,
+  "expected_outputs": [
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A01",
+      "channel_identifier": "execution_status",
+      "expected": "NOT_EXECUTED",
+      "operator": "equal",
+      "path": "execution_status"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A02",
+      "channel_identifier": "MG001-C01",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C01.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A03",
+      "channel_identifier": "MG001-C02",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C02.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A04",
+      "channel_identifier": "MG001-C03",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C03.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A05",
+      "channel_identifier": "MG001-C04",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C04.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A06",
+      "channel_identifier": "MG001-C05",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C05.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A07",
+      "channel_identifier": "MG001-C06",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C06.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A08",
+      "channel_identifier": "MG001-C07",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C07.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A09",
+      "channel_identifier": "MG001-C08",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C08.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A10",
+      "channel_identifier": "MG001-C09",
+      "expected": null,
+      "operator": "equal",
+      "path": "channels.MG001-C09.measured_value"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A11",
+      "channel_identifier": "MG001-C01",
+      "expected": "VOID",
+      "operator": "equal",
+      "path": "channels.MG001-C01.evidence_classification"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A12",
+      "channel_identifier": "MG001-C05",
+      "expected": "NOT_ASSESSED",
+      "operator": "equal",
+      "path": "channels.MG001-C05.validity_status"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A13",
+      "channel_identifier": "execution_status",
+      "expected": "SOURCE_NOT_ACQUIRED",
+      "operator": "equal",
+      "path": "raw.blockers.0.reason_code"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-A14",
+      "channel_identifier": "execution_status",
+      "expected": [
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        }
+      ],
+      "operator": "equal",
+      "path": "raw.unexecuted_assertions"
+    }
+  ],
+  "expected_result_digest": "c8fae23c6ebe1865580cdfb679d0ea2b02be0045b7a53f75e90bcdaaf6c8530f",
+  "expected_result_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "fixture_digest": "694adad1109f0dfee75fc192f2e03167ef1ee785997604f4067fd8086dd2a9c2",
+  "fixture_identifier": "MG001-F07-EMPIRICAL",
+  "fixture_revision": "d0ba7b6a7c677e16fc517a8d09d3e16d44f5ff22",
+  "implementation_revision": "ffb7ddfb00bd39b028f750b02d4fa39bcf9f5185",
+  "implementation_source_digest": "b52bda3e7d86a48bcaf73a3f656baf3c72ec424d8c4557d5344e937fed766d6a",
+  "instrument_identifier": "SIM-MG-001",
+  "interpreter_version": "3.12.3",
+  "raw_inputs": {
+    "assertion_requests": [
+      {
+        "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+        "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+        "request_identifier": "REQ-RESIDUAL",
+        "required_channels": [
+          "MG001-C01"
+        ]
+      },
+      {
+        "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+        "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+        "request_identifier": "REQ-UNCERTAINTY",
+        "required_channels": [
+          "MG001-C02",
+          "MG001-C03"
+        ]
+      },
+      {
+        "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+        "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+        "request_identifier": "REQ-CANDIDATE-COMPARISON",
+        "required_channels": [
+          "MG001-C04",
+          "MG001-C05",
+          "MG001-C06",
+          "MG001-C07",
+          "MG001-C08",
+          "MG001-C09"
+        ]
+      }
+    ],
+    "balance": {
+      "accumulation_measurement_identifier": null,
+      "apply_calibration_corrections": false,
+      "boundary_flow_inventory": null,
+      "inflow_measurement_identifiers": [],
+      "known_unmeasured_exchanges": null,
+      "outflow_measurement_identifiers": [],
+      "sign_convention": "INFLOW_MINUS_OUTFLOW_MINUS_ACCUMULATION"
+    },
+    "candidate_inventory": {
+      "candidates": [],
+      "completeness_verified": false,
+      "inventory_boundary": "OPEN_ENDED",
+      "omitted_mechanisms": null
+    },
+    "control_volume": {
+      "control_volume_identifier": "CV-GCB-REQUEST",
+      "observation_window": {
+        "coverage_fraction": null,
+        "end": null,
+        "gaps": null,
+        "physical_units": "year",
+        "start": null
+      },
+      "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+      "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+    },
+    "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+    "discrimination": {
+      "closure_policy": null,
+      "independent_source_declarations": [],
+      "interventions": [],
+      "observation_sensitivity": null,
+      "observation_window": null,
+      "sham_interventions": []
+    },
+    "evidence_classification": "PROPOSED",
+    "input_schema_version": 1,
+    "instrument_identifier": "SIM-MG-001",
+    "measurements": [],
+    "model": {
+      "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+      "parameter_domains": null,
+      "parameter_identifiers": null,
+      "scope": "Unestablished until source acquisition."
+    },
+    "observations": [],
+    "provenance": {
+      "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+      "dependency_edges": [],
+      "evidence_classification": "PROPOSED",
+      "source_motivation_ledger": [
+        {
+          "citation": "Friedlingstein et al., Global Carbon Budget 2023",
+          "current_phase_acquisition_status": "LOCAL_WO_G2_DESIGN_READ_ONLY; RAW_DATA_NOT_ACQUIRED",
+          "dataset_doi": "10.18160/GCP-2023",
+          "gpt_acquisition_status": "SOURCE_SUMMARY_RELAYED_IN_WO_G2; RAW_DATA_NOT_ACQUIRED",
+          "kimi_reported_evidence_classification": [
+            "OBSERVED",
+            "DERIVED"
+          ],
+          "kimi_reported_reading_status": "Abstract acquired; full text not read in full.",
+          "permitted_use": "PROPOSED synthetic real-world-shaped analogue; later pinned empirical request only.",
+          "raw_dataset_digest": null,
+          "source_identifier": "K1-04",
+          "source_licence": null
+        }
+      ],
+      "source_nodes": []
+    },
+    "quantity": {
+      "dimensions": {
+        "carbon_mass": 1,
+        "time": -1
+      },
+      "name": "carbon_flow_rate",
+      "physical_units": "Gt C/year",
+      "unit_scale_to_reference": "1"
+    },
+    "source_request": {
+      "acquisition_status": "NOT_ACQUIRED",
+      "allow_network_acquisition": false,
+      "allow_synthetic_substitution": false,
+      "availability_status": "UNAVAILABLE",
+      "dataset_doi": "10.18160/GCP-2023",
+      "licence": null,
+      "local_path": null,
+      "pinned_revision": null,
+      "required_fields": [
+        "estimated_emissions",
+        "atmospheric_accumulation",
+        "estimated_land_uptake",
+        "estimated_ocean_uptake",
+        "uncertainty_records",
+        "sensor_and_model_dependencies"
+      ],
+      "sha256": null,
+      "source_identifier": "GCB-2023-RAW"
+    },
+    "uncertainty_model": {
+      "covariance": {
+        "status": "NOT_ACQUIRED"
+      },
+      "measurement_resolution": null,
+      "parameter_uncertainty": null,
+      "propagation": null,
+      "systematic_coverage_complete": false
+    }
+  },
+  "raw_output_text": "{\n  \"channels\": {\n    \"MG001-C01\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C01\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C02\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C02\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C03\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C03\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C04\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C04\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C05\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C05\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C06\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C06\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C07\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C07\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C08\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C08\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    },\n    \"MG001-C09\": {\n      \"applicable_scope\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"model_scope\": \"Unestablished until source acquisition.\",\n        \"parameter_identifiers\": null\n      },\n      \"assumptions\": {\n        \"calibration_records\": {},\n        \"dependency_assumptions\": [],\n        \"interpretation\": \"Declared equations and bounded-error intervals only; no unique physical attribution.\",\n        \"uncertainty_model\": {\n          \"covariance\": {\n            \"status\": \"NOT_ACQUIRED\"\n          },\n          \"measurement_resolution\": null,\n          \"parameter_uncertainty\": null,\n          \"propagation\": null,\n          \"systematic_coverage_complete\": false\n        }\n      },\n      \"channel_identifier\": \"MG001-C09\",\n      \"evidence_classification\": \"VOID\",\n      \"evidence_references\": [],\n      \"expiry_condition\": [\n        \"Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory.\"\n      ],\n      \"measured_value\": null,\n      \"measurement_resolution\": null,\n      \"observation_boundary\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"outcome_status\": \"VOID\",\n      \"physical_units\": null,\n      \"uncertainty\": null,\n      \"unresolved_variables\": [\n        {\n          \"detail\": \"Requested source is not locally acquired and available.\",\n          \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n        }\n      ],\n      \"validity_status\": \"NOT_ASSESSED\"\n    }\n  },\n  \"execution_status\": \"NOT_EXECUTED\",\n  \"instrument_identifier\": \"SIM-MG-001\",\n  \"raw\": {\n    \"blockers\": [\n      {\n        \"detail\": \"Requested source is not locally acquired and available.\",\n        \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n      }\n    ],\n    \"input_data\": {\n      \"assertion_requests\": [\n        {\n          \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U01\",\n          \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n          \"request_identifier\": \"REQ-RESIDUAL\",\n          \"required_channels\": [\n            \"MG001-C01\"\n          ]\n        },\n        {\n          \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U02\",\n          \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n          \"request_identifier\": \"REQ-UNCERTAINTY\",\n          \"required_channels\": [\n            \"MG001-C02\",\n            \"MG001-C03\"\n          ]\n        },\n        {\n          \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U03\",\n          \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n          \"request_identifier\": \"REQ-CANDIDATE-COMPARISON\",\n          \"required_channels\": [\n            \"MG001-C04\",\n            \"MG001-C05\",\n            \"MG001-C06\",\n            \"MG001-C07\",\n            \"MG001-C08\",\n            \"MG001-C09\"\n          ]\n        }\n      ],\n      \"balance\": {\n        \"accumulation_measurement_identifier\": null,\n        \"apply_calibration_corrections\": false,\n        \"boundary_flow_inventory\": null,\n        \"inflow_measurement_identifiers\": [],\n        \"known_unmeasured_exchanges\": null,\n        \"outflow_measurement_identifiers\": [],\n        \"sign_convention\": \"INFLOW_MINUS_OUTFLOW_MINUS_ACCUMULATION\"\n      },\n      \"candidate_inventory\": {\n        \"candidates\": [],\n        \"completeness_verified\": false,\n        \"inventory_boundary\": \"OPEN_ENDED\",\n        \"omitted_mechanisms\": null\n      },\n      \"control_volume\": {\n        \"control_volume_identifier\": \"CV-GCB-REQUEST\",\n        \"observation_window\": {\n          \"coverage_fraction\": null,\n          \"end\": null,\n          \"gaps\": null,\n          \"physical_units\": \"year\",\n          \"start\": null\n        },\n        \"spatial_boundary\": \"Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.\",\n        \"storage_representation\": \"REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE\"\n      },\n      \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n      \"discrimination\": {\n        \"closure_policy\": null,\n        \"independent_source_declarations\": [],\n        \"interventions\": [],\n        \"observation_sensitivity\": null,\n        \"observation_window\": null,\n        \"sham_interventions\": []\n      },\n      \"evidence_classification\": \"PROPOSED\",\n      \"input_schema_version\": 1,\n      \"instrument_identifier\": \"SIM-MG-001\",\n      \"measurements\": [],\n      \"model\": {\n        \"model_class\": \"REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED\",\n        \"parameter_domains\": null,\n        \"parameter_identifiers\": null,\n        \"scope\": \"Unestablished until source acquisition.\"\n      },\n      \"observations\": [],\n      \"provenance\": {\n        \"data_origin\": \"EMPIRICAL_REQUEST_NOT_ACQUIRED\",\n        \"dependency_edges\": [],\n        \"evidence_classification\": \"PROPOSED\",\n        \"source_motivation_ledger\": [\n          {\n            \"citation\": \"Friedlingstein et al., Global Carbon Budget 2023\",\n            \"current_phase_acquisition_status\": \"LOCAL_WO_G2_DESIGN_READ_ONLY; RAW_DATA_NOT_ACQUIRED\",\n            \"dataset_doi\": \"10.18160/GCP-2023\",\n            \"gpt_acquisition_status\": \"SOURCE_SUMMARY_RELAYED_IN_WO_G2; RAW_DATA_NOT_ACQUIRED\",\n            \"kimi_reported_evidence_classification\": [\n              \"OBSERVED\",\n              \"DERIVED\"\n            ],\n            \"kimi_reported_reading_status\": \"Abstract acquired; full text not read in full.\",\n            \"permitted_use\": \"PROPOSED synthetic real-world-shaped analogue; later pinned empirical request only.\",\n            \"raw_dataset_digest\": null,\n            \"source_identifier\": \"K1-04\",\n            \"source_licence\": null\n          }\n        ],\n        \"source_nodes\": []\n      },\n      \"quantity\": {\n        \"dimensions\": {\n          \"carbon_mass\": 1,\n          \"time\": -1\n        },\n        \"name\": \"carbon_flow_rate\",\n        \"physical_units\": \"Gt C/year\",\n        \"unit_scale_to_reference\": \"1\"\n      },\n      \"source_request\": {\n        \"acquisition_status\": \"NOT_ACQUIRED\",\n        \"allow_network_acquisition\": false,\n        \"allow_synthetic_substitution\": false,\n        \"availability_status\": \"UNAVAILABLE\",\n        \"dataset_doi\": \"10.18160/GCP-2023\",\n        \"licence\": null,\n        \"local_path\": null,\n        \"pinned_revision\": null,\n        \"required_fields\": [\n          \"estimated_emissions\",\n          \"atmospheric_accumulation\",\n          \"estimated_land_uptake\",\n          \"estimated_ocean_uptake\",\n          \"uncertainty_records\",\n          \"sensor_and_model_dependencies\"\n        ],\n        \"sha256\": null,\n        \"source_identifier\": \"GCB-2023-RAW\"\n      },\n      \"uncertainty_model\": {\n        \"covariance\": {\n          \"status\": \"NOT_ACQUIRED\"\n        },\n        \"measurement_resolution\": null,\n        \"parameter_uncertainty\": null,\n        \"propagation\": null,\n        \"systematic_coverage_complete\": false\n      }\n    },\n    \"observation_requests\": [],\n    \"source_request\": {\n      \"acquisition_status\": \"NOT_ACQUIRED\",\n      \"allow_network_acquisition\": false,\n      \"allow_synthetic_substitution\": false,\n      \"availability_status\": \"UNAVAILABLE\",\n      \"dataset_doi\": \"10.18160/GCP-2023\",\n      \"licence\": null,\n      \"local_path\": null,\n      \"pinned_revision\": null,\n      \"required_fields\": [\n        \"estimated_emissions\",\n        \"atmospheric_accumulation\",\n        \"estimated_land_uptake\",\n        \"estimated_ocean_uptake\",\n        \"uncertainty_records\",\n        \"sensor_and_model_dependencies\"\n      ],\n      \"sha256\": null,\n      \"source_identifier\": \"GCB-2023-RAW\"\n    },\n    \"unexecuted_assertions\": [\n      {\n        \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U01\",\n        \"evaluation_status\": \"UNEXECUTED\",\n        \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n      },\n      {\n        \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U02\",\n        \"evaluation_status\": \"UNEXECUTED\",\n        \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n      },\n      {\n        \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U03\",\n        \"evaluation_status\": \"UNEXECUTED\",\n        \"reason_code\": \"SOURCE_NOT_ACQUIRED\"\n      }\n    ],\n    \"unexecuted_interventions\": [],\n    \"unexecuted_requests\": [\n      {\n        \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U01\",\n        \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n        \"request_identifier\": \"REQ-RESIDUAL\",\n        \"required_channels\": [\n          \"MG001-C01\"\n        ]\n      },\n      {\n        \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U02\",\n        \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n        \"request_identifier\": \"REQ-UNCERTAINTY\",\n        \"required_channels\": [\n          \"MG001-C02\",\n          \"MG001-C03\"\n        ]\n      },\n      {\n        \"assertion_identifier\": \"MG001-F07-EMPIRICAL-base-U03\",\n        \"kind\": \"ANALYSIS_PREREQUISITE_REQUEST\",\n        \"request_identifier\": \"REQ-CANDIDATE-COMPARISON\",\n        \"required_channels\": [\n          \"MG001-C04\",\n          \"MG001-C05\",\n          \"MG001-C06\",\n          \"MG001-C07\",\n          \"MG001-C08\",\n          \"MG001-C09\"\n        ]\n      }\n    ],\n    \"unexecuted_sham_interventions\": []\n  }\n}\n",
+  "raw_outputs": {
+    "channels": {
+      "MG001-C01": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C01",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C02": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C02",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C03": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C03",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C04": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C04",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C05": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C05",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C06": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C06",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C07": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C07",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C08": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C08",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      },
+      "MG001-C09": {
+        "applicable_scope": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "inventory_boundary": "OPEN_ENDED",
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "model_scope": "Unestablished until source acquisition.",
+          "parameter_identifiers": null
+        },
+        "assumptions": {
+          "calibration_records": {},
+          "dependency_assumptions": [],
+          "interpretation": "Declared equations and bounded-error intervals only; no unique physical attribution.",
+          "uncertainty_model": {
+            "covariance": {
+              "status": "NOT_ACQUIRED"
+            },
+            "measurement_resolution": null,
+            "parameter_uncertainty": null,
+            "propagation": null,
+            "systematic_coverage_complete": false
+          }
+        },
+        "channel_identifier": "MG001-C09",
+        "evidence_classification": "VOID",
+        "evidence_references": [],
+        "expiry_condition": [
+          "Changed control volume, window, coverage, calibration, dependencies, uncertainty, model, or inventory."
+        ],
+        "measured_value": null,
+        "measurement_resolution": null,
+        "observation_boundary": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "outcome_status": "VOID",
+        "physical_units": null,
+        "uncertainty": null,
+        "unresolved_variables": [
+          {
+            "detail": "Requested source is not locally acquired and available.",
+            "reason_code": "SOURCE_NOT_ACQUIRED"
+          }
+        ],
+        "validity_status": "NOT_ASSESSED"
+      }
+    },
+    "execution_status": "NOT_EXECUTED",
+    "instrument_identifier": "SIM-MG-001",
+    "raw": {
+      "blockers": [
+        {
+          "detail": "Requested source is not locally acquired and available.",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        }
+      ],
+      "input_data": {
+        "assertion_requests": [
+          {
+            "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+            "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+            "request_identifier": "REQ-RESIDUAL",
+            "required_channels": [
+              "MG001-C01"
+            ]
+          },
+          {
+            "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+            "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+            "request_identifier": "REQ-UNCERTAINTY",
+            "required_channels": [
+              "MG001-C02",
+              "MG001-C03"
+            ]
+          },
+          {
+            "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+            "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+            "request_identifier": "REQ-CANDIDATE-COMPARISON",
+            "required_channels": [
+              "MG001-C04",
+              "MG001-C05",
+              "MG001-C06",
+              "MG001-C07",
+              "MG001-C08",
+              "MG001-C09"
+            ]
+          }
+        ],
+        "balance": {
+          "accumulation_measurement_identifier": null,
+          "apply_calibration_corrections": false,
+          "boundary_flow_inventory": null,
+          "inflow_measurement_identifiers": [],
+          "known_unmeasured_exchanges": null,
+          "outflow_measurement_identifiers": [],
+          "sign_convention": "INFLOW_MINUS_OUTFLOW_MINUS_ACCUMULATION"
+        },
+        "candidate_inventory": {
+          "candidates": [],
+          "completeness_verified": false,
+          "inventory_boundary": "OPEN_ENDED",
+          "omitted_mechanisms": null
+        },
+        "control_volume": {
+          "control_volume_identifier": "CV-GCB-REQUEST",
+          "observation_window": {
+            "coverage_fraction": null,
+            "end": null,
+            "gaps": null,
+            "physical_units": "year",
+            "start": null
+          },
+          "spatial_boundary": "Requested Global Carbon Budget bookkeeping boundary; dataset-specific coverage unestablished.",
+          "storage_representation": "REQUESTED_ATMOSPHERIC_ACCUMULATION_RATE"
+        },
+        "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+        "discrimination": {
+          "closure_policy": null,
+          "independent_source_declarations": [],
+          "interventions": [],
+          "observation_sensitivity": null,
+          "observation_window": null,
+          "sham_interventions": []
+        },
+        "evidence_classification": "PROPOSED",
+        "input_schema_version": 1,
+        "instrument_identifier": "SIM-MG-001",
+        "measurements": [],
+        "model": {
+          "model_class": "REQUESTED_LINEAR_BUDGET_REPRESENTATION_NOT_ACQUIRED",
+          "parameter_domains": null,
+          "parameter_identifiers": null,
+          "scope": "Unestablished until source acquisition."
+        },
+        "observations": [],
+        "provenance": {
+          "data_origin": "EMPIRICAL_REQUEST_NOT_ACQUIRED",
+          "dependency_edges": [],
+          "evidence_classification": "PROPOSED",
+          "source_motivation_ledger": [
+            {
+              "citation": "Friedlingstein et al., Global Carbon Budget 2023",
+              "current_phase_acquisition_status": "LOCAL_WO_G2_DESIGN_READ_ONLY; RAW_DATA_NOT_ACQUIRED",
+              "dataset_doi": "10.18160/GCP-2023",
+              "gpt_acquisition_status": "SOURCE_SUMMARY_RELAYED_IN_WO_G2; RAW_DATA_NOT_ACQUIRED",
+              "kimi_reported_evidence_classification": [
+                "OBSERVED",
+                "DERIVED"
+              ],
+              "kimi_reported_reading_status": "Abstract acquired; full text not read in full.",
+              "permitted_use": "PROPOSED synthetic real-world-shaped analogue; later pinned empirical request only.",
+              "raw_dataset_digest": null,
+              "source_identifier": "K1-04",
+              "source_licence": null
+            }
+          ],
+          "source_nodes": []
+        },
+        "quantity": {
+          "dimensions": {
+            "carbon_mass": 1,
+            "time": -1
+          },
+          "name": "carbon_flow_rate",
+          "physical_units": "Gt C/year",
+          "unit_scale_to_reference": "1"
+        },
+        "source_request": {
+          "acquisition_status": "NOT_ACQUIRED",
+          "allow_network_acquisition": false,
+          "allow_synthetic_substitution": false,
+          "availability_status": "UNAVAILABLE",
+          "dataset_doi": "10.18160/GCP-2023",
+          "licence": null,
+          "local_path": null,
+          "pinned_revision": null,
+          "required_fields": [
+            "estimated_emissions",
+            "atmospheric_accumulation",
+            "estimated_land_uptake",
+            "estimated_ocean_uptake",
+            "uncertainty_records",
+            "sensor_and_model_dependencies"
+          ],
+          "sha256": null,
+          "source_identifier": "GCB-2023-RAW"
+        },
+        "uncertainty_model": {
+          "covariance": {
+            "status": "NOT_ACQUIRED"
+          },
+          "measurement_resolution": null,
+          "parameter_uncertainty": null,
+          "propagation": null,
+          "systematic_coverage_complete": false
+        }
+      },
+      "observation_requests": [],
+      "source_request": {
+        "acquisition_status": "NOT_ACQUIRED",
+        "allow_network_acquisition": false,
+        "allow_synthetic_substitution": false,
+        "availability_status": "UNAVAILABLE",
+        "dataset_doi": "10.18160/GCP-2023",
+        "licence": null,
+        "local_path": null,
+        "pinned_revision": null,
+        "required_fields": [
+          "estimated_emissions",
+          "atmospheric_accumulation",
+          "estimated_land_uptake",
+          "estimated_ocean_uptake",
+          "uncertainty_records",
+          "sensor_and_model_dependencies"
+        ],
+        "sha256": null,
+        "source_identifier": "GCB-2023-RAW"
+      },
+      "unexecuted_assertions": [
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+          "evaluation_status": "UNEXECUTED",
+          "reason_code": "SOURCE_NOT_ACQUIRED"
+        }
+      ],
+      "unexecuted_interventions": [],
+      "unexecuted_requests": [
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+          "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+          "request_identifier": "REQ-RESIDUAL",
+          "required_channels": [
+            "MG001-C01"
+          ]
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+          "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+          "request_identifier": "REQ-UNCERTAINTY",
+          "required_channels": [
+            "MG001-C02",
+            "MG001-C03"
+          ]
+        },
+        {
+          "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+          "kind": "ANALYSIS_PREREQUISITE_REQUEST",
+          "request_identifier": "REQ-CANDIDATE-COMPARISON",
+          "required_channels": [
+            "MG001-C04",
+            "MG001-C05",
+            "MG001-C06",
+            "MG001-C07",
+            "MG001-C08",
+            "MG001-C09"
+          ]
+        }
+      ],
+      "unexecuted_sham_interventions": []
+    }
+  },
+  "result_shape_valid": true,
+  "stderr": "",
+  "stdout": "VERDICT: SKIP reason=SOURCE_NOT_ACQUIRED\n",
+  "unexecuted_assertions": [
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-base-U01",
+      "evaluation_status": "UNEXECUTED",
+      "reason_code": "SOURCE_NOT_ACQUIRED"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-base-U02",
+      "evaluation_status": "UNEXECUTED",
+      "reason_code": "SOURCE_NOT_ACQUIRED"
+    },
+    {
+      "assertion_identifier": "MG001-F07-EMPIRICAL-base-U03",
+      "evaluation_status": "UNEXECUTED",
+      "reason_code": "SOURCE_NOT_ACQUIRED"
+    }
+  ],
+  "unexpected_behavior": [],
+  "unresolved_conditions": {
+    "MG001-C01": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C02": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C03": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C04": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C05": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C06": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C07": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C08": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ],
+    "MG001-C09": [
+      {
+        "detail": "Requested source is not locally acquired and available.",
+        "reason_code": "SOURCE_NOT_ACQUIRED"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "evidence_classification": "OBSERVED",
+  "base_revision": "e73b259e373f981d5133648ee857eb71737f153a",
+  "run_time": "Before methodological-calibration implementation",
+  "unittest_summary": [
+    "Ran 204 tests in 70.854s",
+    "FAILED (failures=5)"
+  ],
+  "failure_headings_verbatim": [
+    "FAIL: test_every_py_file_compiles (test_compile_gate.EveryModuleCompiles.test_every_py_file_compiles)",
+    "FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles.test_no_module_binds_a_toplevel_name_twice)",
+    "FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract.test_no_redirect_names_a_target_that_is_missing)",
+    "FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract.test_the_one_known_violation_is_pinned)",
+    "FAIL: test_opens_a_pull_request (test_study_watch.MergesNothing.test_opens_a_pull_request)"
+  ],
+  "scope": "Unrelated baseline failures; not silently repaired."
+}
