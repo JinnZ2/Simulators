@@ -1,0 +1,7 @@
+{
+ "candidate": "emp_b",
+ "records_compared": 16,
+ "records_different": 0,
+ "reference": "empirical_mg001_wo_m4b/emp_a.tar.gz::emp_a",
+ "rows": []
+}

@@ -1,0 +1,2 @@
+PASS: no fixture-id literals in mgrepro/*.py
+exit=0

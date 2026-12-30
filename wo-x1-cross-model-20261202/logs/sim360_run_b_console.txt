@@ -1,0 +1,7 @@
+OBSERVED: completed independent fixture calls for SIM-MG-001
+OBSERVED: completed independent fixture calls for SIM-MG-002
+OBSERVED: completed independent fixture calls for SIM-MG-003
+OBSERVED: completed isolation calls; outputs remain separate
+OBSERVED: completed prospectively frozen metamorphic checks
+VERDICT: PASS checks=3686 failed=0
+exit=0
