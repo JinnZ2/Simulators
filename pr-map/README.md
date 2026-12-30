@@ -1,6 +1,6 @@
 # Simulators: what holds up the open pull requests
 
-Read 2026-12-28 23:10 UTC. **Out of date as soon as anything merges.**
+Read 2026-12-30 00:15 UTC. **Out of date as soon as anything merges.**
 
 To rerun it, in the folder that holds `pr_map.py` and `holds.jsonl` ([one copy, in JinnZ2/JinnZ2](https://github.com/JinnZ2/JinnZ2/tree/main/pr-map)):
 
@@ -30,7 +30,7 @@ OPEN GAPS ███            1
 ```text
   4 ◄─ JinnZ2 66
     │  REVIEW: a look at the second build
-    │  from: GPT and Grok
+    │  from: Grok
     │  order: WO-MISSING1228 M1
     ├─ ai-sensors 96
     ├─ method-layer 65
