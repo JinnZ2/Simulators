@@ -4,9 +4,9 @@ Notification only. This file reports what a query returned and nothing computed 
 
 `matches_would_measure` is `UNADJUDICATED` for every candidate by design. The entry's WOULD MEASURE is a design and a candidate is a claim, so no mechanical test here compares them. A reviewer decides, in the pull request.
 
-| entry_id | query_string | candidate | source | matches_would_measure | decided_by | notes |
-|---|---|---|---|---|---|---|
-| -- | -- | -- | -- | -- | -- | no rows this run |
+| entry_id | query_string | candidate | doi | source_id | source | matches_would_measure | decided_by | notes |
+|---|---|---|---|---|---|---|---|---|
+| -- | -- | -- | -- | -- | -- | -- | -- | no rows this run |
 
 ## NIL RESULT
 

@@ -1,0 +1,13 @@
+# live smoke from Perplexity sandbox (not the GitHub runner) 2026-12-04T00:37:05.477360+00:00
+crossref  fieldlevelmeasurementstate field-level claim   ok   t=0.1s records=20 with_doi=20
+      {'title': 'Combined Modelling of Micro-Level Outstanding Claim Counts and Individual Claim Frequencies in General Insurance', 'doi': '10.2139/ssrn.4564502', 'source_id': '10.2139/ssrn.4564502'}
+      {'title': 'Synthetic claim decisions', 'doi': '10.1088/1361-6501/aec0c0/data5', 'source_id': '10.1088/1361-6501/aec0c0/data5'}
+openalex  fieldlevelmeasurementstate field-level claim   ok   t=0.2s records=0 with_doi=0
+arxiv     fieldlevelmeasurementstate field-level claim   ok   t=29.4s records=20 with_doi=5
+      {'title': 'Cosmology inference with perturbative forward modeling at the field level: a comparison with joint power spectrum and bispectrum analyses', 'doi': None, 'source_id': 'arXiv:2509.09673v2'}
+      {'title': 'Do Methods Support the Claims? Intra-Paper Verification for Peer Review', 'doi': None, 'source_id': 'arXiv:2607.26066v1'}
+crossref  borrowedselectionvocabulary                    ok   t=0.2s records=0 with_doi=0
+openalex  borrowedselectionvocabulary                    ok   t=0.2s records=0 with_doi=0
+arxiv     borrowedselectionvocabulary                    ok   t=11.5s records=0 with_doi=0
+RETRY_LOG []
+exit 0

@@ -1,0 +1,23 @@
+crossref fieldlevelmeasurementstate field-level claim            api_items=20 old_titles=20 new_records=20 with_doi=20 titles_identical=False
+   only old: ['Staking the Claim\\/Walking the Field', 'Canonical Priority, Authorship &amp;amp; First-in-Field Claim -Human Locomotor Dynamics\\u2122 (The Canonical Universe)', 'National-level Data on the 2007\\u20132008 Postelection Violence']
+   only new: ['Staking the Claim/Walking the Field', 'Canonical Priority, Authorship &amp;amp; First-in-Field Claim -Human Locomotor Dynamics™ (The Canonical Universe)', 'National-level Data on the 2007–2008 Postelection Violence']
+openalex fieldlevelmeasurementstate field-level claim            api_items=0 old_titles=0 new_records=0 with_doi=0 titles_identical=True
+crossref response function situations empathy framework target   api_items=20 old_titles=19 new_records=19 with_doi=19 titles_identical=False
+   only old: ['Empathy not quarantined: Association between people\\u2019s empathy to others and the COVID-19 pandemic situations based on a national survey study (Preprint)']
+   only new: ['Empathy not quarantined: Association between people’s empathy to others and the COVID-19 pandemic situations based on a national survey study (Preprint)']
+openalex response function situations empathy framework target   api_items=20 old_titles=20 new_records=20 with_doi=18 titles_identical=True
+crossref reliability account count caveats issued type           api_items=20 old_titles=18 new_records=18 with_doi=18 titles_identical=False
+   only old: ['Collectives in the intersection of mass and count nouns: A cross\\u2010linguistic account', 'Type I Diabetes \\u2026 Regimens, Targets, and Caveats']
+   only new: ['Collectives in the intersection of mass and count nouns: A cross‐linguistic account', 'Type I Diabetes … Regimens, Targets, and Caveats']
+openalex reliability account count caveats issued type           api_items=20 old_titles=20 new_records=20 with_doi=18 titles_identical=False
+   only old: ['Reliability in Plantinga\\u00b4s Account of Epistemic Warrant']
+   only new: ['Reliability in Plantinga´s Account of Epistemic Warrant']
+exit 0
+# second pass: old titles JSON-unescaped, then compared
+crossref fieldlevelmeasurementstate field-level claim            identical_after_unescape=True (n=20)
+openalex fieldlevelmeasurementstate field-level claim            identical_after_unescape=True (n=0)
+crossref response function situations empathy framework target   identical_after_unescape=True (n=19)
+openalex response function situations empathy framework target   identical_after_unescape=True (n=20)
+crossref reliability account count caveats issued type           identical_after_unescape=True (n=18)
+openalex reliability account count caveats issued type           identical_after_unescape=True (n=20)
+exit 0
