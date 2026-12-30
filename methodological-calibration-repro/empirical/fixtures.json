@@ -1,0 +1,984 @@
+{
+ "schema": "perplexity-mg-repro-empirical-fixtures/1",
+ "note": "Empirical arms from K1d. Every value is a Kimi transcription, not checked against the PDFs. Threshold and value are separate fields with units.",
+ "fixtures": [
+  {
+   "fixture_identifier": "EMP-MG001-E01",
+   "instrument_identifier": "SIM-MG-001",
+   "empirical_kind": "RESIDUAL_TABLE",
+   "source": {
+    "document": "Foken, T. (2008) The energy balance closure problem: an overview. Ecological Applications 18(6):1351-1367",
+    "journal_page": "1352",
+    "table_or_block": "Table 2",
+    "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+    "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+    "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+    "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   "evidence_classification": "PROPOSED",
+   "value_classification": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED",
+   "input": {
+    "quantity": "energy balance residual",
+    "residual_definition_as_printed": "residual of the energy balance closure (percentage of the available energy)",
+    "rows": [
+     {
+      "row_identifier": "Müncheberg 1983 and 1984",
+      "reference": "Koitzsch et al. (1988)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "14"
+      },
+      "uncertainty": null,
+      "surface": "winter wheat"
+     },
+     {
+      "row_identifier": "KUREX-88",
+      "reference": "Tsvang et al. (1991)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "23"
+      },
+      "uncertainty": null,
+      "surface": "different agricultural fields"
+     },
+     {
+      "row_identifier": "FIFE-89",
+      "reference": "Kanemasu et al. (1992)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "10"
+      },
+      "uncertainty": null,
+      "surface": "steppe"
+     },
+     {
+      "row_identifier": "TARTEX-90",
+      "reference": "Foken et al. (1993)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "33"
+      },
+      "uncertainty": null,
+      "surface": "barley and bare soil"
+     },
+     {
+      "row_identifier": "KUREX-91",
+      "reference": "Panin et al. (1998)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "33"
+      },
+      "uncertainty": null,
+      "surface": "different agricultural fields"
+     },
+     {
+      "row_identifier": "LINEX-96/2",
+      "reference": "Foken et al. (1997)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "20"
+      },
+      "uncertainty": null,
+      "surface": "high grass"
+     },
+     {
+      "row_identifier": "LINEX-97/1",
+      "reference": "Foken (1998b)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "32"
+      },
+      "uncertainty": null,
+      "surface": "short grass"
+     },
+     {
+      "row_identifier": "LITFASS-98",
+      "reference": "Beyrich et al. (2002b)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "point",
+       "value": "37"
+      },
+      "uncertainty": null,
+      "surface": "bare soil"
+     },
+     {
+      "row_identifier": "LITFASS-2003",
+      "reference": "Mauder et al. (2006)",
+      "residual": {
+       "comparator": "=",
+       "units": "% of available energy",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "30",
+       "nominal": null
+      },
+      "uncertainty": null,
+      "surface": "different agricultural sites"
+     }
+    ],
+    "per_row_uncertainty_supplied": false,
+    "candidate_inventory": {
+     "boundary": "OPEN_ENDED",
+     "note": "Candidate list declared by this fixture (Perplexity, PROPOSED), not transcribed from a source; inventory OPEN_ENDED.",
+     "candidates": [
+      {
+       "candidate_identifier": "COMPONENT_MEASUREMENT_ERROR",
+       "prediction_footprint_dependence": "NONE_DECLARED"
+      },
+      {
+       "candidate_identifier": "UNMEASURED_STORAGE_OR_SINK",
+       "prediction_footprint_dependence": "NONE_DECLARED"
+      },
+      {
+       "candidate_identifier": "LANDSCAPE_SCALE_TRANSPORT",
+       "prediction_footprint_dependence": "RESIDUAL_LOWER_IN_HOMOGENEOUS_FOOTPRINT"
+      }
+     ]
+    },
+    "candidate_specific_observations": []
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E02-a",
+   "instrument_identifier": "SIM-MG-001",
+   "empirical_kind": "ERROR_BRANCH",
+   "source": [
+    {
+     "document": "Foken, T. (2008) The energy balance closure problem: an overview. Ecological Applications 18(6):1351-1367",
+     "journal_page": "1351",
+     "table_or_block": "Table 1",
+     "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+     "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+     "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+     "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+    },
+    {
+     "document": "Wilson, K. et al. (2002) Energy balance closure at FLUXNET sites. Agricultural and Forest Meteorology 113:223-243",
+     "journal_page": "227",
+     "table_or_block": "aggregate block",
+     "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+     "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+     "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+     "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+    }
+   ],
+   "evidence_classification": "PROPOSED",
+   "value_classification": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED",
+   "input": {
+    "table1_components": [
+     {
+      "component": "Latent heat flux",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "5",
+       "upper": "20",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Sensible heat flux",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "5",
+       "upper": "20",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "10",
+       "upper": "30",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Net radiation",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "5",
+       "upper": "20",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "100",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Ground heat flux without storage",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Storage term",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      }
+     }
+    ],
+    "table1_error_nature": null,
+    "wilson_mm_sweep": [
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "10"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.78"
+      }
+     },
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "20"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.82"
+      }
+     },
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "40"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.99"
+      }
+     },
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "50"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "1.17"
+      }
+     }
+    ],
+    "wilson_required_random_error_for_substantial_improvement": {
+     "threshold": {
+      "comparator": ">",
+      "units": "%",
+      "kind": "point",
+      "value": "20"
+     },
+     "value": null,
+     "note": "threshold only; Wilson does not state a measured error value here"
+    },
+    "closure_target_slope": {
+     "comparator": "=",
+     "units": "dimensionless",
+     "kind": "point",
+     "value": "1"
+    },
+    "comparison_tolerance": null,
+    "candidate": {
+     "candidate_identifier": "RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE"
+    },
+    "combination_model": null
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E02-b",
+   "instrument_identifier": "SIM-MG-001",
+   "empirical_kind": "ERROR_BRANCH",
+   "source": [
+    {
+     "document": "Foken, T. (2008) The energy balance closure problem: an overview. Ecological Applications 18(6):1351-1367",
+     "journal_page": "1351",
+     "table_or_block": "Table 1",
+     "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+     "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+     "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+     "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+    },
+    {
+     "document": "Wilson, K. et al. (2002) Energy balance closure at FLUXNET sites. Agricultural and Forest Meteorology 113:223-243",
+     "journal_page": "227",
+     "table_or_block": "aggregate block",
+     "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+     "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+     "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+     "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+    }
+   ],
+   "evidence_classification": "PROPOSED",
+   "value_classification": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED",
+   "input": {
+    "table1_components": [
+     {
+      "component": "Latent heat flux",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "5",
+       "upper": "20",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Sensible heat flux",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "5",
+       "upper": "20",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "10",
+       "upper": "30",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Net radiation",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "5",
+       "upper": "20",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "100",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Ground heat flux without storage",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      }
+     },
+     {
+      "component": "Storage term",
+      "error": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      },
+      "energy": {
+       "comparator": "=",
+       "units": "W m-2",
+       "kind": "interval",
+       "lower": "20",
+       "upper": "50",
+       "nominal": null
+      }
+     }
+    ],
+    "table1_error_nature": null,
+    "wilson_mm_sweep": [
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "10"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.78"
+      }
+     },
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "20"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.82"
+      }
+     },
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "40"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.99"
+      }
+     },
+     {
+      "assumed_random_error_in_available_energy": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "50"
+      },
+      "mm_slope": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "1.17"
+      }
+     }
+    ],
+    "wilson_required_random_error_for_substantial_improvement": {
+     "threshold": {
+      "comparator": ">",
+      "units": "%",
+      "kind": "point",
+      "value": "20"
+     },
+     "value": null,
+     "note": "threshold only; Wilson does not state a measured error value here"
+    },
+    "closure_target_slope": {
+     "comparator": "=",
+     "units": "dimensionless",
+     "kind": "point",
+     "value": "1"
+    },
+    "comparison_tolerance": null,
+    "candidate": {
+     "candidate_identifier": "RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE"
+    },
+    "combination_model": {
+     "model_identifier": "DECLARED_ASSUMPTION_RN_UPPER_BOUND",
+     "assumed_random_error_in_available_energy": {
+      "comparator": "=",
+      "units": "%",
+      "kind": "point",
+      "value": "20"
+     },
+     "statement": "PROPOSED assumption for a conditional case only: random error in (Rn - G - S) equals the Table 1 upper bound for net radiation; G and S errors not added. Not a claim about the sites."
+    }
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E03",
+   "instrument_identifier": "SIM-MG-001",
+   "empirical_kind": "FOOTPRINT_CONTRAST",
+   "source": {
+    "document": "Foken, T. (2008) The energy balance closure problem: an overview. Ecological Applications 18(6):1351-1367",
+    "journal_page": "1354",
+    "table_or_block": "Table 3 and text p. 1353",
+    "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+    "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+    "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+    "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   "evidence_classification": "PROPOSED",
+   "value_classification": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED",
+   "input": {
+    "rows": [
+     {
+      "row_identifier": "BE1 Vielsalm",
+      "surface": "mixed Fagus sylvatica and Pseudotsuga menziesii",
+      "closure": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "93"
+      },
+      "footprint_class": 1,
+      "uncertainty": null
+     },
+     {
+      "row_identifier": "GE2 Tharandt",
+      "surface": "Picea abies",
+      "closure": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "92"
+      },
+      "footprint_class": 1,
+      "uncertainty": null
+     },
+     {
+      "row_identifier": "FR2 Les Landes",
+      "surface": "Pinus pinaster",
+      "closure": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "89"
+      },
+      "footprint_class": 2,
+      "uncertainty": null
+     },
+     {
+      "row_identifier": "GE1 Waldstein-Weidenbrunnen",
+      "surface": "Picea abies",
+      "closure": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "77"
+      },
+      "footprint_class": 2,
+      "uncertainty": null
+     },
+     {
+      "row_identifier": "FR1 Hesse",
+      "surface": "Fagus sylvatica",
+      "closure": {
+       "comparator": "=",
+       "units": "%",
+       "kind": "point",
+       "value": "71"
+      },
+      "footprint_class": 2,
+      "uncertainty": null
+     }
+    ],
+    "stations_without_footprint_analysis": [
+     "GE3 Solling"
+    ],
+    "closure_definition": "according to Aubinet et al. (2000); definition text not transcribed",
+    "presentation_note_as_printed": "comparison presented for orientation",
+    "minimum_rows_per_class_for_discrimination": null,
+    "candidate_inventory": {
+     "boundary": "OPEN_ENDED",
+     "note": "Candidate list declared by this fixture (Perplexity, PROPOSED), not transcribed from a source; inventory OPEN_ENDED.",
+     "candidates": [
+      {
+       "candidate_identifier": "COMPONENT_MEASUREMENT_ERROR",
+       "prediction_footprint_dependence": "NONE_DECLARED"
+      },
+      {
+       "candidate_identifier": "UNMEASURED_STORAGE_OR_SINK",
+       "prediction_footprint_dependence": "NONE_DECLARED"
+      },
+      {
+       "candidate_identifier": "LANDSCAPE_SCALE_TRANSPORT",
+       "prediction_footprint_dependence": "RESIDUAL_LOWER_IN_HOMOGENEOUS_FOOTPRINT"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E04",
+   "instrument_identifier": "SIM-MG-001",
+   "empirical_kind": "AGGREGATE_CLOSURE",
+   "source": {
+    "document": "Wilson, K. et al. (2002) Energy balance closure at FLUXNET sites. Agricultural and Forest Meteorology 113:223-243",
+    "journal_page": "227-228",
+    "table_or_block": "aggregate block",
+    "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+    "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+    "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+    "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   "evidence_classification": "PROPOSED",
+   "value_classification": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED",
+   "input": {
+    "site_years": 50,
+    "ols_slope": {
+     "mean": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "point",
+      "value": "0.79"
+     },
+     "plus_minus": "0.01",
+     "plus_minus_meaning": null,
+     "range": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "interval",
+      "lower": "0.53",
+      "upper": "0.99",
+      "nominal": null
+     }
+    },
+    "ols_intercept": {
+     "mean": {
+      "comparator": "=",
+      "units": "W m-2",
+      "kind": "point",
+      "value": "3.7"
+     },
+     "plus_minus": "2.0",
+     "plus_minus_meaning": null,
+     "range": {
+      "comparator": "=",
+      "units": "W m-2",
+      "kind": "interval",
+      "lower": "-32.9",
+      "upper": "36.9",
+      "nominal": null
+     }
+    },
+    "rma": {
+     "slope_mean": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "point",
+      "value": "0.83"
+     },
+     "slope_plus_minus": "0.01",
+     "intercept_mean": {
+      "comparator": "=",
+      "units": "W m-2",
+      "kind": "point",
+      "value": "-1.4"
+     },
+     "intercept_plus_minus": "1.8"
+    },
+    "mean_annual_ebr": {
+     "mean": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "point",
+      "value": "0.84"
+     },
+     "range": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "interval",
+      "lower": "0.34",
+      "upper": "1.69",
+      "nominal": null
+     }
+    },
+    "ols_r2_range": {
+     "lower": "0.64",
+     "upper": null,
+     "upper_status": "MISSING_RENDER_TRUNCATION"
+    },
+    "term_inclusion_effects": [
+     {
+      "term": "storage S",
+      "sites": "tall vegetation (26 site-years)",
+      "slope_change": {
+       "comparator": "+",
+       "units": "%",
+       "kind": "point",
+       "value": "7"
+      },
+      "intercept_change": {
+       "from": {
+        "comparator": "=",
+        "units": "W m-2",
+        "kind": "point",
+        "value": "2.1"
+       },
+       "to": {
+        "comparator": "=",
+        "units": "W m-2",
+        "kind": "point",
+        "value": "-0.8"
+       }
+      }
+     },
+     {
+      "term": "soil heat flux G",
+      "sites": "grassland/agricultural/chaparral",
+      "slope_change": {
+       "comparator": "+",
+       "units": "%",
+       "kind": "point",
+       "value": "20",
+       "qualifier_as_printed": "~"
+      },
+      "intercept_change": null
+     }
+    ]
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG001-E05",
+   "instrument_identifier": "SIM-MG-001",
+   "empirical_kind": "SOURCE_ROWS",
+   "source": {
+    "document": "Wilson, K. et al. (2002) Energy balance closure at FLUXNET sites. Agricultural and Forest Meteorology 113:223-243",
+    "journal_page": "226-227",
+    "table_or_block": "Tables 1-2 per-site rows",
+    "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+    "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+    "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+    "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   "evidence_classification": "VOID",
+   "value_classification": "VOID",
+   "input": {
+    "rows": null,
+    "rows_status": "MISSING_IMAGE_ONLY_IN_RENDER"
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG002-E01",
+   "instrument_identifier": "SIM-MG-002",
+   "empirical_kind": "CITATION_CHAIN",
+   "source": {
+    "document": "Treadway, M. & McCloskey, M. (1987) Cite unseen: distortions of the Allport and Postman rumor study in the eyewitness testimony literature. Law and Human Behavior 11(1):19-25",
+    "journal_page": "19-25",
+    "table_or_block": null,
+    "transcribed_by": null,
+    "transcription_file": null,
+    "source_status": "NOT_ACQUIRED_AS_DATA",
+    "kimi_read_status": "READ IN FULL (PDF, pp. 19-25) per K1d Table A; no citation-chain records transcribed"
+   },
+   "evidence_classification": "VOID",
+   "value_classification": "VOID",
+   "input": {
+    "chain_records": null,
+    "chain_records_status": "NOT_ACQUIRED"
+   }
+  },
+  {
+   "fixture_identifier": "EMP-MG003-E01",
+   "instrument_identifier": "SIM-MG-003",
+   "empirical_kind": "NATURAL_PERTURBATION",
+   "source": {
+    "document": "Wilson, K. et al. (2002) Energy balance closure at FLUXNET sites. Agricultural and Forest Meteorology 113:223-243",
+    "journal_page": "228-231",
+    "table_or_block": "aggregate block",
+    "transcribed_by": "Kimi K3 (K3 Max), K1d reply relayed by the repo owner 2026-12-02 15:11 CST",
+    "transcription_file": "JinnZ2/JinnZ2@d406f88dc2329a865c8029a9f73b2aa27b0ecdb3:audit/work-orders/2026-12-02/K1d_TABLES_Kimi-K3.txt",
+    "transcription_sha256": "feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1",
+    "source_status": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   "evidence_classification": "PROPOSED",
+   "value_classification": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED",
+   "input": {
+    "response_quantity": "OLS energy-balance slope",
+    "response_units": "dimensionless",
+    "perturbation_kind": "NATURAL_VARIATION_NO_CONTROL",
+    "conditions": [
+     {
+      "condition_identifier": "DAY_RN_POSITIVE",
+      "mean": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.80"
+      },
+      "plus_minus": "0.02",
+      "range": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "interval",
+       "lower": "0.56",
+       "upper": "0.97",
+       "nominal": null
+      },
+      "page": "228"
+     },
+     {
+      "condition_identifier": "NIGHT_RN_NEGATIVE",
+      "mean": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.35"
+      },
+      "plus_minus": "0.03",
+      "range": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "interval",
+       "lower": "-0.04",
+       "upper": "0.69",
+       "nominal": null
+      },
+      "mean_r2": "0.11",
+      "page": "228"
+     }
+    ],
+    "plus_minus_meaning": null,
+    "night_summed_ebr": {
+     "comparator": "=",
+     "units": "dimensionless",
+     "kind": "point",
+     "value": "0.54"
+    },
+    "ustar_median_split": {
+     "below": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "point",
+      "value": "0.73"
+     },
+     "above": {
+      "comparator": "=",
+      "units": "dimensionless",
+      "kind": "point",
+      "value": "0.81"
+     },
+     "site_years_significantly_greater_above": 41,
+     "site_years_total": 50,
+     "page": "229"
+    },
+    "low_ustar_row": {
+     "threshold": {
+      "quantity": "friction velocity u*",
+      "comparator": "<",
+      "value": "0.25",
+      "units": "m s-1"
+     },
+     "value": {
+      "quantity": "OLS slope, nocturnal data",
+      "comparator": "<",
+      "value": "0.50",
+      "units": "dimensionless"
+     },
+     "applies_to": "all site-years",
+     "as_delivered_units_column": "m s-1",
+     "page": "230"
+    },
+    "seasonal": {
+     "from": {
+      "period": "Jan-Feb",
+      "mean": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.66"
+      }
+     },
+     "to": {
+      "period": "Jul-Aug",
+      "mean": {
+       "comparator": "=",
+       "units": "dimensionless",
+       "kind": "point",
+       "value": "0.80"
+      }
+     },
+     "site_years": 19,
+     "page": "231"
+    },
+    "declared_confounds": [
+     "sign of net radiation",
+     "stability",
+     "storage",
+     "friction velocity"
+    ]
+   }
+  }
+ ]
+}

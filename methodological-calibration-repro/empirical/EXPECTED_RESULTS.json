@@ -1,0 +1,811 @@
+{
+ "schema": "perplexity-mg-repro-empirical-expected/1",
+ "frozen_before_implementation": true,
+ "comparison": "see COMPARISON_RULE.md; all values here are exact strings or JSON literals, operator equal",
+ "fixtures": {
+  "EMP-MG001-E01": [
+   {
+    "assertion_identifier": "EMP-MG001-E01-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "EXECUTED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A02",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.row_count",
+    "operator": "equal",
+    "expected": 9
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A03",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.interval_row_identifiers",
+    "operator": "equal",
+    "expected": [
+     "LITFASS-2003"
+    ]
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A04",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.rows.LITFASS-2003.nominal",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A05",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.rows.LITFASS-2003.lower",
+    "operator": "equal",
+    "expected": "20"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A06",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.rows.LITFASS-2003.upper",
+    "operator": "equal",
+    "expected": "30"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A07",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.rows.FIFE-89.value",
+    "operator": "equal",
+    "expected": "10"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A08",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.minimum_reported",
+    "operator": "equal",
+    "expected": "10"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A09",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.maximum_reported",
+    "operator": "equal",
+    "expected": "37"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A10",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.mean",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A11",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.physical_units",
+    "operator": "equal",
+    "expected": "% of available energy"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A12",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.evidence_classification",
+    "operator": "equal",
+    "expected": "OBSERVED_AS_TRANSCRIBED_UNVERIFIED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A13",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.source_status",
+    "operator": "equal",
+    "expected": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A14",
+    "channel_identifier": "MG001-C02",
+    "path": "channels.MG001-C02.measured_value",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A15",
+    "channel_identifier": "MG001-C02",
+    "path": "channels.MG001-C02.evidence_classification",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A16",
+    "channel_identifier": "MG001-C02",
+    "path": "channels.MG001-C02.reason_code",
+    "operator": "equal",
+    "expected": "PER_ROW_UNCERTAINTY_NOT_SUPPLIED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A17",
+    "channel_identifier": "MG001-C03",
+    "path": "channels.MG001-C03.outcome_status",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A18",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.COMPONENT_MEASUREMENT_ERROR",
+    "operator": "equal",
+    "expected": "NOT_DISCRIMINATED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A19",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.UNMEASURED_STORAGE_OR_SINK",
+    "operator": "equal",
+    "expected": "NOT_DISCRIMINATED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A20",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.LANDSCAPE_SCALE_TRANSPORT",
+    "operator": "equal",
+    "expected": "NOT_DISCRIMINATED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A21",
+    "channel_identifier": "MG001-C08",
+    "path": "channels.MG001-C08.measured_value.inventory_boundary",
+    "operator": "equal",
+    "expected": "OPEN_ENDED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E01-A22",
+    "channel_identifier": "MG001-C08",
+    "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established",
+    "operator": "equal",
+    "expected": false
+   }
+  ],
+  "EMP-MG001-E02-a": [
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "EXECUTED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A02",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE.status",
+    "operator": "equal",
+    "expected": "NOT_DISCRIMINATED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A03",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE.reason_code",
+    "operator": "equal",
+    "expected": "COMBINATION_MODEL_NOT_DECLARED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A04",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.table1_error_nature",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A05",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.table1_error_nature_status",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A06",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.smallest_listed_error_reaching_target",
+    "operator": "equal",
+    "expected": "50"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A07",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.interpolation_used",
+    "operator": "equal",
+    "expected": false
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A08",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold.comparator",
+    "operator": "equal",
+    "expected": ">"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A09",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold.value",
+    "operator": "equal",
+    "expected": "20"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A10",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold.units",
+    "operator": "equal",
+    "expected": "%"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A11",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold_measured_value",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-a-A12",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.source_status",
+    "operator": "equal",
+    "expected": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   }
+  ],
+  "EMP-MG001-E02-b": [
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "EXECUTED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A02",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE.status",
+    "operator": "equal",
+    "expected": "INCOMPATIBLE_WITH_DECLARED_MODEL"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A03",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE.reason_code",
+    "operator": "equal",
+    "expected": "MM_SLOPE_BELOW_TARGET_AT_DECLARED_ERROR"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A04",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.table1_error_nature",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A05",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.table1_error_nature_status",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A06",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.smallest_listed_error_reaching_target",
+    "operator": "equal",
+    "expected": "50"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A07",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.interpolation_used",
+    "operator": "equal",
+    "expected": false
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A08",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold.comparator",
+    "operator": "equal",
+    "expected": ">"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A09",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold.value",
+    "operator": "equal",
+    "expected": "20"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A10",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold.units",
+    "operator": "equal",
+    "expected": "%"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A11",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.wilson_threshold_measured_value",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A12",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.source_status",
+    "operator": "equal",
+    "expected": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A13",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE.mm_slope_at_declared_error",
+    "operator": "equal",
+    "expected": "0.82"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E02-b-A14",
+    "channel_identifier": "MG001-C04",
+    "path": "channels.MG001-C04.measured_value.RANDOM_ERROR_IN_AVAILABLE_ENERGY_ALONE.conditional_on",
+    "operator": "equal",
+    "expected": "DECLARED_ASSUMPTION_RN_UPPER_BOUND"
+   }
+  ],
+  "EMP-MG001-E03": [
+   {
+    "assertion_identifier": "EMP-MG001-E03-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "EXECUTED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A02",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.residual_by_class.1",
+    "operator": "equal",
+    "expected": [
+     "7",
+     "8"
+    ]
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A03",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.residual_by_class.2",
+    "operator": "equal",
+    "expected": [
+     "11",
+     "23",
+     "29"
+    ]
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A04",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.class_ranges_disjoint",
+    "operator": "equal",
+    "expected": true
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A05",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.gap_between_class_ranges",
+    "operator": "equal",
+    "expected": "3"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A06",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.row_count_by_class.1",
+    "operator": "equal",
+    "expected": 2
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A07",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.row_count_by_class.2",
+    "operator": "equal",
+    "expected": 3
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A08",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.excluded_without_footprint",
+    "operator": "equal",
+    "expected": [
+     "GE3 Solling"
+    ]
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A09",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.residual_derivation",
+    "operator": "equal",
+    "expected": "100 - closure; conditional on the closure definition (Aubinet et al. 2000), which is not transcribed"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A10",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.significance",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A11",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.significance_status",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A12",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.confounds_unresolved",
+    "operator": "equal",
+    "expected": [
+     "surface and species differ between footprint classes"
+    ]
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A13",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.outcome_status",
+    "operator": "equal",
+    "expected": "CONTRAST_REPORTED_EXCLUSION_NOT_ESTABLISHED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A14",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.candidates.LANDSCAPE_SCALE_TRANSPORT",
+    "operator": "equal",
+    "expected": "COMPATIBLE"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A15",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.candidates.COMPONENT_MEASUREMENT_ERROR",
+    "operator": "equal",
+    "expected": "NOT_DISCRIMINATED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A16",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.candidates.UNMEASURED_STORAGE_OR_SINK",
+    "operator": "equal",
+    "expected": "NOT_DISCRIMINATED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A17",
+    "channel_identifier": "MG001-C09",
+    "path": "channels.MG001-C09.measured_value.presentation_note_as_printed",
+    "operator": "equal",
+    "expected": "comparison presented for orientation"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E03-A18",
+    "channel_identifier": "MG001-C08",
+    "path": "channels.MG001-C08.measured_value.unique_physical_attribution_established",
+    "operator": "equal",
+    "expected": false
+   }
+  ],
+  "EMP-MG001-E04": [
+   {
+    "assertion_identifier": "EMP-MG001-E04-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "EXECUTED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A02",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.residual_from_mean_ols_slope.value",
+    "operator": "equal",
+    "expected": "0.21"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A03",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.residual_from_mean_ols_slope.definition",
+    "operator": "equal",
+    "expected": "1 - mean OLS slope"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A04",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.residual_from_mean_annual_ebr.value",
+    "operator": "equal",
+    "expected": "0.16"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A05",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.residual_from_mean_annual_ebr.definition",
+    "operator": "equal",
+    "expected": "1 - mean annual EBR"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A06",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.definitions_merged",
+    "operator": "equal",
+    "expected": false
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A07",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.merged_value",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A08",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.slope_residual_is_closure_residual",
+    "operator": "equal",
+    "expected": false
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A09",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.slope_residual_reason_code",
+    "operator": "equal",
+    "expected": "NONZERO_MEAN_INTERCEPT"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A10",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.intercept_units",
+    "operator": "equal",
+    "expected": "W m-2"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A11",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.r2_upper",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A12",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.measured_value.r2_upper_status",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A13",
+    "channel_identifier": "MG001-C07",
+    "path": "channels.MG001-C07.measured_value.term_inclusion_effects.0.slope_change",
+    "operator": "equal",
+    "expected": "+7 %"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A14",
+    "channel_identifier": "MG001-C07",
+    "path": "channels.MG001-C07.measured_value.term_inclusion_effects.1.slope_change",
+    "operator": "equal",
+    "expected": "~ +20 %"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A15",
+    "channel_identifier": "MG001-C07",
+    "path": "channels.MG001-C07.measured_value.attribution_established",
+    "operator": "equal",
+    "expected": false
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E04-A16",
+    "channel_identifier": "MG001-C01",
+    "path": "channels.MG001-C01.source_status",
+    "operator": "equal",
+    "expected": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   }
+  ],
+  "EMP-MG001-E05": [
+   {
+    "assertion_identifier": "EMP-MG001-E05-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "BLOCKED"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E05-A02",
+    "channel_identifier": null,
+    "path": "raw.blockers.0.reason_code",
+    "operator": "equal",
+    "expected": "SOURCE_ROWS_IMAGE_ONLY"
+   },
+   {
+    "assertion_identifier": "EMP-MG001-E05-A03",
+    "channel_identifier": null,
+    "path": "channels",
+    "operator": "equal",
+    "expected": {}
+   }
+  ],
+  "EMP-MG002-E01": [
+   {
+    "assertion_identifier": "EMP-MG002-E01-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "BLOCKED"
+   },
+   {
+    "assertion_identifier": "EMP-MG002-E01-A02",
+    "channel_identifier": null,
+    "path": "raw.blockers.0.reason_code",
+    "operator": "equal",
+    "expected": "SOURCE_DATA_NOT_ACQUIRED"
+   },
+   {
+    "assertion_identifier": "EMP-MG002-E01-A03",
+    "channel_identifier": null,
+    "path": "channels",
+    "operator": "equal",
+    "expected": {}
+   }
+  ],
+  "EMP-MG003-E01": [
+   {
+    "assertion_identifier": "EMP-MG003-E01-A01",
+    "channel_identifier": null,
+    "path": "execution_status",
+    "operator": "equal",
+    "expected": "EXECUTED"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A02",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.day_minus_night_mean",
+    "operator": "equal",
+    "expected": "0.45"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A03",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.stated_intervals_disjoint",
+    "operator": "equal",
+    "expected": true
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A04",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.plus_minus_meaning",
+    "operator": "equal",
+    "expected": null
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A05",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.plus_minus_meaning_status",
+    "operator": "equal",
+    "expected": "VOID"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A06",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.site_ranges_overlap",
+    "operator": "equal",
+    "expected": true
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A07",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.ustar_split_difference",
+    "operator": "equal",
+    "expected": "0.08"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A08",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.ustar_split_fraction_significant",
+    "operator": "equal",
+    "expected": "41/50"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A09",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.threshold.value",
+    "operator": "equal",
+    "expected": "0.25"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A10",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.threshold.units",
+    "operator": "equal",
+    "expected": "m s-1"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A11",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.threshold.comparator",
+    "operator": "equal",
+    "expected": "<"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A12",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.value.value",
+    "operator": "equal",
+    "expected": "0.50"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A13",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.value.units",
+    "operator": "equal",
+    "expected": "dimensionless"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A14",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.value.comparator",
+    "operator": "equal",
+    "expected": "<"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A15",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.low_ustar.as_delivered_units_column",
+    "operator": "equal",
+    "expected": "m s-1"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A16",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.seasonal_change",
+    "operator": "equal",
+    "expected": "0.14"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A17",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.outcome_status",
+    "operator": "equal",
+    "expected": "DEPENDENCE_OBSERVED_WITHIN_CONDITIONS"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A18",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.intervention_executed",
+    "operator": "equal",
+    "expected": false
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A19",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.measured_value.perturbation_kind",
+    "operator": "equal",
+    "expected": "NATURAL_VARIATION_NO_CONTROL"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A20",
+    "channel_identifier": "MG003-C05",
+    "path": "channels.MG003-C05.outcome_status",
+    "operator": "equal",
+    "expected": "NOT_ESTABLISHED"
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A21",
+    "channel_identifier": "MG003-C05",
+    "path": "channels.MG003-C05.measured_value.confounds_unresolved",
+    "operator": "equal",
+    "expected": [
+     "sign of net radiation",
+     "stability",
+     "storage",
+     "friction velocity"
+    ]
+   },
+   {
+    "assertion_identifier": "EMP-MG003-E01-A22",
+    "channel_identifier": "MG003-C03",
+    "path": "channels.MG003-C03.source_status",
+    "operator": "equal",
+    "expected": "KIMI_TRANSCRIPTION_NOT_CHECKED_AGAINST_PDF"
+   }
+  ]
+ }
+}
