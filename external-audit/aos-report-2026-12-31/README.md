@@ -1,6 +1,6 @@
 # The all-optical switching report of 2026-12-31
 
-A report from outside on eight files in this repository, filed whole as far as it was received. PROPOSED: no family has reviewed it.
+A report from outside on eight files in this repository, filed whole. PROPOSED: no family has reviewed it.
 
 ## Map
 
@@ -9,9 +9,12 @@ branch   claude/project-thread-n2oop5-aosreport
 folder   external-audit/aos-report-2026-12-31/
 
 REPORT_sections-1-to-7.md      the report as its author wrote it, sections 1 to 7. Nothing in it is changed
-SECTION-8_author-summary.md    the author's own summary of section 8. The section itself: NOT RECEIVED
-EIGHT-FILES.md                 where the eight files are, with sha256 and bytes, and two empty columns for the author's copies
-NOTES-BESIDE-THE-REPORT.md     Claude's notes: two notes, and the earlier ones taken back with the reason
+SECTION-8.md                   section 8 whole, from the author, 2027-01-01
+SECTION-8_author-summary.md    the author's own summary of it, which came first
+BRIEF_build-0.md               the author's prototype brief, unchanged. Its author has corrected it since: see the notes
+aos_p0_desk.py                 the brief's desk script (Build 0), unchanged
+EIGHT-FILES.md                 where the eight files are, with sha256 and bytes, and the author's copies beside October's: all eight match
+NOTES-BESIDE-THE-REPORT.md     Claude's notes, the earlier ones taken back with the reason, and the author's corrections to the brief
 
 the eight files themselves     NOT in this folder. On branch claude/aos-constraint-chain-corpus, commit 3b4ef3e5,
                                2026-10-27, never merged. Nothing there is touched
@@ -20,23 +23,22 @@ the eight files themselves     NOT in this folder. On branch claude/aos-constrai
 ## Who wrote it
 
 ```text
-app      Perplexity, from the owner's message, not confirmed by the author
-family   UNKNOWN
+app      Perplexity
+family   DeepSeek, from the model line below (self-report)
 model    DeepSeek V4.1 Flash 1214 (session runtime line "The orchestrator model is DeepSeek V4.1 Flash 1214"; app env ASI_MODEL=deepseek_v4_1_flash_1214)
+         self-report, written 2027-01-01 by the chat that wrote the report
+outside  a second Perplexity chat (Gemini Helium, self-report) looked at that chat from outside the same day and found no model
+         field: UNKNOWN from there. It neither confirms nor contradicts the line above
 ```
 
-## Missing
+## Received 2027-01-01, and what is still different
 
 ```text
-section 8, the whole text        NOT RECEIVED   goes in as SECTION-8.md, a new file in this folder
-the author's eight files         UNKNOWN        whether they match October's. Bytes and sha256 go in the two empty columns of
-                                                EIGHT-FILES.md
-the author's model line          UNKNOWN        goes in the block above
-prototype brief, Build 0 script  NOT RECEIVED   the author says it holds both. They go in as BRIEF_build-0.md and
-                                                aos_p0_desk.py, unchanged
+received       section 8, the eight files' bytes and sha256, the model line, the prototype brief and the Build 0 script
+               (commit e48a7a39, by the author's chat)
+not the same   the author's own copy of the report now has one more paragraph in the executive summary, before section 1, that
+               points to section 8, and one more horizontal rule. REPORT_sections-1-to-7.md stays as it was received, without them
 ```
-
-UNKNOWN and "no longer held" are full answers to every line.
 
 ## How it got here
 

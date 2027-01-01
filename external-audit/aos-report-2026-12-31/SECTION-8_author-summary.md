@@ -1,4 +1,4 @@
-SECTION 8, FULL TEXT: NOT RECEIVED.
+SECTION 8, FULL TEXT: RECEIVED 2027-01-01, see SECTION-8.md beside this file.
 
 What follows the line is the author's own summary of section 8, word for word, from the message that came after the report. It is not
 the section. One opening paragraph of that message is left out: it was about whether anything had been posted.

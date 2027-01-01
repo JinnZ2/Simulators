@@ -12,8 +12,8 @@ twice    each file stands there two times with the same bytes: at the path below
          because main already holds another case with number 024. Same bytes, other filename
 ```
 
-Are these the same files the report's author worked from? UNKNOWN. The names match, and nothing else has been compared. The last two
-columns are for the author to fill.
+Are these the same files the report's author worked from? YES, by bytes and sha256, all eight. The last two columns are
+the author's, filled 2027-01-01. The author's library also holds an earlier aos-vector-beam.json of 3928 bytes; row 4 is the later one.
 
 | | file | bytes, October | sha256, October | bytes, author | sha256, author |
 |---|---|---|---|---|---|
