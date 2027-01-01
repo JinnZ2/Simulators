@@ -115,3 +115,71 @@ never hands the lead to diversity-first search. The gap between the
 crossover-as-parity seen here and the crossover-as-dominance Luna claimed is
 the open question: a deceptive structure (not present in random NK) is the
 candidate variable that would decide it.
+
+## Deceptive-task variant -- protocol and prediction (stated before the run)
+
+Section added 2027-01-01 UTC by the same writer, after the owner asked for the
+deceptive-task variant. The random-table result above left open whether a
+deceptive structure is the variable that produces Luna's crossover. This run
+tests that directly.
+
+- Variant: TrapNK -- each locus's neighborhood carries a standard trap of
+  k=K+1 bits, trap(u) = k if u==k else k-1-u. All-ones is the sole global
+  optimum (fitness N*(K+1)); all-zeros is the deceptive attractor
+  (fitness N*K). Ruggedness still rises with K via linkage size. Verified:
+  optimum value, all-ones fitness, all-zeros fitness.
+- Same harness, same four methods, same N=16, K set, 40 landscapes, 4000
+  evaluations, 0.98*optimum threshold. Run with `--mode trap`.
+
+Prediction P2 (stated before the run): on trap NK a crossover to
+diversity-first dominance appears at moderate K. HC and GA are pulled to the
+all-zeros attractor once the trap is deep enough to capture them; NOVELTY,
+being fitness-blind, drifts through Hamming space and can reach high-ones
+regions the gradient hides. Expect a K band where NOVELTY (and possibly
+MAPELITES) exceeds both HC and GA by more than one pooled SD -- the falsifier
+that did not fire in random mode fires here. At K=0 the trap degenerates
+(single-locus) and selection-first should still win; at K=15 the neighborhood
+is the whole genome and the task becomes a needle, where no method should
+reach 98% of optimum.
+
+Falsifier F2: if NOVELTY and MAPELITES also fail to dominate at any K on trap
+NK, then the crossover claim dies in both synthetic scopes tested here, and
+the gap note should record that the surviving candidate variable is neither
+ruggedness alone (random mode) nor this trap structure.
+
+Caveat stated before the run: MAP-Elites' descriptor (ones per half) aligns
+with the hidden goal (total ones), which favors it on this construction; any
+MAPELITES dominance here is partly descriptor-task alignment, not pure
+diversity benefit.
+
+## Deceptive-task variant -- result (recorded run, 2027-01-01 UTC)
+
+Full table in `samples/nk_crossover_trap_results.txt`. Same harness as the
+random-table run; `--mode trap`.
+
+- F1's condition fires for MAPELITES: from K=4 upward, MAPELITES exceeds both
+  HC and GA by far more than one pooled SD (mean best 1.0000 vs 0.72-0.92,
+  with 98%-optimum reach 100% where GA's is 0%). Luna's
+  crossover-to-dominance claim is supported here, in a qualified form.
+- The qualification is the pre-stated caveat, now the main finding: pure
+  NOVELTY never dominates. It is worse than HC and GA at every K on trap NK
+  (mean best 0.73-0.85, reach at most 5%). The winner is the quality-diversity
+  method whose behavior descriptor (ones per half) happens to encode the
+  variable the trap hides (total ones). The grid of elite cells forms a
+  staircase to the all-ones genome, so even at K=15, where the raw task is a
+  needle that HC, GA and NOVELTY never solve (reach 0%, 0%, 2%), MAPELITES
+  reaches the exact optimum in about 1300 evaluations.
+- So the crossover variable is not ruggedness and not deception alone: it is
+  deception plus a diversity axis aligned with the hidden structure. On this
+  construction the alignment is built in; that is the scope limit.
+- P2 was partly right (crossover appears at moderate K, selection-first is
+  captured by the trap: GA collapses to reach 0% from K=4 on) and partly
+  wrong: the K=15 needle prediction failed for MAPELITES, for the staircase
+  reason above. Recorded as stated, not rewritten.
+
+Reading: diversity-first beats selection-first on deceptive structure only
+when the diversity axis carries the right variable. Blind diversity (novelty
+in Hamming space) does not crossover on this task; structured diversity
+(MAP-Elites with an aligned descriptor) dominates completely. Any claim of a
+ruggedness-threshold crossover must therefore name what the diversity axis
+measures; ruggedness alone (random mode) produced only parity.

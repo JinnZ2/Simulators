@@ -65,6 +65,37 @@ class NK:
         return best
 
 
+class TrapNK:
+    """Deceptive-task NK variant: each locus's neighborhood carries a standard
+    trap function of k=K+1 bits: trap(u) = k if u == k else k-1-u, where u is
+    the number of 1-bits in the neighborhood. The all-ones genome is the sole
+    global optimum (fitness N*(K+1)); all-zeros is the deceptive attractor
+    (fitness N*K). Ruggedness still rises with K via linkage size."""
+
+    def __init__(self, n, k, rng):
+        self.n = n
+        self.k = k
+        self.hood = [[(i + j) % n for j in range(k + 1)] for i in range(n)]
+        self._memo = {}
+
+    def fitness(self, g):
+        f = self._memo.get(g)
+        if f is not None:
+            return f
+        total = 0.0
+        for i in range(self.n):
+            u = 0
+            for b in self.hood[i]:
+                u += (g >> b) & 1
+            size = self.k + 1
+            total += size if u == size else size - 1 - u
+        self._memo[g] = total
+        return total
+
+    def global_optimum(self):
+        return float(self.n * (self.k + 1))
+
+
 # ---------------------------------------------------------------- methods
 
 
@@ -199,6 +230,7 @@ def main():
     ap.add_argument("--seeds", type=int, default=40)
     ap.add_argument("--budget", type=int, default=4000)
     ap.add_argument("--n", type=int, default=16)
+    ap.add_argument("--mode", choices=("random", "trap"), default="random")
     args = ap.parse_args()
     BUDGET = args.budget
     n = args.n
@@ -210,7 +242,9 @@ def main():
         ("MAPELITES", map_elites),
     ]
 
-    print(f"nk-diversity-crossover run: N={n} K={K_VALUES} seeds={args.seeds} "
+    cls = NK if args.mode == "random" else TrapNK
+    print(f"nk-diversity-crossover run ({args.mode} mode): N={n} "
+          f"K={K_VALUES} seeds={args.seeds} "
           f"budget={BUDGET} threshold={THRESH_FRAC}*opt")
     print(f"started {time.strftime('%Y-%m-%d %H:%M:%S')}")
     print()
@@ -223,7 +257,7 @@ def main():
         per_method = {name: {"frac": [], "evals": []} for name, _ in methods}
         for seed in range(args.seeds):
             rng_master = random.Random(10000 * seed + K)
-            landscape = NK(n, K, random.Random(10000 * seed + K))
+            landscape = cls(n, K, random.Random(10000 * seed + K))
             opt = landscape.global_optimum()
             t = [THRESH_FRAC * opt]
             for name, fn in methods:
