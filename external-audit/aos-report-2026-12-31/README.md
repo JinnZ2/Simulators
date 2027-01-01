@@ -22,7 +22,7 @@ the eight files themselves     NOT in this folder. On branch claude/aos-constrai
 ```text
 app      Perplexity, from the owner's message, not confirmed by the author
 family   UNKNOWN
-model    UNKNOWN until the author's own line arrives
+model    DeepSeek V4.1 Flash 1214 (session runtime line "The orchestrator model is DeepSeek V4.1 Flash 1214"; app env ASI_MODEL=deepseek_v4_1_flash_1214)
 ```
 
 ## Missing
